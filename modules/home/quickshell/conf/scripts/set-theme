@@ -15,8 +15,6 @@ mkdir -p "$CACHE_DIR"
 echo "$WALLPAPER" > "$CACHE_DIR/current-wallpaper"
 
 # Persist as JSON for shell.qml's FileView watcher
-cat > "$CACHE_DIR/wallpaper-state.json" <<EOF
-{"wallpaper_path": "$WALLPAPER"}
-EOF
+jq -n --arg p "$WALLPAPER" '{wallpaper_path: $p}' > "$CACHE_DIR/wallpaper-state.json"
 
 # Quickshell renders the wallpaper via theme/Wallpaper.qml — no wbg needed

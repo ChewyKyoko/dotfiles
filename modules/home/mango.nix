@@ -1,5 +1,4 @@
-{ config, lib, ... }:
-# MangoWM keybinds, rules, theme - per-user
+{ config, lib, pkgs, ... }:
 let
 	c = hex: "0x${hex}ff";
 	col = config.lib.stylix.colors;
@@ -33,7 +32,7 @@ let
 		reload    = "SUPER+SHIFT,r,reload_config";
 		kill      = "SUPER+SHIFT,c,killclient,";
 		fullscreen = "SUPER,f,togglefullscreen,";
-		minimized = "SUPER,minus,minimized,";
+		minimized = "SUPER+SHIFT,minus,minimized,";
 		quit      = "SUPER,Escape,spawn,uwsm stop";
 		lock      = "SUPER+SHIFT,Escape,spawn,qylock-lock";
 		zoom      = "ALT,s,zoom,";
@@ -73,7 +72,7 @@ let
 
 	tag_view = map (n: "Super,${toString n},view,${toString n},0") (lib.range 1 6);
 	tag_move = map (n: "Alt,${toString n},tag,${toString n},0") (lib.range 1 6);
-	tag_toggle_view = map (n: "Super,${toString n},toggleview,${toString n}") (lib.range 1 6);
+	tag_toggle_view = map (n: "Super+Shift,${toString n},toggleview,${toString n}") (lib.range 1 6);
 	tag_toggle_tag = map (n: "ctrl+Super,${toString n},toggletag,${toString n}") (lib.range 1 6);
 
 	layout = {
@@ -131,24 +130,23 @@ in {
 		enable = true;
 
 		settings = {
-			syncobj_enable = 1;
 			xwayland_persistence = 1;
 			no_border_when_single = 0;
-			smartgaps = 0;
+			smart_gaps = 0;
 			drag_tile_to_tile = 1;
 			cursor_size = 24;
 
 			border_radius = 13;
 			no_radius_when_single = 0;
-			borderpx = 2;
-			rootcolor = c col.base00-hex;
-			bordercolor = c col.base02-hex;
-			focuscolor = c col.base0D-hex;
-			maximizescreencolor = c col.base0D-hex;
-			urgentcolor = c col.base08-hex;
-			scratchpadcolor = c col.base03-hex;
-			globalcolor = c col.base02-hex;
-			overlaycolor = c col.base04-hex;
+			border_px = 2;
+			root_color = c col.base00-hex;
+			border_color = c col.base02-hex;
+			focus_color = c col.base0D-hex;
+			maximized_screen_color = c col.base0D-hex;
+			urgent_color = c col.base08-hex;
+			scratchpad_color = c col.base03-hex;
+			global_color = c col.base02-hex;
+			overlay_color = c col.base04-hex;
 			focused_opacity = 1.0;
 			unfocused_opacity = 1.0;
 
@@ -166,8 +164,8 @@ in {
 			tag_animation_direction = 1;
 			zoom_initial_ratio = 0.4;
 			zoom_end_ratio = 0.8;
-			fadein_begin_opacity = 0.5;
-			fadeout_begin_opacity = 0.8;
+			fade_in_begin_opacity = 0.5;
+			fade_out_begin_opacity = 0.8;
 			animation_duration_move = 250;
 			animation_duration_open = 200;
 			animation_duration_tag = 200;
@@ -178,16 +176,16 @@ in {
 			animation_curve_tag = "0.46,1.0,0.29,1";
 			animation_curve_close = "0.08,0.92,0,1";
 			animation_curve_focus = "0.46,1.0,0.29,1";
-			animation_curve_opafadeout = "0.5,0.5,0.5,0.5";
-			animation_curve_opafadein = "0.46,1.0,0.29,1";
+			animation_curve_opacity_fade_out = "0.5,0.5,0.5,0.5";
+			animation_curve_opacity_fade_in = "0.46,1.0,0.29,1";
 
 			new_is_master = 1;
-			default_mfact = 0.55;
-			default_nmaster = 1;
-			gappih = 5;
-			gappiv = 5;
-			gappoh = 5;
-			gappov = 5;
+			default_master_factor = 0.55;
+			default_master_count = 1;
+			gap_inner_horizontal = 5;
+			gap_inner_vertical = 5;
+			gap_outer_horizontal = 5;
+			gap_outer_vertical = 5;
 
 			scroller_structs = 20;
 			scroller_default_proportion = 0.8;
@@ -199,13 +197,12 @@ in {
 
 			hotarea_size = 10;
 			enable_hotarea = 1;
-			ov_tab_mode = 0;
-			overviewgappi = 5;
-			overviewgappo = 30;
+			overview_gap_inner = 5;
+			overview_gap_outer = 30;
 
 			focus_on_activate = 1;
-			sloppyfocus = 1;
-			warpcursor = 1;
+			sloppy_focus = 1;
+			warp_cursor = 1;
 			focus_cross_monitor = 0;
 			focus_cross_tag = 0;
 
@@ -216,7 +213,7 @@ in {
 
 			repeat_rate = 25;
 			repeat_delay = 600;
-			numlockon = 0;
+			numlock_on = 0;
 			xkb_rules_layout = "us";
 			axis_bind_apply_timeout = 100;
 
@@ -225,33 +222,26 @@ in {
 			tap_and_drag = 1;
 			drag_lock = 1;
 			trackpad_natural_scrolling = 0;
-			disable_while_typing = 1;
-			left_handed = 0;
-			middle_button_emulation = 0;
 			swipe_min_threshold = 1;
 
 			mouse_natural_scrolling = 0;
 
-			windowrule = [
-				"isfloating:1,width:0.8,height:0.8,appid:org.gnome.Nautilus"
-				"isfloating:1,width:0.8,height:0.8,appid:pwvucontrol"
-				"isfloating:1,width:0.8,height:0.8,appid:blueman-manager"
-				"isfloating:1,width:0.8,height:0.8,appid:nm-connection-editor"
-				"isfloating:1,width:0.8,height:0.8,appid:xdg-desktop-portal"
-				"isfloating:1,title:Picture-in-Picture"
-				"isfloating:1,title:Save As..."
-				"isfloating:1,title:Open File..."
-				"isfloating:1,title:Library"
-				"isfloating:1,title:Properties"
-				"isfloating:1,title:Preferences"
-				"isfloating:1,appid:mpv"
+			window_rule = [
+				"is_floating:1,width:0.8,height:0.8,app_id:org.gnome.Nautilus"
+				"is_floating:1,width:0.8,height:0.8,app_id:pwvucontrol"
+				"is_floating:1,width:0.8,height:0.8,app_id:blueman-manager"
+				"is_floating:1,width:0.8,height:0.8,app_id:nm-connection-editor"
+				"is_floating:1,width:0.8,height:0.8,app_id:xdg-desktop-portal"
+				"is_floating:1,title:Picture-in-Picture"
+				"is_floating:1,title:Save As..."
+				"is_floating:1,title:Open File..."
+				"is_floating:1,title:Library"
+				"is_floating:1,title:Properties"
+				"is_floating:1,title:Preferences"
+				"is_floating:1,app_id:mpv"
 			];
 
-			tagrule = map (n: "id:${toString n},layout_name:tile") (lib.range 1 6);
-
-			layerrule = [
-				"layer_name:msnap, noanim:1, noblur:1"
-			];
+			tag_rule = map (n: "id:${toString n},layout_name:tile") (lib.range 1 6);
 
 			axisbind = axis;
 			gesturebind = gestures;
@@ -322,8 +312,15 @@ in {
 			enable = false;
 		};
 
-		autostart_sh = ''
+		# Pinned mango parses exec_once (underscore), not exec-once.
+		# Verified in src/config/option_defs.c. Do not "fix".
+		extraConfig = "exec_once=~/.config/mango/autostart.sh";
+	};
+
+	home.file.".config/mango/autostart.sh" = {
+		text = ''
 			foot --server &
+			${pkgs.mate-polkit}/libexec/polkit-mate-authentication-agent-1 &
 			CACHE_DIR="''${XDG_CACHE_HOME:-$HOME/.cache}/quickshell"
 			WALLPAPER_STATE="$CACHE_DIR/current-wallpaper"
 			mkdir -p "$CACHE_DIR"
@@ -333,19 +330,19 @@ in {
 				WALLPAPER=~/nixos/assets/wallpaper.jpg
 			fi
 			# Write JSON state so shell.qml's FileView picks it up
-			cat > "$CACHE_DIR/wallpaper-state.json" << EOF
-{"wallpaper_path": "$WALLPAPER"}
-EOF
+			jq -n --arg p "$WALLPAPER" '{wallpaper_path: $p}' > "$CACHE_DIR/wallpaper-state.json"
 			quickshell --config quickshell &
 		'';
+		executable = true;
 	};
 
-	xdg.configFile."xdg-desktop-portal/mango-portals.conf".text = ''
-		[preferred]
-		default=gtk
-		org.freedesktop.impl.portal.ScreenCast=wlr
-		org.freedesktop.impl.portal.Screenshot=wlr
-		org.freedesktop.impl.portal.Secret=gnome-keyring
-		org.freedesktop.impl.portal.Inhibit=none
+	# Respawn mango on segfault. Quickshell needs a manual restart after.
+	xdg.configFile."systemd/user/wayland-wm@mango.service.d/restart.conf".text = ''
+		[Service]
+		Restart=on-failure
+		RestartSec=1s
+		# Compositor first: negative nice survives fork, so quickshell
+		# (launched from autostart) inherits it.
+		Nice=-10
 	'';
 }

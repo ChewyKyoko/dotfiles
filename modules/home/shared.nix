@@ -8,6 +8,7 @@ in {
 	imports = [
 		./nvf.nix
 		./zen-browser.nix
+		./pi.nix
 	];
 
 	home.username = "kyoko";
@@ -88,7 +89,6 @@ in {
 		package = pkgs.quickshell;
 		configs.quickshell = ./quickshell/conf;
 		activeConfig = "quickshell";
-		systemd.enable = false;
 	};
 
 	gtk = {
@@ -121,11 +121,14 @@ in {
 		uv
 		godot_4
 		godot-mcp
+		herdr
 		msnap
 		jq               # JSON parsing (msnap dep)
 		libnotify        # notify-send (msnap dep)
 		wayfreeze        # screen freeze before capture (msnap dep)
+		mate-polkit       # polkit auth agent (gparted, etc.)
 		gpu-screen-recorder  # screencast recording (msnap dep)
+		llama-cpp-vulkan-next
 
 		# gdev - open project in Godot editor
 		(writeScriptBin "gdev" ''

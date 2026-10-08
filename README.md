@@ -9,9 +9,9 @@ NixOS flake configuration with MangoWM and Quickshell.
 * **WM:** MangoWM (Wayland compositor)
 * **Shell:** Quickshell (desktop panel, launcher, clipboard, emoji picker, wallpaper selector)
 * **Terminal:** foot
-* **Browser:** Firefox
+* **Browser:** Zen
 * **Editor:** Neovim via nvf
-* **AI:** OpenCode with local llama.cpp
+* **AI:** OpenCode
 * **Screenshots:** msnap (grim + slurp + satty + wayfreeze)
 * **Audio:** pavucontrol / pwvucontrol
 * **Bluetooth:** blueman

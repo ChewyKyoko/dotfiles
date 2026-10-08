@@ -105,7 +105,24 @@ PanelWindow {
                         maskSource: mainUiMask
                     }
 
+                    // Ramps nav speed up the longer j/k or an arrow key is held
+                    property int navRepeatCount: 0
+
+                    function navigate(direction, isAutoRepeat) {
+                        navRepeatCount = isAutoRepeat ? navRepeatCount + 1 : 0;
+                        let step = navRepeatCount > 12 ? 4 : (navRepeatCount > 6 ? 3 : (navRepeatCount > 2 ? 2 : 1));
+                        listView.cancelFlick();
+                        // Scrolling can shift a different row under a stationary cursor,
+                        // whose hover would otherwise steal the selection back
+                        listView.suppressHoverSelect = true;
+                        hoverSuppressTimer.restart();
+                        listView.currentIndex = Math.max(0, Math.min(listView.currentIndex + direction * step, listView.count - 1));
+                    }
+
                     Keys.onPressed: function(event) {
+                        const handled = [Qt.Key_Escape, Qt.Key_H, Qt.Key_X, Qt.Key_P, Qt.Key_Down, Qt.Key_J, Qt.Key_Up, Qt.Key_K, Qt.Key_Enter, Qt.Key_Return, Qt.Key_L, Qt.Key_Slash, Qt.Key_Tab];
+                        if (handled.indexOf(event.key) === -1) return;
+                        event.accepted = true;
                         if (event.key === Qt.Key_Escape || event.key === Qt.Key_H) {
                             clipboardWindow.closeMenu();
                         } else if (event.key === Qt.Key_X) {
@@ -117,21 +134,18 @@ PanelWindow {
                                 listView.currentItem.togglePinState();
                             }
                         } else if (event.key === Qt.Key_Down || event.key === Qt.Key_J) {
-                            listView.incrementCurrentIndex();
+                            mainUi.navigate(1, event.isAutoRepeat);
                         } else if (event.key === Qt.Key_Up || event.key === Qt.Key_K) {
-                            listView.decrementCurrentIndex();
+                            mainUi.navigate(-1, event.isAutoRepeat);
                         } else if (event.key === Qt.Key_Enter || event.key === Qt.Key_Return || event.key === Qt.Key_L) {
                             if (listView.currentItem)
                                 listView.currentItem.select();
                         } else if (event.key === Qt.Key_Slash) {
                             searchField.forceActiveFocus();
-                            event.accepted = true;
                         } else if (event.key === Qt.Key_Tab) {
                             listView.savedIndex = 0; // Reset index when switching tabs
                             ctrl.currentTab = ctrl.currentTab === 0 ? 1 : 0;
-                            event.accepted = true;
                         }
-                        event.accepted = true;
                     }
 
                     // Header Area
@@ -266,10 +280,10 @@ PanelWindow {
 
                             Keys.onPressed: function(event) {
                                 if (event.key === Qt.Key_Down) {
-                                    listView.incrementCurrentIndex();
+                                    mainUi.navigate(1, event.isAutoRepeat);
                                     event.accepted = true;
                                 } else if (event.key === Qt.Key_Up) {
-                                    listView.decrementCurrentIndex();
+                                    mainUi.navigate(-1, event.isAutoRepeat);
                                     event.accepted = true;
                                 } else if (event.key === Qt.Key_Enter || event.key === Qt.Key_Return) {
                                     if (listView.currentItem)
@@ -376,6 +390,17 @@ PanelWindow {
                             delegate: ClipboardDelegate {}
 
             property int savedIndex: 0
+
+            // Hover re-fires onEntered when a row moves under a stationary
+            // cursor, not just on real mouse movement. Suppressed briefly
+            // after any refresh or nav so it can't steal selection back.
+            property bool suppressHoverSelect: false
+
+            Timer {
+                id: hoverSuppressTimer
+                interval: 150
+                onTriggered: listView.suppressHoverSelect = false
+            }
 
             Connections {
                 target: ctrl

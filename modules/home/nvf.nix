@@ -10,8 +10,6 @@
 			vim = {
 				viAlias = true;
 				vimAlias = true;
-
-				# Editor basics
 				lineNumberMode = "relNumber";
 				searchCase = "smart";
 				preventJunkFiles = true;
@@ -22,7 +20,6 @@
 					termguicolors = true;
 				};
 
-				# Theme
 				theme = {
 					enable = true;
 					name = lib.mkForce "tokyonight";
@@ -30,7 +27,6 @@
 					transparent = lib.mkForce true;
 				};
 
-				# LSP
 				lsp = {
 					enable = true;
 					formatOnSave = true;
@@ -38,7 +34,6 @@
 					lspSignature.enable = true;
 				};
 
-				# Treesitter + language support
 				languages = {
 					enableTreesitter = true;
 					enableExtraDiagnostics = true;
@@ -53,7 +48,6 @@
 					lua.enable = true;
 				};
 
-				# mini.nvim modules
 				mini = {
 					statusline.enable = true;
 					pick.enable = true;
@@ -78,11 +72,11 @@
 					vim.g.maplocalleader = " "
 				'';
 
-		luaConfigPost = ''
-			require("mason").setup()
-			require("mason-lspconfig").setup()
-			vim.keymap.set("n", "<Leader>e", MiniFiles.open, { desc = "File explorer" })
-		'';
+			luaConfigPost = ''
+				require("mason").setup()
+				require("mason-lspconfig").setup()
+				vim.keymap.set("n", "<Leader>e", MiniFiles.open, { desc = "File explorer" })
+			'';
 			};
 		};
 	};

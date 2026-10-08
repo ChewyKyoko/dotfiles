@@ -27,12 +27,6 @@
 			- No unnecessary comments.
 			- Keep functions small and focused.
 
-			# Local LLM
-			Local AI backend: llama.cpp + MiniCPM5-1B on port 8080 (systemd service).
-			Intel Arc GPU via Vulkan for acceleration. 8K context.
-			Start/stop: `systemctl start/stop llama-cpp`.
-			OpenAI-compatible API at http://127.0.0.1:8080/v1
-
 			# Godot AI development
 			Godot 4 + godot-mcp (Coding-Solo/godot-mcp) for AI-assisted game dev.
 			MCP server runs on stdio, managed by OpenCode automatically.
@@ -50,28 +44,10 @@
 			- **nixos-best-practices** (skill): NixOS best practices reference. Use when writing or reviewing NixOS config.
 			- **project-architect** (skill): Converts ideas into structured, documented, AI-ready project repositories. Use when starting a new project.
 			- **pr-readiness** (skill): Validate changes from diff through merge readiness. Runs improve audit, local gates, and checks CI/review state before merge.
+			- **unslop** (skill): Cut AI tells from writing. Must always apply, including chat replies, PR text, and generated docs. No em dashes, no puffery, plain words, active voice.
 		'';
 
 		settings = {
-			provider = {
-				local-llama = {
-					npm = "@ai-sdk/openai-compatible";
-					name = "llama-server (local)";
-					options = {
-						baseURL = "http://127.0.0.1:8080/v1";
-					};
-					models = {
-						MiniCPM5-1B = {
-							name = "MiniCPM5 1B (local)";
-							limit = {
-								context = 8192;
-								output = 8192;
-							};
-						};
-					};
-				};
-			};
-			model = "local-llama/MiniCPM5-1B";
 			mcp = {
 				godot = {
 					command = [ "godot-mcp" ];
@@ -98,6 +74,14 @@
 			];
 		};
 
+		# Herdr TUI integration (herdr integration install opencode).
+		# tui.json is HM-managed (store symlink) so the installer can't
+		# edit it. Register declaratively instead. Plugin JS vendored
+		# from the installer; re-vendor on herdr updates.
+	tui = {
+		plugin = [ "./herdr-tui-session.js" ];
+	};
+
 		skills = {
 			"project-architect" = "${../../skills/project-architect}";
 			"pr-readiness" = "${../../skills/pr-readiness}";
@@ -113,7 +97,20 @@
 				rev = "03a65e39a21137a5091738b79d3731ee83bda13a";
 				hash = "sha256-jKdSnasUZcX1LBYBXu2bM3Cv6F/McgkByxvzwVire8w=";
 			})}/skills/nixos-best-practices";
+			unslop = "${(pkgs.fetchFromGitHub {
+				owner = "backnotprop";
+				repo = "pstack";
+				rev = "18e0e908a13553b0e58d065ab26dbc9a972ec8ba";
+				hash = "sha256-NRg2kDFSV1O6v9YgHkYx2Yv8dZDs7pdQXPuyqXaGSNo=";
+			})}/skills/unslop";
 		};
+	};
+
+	# Herdr plugin JS (installer output vendored; re-vendor on updates).
+	xdg.configFile = {
+		"opencode/plugins/herdr-agent-state.js".source = ./opencode-plugins/herdr-agent-state.js;
+		"opencode/herdr-tui-session.js".source = ./opencode-plugins/herdr-tui-session.js;
+		"opencode/herdr-opencode/tui.js".source = ./opencode-plugins/herdr-opencode/tui.js;
 	};
 
 	}

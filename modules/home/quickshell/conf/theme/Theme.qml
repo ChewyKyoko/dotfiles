@@ -9,8 +9,8 @@ FileView {
     watchChanges: true
     onFileChanged: reload()
 
-    // Wallpaper path (file:// prefix + path), set by shell.qml's FileView watcher
-    property string wallpaper: ""
+    // Wallpaper path (file:// prefix + path), overridden by shell.qml's FileView watcher
+    property string wallpaper: "file://" + Quickshell.env("HOME") + "/nixos/assets/wallpaper.jpg"
 
     // --- COLOR ALIASES ---
     property alias primary: colors.primary

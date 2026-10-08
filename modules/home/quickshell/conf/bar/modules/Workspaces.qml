@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.theme
+import qs.bar.widgets
 
 Rectangle {
     id: root
@@ -51,11 +52,15 @@ Rectangle {
             }
         }
         onRunningChanged: {
-            // Restart the watcher if it exits
-            if (!running) {
-                running = true;
-            }
+            // Restart the watcher if it exits (debounced to avoid a busy loop)
+            if (!running) respawnTimer.restart();
         }
+    }
+
+    Timer {
+        id: respawnTimer
+        interval: 1000
+        onTriggered: watchProcess.running = true
     }
 
     Row {
@@ -101,7 +106,15 @@ Rectangle {
                     }
                 }
 
+                Ripple {
+                    id: dotRipple
+                    cornerRadius: height / 2
+                    rippleColor: workspaceDot.color
+                }
+
                 TapHandler {
+                    onPressedChanged: if (pressed)
+                        dotRipple.trigger(point.position.x, point.position.y)
                     onTapped: {
                         Quickshell.execDetached({
                             command: ["mmsg", "dispatch", "view," + modelData.index + ",0"]

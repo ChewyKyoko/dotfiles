@@ -11,8 +11,7 @@ Item {
 
     property string searchText: ""
 
-    // CHANGE THIS TO YOUR ACTUAL TERMINAL
-    property string myTerminal: "kitty"
+    property string myTerminal: "foot"
 
     // Hidden apps filter
     property var hiddenKeywords: ["avahi", "uuctl", "bssh", "bvnc"]

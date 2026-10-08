@@ -42,6 +42,17 @@ Variants {
             anchors.centerIn: parent
         }
 
+        SystemTray {
+            id: trayModule
+            windowHandle: mainBar
+
+            anchors {
+                right: statusModule.left
+                rightMargin: 24
+                verticalCenter: parent.verticalCenter
+            }
+        }
+
         SystemStats {
             id: statusModule
 

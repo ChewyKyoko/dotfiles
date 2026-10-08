@@ -251,7 +251,7 @@ Variants {
                     }
 
                     readonly property string applicationName: notificationEntry.appName || "Notification"
-                    readonly property var applicationIcon: notificationEntry.image || notificationEntry.appIcon || ""
+                    readonly property var applicationIcon: notificationEntry.image || (notificationEntry.appIcon ? Quickshell.iconPath(notificationEntry.appIcon) : "")
 
                     property real lifeSpanProgress: 1.0
 

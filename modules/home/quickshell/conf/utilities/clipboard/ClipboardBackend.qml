@@ -16,6 +16,12 @@ Item {
     property string searchText: ""
     property int currentTab: 0
 
+    property bool resetSelectionPending: false
+
+    // Set by selectItem() when re-copying a pinned entry; consumed in fetchHistory
+    property bool repinTopOnRefresh: false
+    property string repinDisplayHint: ""
+
     // UI Orchestration Signals
     signal openMenuRequested
     signal closeMenuRequested
@@ -25,18 +31,18 @@ Item {
     onSearchTextChanged: updateSearch()
     onCurrentTabChanged: updateSearch()
 
+    // Keyed by cliphist's id, not the display preview. Previews are
+    // truncated to 100 chars and collide often (e.g. Google Image copies).
+    function pinKey(rawString) {
+        let tabIndex = rawString.indexOf('\t');
+        return tabIndex > -1 ? rawString.substring(0, tabIndex) : rawString;
+    }
+
     function updateSearch() {
-        let baseList = backend.currentTab === 0 ? backend.allItems : backend.allItems.filter(function(item) { return backend.pinnedRaws.includes(item.raw); });
+        let baseList = backend.currentTab === 0 ? backend.allItems : backend.allItems.filter(item => backend.pinnedRaws.includes(backend.pinKey(item.raw)));
 
         if (backend.searchText.trim() === "") {
-            backend.filteredItems = baseList.map(function(item) {
-                return {
-                    raw: item.raw,
-                    display: item.display,
-                    imagePath: item.imagePath,
-                    isPinned: backend.pinnedRaws.includes(item.raw)
-                };
-            });
+            backend.filteredItems = baseList;
             return;
         }
 
@@ -50,54 +56,67 @@ Item {
                 i++;
             }
             return j === query.length;
-        }).map(function(item) {
-            return {
-                raw: item.raw,
-                display: item.display,
-                imagePath: item.imagePath,
-                isPinned: backend.pinnedRaws.includes(item.raw)
-            };
         });
     }
 
     function togglePin(rawString) {
-        let index = backend.pinnedRaws.indexOf(rawString);
+        let key = backend.pinKey(rawString);
+        let index = backend.pinnedRaws.indexOf(key);
         if (index > -1) {
             backend.pinnedRaws.splice(index, 1);
         } else {
-            backend.pinnedRaws.push(rawString);
+            backend.pinnedRaws.push(key);
         }
         backend.pinnedRaws = [...backend.pinnedRaws];
 
         savePinnedProcess.jsonString = JSON.stringify(backend.pinnedRaws);
         savePinnedProcess.running = true;
-        updateSearch();
+
+        // Only the Pinned tab's membership depends on pin state
+        if (backend.currentTab === 1) {
+            updateSearch();
+        }
     }
 
     function selectItem(rawString) {
+        // Re-copying gives this entry a new id and would drop its pin
+        if (backend.pinnedRaws.includes(backend.pinKey(rawString))) {
+            backend.repinTopOnRefresh = true;
+            let tabIndex = rawString.indexOf('\t');
+            backend.repinDisplayHint = tabIndex > -1 ? rawString.substring(tabIndex + 1) : "";
+        }
         copyToClipboard.selectedItem = rawString;
         copyToClipboard.running = true;
     }
 
     function removeItem(rawString, itemId) {
-        let pinIndex = backend.pinnedRaws.indexOf(rawString);
+        let pinIndex = backend.pinnedRaws.indexOf(backend.pinKey(rawString));
         if (pinIndex > -1) {
             backend.pinnedRaws.splice(pinIndex, 1);
             backend.pinnedRaws = [...backend.pinnedRaws];
             savePinnedProcess.jsonString = JSON.stringify(backend.pinnedRaws);
             savePinnedProcess.running = true;
         }
+
+        // Splice locally instead of a full cliphist-visual.sh rescan.
+        // Next menu open reconciles with the real state.
+        backend.allItems = backend.allItems.filter(item => item.raw !== rawString);
+        backend.updateSearch();
+
         deleteEntry.targetRaw = rawString;
         deleteEntry.targetId = itemId;
         deleteEntry.running = true;
     }
 
     function clearUnpinnedHistory() {
-        let unpinned = backend.allItems.filter(function(item) { return !backend.pinnedRaws.includes(item.raw); }).map(function(item) { return item.raw; });
-        if (unpinned.length === 0)
+        let unpinnedRaws = backend.allItems.filter(item => !backend.pinnedRaws.includes(backend.pinKey(item.raw))).map(item => item.raw);
+        if (unpinnedRaws.length === 0)
             return;
 
-        clearHistoryProcess.unpinnedList = unpinned.join('\n');
+        backend.allItems = backend.allItems.filter(item => unpinnedRaws.indexOf(item.raw) === -1);
+        backend.updateSearch();
+
+        clearHistoryProcess.unpinnedList = unpinnedRaws.join('\n');
         clearHistoryProcess.running = true;
     }
 
@@ -142,9 +161,21 @@ Item {
 
                 let originalLength = backend.pinnedRaws.length;
 
-                backend.pinnedRaws = backend.pinnedRaws.filter(function(pinnedRaw) {
-                    return backend.allItems.some(function(item) { return item.raw === pinnedRaw; });
+                backend.pinnedRaws = backend.pinnedRaws.filter(pinnedKey => {
+                    return backend.allItems.some(item => backend.pinKey(item.raw) === pinnedKey);
                 });
+
+                if (backend.repinTopOnRefresh) {
+                    let top = backend.allItems[0];
+                    // Confirm it's actually the entry we copied, not something else
+                    if (top && top.display === backend.repinDisplayHint) {
+                        let topKey = backend.pinKey(top.raw);
+                        if (!backend.pinnedRaws.includes(topKey))
+                            backend.pinnedRaws = [...backend.pinnedRaws, topKey];
+                    }
+                    backend.repinTopOnRefresh = false;
+                    backend.repinDisplayHint = "";
+                }
 
                 if (backend.pinnedRaws.length !== originalLength) {
                     savePinnedProcess.jsonString = JSON.stringify(backend.pinnedRaws);
@@ -177,7 +208,6 @@ Item {
             if (!running && targetRaw !== "") {
                 targetRaw = "";
                 targetId = "";
-                fetchHistory.running = true;
             }
         }
     }
@@ -185,11 +215,10 @@ Item {
     Process {
         id: clearHistoryProcess
         property string unpinnedList: ""
-        command: ["bash", "-c", 'echo "$1" | while IFS= read -r line; do if [ -n "$line" ]; then printf "%s\n" "$line" | cliphist delete; id=$(printf "%s" "$line" | cut -d\'\t\' -f1); rm -f "/tmp/cliphist/${id}.*"; fi; done', "_", unpinnedList]
+        command: ["bash", "-c", 'echo "$1" | while IFS= read -r line; do if [ -n "$line" ]; then printf "%s\n" "$line" | cliphist delete; id=$(printf "%s" "$line" | cut -d\'\t\' -f1); rm -f \"/tmp/cliphist/${id}\".*; fi; done', "_", unpinnedList]
         onRunningChanged: {
             if (!running && unpinnedList !== "") {
                 unpinnedList = "";
-                fetchHistory.running = true;
             }
         }
     }
