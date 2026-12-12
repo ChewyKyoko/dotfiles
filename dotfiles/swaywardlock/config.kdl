@@ -1,0 +1,93 @@
+// swaywardlock — "Ghost Field": centered clock, date beneath, hairline,
+// ghost-rectangle password field, corner captions. Strict monochrome.
+general {
+    hide-cursor true
+}
+
+animations {
+    off
+}
+
+background {
+    path "~/nixos/dotfiles/wallpapers/wallpaper.jpg"
+    fit "cover"
+    color "#181616"
+    blur { passes 3; offset 8; noise 0; saturation 0; }
+    brightness 0.45
+    contrast 1.05
+}
+
+// Clock
+label {
+    text "$TIME"
+    font "Mononoki Nerd Font 110"
+    color "#c5c9c5"
+    position 0 80
+    halign "center"
+    valign "center"
+}
+
+// Date
+label {
+    text "cmd[update:60000] date +\"%A, %d %B\""
+    font "Mononoki Nerd Font 24"
+    color "#c8c093"
+    position 0 -30
+    halign "center"
+    valign "center"
+}
+
+// Hairline
+shape {
+    size 260 1
+    color "#625e5a"
+    position 0 -80
+    halign "center"
+    valign "center"
+}
+
+// Center notch
+shape {
+    size 5 5
+    color "#c5c9c5"
+    position 0 -80
+    halign "center"
+    valign "center"
+}
+
+// Password field — ghost rectangle, sharp corners
+input-field {
+    size 300 48
+    corner-radius 0
+    inner-color "#00000000"
+    outline { width 1; color "#625e5a"; }
+    font "Mononoki Nerd Font 15"
+    font-color "#c5c9c5"
+    placeholder-text "Password"
+    check { color "#a292a3"; }
+    fail { color "#a292a3"; }
+    capslock-color "#a292a3"
+    numlock-color "#a292a3"
+    bothlock-color "#a292a3"
+    fade-on-empty false
+    position 0 -150
+}
+
+// Corner captions
+label {
+    text "$USER"
+    font "Mononoki Nerd Font 14"
+    color "#625e5a"
+    position 40 32
+    halign "left"
+    valign "bottom"
+}
+
+label {
+    text "enter ↵"
+    font "Mononoki Nerd Font 14"
+    color "#625e5a"
+    position -40 32
+    halign "right"
+    valign "bottom"
+}

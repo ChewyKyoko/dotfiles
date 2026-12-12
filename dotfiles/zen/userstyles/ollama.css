@@ -1,0 +1,407 @@
+/* ==UserStyle==
+@name           pwnbox-ollama
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Ollama (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("ollama.com") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      background-color: #181616;
+      color: #c5c9c5;
+      /* Llama logos */
+      /* Tailwind */
+      /* Models page, color for non-weight pills/tags. Background color is solid from `.bg-indigo-50`. */
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root img[src="/public/ollama.png"],
+    :root img[src="/public/shades.png"],
+    :root img[src="/public/glasses.png"] {
+      filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
+    }
+    :root code,
+    :root pre {
+      background-color: #181616;
+      color: #c5c9c5 !important;
+    }
+    :root input {
+      background-color: #181616;
+    }
+    :root main,
+    :root section,
+    :root strong,
+    :root h3,
+    :root ul,
+    :root button,
+    :root li,
+    :root li::marker {
+      color: #c5c9c5;
+    }
+    :root blockquote {
+      color: #625e5a;
+    }
+    :root a[class~=""] {
+      color: #c5c9c5;
+    }
+    :root #query,
+    :root #filter,
+    :root #search {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root #readme,
+    :root #display,
+    :root #file-explorer {
+      color: #c5c9c5;
+    }
+    :root .command {
+      color: #c5c9c5;
+    }
+    :root .truncate {
+      color: #c5c9c5;
+    }
+    :root * {
+      border-color: #282727;
+    }
+    :root .prose {
+      --tw-prose-headings: #c5c9c5;
+      --tw-prose-links: #c5c9c5;
+    }
+    :root .text-white,
+    :root .text-black {
+      color: #c5c9c5;
+    }
+    :root .text-gray-900 {
+      color: #c5c9c5;
+    }
+    :root .text-green-500,
+    :root .text-emerald-500,
+    :root .text-green-700 {
+      color: #c8c093;
+    }
+    :root .text-yellow-900 {
+      color: #c8c093;
+    }
+    :root .text-neutral-300,
+    :root .text-neutral-400,
+    :root .text-neutral-500 {
+      color: #625e5a;
+    }
+    :root .text-neutral-700,
+    :root .text-neutral-800,
+    :root .text-neutral-900 {
+      color: #c5c9c5 !important;
+    }
+    :root .text-red-500 {
+      color: #a292a3;
+    }
+    :root .text-blue-500,
+    :root .text-blue-600 {
+      color: #c5c9c5;
+    }
+    :root .text-indigo-600 {
+      color: #181616;
+    }
+    :root .bg-neutral-100 pre,
+    :root .bg-neutral-100 .command {
+      background-color: unset !important;
+    }
+    :root .bg-white {
+      background-color: #181616;
+    }
+    :root .bg-black,
+    :root .hover\:bg-black:hover {
+      background-color: #262424 !important;
+    }
+    :root .bg-neutral-50 {
+      background-color: #262424;
+    }
+    :root .bg-neutral-100,
+    :root .hover\:bg-neutral-100:hover {
+      background-color: #393836 !important;
+    }
+    :root .bg-neutral-700,
+    :root .bg-neutral-800 {
+      background-color: #282727;
+    }
+    :root .bg-green-50 {
+      background-color: rgba(240, 240, 21, 0.1);
+    }
+    :root .bg-yellow-50 {
+      background-color: rgba(240, 240, 20, 0.1);
+    }
+    :root .bg-indigo-50 {
+      background-color: #c5c9c5;
+    }
+    :root .bg-\[\#ddf4ff\] {
+      background-color: rgba(240, 240, 27, 0.1);
+    }
+    :root .border {
+      border-color: #c5c9c5;
+    }
+    :root .border-neutral-200,
+    :root .border-neutral-300,
+    :root .divide-gray-200 > :not([hidden]) ~ :not([hidden]),
+    :root .divide-neutral-200 > :not([hidden]) ~ :not([hidden]) {
+      border-color: #282727;
+    }
+    :root .focus\:border-blue-400:focus {
+      border-color: #c5c9c5;
+    }
+    :root .focus\:border-red-400:focus {
+      border-color: #a292a3;
+    }
+    :root .ring-neutral-300 {
+      --tw-ring-color: #282727 !important;
+    }
+    :root .ring-green-600\/20 {
+      --tw-ring-color: #c8c093;
+    }
+    :root .ring-yellow-600\/20 {
+      --tw-ring-color: #c8c093;
+    }
+    :root select:focus,
+    :root .ring-blue-300,
+    :root .focus\:ring-blue-300:focus {
+      --tw-ring-color: rgba(240, 240, 27, var(--tw-ring-opacity));
+    }
+    :root .focus\:ring-red-300:focus {
+      --tw-ring-color: rgba(161, 161, 161, var(--tw-ring-opacity));
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      background-color: #181616;
+      color: #c5c9c5;
+      /* Llama logos */
+      /* Tailwind */
+      /* Models page, color for non-weight pills/tags. Background color is solid from `.bg-indigo-50`. */
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root img[src="/public/ollama.png"],
+    :root img[src="/public/shades.png"],
+    :root img[src="/public/glasses.png"] {
+      filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
+    }
+    :root code,
+    :root pre {
+      background-color: #181616;
+      color: #c5c9c5 !important;
+    }
+    :root input {
+      background-color: #181616;
+    }
+    :root main,
+    :root section,
+    :root strong,
+    :root h3,
+    :root ul,
+    :root button,
+    :root li,
+    :root li::marker {
+      color: #c5c9c5;
+    }
+    :root blockquote {
+      color: #625e5a;
+    }
+    :root a[class~=""] {
+      color: #c5c9c5;
+    }
+    :root #query,
+    :root #filter,
+    :root #search {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root #readme,
+    :root #display,
+    :root #file-explorer {
+      color: #c5c9c5;
+    }
+    :root .command {
+      color: #c5c9c5;
+    }
+    :root .truncate {
+      color: #c5c9c5;
+    }
+    :root * {
+      border-color: #282727;
+    }
+    :root .prose {
+      --tw-prose-headings: #c5c9c5;
+      --tw-prose-links: #c5c9c5;
+    }
+    :root .text-white,
+    :root .text-black {
+      color: #c5c9c5;
+    }
+    :root .text-gray-900 {
+      color: #c5c9c5;
+    }
+    :root .text-green-500,
+    :root .text-emerald-500,
+    :root .text-green-700 {
+      color: #c8c093;
+    }
+    :root .text-yellow-900 {
+      color: #c8c093;
+    }
+    :root .text-neutral-300,
+    :root .text-neutral-400,
+    :root .text-neutral-500 {
+      color: #625e5a;
+    }
+    :root .text-neutral-700,
+    :root .text-neutral-800,
+    :root .text-neutral-900 {
+      color: #c5c9c5 !important;
+    }
+    :root .text-red-500 {
+      color: #a292a3;
+    }
+    :root .text-blue-500,
+    :root .text-blue-600 {
+      color: #c5c9c5;
+    }
+    :root .text-indigo-600 {
+      color: #181616;
+    }
+    :root .bg-neutral-100 pre,
+    :root .bg-neutral-100 .command {
+      background-color: unset !important;
+    }
+    :root .bg-white {
+      background-color: #181616;
+    }
+    :root .bg-black,
+    :root .hover\:bg-black:hover {
+      background-color: #262424 !important;
+    }
+    :root .bg-neutral-50 {
+      background-color: #262424;
+    }
+    :root .bg-neutral-100,
+    :root .hover\:bg-neutral-100:hover {
+      background-color: #393836 !important;
+    }
+    :root .bg-neutral-700,
+    :root .bg-neutral-800 {
+      background-color: #282727;
+    }
+    :root .bg-green-50 {
+      background-color: rgba(240, 240, 21, 0.1);
+    }
+    :root .bg-yellow-50 {
+      background-color: rgba(240, 240, 20, 0.1);
+    }
+    :root .bg-indigo-50 {
+      background-color: #c5c9c5;
+    }
+    :root .bg-\[\#ddf4ff\] {
+      background-color: rgba(240, 240, 27, 0.1);
+    }
+    :root .border {
+      border-color: #c5c9c5;
+    }
+    :root .border-neutral-200,
+    :root .border-neutral-300,
+    :root .divide-gray-200 > :not([hidden]) ~ :not([hidden]),
+    :root .divide-neutral-200 > :not([hidden]) ~ :not([hidden]) {
+      border-color: #282727;
+    }
+    :root .focus\:border-blue-400:focus {
+      border-color: #c5c9c5;
+    }
+    :root .focus\:border-red-400:focus {
+      border-color: #a292a3;
+    }
+    :root .ring-neutral-300 {
+      --tw-ring-color: #282727 !important;
+    }
+    :root .ring-green-600\/20 {
+      --tw-ring-color: #c8c093;
+    }
+    :root .ring-yellow-600\/20 {
+      --tw-ring-color: #c8c093;
+    }
+    :root select:focus,
+    :root .ring-blue-300,
+    :root .focus\:ring-blue-300:focus {
+      --tw-ring-color: rgba(240, 240, 27, var(--tw-ring-opacity));
+    }
+    :root .focus\:ring-red-300:focus {
+      --tw-ring-color: rgba(161, 161, 161, var(--tw-ring-opacity));
+    }
+  }
+}

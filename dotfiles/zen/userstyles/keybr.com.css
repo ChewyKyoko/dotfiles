@@ -1,0 +1,325 @@
+/* ==UserStyle==
+@name           pwnbox-keybr.com
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for keybr.com (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("keybr.com") {
+  html[data-color="dark"] {
+    color-scheme: dark;
+    --primary-d2: #262424;
+    --primary-d1: #262424;
+    --primary: #181616;
+    --primary-l1: #181616;
+    --primary-l2: #181616;
+    --secondary-d1: #625e5a;
+    --secondary: #c5c9c5;
+    --secondary-l1: #625e5a;
+    --secondary-l2: #c5c9c5;
+    --secondary-f1: #625e5a;
+    --secondary-f2: #625e5a;
+    --accent-d2: #c5c9c5;
+    --accent-d1: #c5c9c5;
+    --accent: #c5c9c5;
+    --accent-l1: #c5c9c5;
+    --accent-l2: #c5c9c5;
+    --error-d1: #a292a3;
+    --error: #a292a3;
+    --error-l1: #a292a3;
+    --shadow-color: rgba(240, 240, 3, 0.88);
+    --slow-key-color: #a292a3;
+    --fast-key-color: #c8c093;
+    --Chart-speed__color: #c8c093;
+    --Chart-accuracy__color: #c8c093;
+    --Chart-complexity__color: #a292a3;
+    --Chart-threshold__color: #a292a3;
+    --Chart-hist-h__color: #c5c9c5;
+    --Chart-hist-m__color: #a292a3;
+    --Chart-hist-r__color: #c5c9c5;
+    --KeyboardKey-pointer__color: #c5c9c5;
+    --KeyboardKey-symbol__color: #181616;
+    --pinky-zone-color: #c8c093;
+    --ring-zone-color: #8ea4a2;
+    --middle-zone-color: #c8c093;
+    --left-index-zone-color: #c5c9c5;
+    --right-index-zone-color: #a292a3;
+    --thumb-zone-color: #c5c9c5;
+    --effort-0-color: #181616;
+    --effort-1-color: #181616;
+    --effort-2-color: #c5c9c5;
+    --effort-3-color: #c5c9c5;
+    --Value--more__color: #c8c093;
+    --Value--less__color: #a292a3;
+    --KeyboardKey-button--depressed__color: #c5c9c5;
+    --LessonKey--included__color: #181616;
+    --LessonKey--uncalibrated__background-color: #262424;
+    --LessonKey--excluded__background-color: #262424;
+    --LessonKey--excluded__color: #262424;
+    --DailyGoal-bar__color: #c5c9c5;
+    --KeyboardKey-button__color: #c5c9c5;
+    --textinput__color: #c5c9c5;
+    --textinput--special__color: #c5c9c5;
+    --textinput--hit__color: #625e5a;
+    --textinput--miss__color: #a292a3;
+    --syntax-keyword: #c5c9c5;
+    --syntax-string: #c8c093;
+    --syntax-number: #c8c093;
+    --syntax-comment: #393836;
+    --MenuItem__background-color: #181616;
+    --MenuItem__color: #c5c9c5;
+    --MenuItem--hover__background-color: #262424;
+    --MenuItem--hover__color: #c5c9c5;
+    --KeyboardKey-symbol--dead__color: #a292a3;
+    --KeyboardKey-symbol--ligature__color: #c5c9c5;
+    --Name-color: #625e5a;
+    --Value-color: #c5c9c5;
+    --effort-color: #c5c9c5;
+  }
+  html[data-color="dark"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  html[data-color="dark"] input::placeholder,
+  html[data-color="dark"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  html[data-color="light"] {
+    color-scheme: light;
+    --primary-d2: #262424;
+    --primary-d1: #262424;
+    --primary: #181616;
+    --primary-l1: #181616;
+    --primary-l2: #181616;
+    --secondary-d1: #625e5a;
+    --secondary: #c5c9c5;
+    --secondary-l1: #625e5a;
+    --secondary-l2: #c5c9c5;
+    --secondary-f1: #625e5a;
+    --secondary-f2: #625e5a;
+    --accent-d2: #c5c9c5;
+    --accent-d1: #c5c9c5;
+    --accent: #c5c9c5;
+    --accent-l1: #c5c9c5;
+    --accent-l2: #c5c9c5;
+    --error-d1: #a292a3;
+    --error: #a292a3;
+    --error-l1: #a292a3;
+    --shadow-color: rgba(240, 240, 3, 0.88);
+    --slow-key-color: #a292a3;
+    --fast-key-color: #c8c093;
+    --Chart-speed__color: #c8c093;
+    --Chart-accuracy__color: #c8c093;
+    --Chart-complexity__color: #a292a3;
+    --Chart-threshold__color: #a292a3;
+    --Chart-hist-h__color: #c5c9c5;
+    --Chart-hist-m__color: #a292a3;
+    --Chart-hist-r__color: #c5c9c5;
+    --KeyboardKey-pointer__color: #c5c9c5;
+    --KeyboardKey-symbol__color: #181616;
+    --pinky-zone-color: #c8c093;
+    --ring-zone-color: #8ea4a2;
+    --middle-zone-color: #c8c093;
+    --left-index-zone-color: #c5c9c5;
+    --right-index-zone-color: #a292a3;
+    --thumb-zone-color: #c5c9c5;
+    --effort-0-color: #181616;
+    --effort-1-color: #181616;
+    --effort-2-color: #c5c9c5;
+    --effort-3-color: #c5c9c5;
+    --Value--more__color: #c8c093;
+    --Value--less__color: #a292a3;
+    --KeyboardKey-button--depressed__color: #c5c9c5;
+    --LessonKey--included__color: #181616;
+    --LessonKey--uncalibrated__background-color: #262424;
+    --LessonKey--excluded__background-color: #262424;
+    --LessonKey--excluded__color: #262424;
+    --DailyGoal-bar__color: #c5c9c5;
+    --KeyboardKey-button__color: #c5c9c5;
+    --textinput__color: #c5c9c5;
+    --textinput--special__color: #c5c9c5;
+    --textinput--hit__color: #625e5a;
+    --textinput--miss__color: #a292a3;
+    --syntax-keyword: #c5c9c5;
+    --syntax-string: #c8c093;
+    --syntax-number: #c8c093;
+    --syntax-comment: #393836;
+    --MenuItem__background-color: #181616;
+    --MenuItem__color: #c5c9c5;
+    --MenuItem--hover__background-color: #262424;
+    --MenuItem--hover__color: #c5c9c5;
+    --KeyboardKey-symbol--dead__color: #a292a3;
+    --KeyboardKey-symbol--ligature__color: #c5c9c5;
+    --Name-color: #625e5a;
+    --Value-color: #c5c9c5;
+    --effort-color: #c5c9c5;
+  }
+  html[data-color="light"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  html[data-color="light"] input::placeholder,
+  html[data-color="light"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  @media (prefers-color-scheme: light) {
+    html[data-color="system"] {
+      color-scheme: light;
+      --primary-d2: #262424;
+      --primary-d1: #262424;
+      --primary: #181616;
+      --primary-l1: #181616;
+      --primary-l2: #181616;
+      --secondary-d1: #625e5a;
+      --secondary: #c5c9c5;
+      --secondary-l1: #625e5a;
+      --secondary-l2: #c5c9c5;
+      --secondary-f1: #625e5a;
+      --secondary-f2: #625e5a;
+      --accent-d2: #c5c9c5;
+      --accent-d1: #c5c9c5;
+      --accent: #c5c9c5;
+      --accent-l1: #c5c9c5;
+      --accent-l2: #c5c9c5;
+      --error-d1: #a292a3;
+      --error: #a292a3;
+      --error-l1: #a292a3;
+      --shadow-color: rgba(240, 240, 3, 0.88);
+      --slow-key-color: #a292a3;
+      --fast-key-color: #c8c093;
+      --Chart-speed__color: #c8c093;
+      --Chart-accuracy__color: #c8c093;
+      --Chart-complexity__color: #a292a3;
+      --Chart-threshold__color: #a292a3;
+      --Chart-hist-h__color: #c5c9c5;
+      --Chart-hist-m__color: #a292a3;
+      --Chart-hist-r__color: #c5c9c5;
+      --KeyboardKey-pointer__color: #c5c9c5;
+      --KeyboardKey-symbol__color: #181616;
+      --pinky-zone-color: #c8c093;
+      --ring-zone-color: #8ea4a2;
+      --middle-zone-color: #c8c093;
+      --left-index-zone-color: #c5c9c5;
+      --right-index-zone-color: #a292a3;
+      --thumb-zone-color: #c5c9c5;
+      --effort-0-color: #181616;
+      --effort-1-color: #181616;
+      --effort-2-color: #c5c9c5;
+      --effort-3-color: #c5c9c5;
+      --Value--more__color: #c8c093;
+      --Value--less__color: #a292a3;
+      --KeyboardKey-button--depressed__color: #c5c9c5;
+      --LessonKey--included__color: #181616;
+      --LessonKey--uncalibrated__background-color: #262424;
+      --LessonKey--excluded__background-color: #262424;
+      --LessonKey--excluded__color: #262424;
+      --DailyGoal-bar__color: #c5c9c5;
+      --KeyboardKey-button__color: #c5c9c5;
+      --textinput__color: #c5c9c5;
+      --textinput--special__color: #c5c9c5;
+      --textinput--hit__color: #625e5a;
+      --textinput--miss__color: #a292a3;
+      --syntax-keyword: #c5c9c5;
+      --syntax-string: #c8c093;
+      --syntax-number: #c8c093;
+      --syntax-comment: #393836;
+      --MenuItem__background-color: #181616;
+      --MenuItem__color: #c5c9c5;
+      --MenuItem--hover__background-color: #262424;
+      --MenuItem--hover__color: #c5c9c5;
+      --KeyboardKey-symbol--dead__color: #a292a3;
+      --KeyboardKey-symbol--ligature__color: #c5c9c5;
+      --Name-color: #625e5a;
+      --Value-color: #c5c9c5;
+      --effort-color: #c5c9c5;
+    }
+    html[data-color="system"] ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    html[data-color="system"] input::placeholder,
+    html[data-color="system"] textarea::placeholder {
+      color: #625e5a !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    html[data-color="system"] {
+      color-scheme: dark;
+      --primary-d2: #262424;
+      --primary-d1: #262424;
+      --primary: #181616;
+      --primary-l1: #181616;
+      --primary-l2: #181616;
+      --secondary-d1: #625e5a;
+      --secondary: #c5c9c5;
+      --secondary-l1: #625e5a;
+      --secondary-l2: #c5c9c5;
+      --secondary-f1: #625e5a;
+      --secondary-f2: #625e5a;
+      --accent-d2: #c5c9c5;
+      --accent-d1: #c5c9c5;
+      --accent: #c5c9c5;
+      --accent-l1: #c5c9c5;
+      --accent-l2: #c5c9c5;
+      --error-d1: #a292a3;
+      --error: #a292a3;
+      --error-l1: #a292a3;
+      --shadow-color: rgba(240, 240, 3, 0.88);
+      --slow-key-color: #a292a3;
+      --fast-key-color: #c8c093;
+      --Chart-speed__color: #c8c093;
+      --Chart-accuracy__color: #c8c093;
+      --Chart-complexity__color: #a292a3;
+      --Chart-threshold__color: #a292a3;
+      --Chart-hist-h__color: #c5c9c5;
+      --Chart-hist-m__color: #a292a3;
+      --Chart-hist-r__color: #c5c9c5;
+      --KeyboardKey-pointer__color: #c5c9c5;
+      --KeyboardKey-symbol__color: #181616;
+      --pinky-zone-color: #c8c093;
+      --ring-zone-color: #8ea4a2;
+      --middle-zone-color: #c8c093;
+      --left-index-zone-color: #c5c9c5;
+      --right-index-zone-color: #a292a3;
+      --thumb-zone-color: #c5c9c5;
+      --effort-0-color: #181616;
+      --effort-1-color: #181616;
+      --effort-2-color: #c5c9c5;
+      --effort-3-color: #c5c9c5;
+      --Value--more__color: #c8c093;
+      --Value--less__color: #a292a3;
+      --KeyboardKey-button--depressed__color: #c5c9c5;
+      --LessonKey--included__color: #181616;
+      --LessonKey--uncalibrated__background-color: #262424;
+      --LessonKey--excluded__background-color: #262424;
+      --LessonKey--excluded__color: #262424;
+      --DailyGoal-bar__color: #c5c9c5;
+      --KeyboardKey-button__color: #c5c9c5;
+      --textinput__color: #c5c9c5;
+      --textinput--special__color: #c5c9c5;
+      --textinput--hit__color: #625e5a;
+      --textinput--miss__color: #a292a3;
+      --syntax-keyword: #c5c9c5;
+      --syntax-string: #c8c093;
+      --syntax-number: #c8c093;
+      --syntax-comment: #393836;
+      --MenuItem__background-color: #181616;
+      --MenuItem__color: #c5c9c5;
+      --MenuItem--hover__background-color: #262424;
+      --MenuItem--hover__color: #c5c9c5;
+      --KeyboardKey-symbol--dead__color: #a292a3;
+      --KeyboardKey-symbol--ligature__color: #c5c9c5;
+      --Name-color: #625e5a;
+      --Value-color: #c5c9c5;
+      --effort-color: #c5c9c5;
+    }
+    html[data-color="system"] ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    html[data-color="system"] input::placeholder,
+    html[data-color="system"] textarea::placeholder {
+      color: #625e5a !important;
+    }
+  }
+}

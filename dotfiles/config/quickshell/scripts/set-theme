@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+WALLPAPER="${1:-}"
+
+if [[ -z "$WALLPAPER" || ! -f "$WALLPAPER" ]]; then
+    echo "Usage: $0 <wallpaper_path>" >&2
+    exit 1
+fi
+
+CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/quickshell"
+mkdir -p "$CACHE_DIR"
+
+# Persist the choice (plain text for autostart) and JSON for shell.qml's
+# FileView watcher. Write temps first, then mv, so a failure mid-write can
+# never leave an empty target behind.
+tmp_json=$(mktemp "$CACHE_DIR/.wallpaper-state.XXXXXX")
+tmp_plain=$(mktemp "$CACHE_DIR/.current-wallpaper.XXXXXX")
+jq -n --arg p "$WALLPAPER" '{wallpaper_path: $p}' > "$tmp_json"
+printf '%s\n' "$WALLPAPER" > "$tmp_plain"
+mv "$tmp_plain" "$CACHE_DIR/current-wallpaper"
+mv "$tmp_json" "$CACHE_DIR/wallpaper-state.json"

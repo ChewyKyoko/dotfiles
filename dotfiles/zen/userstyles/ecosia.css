@@ -1,0 +1,169 @@
+/* ==UserStyle==
+@name           pwnbox-ecosia
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Ecosia (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("ecosia.org") {
+  :root.light {
+    color-scheme: light;
+    --color-brand-primary: #c5c9c5 !important;
+    --color-brand-secondary: #181616 !important;
+    --color-error: #a292a3 !important;
+    --color-success: #c8c093 !important;
+    --color-disabled: #282727 !important;
+    --color-button-background-primary: #c5c9c5 !important;
+    --color-button-background-primary-active: #c5c9c5 !important;
+    --color-button-background-primary-hover: #c5c9c5;
+    --color-button-background-secondary: #262424 !important;
+    --color-button-background-secondary-active: #393836 !important;
+    --color-button-background-secondary-hover: #282727 !important;
+    --color-button-content-primary: #181616 !important;
+    --color-button-content-secondary: #c5c9c5 !important;
+    --color-button-content-tertiary: #c5c9c5 !important;
+    --color-button-border: #262424 !important;
+    --color-button-background-transparent-hover: #282727;
+    --color-button-background-transparent-active: #393836;
+    --color-background-primary: #181616 !important;
+    --color-background-secondary: #181616 !important;
+    --color-background-tertiary: #181616 !important;
+    --color-background-quaternary: #262424;
+    --color-background-elevation-1: #181616 !important;
+    --color-highlighter: #262424 !important;
+    --color-highlight-primary: #262424 !important;
+    --color-overlay-primary: #262424 !important;
+    --color-overlay-secondary: #282727 !important;
+    --color-text-primary: #c5c9c5 !important;
+    --color-text-secondary: #625e5a !important;
+    --color-text-tertiary: #c5c9c5 !important;
+    --color-link-primary: #c5c9c5 !important;
+    --color-link-secondary: #8ea4a2 !important;
+    --color-url: #c5c9c5 !important;
+    --color-link-results-default: #c5c9c5 !important;
+    --color-link-results-visited: #8ea4a2 !important;
+    --color-decorative-icon: #c5c9c5 !important;
+    --color-elevation-layer-1: #282727;
+    --color-elevation-layer-2: #393836;
+    --color-decorative-border-1: #282727 !important;
+    --color-focused: #c5c9c5 !important;
+    --color-form-border-default: #262424 !important;
+    --color-form-border-hover: #282727 !important;
+    --color-form-border-primary-active: #c5c9c5 !important;
+    --color-tripadvisor-rating: #625e5a !important;
+    --color-tree-counter-tree-tall: #c8c093 !important;
+    --color-green-leaf-icon-color-top: #c8c093 !important;
+    --color-green-leaf-icon-color-bottom: #c8c093 !important;
+    --color-fossil-fuel-icon-color-top: #a292a3 !important;
+    --color-fossil-fuel-icon-color-bottom: #a292a3 !important;
+    /* search page */
+    --color-above-fold-background: #262424 !important;
+    --color-above-fold-background-addon: #282727 !important;
+    --color-above-fold-text: #c5c9c5 !important;
+    --color-section-wrapper-background-gray: #282727 !important;
+    --color-section-wrapper-background-dark-green: #262424 !important;
+    --color-section-wrapper-background-light-green: #262424 !important;
+    --color-section-header-title: #c5c9c5 !important;
+    --color-projects-title: #c5c9c5 !important;
+    --color-projects-description: #282727;
+    --color-financial-report-total-background: #262424 !important;
+    --color-financial-report-total-text: #c5c9c5 !important;
+    --color-forest-background-addon: #282727 !important;
+    --color-forest-background-secondary: #262424 !important;
+    --color-before-after-text: #c5c9c5 !important;
+    /* override color digit on homepage */
+  }
+  :root.light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root.light input::placeholder,
+  :root.light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root.light .count__digit,
+  :root.light .counter__description {
+    color: #c5c9c5 !important;
+  }
+  :root.dark {
+    color-scheme: dark;
+    --color-brand-primary: #c5c9c5 !important;
+    --color-brand-secondary: #181616 !important;
+    --color-error: #a292a3 !important;
+    --color-success: #c8c093 !important;
+    --color-disabled: #282727 !important;
+    --color-button-background-primary: #c5c9c5 !important;
+    --color-button-background-primary-active: #c5c9c5 !important;
+    --color-button-background-primary-hover: #c5c9c5;
+    --color-button-background-secondary: #262424 !important;
+    --color-button-background-secondary-active: #393836 !important;
+    --color-button-background-secondary-hover: #282727 !important;
+    --color-button-content-primary: #181616 !important;
+    --color-button-content-secondary: #c5c9c5 !important;
+    --color-button-content-tertiary: #c5c9c5 !important;
+    --color-button-border: #262424 !important;
+    --color-button-background-transparent-hover: #282727;
+    --color-button-background-transparent-active: #393836;
+    --color-background-primary: #181616 !important;
+    --color-background-secondary: #181616 !important;
+    --color-background-tertiary: #181616 !important;
+    --color-background-quaternary: #262424;
+    --color-background-elevation-1: #181616 !important;
+    --color-highlighter: #262424 !important;
+    --color-highlight-primary: #262424 !important;
+    --color-overlay-primary: #262424 !important;
+    --color-overlay-secondary: #282727 !important;
+    --color-text-primary: #c5c9c5 !important;
+    --color-text-secondary: #625e5a !important;
+    --color-text-tertiary: #c5c9c5 !important;
+    --color-link-primary: #c5c9c5 !important;
+    --color-link-secondary: #8ea4a2 !important;
+    --color-url: #c5c9c5 !important;
+    --color-link-results-default: #c5c9c5 !important;
+    --color-link-results-visited: #8ea4a2 !important;
+    --color-decorative-icon: #c5c9c5 !important;
+    --color-elevation-layer-1: #282727;
+    --color-elevation-layer-2: #393836;
+    --color-decorative-border-1: #282727 !important;
+    --color-focused: #c5c9c5 !important;
+    --color-form-border-default: #262424 !important;
+    --color-form-border-hover: #282727 !important;
+    --color-form-border-primary-active: #c5c9c5 !important;
+    --color-tripadvisor-rating: #625e5a !important;
+    --color-tree-counter-tree-tall: #c8c093 !important;
+    --color-green-leaf-icon-color-top: #c8c093 !important;
+    --color-green-leaf-icon-color-bottom: #c8c093 !important;
+    --color-fossil-fuel-icon-color-top: #a292a3 !important;
+    --color-fossil-fuel-icon-color-bottom: #a292a3 !important;
+    /* search page */
+    --color-above-fold-background: #262424 !important;
+    --color-above-fold-background-addon: #282727 !important;
+    --color-above-fold-text: #c5c9c5 !important;
+    --color-section-wrapper-background-gray: #282727 !important;
+    --color-section-wrapper-background-dark-green: #262424 !important;
+    --color-section-wrapper-background-light-green: #262424 !important;
+    --color-section-header-title: #c5c9c5 !important;
+    --color-projects-title: #c5c9c5 !important;
+    --color-projects-description: #282727;
+    --color-financial-report-total-background: #262424 !important;
+    --color-financial-report-total-text: #c5c9c5 !important;
+    --color-forest-background-addon: #282727 !important;
+    --color-forest-background-secondary: #262424 !important;
+    --color-before-after-text: #c5c9c5 !important;
+    /* override color digit on homepage */
+  }
+  :root.dark ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root.dark input::placeholder,
+  :root.dark textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root.dark .count__digit,
+  :root.dark .counter__description {
+    color: #c5c9c5 !important;
+  }
+}

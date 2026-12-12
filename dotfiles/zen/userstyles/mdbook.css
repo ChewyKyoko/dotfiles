@@ -1,0 +1,213 @@
+/* ==UserStyle==
+@name           pwnbox-mdbook
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for mdBook (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("rust-lang.github.io"), domain("doc.rust-lang.org"), domain("rust-book.cs.brown.edu"), domain("rustc-dev-guide.rust-lang.org"), domain("forge.rust-lang.org"), domain("lang-team.rust-lang.org"), domain("doc.redox-os.org"), url-prefix("https://lukaswirth.dev/tlborm/") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --bg: #181616;
+      --fg: #c5c9c5;
+      --sidebar-bg: #181616;
+      --sidebar-fg: #c5c9c5;
+      --sidebar-non-existant: #262424;
+      --sidebar-active: #c5c9c5;
+      --sidebar-spacer: #262424;
+      --scrollbar: #262424;
+      --icons: #262424;
+      --icons-hover: #393836;
+      --links: #c5c9c5;
+      --inline-code-color: #c5c9c5;
+      --theme-popup-bg: #181616;
+      --theme-popup-border: #262424;
+      --theme-hover: #262424;
+      --quote-bg: #181616;
+      --quote-border: #181616;
+      --table-border-color: #262424;
+      --table-header-bg: #262424;
+      --table-alternate-bg: #181616;
+      --searchbar-border-color: #262424;
+      --searchbar-bg: #181616;
+      --searchbar-fg: #c5c9c5;
+      --searchbar-shadow-color: #181616;
+      --searchresults-header-fg: #c5c9c5;
+      --searchresults-border-color: #393836;
+      --searchresults-li-bg: #181616;
+      --sidebar-header-border-color: #c5c9c5;
+      --search-mark-bg: #c8c093;
+      --warning-border: #c8c093;
+      --copy-button-filter: brightness(0) saturate(100%) invert(65%) sepia(15%) saturate(535%) hue-rotate(195deg) brightness(63%) contrast(82%);
+      --copy-button-filter-hover: brightness(0) saturate(100%) invert(30%) sepia(36%) saturate(3759%) hue-rotate(209deg) brightness(103%) contrast(110%);
+      --blockquote-note-color: #c5c9c5;
+      --blockquote-tip-color: #c8c093;
+      --blockquote-important-color: #c5c9c5;
+      --blockquote-warning-color: #c8c093;
+      --blockquote-caution-color: #a292a3;
+      /* https://github.com/cognitive-engineering-lab/mdbook-quiz */
+      --mdbook-incorrect: #a292a3;
+      --mdbook-correct: #c8c093;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root code.hljs {
+      color: #c5c9c5;
+      background: #181616;
+    }
+    :root blockquote blockquote {
+      border-top-color: #393836;
+      border-bottom-color: #393836;
+    }
+    :root hr {
+      color: #393836;
+    }
+    :root del {
+      color: #393836;
+    }
+    :root .ace_gutter {
+      color: #282727;
+      background: #181616;
+    }
+    :root .ace_gutter-active-line.ace_gutter-cell {
+      color: #a292a3;
+      background: #181616;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --bg: #181616;
+      --fg: #c5c9c5;
+      --sidebar-bg: #181616;
+      --sidebar-fg: #c5c9c5;
+      --sidebar-non-existant: #262424;
+      --sidebar-active: #c5c9c5;
+      --sidebar-spacer: #262424;
+      --scrollbar: #262424;
+      --icons: #262424;
+      --icons-hover: #393836;
+      --links: #c5c9c5;
+      --inline-code-color: #c5c9c5;
+      --theme-popup-bg: #181616;
+      --theme-popup-border: #262424;
+      --theme-hover: #262424;
+      --quote-bg: #181616;
+      --quote-border: #181616;
+      --table-border-color: #262424;
+      --table-header-bg: #262424;
+      --table-alternate-bg: #181616;
+      --searchbar-border-color: #262424;
+      --searchbar-bg: #181616;
+      --searchbar-fg: #c5c9c5;
+      --searchbar-shadow-color: #181616;
+      --searchresults-header-fg: #c5c9c5;
+      --searchresults-border-color: #393836;
+      --searchresults-li-bg: #181616;
+      --sidebar-header-border-color: #c5c9c5;
+      --search-mark-bg: #c8c093;
+      --warning-border: #c8c093;
+      --copy-button-filter: brightness(0) saturate(100%) invert(79%) sepia(13%) saturate(517%) hue-rotate(191deg) brightness(93%) contrast(71%);
+      --copy-button-filter-hover: brightness(0) saturate(100%) invert(57%) sepia(66%) saturate(1020%) hue-rotate(195deg) brightness(115%) contrast(96%);
+      --blockquote-note-color: #c5c9c5;
+      --blockquote-tip-color: #c8c093;
+      --blockquote-important-color: #c5c9c5;
+      --blockquote-warning-color: #c8c093;
+      --blockquote-caution-color: #a292a3;
+      /* https://github.com/cognitive-engineering-lab/mdbook-quiz */
+      --mdbook-incorrect: #a292a3;
+      --mdbook-correct: #c8c093;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root code.hljs {
+      color: #c5c9c5;
+      background: #181616;
+    }
+    :root blockquote blockquote {
+      border-top-color: #393836;
+      border-bottom-color: #393836;
+    }
+    :root hr {
+      color: #393836;
+    }
+    :root del {
+      color: #393836;
+    }
+    :root .ace_gutter {
+      color: #282727;
+      background: #181616;
+    }
+    :root .ace_gutter-active-line.ace_gutter-cell {
+      color: #a292a3;
+      background: #181616;
+    }
+  }
+}

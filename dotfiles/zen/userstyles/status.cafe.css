@@ -1,0 +1,180 @@
+/* ==UserStyle==
+@name           pwnbox-status.cafe
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for status.cafe (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document regexp("https://status\\.cafe/(?!users).*"), domain("forum.status.cafe") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      background-color: #181616;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root textarea {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #282727;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 2px;
+      padding: 3px;
+    }
+    :root input {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #282727;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 4px;
+      padding: 2px 5px;
+    }
+    :root input :hover {
+      background-color: #e6e602;
+    }
+    :root input :active {
+      background-color: #181616;
+      border-color: #262424;
+    }
+    :root textarea:hover,
+    :root input:hover {
+      border-color: #d8d80a;
+    }
+    :root .flash {
+      background-color: #c8c093;
+    }
+    :root a:not(.flash a) {
+      color: #c5c9c5;
+    }
+    :root a:visited:not(.flash a) {
+      color: #e3e30f;
+    }
+    :root table,
+    :root th,
+    :root td {
+      border-color: #282727 !important;
+    }
+    :root thead {
+      background-color: #282727;
+      color: #c5c9c5;
+    }
+    :root .forum {
+      background-color: #c8c093;
+    }
+    :root .forum a {
+      color: #c9c90d !important;
+    }
+    :root tbody,
+    :root .topic > tbody > tr:nth-child(2n) {
+      background-color: #181616;
+    }
+    :root hr {
+      background-color: #282727;
+    }
+    :root .signature {
+      border-top-color: #262424;
+    }
+    :root a:visited:not(.flash a) {
+      color: #cbcb0d;
+    }
+    :root input:active {
+      background-color: #262424;
+      border-color: #393836;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      background-color: #181616;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root textarea {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #282727;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 2px;
+      padding: 3px;
+    }
+    :root input {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #282727;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 4px;
+      padding: 2px 5px;
+    }
+    :root input :hover {
+      background-color: #e6e602;
+    }
+    :root input :active {
+      background-color: #181616;
+      border-color: #262424;
+    }
+    :root textarea:hover,
+    :root input:hover {
+      border-color: #d8d80a;
+    }
+    :root .flash {
+      background-color: #c8c093;
+    }
+    :root a:not(.flash a) {
+      color: #c5c9c5;
+    }
+    :root a:visited:not(.flash a) {
+      color: #e3e30f;
+    }
+    :root table,
+    :root th,
+    :root td {
+      border-color: #282727 !important;
+    }
+    :root thead {
+      background-color: #282727;
+      color: #c5c9c5;
+    }
+    :root .forum {
+      background-color: #c8c093;
+    }
+    :root .forum a {
+      color: #c9c90d !important;
+    }
+    :root tbody,
+    :root .topic > tbody > tr:nth-child(2n) {
+      background-color: #181616;
+    }
+    :root hr {
+      background-color: #282727;
+    }
+    :root .signature {
+      border-top-color: #262424;
+    }
+  }
+}

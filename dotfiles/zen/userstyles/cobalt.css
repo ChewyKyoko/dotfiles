@@ -1,0 +1,153 @@
+/* ==UserStyle==
+@name           pwnbox-cobalt
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for cobalt (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("cobalt.tools") {
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --primary: #181616;
+    --secondary: #c5c9c5;
+    --gray: #625e5a;
+    --blue: #c5c9c5;
+    --green: #c8c093;
+    --red: #a292a3;
+    --medium-red: #a292a3;
+    --dark-red: #a292a3;
+    --white: #181616;
+    --button: #262424;
+    --button-hover: #d8d80b;
+    --button-active-hover: #d7d705;
+    --button-elevated: #282727;
+    --button-elevated-hover: #d8d80a;
+    --button-text: #c5c9c5;
+    --sidebar-bg: #181616;
+    --sidebar-hover: #262424;
+    --sidebar-highlight: #c5c9c5;
+    --input-border: #393836;
+    --popup-bg: #181616;
+    --toggle-bg-enabled: #c5c9c5;
+  }
+  [data-theme="dark"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  [data-theme="dark"] input::placeholder,
+  [data-theme="dark"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  [data-theme="dark"] #donate-page {
+    --donate-gradient-start: #282727 !important;
+    --donate-gradient-end: #262424 !important;
+  }
+  [data-theme="dark"] #banner-left {
+    color: #c5c9c5;
+  }
+  [data-theme="dark"] #banner-subtitle {
+    color: #625e5a;
+    opacity: 1;
+  }
+  [data-theme="dark"] .donate-card button {
+    color: #c5c9c5 !important;
+  }
+  [data-theme="dark"] .donate-card {
+    color: #c5c9c5;
+  }
+  [data-theme="dark"] .donate-card-title {
+    color: #c5c9c5;
+  }
+  [data-theme="dark"] .donate-card-subtitle {
+    color: #625e5a;
+    opacity: 1;
+  }
+  [data-theme="dark"] #input-container.focused {
+    box-shadow: 0 0 0 2px #c5c9c5 inset !important;
+  }
+  [data-theme="dark"] #input-dollar-sign {
+    color: #c5c9c5;
+  }
+  [data-theme="dark"] #donation-custom-input {
+    color: #c5c9c5 !important;
+  }
+  [data-theme="dark"] #cobalt-logo path {
+    fill: #c5c9c5;
+  }
+  [data-theme="dark"] .sidebar-tab.active {
+    background-color: #c5c9c5 !important;
+  }
+  [data-theme="light"] {
+    color-scheme: light;
+    --primary: #181616;
+    --secondary: #c5c9c5;
+    --gray: #625e5a;
+    --blue: #c5c9c5;
+    --green: #c8c093;
+    --red: #a292a3;
+    --medium-red: #a292a3;
+    --dark-red: #a292a3;
+    --white: #181616;
+    --button: #262424;
+    --button-hover: #d8d80b;
+    --button-active-hover: #d7d705;
+    --button-elevated: #282727;
+    --button-elevated-hover: #d8d80a;
+    --button-text: #c5c9c5;
+    --sidebar-bg: #181616;
+    --sidebar-hover: #262424;
+    --sidebar-highlight: #c5c9c5;
+    --input-border: #393836;
+    --popup-bg: #181616;
+    --toggle-bg-enabled: #c5c9c5;
+  }
+  [data-theme="light"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  [data-theme="light"] input::placeholder,
+  [data-theme="light"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  [data-theme="light"] #donate-page {
+    --donate-gradient-start: #282727 !important;
+    --donate-gradient-end: #262424 !important;
+  }
+  [data-theme="light"] #banner-left {
+    color: #c5c9c5;
+  }
+  [data-theme="light"] #banner-subtitle {
+    color: #625e5a;
+    opacity: 1;
+  }
+  [data-theme="light"] .donate-card button {
+    color: #c5c9c5 !important;
+  }
+  [data-theme="light"] .donate-card {
+    color: #c5c9c5;
+  }
+  [data-theme="light"] .donate-card-title {
+    color: #c5c9c5;
+  }
+  [data-theme="light"] .donate-card-subtitle {
+    color: #625e5a;
+    opacity: 1;
+  }
+  [data-theme="light"] #input-container.focused {
+    box-shadow: 0 0 0 2px #c5c9c5 inset !important;
+  }
+  [data-theme="light"] #input-dollar-sign {
+    color: #c5c9c5;
+  }
+  [data-theme="light"] #donation-custom-input {
+    color: #c5c9c5 !important;
+  }
+  [data-theme="light"] #cobalt-logo path {
+    fill: #c5c9c5;
+  }
+  [data-theme="light"] .sidebar-tab.active {
+    background-color: #c5c9c5 !important;
+  }
+}

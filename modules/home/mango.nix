@@ -5,10 +5,7 @@ let
 
 	launch = {
 		terminal   = "SUPER,Return,spawn,footclient";
-		bluetooth  = "SUPER,b,spawn,blueman-manager";
-		wifi       = "SUPER,w,spawn,nm-connection-editor";
-		audio      = "SUPER,v,spawn,pwvucontrol";
-		files      = "SUPER,e,spawn,nautilus";
+		files      = "SUPER,e,spawn,flea --gui";
 	};
 
 	quickshell = {
@@ -16,6 +13,7 @@ let
 		clipboard = "SUPER+SHIFT,v,spawn,quickshell --config quickshell ipc call clipMenu toggle";
 		emoji     = "SUPER,period,spawn,quickshell --config quickshell ipc call emojiMenu toggle";
 		wallpaper = "SUPER+SHIFT,w,spawn,quickshell --config quickshell ipc call wallpaperSelector toggle";
+		settings  = "SUPER,i,spawn,quickshell --config quickshell ipc call controlPanel toggle";
 	};
 
 	media = {
@@ -34,7 +32,7 @@ let
 		fullscreen = "SUPER,f,togglefullscreen,";
 		minimized = "SUPER+SHIFT,minus,minimized,";
 		quit      = "SUPER,Escape,spawn,uwsm stop";
-		lock      = "SUPER+SHIFT,Escape,spawn,qylock-lock";
+		lock      = "SUPER+SHIFT,Escape,spawn,swaylock -f";
 		zoom      = "ALT,s,zoom,";
 		focuslast = "SUPER,u,focuslast";
 		focusstack = "SUPER,Tab,focusstack,next";
@@ -139,6 +137,7 @@ in {
 			border_radius = 13;
 			no_radius_when_single = 0;
 			border_px = 2;
+			auto_reload_config = 1;
 			root_color = c col.base00-hex;
 			border_color = c col.base02-hex;
 			focus_color = c col.base0D-hex;
@@ -150,7 +149,7 @@ in {
 			focused_opacity = 1.0;
 			unfocused_opacity = 1.0;
 
-			blur = 1;
+			blur = 0;
 			blur_optimized = 1;
 			blur_params_radius = 5;
 			blur_params_num_passes = 2;
@@ -227,17 +226,21 @@ in {
 			mouse_natural_scrolling = 0;
 
 			window_rule = [
-				"is_floating:1,width:0.8,height:0.8,app_id:org.gnome.Nautilus"
-				"is_floating:1,width:0.8,height:0.8,app_id:pwvucontrol"
-				"is_floating:1,width:0.8,height:0.8,app_id:blueman-manager"
-				"is_floating:1,width:0.8,height:0.8,app_id:nm-connection-editor"
-				"is_floating:1,width:0.8,height:0.8,app_id:xdg-desktop-portal"
-				"is_floating:1,title:Picture-in-Picture"
-				"is_floating:1,title:Save As..."
-				"is_floating:1,title:Open File..."
-				"is_floating:1,title:Library"
-				"is_floating:1,title:Properties"
-				"is_floating:1,title:Preferences"
+				# Summon-by-key utilities: overlay = always top layer (above
+				# fullscreen), global = visible on every tag. Without this a
+				# fullscreen foot/Zen hides a freshly spawned Flea.
+				"is_floating:1,is_overlay:1,is_global:1,width:0.85,height:0.85,app_id:com.thisisgm.flea"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.85,height:0.85,app_id:com.thisisgm.flea.picker"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:pwvucontrol"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:blueman-manager"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:nm-connection-editor"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:xdg-desktop-portal"
+				"is_floating:1,is_overlay:1,title:Picture-in-Picture"
+				"is_floating:1,is_overlay:1,title:Save As..."
+				"is_floating:1,is_overlay:1,title:Open File..."
+				"is_floating:1,is_overlay:1,title:Library"
+				"is_floating:1,is_overlay:1,title:Properties"
+				"is_floating:1,is_overlay:1,title:Preferences"
 				"is_floating:1,app_id:mpv"
 			];
 
@@ -248,14 +251,12 @@ in {
 
 			bind = [
 				launch.terminal
-				launch.bluetooth
-				launch.wifi
-				launch.audio
 				launch.files
 				quickshell.launcher
 				quickshell.clipboard
 				quickshell.emoji
 				quickshell.wallpaper
+				quickshell.settings
 				media.volup
 				media.voldown
 				media.mute
@@ -308,6 +309,8 @@ in {
 			mousebind = mouse;
 		};
 
+		bottomPrefixes = [ "source" ];
+
 		systemd = {
 			enable = false;
 		};
@@ -327,22 +330,24 @@ in {
 			if [ -f "$WALLPAPER_STATE" ]; then
 				WALLPAPER="$(cat "$WALLPAPER_STATE")"
 			else
-				WALLPAPER=~/nixos/assets/wallpaper.jpg
+				WALLPAPER=${../../dotfiles/wallpapers/wallpaper.jpg}
 			fi
-			# Write JSON state so shell.qml's FileView picks it up
 			jq -n --arg p "$WALLPAPER" '{wallpaper_path: $p}' > "$CACHE_DIR/wallpaper-state.json"
+			waited=0
+			while [ "$waited" -lt 50 ]; do
+				${pkgs.pipewire}/bin/pw-metadata -n default 2>/dev/null | ${pkgs.gnugrep}/bin/grep -q 'default.audio.sink' && break
+				${pkgs.coreutils}/bin/sleep 0.2
+				waited=$((waited + 1))
+			done
 			quickshell --config quickshell &
 		'';
 		executable = true;
 	};
 
-	# Respawn mango on segfault. Quickshell needs a manual restart after.
+	# Respawn mango on segfault. The shell must be restarted manually after.
 	xdg.configFile."systemd/user/wayland-wm@mango.service.d/restart.conf".text = ''
 		[Service]
 		Restart=on-failure
 		RestartSec=1s
-		# Compositor first: negative nice survives fork, so quickshell
-		# (launched from autostart) inherits it.
-		Nice=-10
 	'';
 }

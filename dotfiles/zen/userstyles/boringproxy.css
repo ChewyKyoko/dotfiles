@@ -1,0 +1,249 @@
+/* ==UserStyle==
+@name           pwnbox-boringproxy
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for boringproxy (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("boring.example.com") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background: #181616;
+    }
+    :root main {
+      background: #181616;
+    }
+    :root .content {
+      border-color: #262424;
+    }
+    :root .menu {
+      background: #181616;
+    }
+    :root .menu-item {
+      background: #181616;
+    }
+    :root .menu-item:hover {
+      background: #393836;
+      color: #c5c9c5;
+    }
+    :root .menu-item:any-link {
+      color: #c5c9c5;
+    }
+    :root .button {
+      border-color: #c5c9c5;
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root .button:hover {
+      color: #262424;
+      background-color: #c5c9c5;
+      border-color: #181616;
+    }
+    :root .list {
+      background-color: #181616;
+    }
+    :root .list-item {
+      color: #c5c9c5;
+    }
+    :root .tn-tunnel-link {
+      color: #c5c9c5;
+      text-decoration: none;
+    }
+    :root .tn-tunnel-table__cell {
+      color: #c5c9c5;
+    }
+    :root body a {
+      color: #c5c9c5;
+    }
+    :root body a:visited {
+      color: #c5c9c5;
+    }
+    :root .tn-attribute__name {
+      color: #c5c9c5;
+    }
+    :root .tn-attribute__value {
+      color: #625e5a;
+    }
+    :root .tunnel-adder h1 {
+      color: #c5c9c5;
+    }
+    :root .input {
+      color: #c5c9c5;
+    }
+    :root .input input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .input select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .token-adder {
+      color: #c5c9c5;
+    }
+    :root .token-adder select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .client-adder {
+      color: #c5c9c5;
+    }
+    :root .client-adder select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .client-adder input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .user-adder {
+      color: #c5c9c5;
+    }
+    :root .user-adder input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .dialog__content {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background: #181616;
+    }
+    :root main {
+      background: #181616;
+    }
+    :root .content {
+      border-color: #262424;
+    }
+    :root .menu {
+      background: #181616;
+    }
+    :root .menu-item {
+      background: #181616;
+    }
+    :root .menu-item:hover {
+      background: #393836;
+      color: #c5c9c5;
+    }
+    :root .menu-item:any-link {
+      color: #c5c9c5;
+    }
+    :root .button {
+      border-color: #c5c9c5;
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root .button:hover {
+      color: #262424;
+      background-color: #c5c9c5;
+      border-color: #181616;
+    }
+    :root .list {
+      background-color: #181616;
+    }
+    :root .list-item {
+      color: #c5c9c5;
+    }
+    :root .tn-tunnel-link {
+      color: #c5c9c5;
+      text-decoration: none;
+    }
+    :root .tn-tunnel-table__cell {
+      color: #c5c9c5;
+    }
+    :root body a {
+      color: #c5c9c5;
+    }
+    :root body a:visited {
+      color: #c5c9c5;
+    }
+    :root .tn-attribute__name {
+      color: #c5c9c5;
+    }
+    :root .tn-attribute__value {
+      color: #625e5a;
+    }
+    :root .tunnel-adder h1 {
+      color: #c5c9c5;
+    }
+    :root .input {
+      color: #c5c9c5;
+    }
+    :root .input input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .input select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .token-adder {
+      color: #c5c9c5;
+    }
+    :root .token-adder select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .client-adder {
+      color: #c5c9c5;
+    }
+    :root .client-adder select {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .client-adder input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .user-adder {
+      color: #c5c9c5;
+    }
+    :root .user-adder input {
+      background-color: #181616;
+      color: #625e5a;
+      border-color: #c5c9c5;
+    }
+    :root .dialog__content {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+  }
+}

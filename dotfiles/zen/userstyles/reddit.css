@@ -1,0 +1,347 @@
+/* ==UserStyle==
+@name           pwnbox-reddit
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Reddit (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("reddit.com") {
+  :root:not(.theme-dark) .theme-rpl,
+  :root:not(.theme-dark).theme-rpl,
+  :root:not(.theme-dark) .theme-beta,
+  :root:not(.theme-dark).theme-beta,
+  .theme-light {
+    color-scheme: light;
+    --color-pizzaRed: #a292a3 !important;
+    --color-global-brand-orangered: #c5c9c5 !important;
+    --color-global-focus: #282727 !important;
+    --color-interactive-content-disabled: #625e5a !important;
+    --color-interactive-background-disabled: rgba(199, 199, 199, 0.7) !important;
+    --color-interactive-pressed: #393836 !important;
+    --color-neutral-content: #c5c9c5 !important;
+    --color-neutral-content-disabled: #625e5a !important;
+    --color-neutral-content-weak: #625e5a !important;
+    --color-neutral-content-strong: #c5c9c5 !important;
+    --color-global-white: #181616 !important;
+    --color-neutral-background: #181616 !important;
+    --color-neutral-background-selected: #262424 !important;
+    --color-neutral-background-weak: #181616 !important;
+    --color-neutral-background-medium: #181616 !important;
+    --color-neutral-background-strong: #181616 !important;
+    --color-neutral-background-hover: #262424 !important;
+    --color-neutral-border: #262424 !important;
+    --color-neutral-border-medium: #262424 !important;
+    --color-neutral-border-weak: #262424 !important;
+    --color-neutral-border-strong: #393836 !important;
+    --color-primary: #c5c9c5 !important;
+    --color-primary-hover: #f3f34b !important;
+    --color-primary-visited: #c5c9c5 !important;
+    --color-primary-background: #c5c9c5 !important;
+    --color-primary-background-hover: #e3e30f !important;
+    --color-primary-background-selected: #e3e30f !important;
+    --color-primary-onBackground: #181616 !important;
+    --color-primary-onBackground-selected: #181616 !important;
+    --color-secondary: #625e5a !important;
+    --color-secondary-hover: #c5c9c5 !important;
+    --color-secondary-weak: #625e5a !important;
+    --color-secondary-onBackground: #c5c9c5 !important;
+    --color-secondary-background: #181616 !important;
+    --color-secondary-background-hover: #282727 !important;
+    --color-secondary-background-selected: #282727 !important;
+    --color-secondary-plain: #625e5a !important;
+    --color-secondary-plain-hover: #c5c9c5 !important;
+    --color-secondary-plain-weak: #625e5a !important;
+    --color-danger-background: #a292a3 !important;
+    --color-danger-background-disabled: rgba(161, 161, 161, 0.2) !important;
+    --color-danger-background-hover: rgba(161, 161, 161, 0.98) !important;
+    --color-danger-onBackground: #c5c9c5 !important;
+    --color-danger-content: #a292a3 !important;
+    --color-danger-content-default: #181616;
+    --color-danger-content-hover: #e8e80f !important;
+    --color-success-content: #c8c093 !important;
+    --color-success-hover: #ecec0f !important;
+    --color-success-onBackground: #181616;
+    --color-success-background: #c8c093 !important;
+    --color-success-background-hover: #ecec0f !important;
+    --color-warning-content: #c8c093 !important;
+    --color-warning-content-hover: #ebeb0f !important;
+    --color-warning-onBackground: #181616 !important;
+    --color-warning-background: #c8c093 !important;
+    --color-warning-background-hover: #ebeb0f !important;
+    --color-upvote-content: #c5c9c5 !important;
+    --color-upvote-disabled: #625e5a !important;
+    --color-upvote-onBackground: #c5c9c5 !important;
+    --color-upvote-background: #181616 !important;
+    --color-upvote-background-hover: #e3e30f !important;
+    --color-upvote-background-disabled: #181616 !important;
+    --color-downvote-content: #c5c9c5 !important;
+    --color-downvote-content-weak: #c5c9c5 !important;
+    --color-downvote-disabled: #625e5a !important;
+    --color-downvote-onBackground: #c5c9c5 !important;
+    --color-downvote-background: #181616 !important;
+    --color-downvote-background-hover: #e1e10f !important;
+    --color-downvote-background-disabled: #181616 !important;
+    --color-tone-1: #c5c9c5 !important;
+    --color-tone-2: #625e5a !important;
+    --color-tone-3: #393836 !important;
+    --color-tone-4: #262424 !important;
+    --color-tone-5: #282727 !important;
+    --color-tone-6: #393836 !important;
+    --color-tone-7: #181616 !important;
+    --color-avatar-gradient: #c5c9c5 !important;
+    --color-transparent-background-hover: rgba(173, 173, 173, 0.3) !important;
+    --color-opacity-50: rgba(240, 240, 1, 0.5) !important;
+    --color-online: #c5c9c5 !important;
+    --color-favorite: #c5c9c5 !important;
+    --color-brand-background: #c5c9c5 !important;
+    --color-brand-background-hover: #e3e30f !important;
+    --color-brand-onBackground: #181616 !important;
+    --color-global-orangered: #c5c9c5 !important;
+    --color-action-upvote: #c5c9c5 !important;
+    --color-action-downvote: #c5c9c5;
+    --color-banner-error-text: #181616 !important;
+    --shreddit-color-wordmark: #c5c9c5;
+    /* Trending news carousel on https://www.reddit.com/r/popular/. */
+    /* Community themes - post header/metadata background and text. */
+  }
+  :root:not(.theme-dark) .theme-rpl ::selection,
+  :root:not(.theme-dark).theme-rpl ::selection,
+  :root:not(.theme-dark) .theme-beta ::selection,
+  :root:not(.theme-dark).theme-beta ::selection,
+  .theme-light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root:not(.theme-dark) .theme-rpl input::placeholder,
+  :root:not(.theme-dark).theme-rpl input::placeholder,
+  :root:not(.theme-dark) .theme-beta input::placeholder,
+  :root:not(.theme-dark).theme-beta input::placeholder,
+  .theme-light input::placeholder,
+  :root:not(.theme-dark) .theme-rpl textarea::placeholder,
+  :root:not(.theme-dark).theme-rpl textarea::placeholder,
+  :root:not(.theme-dark) .theme-beta textarea::placeholder,
+  :root:not(.theme-dark).theme-beta textarea::placeholder,
+  .theme-light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root:not(.theme-dark) .theme-rpl #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-dark).theme-rpl #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-dark) .theme-beta #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-dark).theme-beta #reddit-logo circle[fill="#FF4500"],
+  .theme-light #reddit-logo circle[fill="#FF4500"] {
+    fill: #c5c9c5 !important;
+  }
+  :root:not(.theme-dark) .theme-rpl #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-dark).theme-rpl #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-dark) .theme-beta #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-dark).theme-beta #reddit-logo path[fill="#FFF"],
+  .theme-light #reddit-logo path[fill="#FFF"] {
+    fill: #181616 !important;
+  }
+  :root:not(.theme-dark) .theme-rpl shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-dark).theme-rpl shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-dark) .theme-beta shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-dark).theme-beta shreddit-gallery-carousel .text-primary-onBackground,
+  .theme-light shreddit-gallery-carousel .text-primary-onBackground {
+    color: #c5c9c5;
+  }
+  :root:not(.theme-dark) .theme-rpl shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-dark).theme-rpl shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-dark) .theme-beta shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-dark).theme-beta shreddit-gallery-carousel .text-coolgray-350,
+  .theme-light shreddit-gallery-carousel .text-coolgray-350 {
+    color: #c5c9c5;
+  }
+  :root:not(.theme-dark) .theme-rpl #pdp-credit-bar,
+  :root:not(.theme-dark).theme-rpl #pdp-credit-bar,
+  :root:not(.theme-dark) .theme-beta #pdp-credit-bar,
+  :root:not(.theme-dark).theme-beta #pdp-credit-bar,
+  .theme-light #pdp-credit-bar {
+    --color-neutral-background: #181616;
+    --color-neutral-content: #c5c9c5;
+    --color-neutral-content-weak: #625e5a;
+    --color-primary-hover: #f3f34b;
+  }
+  :root:not(.theme-dark) .theme-rpl reddit-header-large reddit-search-large::before,
+  :root:not(.theme-dark).theme-rpl reddit-header-large reddit-search-large::before,
+  :root:not(.theme-dark) .theme-beta reddit-header-large reddit-search-large::before,
+  :root:not(.theme-dark).theme-beta reddit-header-large reddit-search-large::before,
+  .theme-light reddit-header-large reddit-search-large::before,
+  :root:not(.theme-dark) .theme-rpl reddit-header-large reddit-search-large::after,
+  :root:not(.theme-dark).theme-rpl reddit-header-large reddit-search-large::after,
+  :root:not(.theme-dark) .theme-beta reddit-header-large reddit-search-large::after,
+  :root:not(.theme-dark).theme-beta reddit-header-large reddit-search-large::after,
+  .theme-light reddit-header-large reddit-search-large::after {
+    background: linear-gradient(#181616, #181616) padding-box, linear-gradient(90deg, #c5c9c5, #c5c9c5) border-box;
+  }
+  :root:not(.theme-light) .theme-rpl,
+  :root:not(.theme-light).theme-rpl,
+  :root:not(.theme-light) .theme-beta,
+  :root:not(.theme-light).theme-beta,
+  .theme-dark {
+    color-scheme: dark;
+    --color-pizzaRed: #a292a3 !important;
+    --color-global-brand-orangered: #c5c9c5 !important;
+    --color-global-focus: #282727 !important;
+    --color-interactive-content-disabled: #625e5a !important;
+    --color-interactive-background-disabled: rgba(199, 199, 199, 0.7) !important;
+    --color-interactive-pressed: #393836 !important;
+    --color-neutral-content: #c5c9c5 !important;
+    --color-neutral-content-disabled: #625e5a !important;
+    --color-neutral-content-weak: #625e5a !important;
+    --color-neutral-content-strong: #c5c9c5 !important;
+    --color-global-white: #181616 !important;
+    --color-neutral-background: #181616 !important;
+    --color-neutral-background-selected: #262424 !important;
+    --color-neutral-background-weak: #181616 !important;
+    --color-neutral-background-medium: #181616 !important;
+    --color-neutral-background-strong: #181616 !important;
+    --color-neutral-background-hover: #262424 !important;
+    --color-neutral-border: #262424 !important;
+    --color-neutral-border-medium: #262424 !important;
+    --color-neutral-border-weak: #262424 !important;
+    --color-neutral-border-strong: #393836 !important;
+    --color-primary: #c5c9c5 !important;
+    --color-primary-hover: #f3f34b !important;
+    --color-primary-visited: #c5c9c5 !important;
+    --color-primary-background: #c5c9c5 !important;
+    --color-primary-background-hover: #e3e30f !important;
+    --color-primary-background-selected: #e3e30f !important;
+    --color-primary-onBackground: #181616 !important;
+    --color-primary-onBackground-selected: #181616 !important;
+    --color-secondary: #625e5a !important;
+    --color-secondary-hover: #c5c9c5 !important;
+    --color-secondary-weak: #625e5a !important;
+    --color-secondary-onBackground: #c5c9c5 !important;
+    --color-secondary-background: #181616 !important;
+    --color-secondary-background-hover: #282727 !important;
+    --color-secondary-background-selected: #282727 !important;
+    --color-secondary-plain: #625e5a !important;
+    --color-secondary-plain-hover: #c5c9c5 !important;
+    --color-secondary-plain-weak: #625e5a !important;
+    --color-danger-background: #a292a3 !important;
+    --color-danger-background-disabled: rgba(161, 161, 161, 0.2) !important;
+    --color-danger-background-hover: rgba(161, 161, 161, 0.98) !important;
+    --color-danger-onBackground: #c5c9c5 !important;
+    --color-danger-content: #a292a3 !important;
+    --color-danger-content-default: #181616;
+    --color-danger-content-hover: #e8e80f !important;
+    --color-success-content: #c8c093 !important;
+    --color-success-hover: #ecec0f !important;
+    --color-success-onBackground: #181616;
+    --color-success-background: #c8c093 !important;
+    --color-success-background-hover: #ecec0f !important;
+    --color-warning-content: #c8c093 !important;
+    --color-warning-content-hover: #ebeb0f !important;
+    --color-warning-onBackground: #181616 !important;
+    --color-warning-background: #c8c093 !important;
+    --color-warning-background-hover: #ebeb0f !important;
+    --color-upvote-content: #c5c9c5 !important;
+    --color-upvote-disabled: #625e5a !important;
+    --color-upvote-onBackground: #c5c9c5 !important;
+    --color-upvote-background: #181616 !important;
+    --color-upvote-background-hover: #e3e30f !important;
+    --color-upvote-background-disabled: #181616 !important;
+    --color-downvote-content: #c5c9c5 !important;
+    --color-downvote-content-weak: #c5c9c5 !important;
+    --color-downvote-disabled: #625e5a !important;
+    --color-downvote-onBackground: #c5c9c5 !important;
+    --color-downvote-background: #181616 !important;
+    --color-downvote-background-hover: #e1e10f !important;
+    --color-downvote-background-disabled: #181616 !important;
+    --color-tone-1: #c5c9c5 !important;
+    --color-tone-2: #625e5a !important;
+    --color-tone-3: #393836 !important;
+    --color-tone-4: #262424 !important;
+    --color-tone-5: #282727 !important;
+    --color-tone-6: #393836 !important;
+    --color-tone-7: #181616 !important;
+    --color-avatar-gradient: #c5c9c5 !important;
+    --color-transparent-background-hover: rgba(173, 173, 173, 0.3) !important;
+    --color-opacity-50: rgba(240, 240, 1, 0.5) !important;
+    --color-online: #c5c9c5 !important;
+    --color-favorite: #c5c9c5 !important;
+    --color-brand-background: #c5c9c5 !important;
+    --color-brand-background-hover: #e3e30f !important;
+    --color-brand-onBackground: #181616 !important;
+    --color-global-orangered: #c5c9c5 !important;
+    --color-action-upvote: #c5c9c5 !important;
+    --color-action-downvote: #c5c9c5;
+    --color-banner-error-text: #181616 !important;
+    --shreddit-color-wordmark: #c5c9c5;
+    /* Trending news carousel on https://www.reddit.com/r/popular/. */
+    /* Community themes - post header/metadata background and text. */
+  }
+  :root:not(.theme-light) .theme-rpl ::selection,
+  :root:not(.theme-light).theme-rpl ::selection,
+  :root:not(.theme-light) .theme-beta ::selection,
+  :root:not(.theme-light).theme-beta ::selection,
+  .theme-dark ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root:not(.theme-light) .theme-rpl input::placeholder,
+  :root:not(.theme-light).theme-rpl input::placeholder,
+  :root:not(.theme-light) .theme-beta input::placeholder,
+  :root:not(.theme-light).theme-beta input::placeholder,
+  .theme-dark input::placeholder,
+  :root:not(.theme-light) .theme-rpl textarea::placeholder,
+  :root:not(.theme-light).theme-rpl textarea::placeholder,
+  :root:not(.theme-light) .theme-beta textarea::placeholder,
+  :root:not(.theme-light).theme-beta textarea::placeholder,
+  .theme-dark textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root:not(.theme-light) .theme-rpl #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-light).theme-rpl #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-light) .theme-beta #reddit-logo circle[fill="#FF4500"],
+  :root:not(.theme-light).theme-beta #reddit-logo circle[fill="#FF4500"],
+  .theme-dark #reddit-logo circle[fill="#FF4500"] {
+    fill: #c5c9c5 !important;
+  }
+  :root:not(.theme-light) .theme-rpl #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-light).theme-rpl #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-light) .theme-beta #reddit-logo path[fill="#FFF"],
+  :root:not(.theme-light).theme-beta #reddit-logo path[fill="#FFF"],
+  .theme-dark #reddit-logo path[fill="#FFF"] {
+    fill: #181616 !important;
+  }
+  :root:not(.theme-light) .theme-rpl shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-light).theme-rpl shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-light) .theme-beta shreddit-gallery-carousel .text-primary-onBackground,
+  :root:not(.theme-light).theme-beta shreddit-gallery-carousel .text-primary-onBackground,
+  .theme-dark shreddit-gallery-carousel .text-primary-onBackground {
+    color: #c5c9c5;
+  }
+  :root:not(.theme-light) .theme-rpl shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-light).theme-rpl shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-light) .theme-beta shreddit-gallery-carousel .text-coolgray-350,
+  :root:not(.theme-light).theme-beta shreddit-gallery-carousel .text-coolgray-350,
+  .theme-dark shreddit-gallery-carousel .text-coolgray-350 {
+    color: #c5c9c5;
+  }
+  :root:not(.theme-light) .theme-rpl #pdp-credit-bar,
+  :root:not(.theme-light).theme-rpl #pdp-credit-bar,
+  :root:not(.theme-light) .theme-beta #pdp-credit-bar,
+  :root:not(.theme-light).theme-beta #pdp-credit-bar,
+  .theme-dark #pdp-credit-bar {
+    --color-neutral-background: #181616;
+    --color-neutral-content: #c5c9c5;
+    --color-neutral-content-weak: #625e5a;
+    --color-primary-hover: #f3f34b;
+  }
+  :root:not(.theme-light) .theme-rpl reddit-header-large reddit-search-large::before,
+  :root:not(.theme-light).theme-rpl reddit-header-large reddit-search-large::before,
+  :root:not(.theme-light) .theme-beta reddit-header-large reddit-search-large::before,
+  :root:not(.theme-light).theme-beta reddit-header-large reddit-search-large::before,
+  .theme-dark reddit-header-large reddit-search-large::before,
+  :root:not(.theme-light) .theme-rpl reddit-header-large reddit-search-large::after,
+  :root:not(.theme-light).theme-rpl reddit-header-large reddit-search-large::after,
+  :root:not(.theme-light) .theme-beta reddit-header-large reddit-search-large::after,
+  :root:not(.theme-light).theme-beta reddit-header-large reddit-search-large::after,
+  .theme-dark reddit-header-large reddit-search-large::after {
+    background: linear-gradient(#181616, #181616) padding-box, linear-gradient(90deg, #c5c9c5, #c5c9c5) border-box;
+  }
+}

@@ -1,0 +1,157 @@
+/* ==UserStyle==
+@name           pwnbox-hoppscotch
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Hoppscotch (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("hoppscotch.io") {
+  :root.dark {
+    color-scheme: dark;
+    --primary-color: #181616;
+    --primary-light-color: #181616;
+    --primary-dark-color: #181616;
+    --primary-contrast-color: #181616;
+    --secondary-color: #625e5a;
+    --secondary-light-color: #625e5a;
+    --secondary-dark-color: #c5c9c5;
+    --divider-color: #262424;
+    --divider-light-color: #262424;
+    --divider-dark-color: #262424;
+    --error-color: #a292a3;
+    --tooltip-color: #c5c9c5;
+    --popover-color: #181616;
+    --editor-theme: "vscode-esque";
+    --editor-type-color: rgba(161, 161, 161, 0.9);
+    --editor-name-color: #c5c9c5;
+    --editor-operator-color: #c5c9c5;
+    --editor-invalid-color: #a292a3;
+    --editor-separator-color: #262424;
+    --editor-meta-color: #262424;
+    --editor-variable-color: #c8c093;
+    --editor-link-color: #c5c9c5;
+    --editor-constant-color: rgba(240, 240, 26, 0.012);
+    --editor-keyword-color: #a292a3;
+    --accent-color: #c5c9c5;
+    --accent-light-color: rgba(240, 240, 27, 0.011);
+    --accent-dark-color: rgba(240, 240, 27, 0.8);
+    --accent-contrast-color: #181616;
+    --gradient-from-color: rgba(240, 240, 27, 0.0105);
+    --gradient-via-color: rgba(240, 240, 27, 0.012);
+    --gradient-to-color: rgba(240, 240, 27, 0.0085);
+    --editor-process-color: #c5c9c5;
+    --banner-info-color: rgba(240, 240, 25, 0.2);
+    --method-get-color: #c8c093;
+    --method-post-color: #c8c093;
+    --method-put-color: #c5c9c5;
+    --method-patch-color: #c5c9c5;
+    --method-delete-color: #a292a3;
+    --method-head-color: #8ea4a2;
+    --method-options-color: #c5c9c5;
+    --method-default-color: #282727;
+    --status-info-color: #c5c9c5;
+    --status-success-color: #c8c093;
+    --status-redirect-color: #c8c093;
+    --status-critical-error-color: #a292a3;
+    --status-server-error-color: #a292a3;
+    --status-missing-data-color: #262424;
+  }
+  :root.dark ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root.dark input::placeholder,
+  :root.dark textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root.dark .cm-editor {
+    background: #181616;
+  }
+  :root.dark .cm-editor .cm-placeholder {
+    color: #c5c9c5;
+  }
+  :root.dark .cm-focused .cm-activeLine {
+    background-color: #181616;
+  }
+  :root.dark .cm-focused .cm-activeLineGutter {
+    background-color: #262424;
+  }
+  :root.dark .cm-selectionBackground {
+    background: rgba(240, 240, 27, 0.3) !important;
+  }
+  :root.light {
+    color-scheme: light;
+    --primary-color: #181616;
+    --primary-light-color: #181616;
+    --primary-dark-color: #181616;
+    --primary-contrast-color: #181616;
+    --secondary-color: #625e5a;
+    --secondary-light-color: #625e5a;
+    --secondary-dark-color: #c5c9c5;
+    --divider-color: #262424;
+    --divider-light-color: #262424;
+    --divider-dark-color: #262424;
+    --error-color: #a292a3;
+    --tooltip-color: #c5c9c5;
+    --popover-color: #181616;
+    --editor-theme: "vscode-esque";
+    --editor-type-color: rgba(161, 161, 161, 0.9);
+    --editor-name-color: #c5c9c5;
+    --editor-operator-color: #c5c9c5;
+    --editor-invalid-color: #a292a3;
+    --editor-separator-color: #262424;
+    --editor-meta-color: #262424;
+    --editor-variable-color: #c8c093;
+    --editor-link-color: #c5c9c5;
+    --editor-constant-color: rgba(240, 240, 26, 0.012);
+    --editor-keyword-color: #a292a3;
+    --accent-color: #c5c9c5;
+    --accent-light-color: rgba(240, 240, 27, 0.011);
+    --accent-dark-color: rgba(240, 240, 27, 0.8);
+    --accent-contrast-color: #181616;
+    --gradient-from-color: rgba(240, 240, 27, 0.0105);
+    --gradient-via-color: rgba(240, 240, 27, 0.012);
+    --gradient-to-color: rgba(240, 240, 27, 0.0085);
+    --editor-process-color: #c5c9c5;
+    --banner-info-color: rgba(240, 240, 25, 0.2);
+    --method-get-color: #c8c093;
+    --method-post-color: #c8c093;
+    --method-put-color: #c5c9c5;
+    --method-patch-color: #c5c9c5;
+    --method-delete-color: #a292a3;
+    --method-head-color: #8ea4a2;
+    --method-options-color: #c5c9c5;
+    --method-default-color: #282727;
+    --status-info-color: #c5c9c5;
+    --status-success-color: #c8c093;
+    --status-redirect-color: #c8c093;
+    --status-critical-error-color: #a292a3;
+    --status-server-error-color: #a292a3;
+    --status-missing-data-color: #262424;
+  }
+  :root.light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root.light input::placeholder,
+  :root.light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root.light .cm-editor {
+    background: #181616;
+  }
+  :root.light .cm-editor .cm-placeholder {
+    color: #c5c9c5;
+  }
+  :root.light .cm-focused .cm-activeLine {
+    background-color: #181616;
+  }
+  :root.light .cm-focused .cm-activeLineGutter {
+    background-color: #262424;
+  }
+  :root.light .cm-selectionBackground {
+    background: rgba(240, 240, 27, 0.3) !important;
+  }
+}

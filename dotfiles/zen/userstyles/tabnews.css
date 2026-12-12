@@ -1,0 +1,393 @@
+/* ==UserStyle==
+@name           pwnbox-tabnews
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for TabNews (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("tabnews.com.br") {
+  :root:has(div[data-color-mode="dark"]) {
+    color-scheme: dark;
+    --bgColor-default: #181616;
+    --bgColor-emphasis: #181616;
+    --fgColor-default: #c5c9c5;
+    --bgColor-neutral-emphasis: #625e5a;
+    --bgColor-accent-emphasis: #c5c9c5;
+    --fgColor-accent: #c5c9c5;
+    --fgColor-onEmphasis: #c5c9c5;
+    --color-accent-fg: #c5c9c5;
+    --fgColor-muted: #262424;
+    --borderColor-default: #262424;
+    --button-default-bgColor-rest: #181616;
+    --button-default-bgColor-hover: #181616;
+    --button-default-fgColor-rest: #c5c9c5;
+    --button-default-fgColor-hover: #c5c9c5;
+    --button-primary-bgColor-rest: #c5c9c5;
+    --button-primary-bgColor-disabled: rgba(240, 240, 27, 0.85);
+    --button-primary-fgColor-disabled: #c5c9c5;
+    --button-primary-fgColor-rest: #262424;
+    --button-primary-bgColor-hover: #e3e30f;
+    --button-primary-fgColor-hover: #262424;
+    --button-default-bgColor-active: #181616;
+    --controlKnob-bgColor-rest: #181616;
+    --bgColor-accent-muted: #181616;
+    --fgColor-danger: #a292a3;
+    --button-danger-bgColor-hover: #a292a3;
+    --control-danger-fgColor-hover: #a292a3;
+    --control-danger-bgColor-hover: #181616;
+    --bgColor-success-emphasis: #c8c093;
+    --fgColor-success: #c8c093;
+    /* Create post box */
+    --codeMirror-fgColor: #c5c9c5;
+    --bgColor-muted: #181616;
+    --bgColor-inset: #181616;
+    --color-prettylights-syntax-markup-heading: #c5c9c5;
+    --color-prettylights-syntax-markup-inserted-text: #625e5a;
+    --color-prettylights-syntax-string: #c5c9c5;
+    /* Header */
+    --header-bgColor: #181616;
+    --header-fgColor-default: #c5c9c5;
+    --color-header-text: #c5c9c5;
+    --header-fgColor-logo: #c5c9c5;
+    --color-header-logo: #c5c9c5;
+    --color-checks-input-placeholder-text: #c5c9c5;
+    --headerSearch-bgColor: #181616;
+    --headerSearch-borderColor: #262424;
+    --color-prettylights-syntax-variable: #c5c9c5;
+    --color-prettylights-syntax-markup-list: #c5c9c5;
+    /* Style the button to change theme when light theme is on */
+    /* Style the "Status" page */
+    /* Style the "Search with Google" overlay box */
+  }
+  :root:has(div[data-color-mode="dark"]) ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root:has(div[data-color-mode="dark"]) input::placeholder,
+  :root:has(div[data-color-mode="dark"]) textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root:has(div[data-color-mode="dark"]) input[type="checkbox"] {
+    --fgColor-onEmphasis: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) #nprogress .bar {
+    background: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) button[style="--button-color: #e7dfc3;"] svg {
+    color: #8ea4a2;
+  }
+  :root:has(div[data-color-mode="dark"]) button[style="--button-color: #ecdc0f99;"] svg {
+    color: #c8c093;
+  }
+  :root:has(div[data-color-mode="dark"]) svg[fill="#0969da"] {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) svg[fill="#2da44e"] {
+    fill: #c8c093;
+  }
+  :root:has(div[data-color-mode="dark"]) text {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) path.recharts-rectangle {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) path.recharts-rectangle.recharts-tooltip-cursor {
+    fill: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) div.recharts-default-tooltip {
+    border-color: #262424 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) li.recharts-tooltip-item {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) div[overflow="hidden"] {
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) div[overflow="hidden"] * {
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] h2 {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-control-cse {
+    background: #181616;
+    border-color: transparent;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-input-box {
+    background: #181616;
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-input {
+    background: transparent;
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button {
+    border-color: #262424;
+    background: #181616 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button svg {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container {
+    background: #181616 !important;
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container .gsc-completion-selected {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container span {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-refinementhActive,
+  :root:has(div[data-color-mode="dark"]) .gsc-refinementhInactive {
+    color: #c5c9c5;
+    background: #181616;
+    border-color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-selected-option-container {
+    background: #181616;
+    border-color: #c5c9c5;
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-option-menu {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-option-menu .gsc-option-menu-item-highlighted {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-result-info,
+  :root:has(div[data-color-mode="dark"]) .gsc-orderby-label,
+  :root:has(div[data-color-mode="dark"]) .gs-label,
+  :root:has(div[data-color-mode="dark"]) .gs-title,
+  :root:has(div[data-color-mode="dark"]) .gs-snippet,
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-item,
+  :root:has(div[data-color-mode="dark"]) .gscb_a {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-result-info b,
+  :root:has(div[data-color-mode="dark"]) .gsc-orderby-label b,
+  :root:has(div[data-color-mode="dark"]) .gs-label b,
+  :root:has(div[data-color-mode="dark"]) .gs-title b,
+  :root:has(div[data-color-mode="dark"]) .gs-snippet b,
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-item b,
+  :root:has(div[data-color-mode="dark"]) .gscb_a b {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-webResult {
+    border-color: transparent;
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-webResult .gsc-url-top > * {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-cursor-page {
+    background: #181616;
+    color: #c5c9c5;
+    border-color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gcsc-find-more-on-google {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="dark"]) .gcsc-find-more-on-google svg {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) {
+    color-scheme: light;
+    --bgColor-default: #181616;
+    --bgColor-emphasis: #181616;
+    --fgColor-default: #c5c9c5;
+    --bgColor-neutral-emphasis: #625e5a;
+    --bgColor-accent-emphasis: #c5c9c5;
+    --fgColor-accent: #c5c9c5;
+    --fgColor-onEmphasis: #c5c9c5;
+    --color-accent-fg: #c5c9c5;
+    --fgColor-muted: #262424;
+    --borderColor-default: #262424;
+    --button-default-bgColor-rest: #181616;
+    --button-default-bgColor-hover: #181616;
+    --button-default-fgColor-rest: #c5c9c5;
+    --button-default-fgColor-hover: #c5c9c5;
+    --button-primary-bgColor-rest: #c5c9c5;
+    --button-primary-bgColor-disabled: rgba(240, 240, 27, 0.85);
+    --button-primary-fgColor-disabled: #c5c9c5;
+    --button-primary-fgColor-rest: #262424;
+    --button-primary-bgColor-hover: #e3e30f;
+    --button-primary-fgColor-hover: #262424;
+    --button-default-bgColor-active: #181616;
+    --controlKnob-bgColor-rest: #181616;
+    --bgColor-accent-muted: #181616;
+    --fgColor-danger: #a292a3;
+    --button-danger-bgColor-hover: #a292a3;
+    --control-danger-fgColor-hover: #a292a3;
+    --control-danger-bgColor-hover: #181616;
+    --bgColor-success-emphasis: #c8c093;
+    --fgColor-success: #c8c093;
+    /* Create post box */
+    --codeMirror-fgColor: #c5c9c5;
+    --bgColor-muted: #181616;
+    --bgColor-inset: #181616;
+    --color-prettylights-syntax-markup-heading: #c5c9c5;
+    --color-prettylights-syntax-markup-inserted-text: #625e5a;
+    --color-prettylights-syntax-string: #c5c9c5;
+    /* Header */
+    --header-bgColor: #181616;
+    --header-fgColor-default: #c5c9c5;
+    --color-header-text: #c5c9c5;
+    --header-fgColor-logo: #c5c9c5;
+    --color-header-logo: #c5c9c5;
+    --color-checks-input-placeholder-text: #c5c9c5;
+    --headerSearch-bgColor: #181616;
+    --headerSearch-borderColor: #262424;
+    --color-prettylights-syntax-variable: #c5c9c5;
+    --color-prettylights-syntax-markup-list: #c5c9c5;
+    /* Style the button to change theme when light theme is on */
+    /* Style the "Status" page */
+    /* Style the "Search with Google" overlay box */
+  }
+  :root:has(div[data-color-mode="light"]) ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root:has(div[data-color-mode="light"]) input::placeholder,
+  :root:has(div[data-color-mode="light"]) textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root:has(div[data-color-mode="light"]) input[type="checkbox"] {
+    --fgColor-onEmphasis: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) #nprogress .bar {
+    background: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) button[style="--button-color: #e7dfc3;"] svg {
+    color: #8ea4a2;
+  }
+  :root:has(div[data-color-mode="light"]) button[style="--button-color: #ecdc0f99;"] svg {
+    color: #c8c093;
+  }
+  :root:has(div[data-color-mode="light"]) svg[fill="#0969da"] {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) svg[fill="#2da44e"] {
+    fill: #c8c093;
+  }
+  :root:has(div[data-color-mode="light"]) text {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) path.recharts-rectangle {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) path.recharts-rectangle.recharts-tooltip-cursor {
+    fill: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) div.recharts-default-tooltip {
+    border-color: #262424 !important;
+  }
+  :root:has(div[data-color-mode="light"]) li.recharts-tooltip-item {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="light"]) div[overflow="hidden"] {
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) div[overflow="hidden"] * {
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] h2 {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-control-cse {
+    background: #181616;
+    border-color: transparent;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-input-box {
+    background: #181616;
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-input {
+    background: transparent;
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button {
+    border-color: #262424;
+    background: #181616 !important;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button svg {
+    fill: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container {
+    background: #181616 !important;
+    border-color: #262424;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container .gsc-completion-selected {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container span {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-refinementhActive,
+  :root:has(div[data-color-mode="light"]) .gsc-refinementhInactive {
+    color: #c5c9c5;
+    background: #181616;
+    border-color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-selected-option-container {
+    background: #181616;
+    border-color: #c5c9c5;
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-option-menu {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-option-menu .gsc-option-menu-item-highlighted {
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-result-info,
+  :root:has(div[data-color-mode="light"]) .gsc-orderby-label,
+  :root:has(div[data-color-mode="light"]) .gs-label,
+  :root:has(div[data-color-mode="light"]) .gs-title,
+  :root:has(div[data-color-mode="light"]) .gs-snippet,
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-item,
+  :root:has(div[data-color-mode="light"]) .gscb_a {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-result-info b,
+  :root:has(div[data-color-mode="light"]) .gsc-orderby-label b,
+  :root:has(div[data-color-mode="light"]) .gs-label b,
+  :root:has(div[data-color-mode="light"]) .gs-title b,
+  :root:has(div[data-color-mode="light"]) .gs-snippet b,
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-item b,
+  :root:has(div[data-color-mode="light"]) .gscb_a b {
+    color: #c5c9c5 !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-webResult {
+    border-color: transparent;
+    background: #181616;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-webResult .gsc-url-top > * {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-cursor-page {
+    background: #181616;
+    color: #c5c9c5;
+    border-color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gcsc-find-more-on-google {
+    color: #c5c9c5;
+  }
+  :root:has(div[data-color-mode="light"]) .gcsc-find-more-on-google svg {
+    fill: #c5c9c5;
+  }
+}

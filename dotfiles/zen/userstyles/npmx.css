@@ -1,0 +1,101 @@
+/* ==UserStyle==
+@name           pwnbox-npmx
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for npmx (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("npmx.dev") {
+  :root[data-theme="dark"][data-bg-theme] {
+    color-scheme: dark;
+    --bg: #181616;
+    --bg-subtle: #181616;
+    --bg-muted: #181616;
+    --bg-elevated: #262424;
+    --fg: #c5c9c5;
+    --fg-subtle: #282727;
+    --fg-muted: #625e5a;
+    --fg-elevated: #625e5a;
+    --accent: #c5c9c5;
+    --accent-muted: #c5c9c5;
+    --border: #282727;
+    --border-subtle: #262424;
+    --border-hover: #262424;
+    --swatch-sky: #8ea4a2;
+    --swatch-coral: #c8c093;
+    --swatch-amber: #c8c093;
+    --swatch-emerald: #c8c093;
+    --swatch-violet: #c5c9c5;
+    --swatch-magenta: #a292a3;
+    --swatch-neutral: #c5c9c5;
+    --badge-orange: #c8c093;
+    --badge-yellow: #c8c093;
+    --badge-green: #c8c093;
+    --badge-cyan: #8ea4a2;
+    --badge-blue: #c5c9c5;
+    --badge-indigo: #c5c9c5;
+    --badge-purple: #c5c9c5;
+    --badge-pink: #a292a3;
+    --colors-red-500: #a292a3;
+    --colors-emerald-500: #c8c093;
+    --colors-yellow-600: #c8c093;
+    --colors-amber-500: #c8c093;
+    --colors-emerald-400: #c8c093;
+    --colors-orange-500: #c8c093;
+  }
+  :root[data-theme="dark"][data-bg-theme] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root[data-theme="dark"][data-bg-theme] input::placeholder,
+  :root[data-theme="dark"][data-bg-theme] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root[data-theme="light"][data-bg-theme] {
+    color-scheme: light;
+    --bg: #181616;
+    --bg-subtle: #181616;
+    --bg-muted: #181616;
+    --bg-elevated: #262424;
+    --fg: #c5c9c5;
+    --fg-subtle: #282727;
+    --fg-muted: #625e5a;
+    --fg-elevated: #625e5a;
+    --accent: #c5c9c5;
+    --accent-muted: #c5c9c5;
+    --border: #282727;
+    --border-subtle: #262424;
+    --border-hover: #262424;
+    --swatch-sky: #8ea4a2;
+    --swatch-coral: #c8c093;
+    --swatch-amber: #c8c093;
+    --swatch-emerald: #c8c093;
+    --swatch-violet: #c5c9c5;
+    --swatch-magenta: #a292a3;
+    --swatch-neutral: #c5c9c5;
+    --badge-orange: #c8c093;
+    --badge-yellow: #c8c093;
+    --badge-green: #c8c093;
+    --badge-cyan: #8ea4a2;
+    --badge-blue: #c5c9c5;
+    --badge-indigo: #c5c9c5;
+    --badge-purple: #c5c9c5;
+    --badge-pink: #a292a3;
+    --colors-red-500: #a292a3;
+    --colors-emerald-500: #c8c093;
+    --colors-yellow-600: #c8c093;
+    --colors-amber-500: #c8c093;
+    --colors-emerald-400: #c8c093;
+    --colors-orange-500: #c8c093;
+  }
+  :root[data-theme="light"][data-bg-theme] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root[data-theme="light"][data-bg-theme] input::placeholder,
+  :root[data-theme="light"][data-bg-theme] textarea::placeholder {
+    color: #625e5a !important;
+  }
+}

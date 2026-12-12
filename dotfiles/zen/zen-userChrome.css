@@ -1,0 +1,167 @@
+:root {
+  --zen-colors-primary: #625e5a !important;
+  --zen-primary-color: #c5c9c5 !important;
+  --zen-colors-secondary: #625e5a !important;
+  --zen-colors-tertiary: #181616 !important;
+  --zen-colors-border: #181616 !important;
+  --toolbarbutton-icon-fill: #c5c9c5 !important;
+  --lwt-text-color: #c5c9c5 !important;
+  --toolbar-field-color: #c5c9c5 !important;
+  --tab-selected-textcolor: #c5c9c5 !important;
+  --toolbar-field-focus-color: #c5c9c5 !important;
+  --toolbar-color: #c5c9c5 !important;
+  --newtab-text-primary-color: #c5c9c5 !important;
+  --arrowpanel-color: #c5c9c5 !important;
+  --arrowpanel-background: #181616 !important;
+  --sidebar-text-color: #c5c9c5 !important;
+  --lwt-sidebar-text-color: #c5c9c5 !important;
+  --lwt-sidebar-background-color: #0d0c0c !important;
+  --toolbar-bgcolor: #625e5a !important;
+  --newtab-background-color: #181616 !important;
+  --zen-themed-toolbar-bg: #181616 !important;
+  --zen-main-browser-background: #181616 !important;
+  --zen-main-browser-background-old: #181616 !important;
+  --zen-themed-toolbar-bg-transparent: #181616 !important;
+  --zen-navigator-toolbox-background: #181616 !important;
+  --zen-grainy-background-opacity: 0 !important;
+  --toolbox-bgcolor-inactive: #181616 !important;
+  --panel-shadow: none !important;
+  --urlbarView-box-shadow: none !important;
+}
+
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.zen-browser-generic-background::after,
+.zen-browser-generic-background::before,
+#zen-browser-background,
+#zen-main-app-wrapper {
+  background-color: #282727 !important;
+  background-image: none !important;
+}
+
+.zen-browser-grain {
+  display: none !important;
+}
+
+#main-window,
+#browser,
+#navigator-toolbox {
+  background-color: #282727 !important;
+}
+
+.sidebar-placesTree,
+#zen-workspaces-button,
+#urlbar,
+.urlbar-background {
+  background-color: #181616 !important;
+}
+
+#TabsToolbar {
+  background-color: #282727 !important;
+}
+
+.content-shortcuts {
+  background-color: #181616 !important;
+  border-color: #282727 !important;
+}
+
+.urlbarView-url {
+  color: #c5c9c5 !important;
+}
+
+#zenEditBookmarkPanelFaviconContainer {
+  background: #0d0c0c !important;
+}
+
+menupopup,
+panel,
+tooltip,
+#PopupAutoCompleteRichResult,
+#urlbar-results {
+  --panel-background: #181616 !important;
+  --panel-color: #c5c9c5 !important;
+  --arrowpanel-background: #181616 !important;
+  --arrowpanel-color: #c5c9c5 !important;
+  --arrowpanel-border-color: #282727 !important;
+}
+
+menupopup {
+  -moz-appearance: none !important;
+  background-color: #181616 !important;
+  color: #c5c9c5 !important;
+}
+
+menuitem:hover,
+menu:hover {
+  -moz-appearance: none !important;
+  background-color: #0d0c0c !important;
+  color: #c5c9c5 !important;
+}
+
+menuseparator {
+  -moz-appearance: none !important;
+  border-top: 1px solid #0d0c0c !important;
+}
+
+.identity-color-blue,
+.identity-color-purple {
+  --identity-tab-color: #c5c9c5 !important;
+  --identity-icon-color: #c5c9c5 !important;
+}
+
+.identity-color-turquoise,
+.identity-color-green,
+.identity-color-pink {
+  --identity-tab-color: #c5c9c5 !important;
+  --identity-icon-color: #c5c9c5 !important;
+}
+
+.identity-color-yellow,
+.identity-color-orange,
+.identity-color-red {
+  --identity-tab-color: #c8c093 !important;
+  --identity-icon-color: #c8c093 !important;
+}
+
+hbox#titlebar,
+#zen-appcontent-navbar-container {
+  background-color: #282727 !important;
+}
+
+@-moz-document url-prefix("chrome://devtools/") {
+  :root {
+    --theme-body-background: #282727 !important;
+    --theme-sidebar-background: #181616 !important;
+    --theme-toolbar-background: #181616 !important;
+    --theme-tab-toolbar-background: #282727 !important;
+    --theme-selection-background: #0d0c0c !important;
+    --theme-selection-color: #c5c9c5 !important;
+    --theme-body-color: #c5c9c5 !important;
+    --theme-body-color-alt: #c5c9c5 !important;
+    --theme-splitter-color: #0d0c0c !important;
+    --theme-contrast-border: #0d0c0c !important;
+  }
+
+  * {
+    border-color: #0d0c0c !important;
+    outline-color: #282727 !important;
+  }
+}
+
+:root,
+#main-window,
+#navigator-toolbox,
+.tabbrowser-tab,
+#urlbar,
+#urlbar-input,
+panel,
+menupopup,
+menuitem,
+toolbarbutton,
+.sidebar-placesTree,
+#sidebar-header {
+  font-family: "Mononoki Nerd Font", monospace !important;
+}

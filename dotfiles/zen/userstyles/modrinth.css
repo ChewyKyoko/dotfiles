@@ -1,0 +1,395 @@
+/* ==UserStyle==
+@name           pwnbox-modrinth
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Modrinth (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("modrinth.com") {
+  .light,
+  .light-mode,
+  .light-properties,
+  html {
+    color-scheme: light;
+    --text-color: #c5c9c5 !important;
+    --color-base: #c5c9c5 !important;
+    --color-bg: #181616 !important;
+    --color-secondary: #625e5a !important;
+    --color-ad-raised: #393836 !important;
+    --color-ad: #282727 !important;
+    --color-ad-highlight: #8ea4a2 !important;
+    --color-brand: #c5c9c5 !important;
+    --color-brand-green: #c8c093 !important;
+    --color-button-bg-active: #262424 !important;
+    --color-button-bg-selected: rgba(240, 240, 27, 0.25) !important;
+    --color-button-bg-hover: #282727 !important;
+    --color-button-bg: #262424 !important;
+    --color-button-text-hover: #c5c9c5 !important;
+    --color-button-text: #c5c9c5 !important;
+    --color-button-text-active: #c5c9c5 !important;
+    --color-button-text-selected: #c5c9c5 !important;
+    --color-divider: #262424 !important;
+    --color-divider-dark: #393836 !important;
+    --color-heading: #c5c9c5 !important;
+    --color-icon: #c5c9c5 !important;
+    --color-link-active: #c5c9c5 !important;
+    --color-link-hover: #8ea4a2 !important;
+    --color-link: #c5c9c5 !important;
+    --color-raised-bg: #181616 !important;
+    --color-blue: #c5c9c5 !important;
+    --color-special-blue: #c5c9c5 !important;
+    --color-orange: #c8c093 !important;
+    --color-special-orange: #c8c093 !important;
+    --color-purple: #c5c9c5 !important;
+    --color-special-purple: #c5c9c5 !important;
+    --color-red: #a292a3 !important;
+    --color-gray: #625e5a !important;
+    --color-special-gray: #625e5a !important;
+    --color-green: #c8c093 !important;
+    --color-text: #c5c9c5 !important;
+    --color-text-dark: #c5c9c5 !important;
+    --color-text-inactive: #282727 !important;
+    --color-brand-highlight: rgba(240, 240, 27, 0.25) !important;
+    --color-brand-inverted: #dbdfef !important;
+    --color-table-alternate-row: #181616 !important;
+    --color-table-border: #262424 !important;
+    --color-contrast: #c5c9c5 !important;
+    --color-accent-contrast: #181616 !important;
+    --color-red-highlight: rgba(161, 161, 161, 0.25) !important;
+    --color-orange-highlight: rgba(199, 199, 199, 0.25) !important;
+    --color-green-highlight: rgba(240, 240, 27, 0.25) !important;
+    --color-blue-highlight: rgba(240, 240, 25, 0.25) !important;
+    --color-purple-highlight: rgba(161, 161, 161, 0.25) !important;
+    --color-gray-highlight: rgba(240, 240, 4, 0.25) !important;
+    --color-red-bg: rgba(161, 161, 161, 0.2) !important;
+    --color-orange-bg: rgba(199, 199, 199, 0.25) !important;
+    --color-green-bg: rgba(240, 240, 27, 0.25) !important;
+    --color-blue-bg: rgba(240, 240, 25, 0.25) !important;
+    --color-purple-bg: rgba(161, 161, 161, 0.25) !important;
+    --color-brand-shadow: #c5c9c5 !important;
+    --color-warning-banner-side: #a292a3 !important;
+    --color-warning-banner-bg: rgba(161, 161, 161, 0.25) !important;
+    --color-warning-banner-text: #c5c9c5 !important;
+    --color-platform-fabric: #c5c9c5 !important;
+    --color-platform-quilt: #c5c9c5 !important;
+    --color-platform-forge: #c5c9c5 !important;
+    --color-platform-neoforge: #c8c093 !important;
+    --color-platform-liteloader: #8ea4a2 !important;
+    --color-platform-bukkit: #c8c093 !important;
+    --color-platform-bungeecord: #c8c093 !important;
+    --color-platform-folia: #c8c093 !important;
+    --color-platform-paper: #a292a3 !important;
+    --color-platform-purpur: #c5c9c5 !important;
+    --color-platform-spigot: #c8c093 !important;
+    --color-platform-velocity: #8ea4a2 !important;
+    --color-platform-waterfall: #c5c9c5 !important;
+    --color-platform-sponge: #c8c093 !important;
+    --color-platform-ornithe: #8ea4a2 !important;
+    --color-platform-bta-babric: #c8c093 !important;
+    --color-platform-legacy-fabric: #c5c9c5 !important;
+    --color-platform-nilloader: #a292a3 !important;
+    --color-button-border: rgba(240, 240, 3, 0.2) !important;
+    --color-tooltip-bg: #282727 !important;
+    --color-tooltip-text: #c5c9c5 !important;
+    --landing-green-label: #c5c9c5 !important;
+    --landing-green-label-bg: rgba(240, 240, 27, 0.1) !important;
+    --landing-blue-label: #c5c9c5 !important;
+    --landing-color-heading: #c5c9c5 !important;
+    --landing-color-subheading: #625e5a !important;
+    --landing-border-color: #262424 !important;
+    --landing-blue-label-bg: rgba(240, 240, 25, 0.1) !important;
+    --landing-border-gradient: linear-gradient(to bottom right, #262424, #393836) !important;
+    --brand-gradient-strong-bg: linear-gradient(270deg, rgba(240, 240, 27, 0.05) 10%, rgba(240, 240, 27, 0.15)) !important;
+    --brand-gradient-border: rgba(240, 240, 27, 0.1) !important;
+    --surface-1: #181616 !important;
+    --surface-1-5: #181616 !important;
+    --surface-2: #181616 !important;
+    --surface-2-5: #181616 !important;
+    --surface-3: #181616 !important;
+    --surface-4: #262424 !important;
+    --surface-5: #393836 !important;
+    --color-text-primary: #c5c9c5 !important;
+    --color-text-default: #c5c9c5 !important;
+    --color-text-tertiary: #625e5a !important;
+  }
+  .light ::selection,
+  .light-mode ::selection,
+  .light-properties ::selection,
+  html ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .light input::placeholder,
+  .light-mode input::placeholder,
+  .light-properties input::placeholder,
+  html input::placeholder,
+  .light textarea::placeholder,
+  .light-mode textarea::placeholder,
+  .light-properties textarea::placeholder,
+  html textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .light .blob-demonstration,
+  .light-mode .blob-demonstration,
+  .light-properties .blob-demonstration,
+  html .blob-demonstration,
+  .light .blob-demonstration::after,
+  .light-mode .blob-demonstration::after,
+  .light-properties .blob-demonstration::after,
+  html .blob-demonstration::after {
+    background: linear-gradient(0deg, rgba(240, 240, 27, 0.2), rgba(240, 240, 1, 0.1)) !important;
+  }
+  .light .logo-banner path,
+  .light-mode .logo-banner path,
+  .light-properties .logo-banner path,
+  html .logo-banner path {
+    fill: #c5c9c5 !important;
+  }
+  .light .logo-banner > svg > g > rect,
+  .light-mode .logo-banner > svg > g > rect,
+  .light-properties .logo-banner > svg > g > rect,
+  html .logo-banner > svg > g > rect {
+    display: none;
+  }
+  .light [tabindex="0"]:focus-visible,
+  .light-mode [tabindex="0"]:focus-visible,
+  .light-properties [tabindex="0"]:focus-visible,
+  html [tabindex="0"]:focus-visible,
+  .light a:focus-visible,
+  .light-mode a:focus-visible,
+  .light-properties a:focus-visible,
+  html a:focus-visible,
+  .light button:focus-visible,
+  .light-mode button:focus-visible,
+  .light-properties button:focus-visible,
+  html button:focus-visible {
+    outline-color: #c5c9c5;
+  }
+  .light .BDVE3s9MFQttmbMUeYup-2 a b,
+  .light-mode .BDVE3s9MFQttmbMUeYup-2 a b,
+  .light-properties .BDVE3s9MFQttmbMUeYup-2 a b,
+  html .BDVE3s9MFQttmbMUeYup-2 a b,
+  .light .BDVE3s9MFQttmbMUeYup-2 a strong,
+  .light-mode .BDVE3s9MFQttmbMUeYup-2 a strong,
+  .light-properties .BDVE3s9MFQttmbMUeYup-2 a strong,
+  html .BDVE3s9MFQttmbMUeYup-2 a strong {
+    color: #c5c9c5;
+  }
+  .light .multiselect__select::before,
+  .light-mode .multiselect__select::before,
+  .light-properties .multiselect__select::before,
+  html .multiselect__select::before {
+    border-color: #c5c9c5 transparent transparent;
+    color: #c5c9c5;
+  }
+  .light .btn-wrapper:hover a,
+  .light-mode .btn-wrapper:hover a,
+  .light-properties .btn-wrapper:hover a,
+  html .btn-wrapper:hover a,
+  .light .btn-wrapper:hover button,
+  .light-mode .btn-wrapper:hover button,
+  .light-properties .btn-wrapper:hover button,
+  html .btn-wrapper:hover button {
+    --tw-brightness: none !important;
+  }
+  .light .nuxt-loading-indicator,
+  .light-mode .nuxt-loading-indicator,
+  .light-properties .nuxt-loading-indicator,
+  html .nuxt-loading-indicator {
+    background: #c5c9c5 !important;
+  }
+  .dark,
+  .dark-mode,
+  .oled-mode,
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --text-color: #c5c9c5 !important;
+    --color-base: #c5c9c5 !important;
+    --color-bg: #181616 !important;
+    --color-secondary: #625e5a !important;
+    --color-ad-raised: #393836 !important;
+    --color-ad: #282727 !important;
+    --color-ad-highlight: #8ea4a2 !important;
+    --color-brand: #c5c9c5 !important;
+    --color-brand-green: #c8c093 !important;
+    --color-button-bg-active: #262424 !important;
+    --color-button-bg-selected: rgba(240, 240, 27, 0.25) !important;
+    --color-button-bg-hover: #282727 !important;
+    --color-button-bg: #262424 !important;
+    --color-button-text-hover: #c5c9c5 !important;
+    --color-button-text: #c5c9c5 !important;
+    --color-button-text-active: #c5c9c5 !important;
+    --color-button-text-selected: #c5c9c5 !important;
+    --color-divider: #262424 !important;
+    --color-divider-dark: #393836 !important;
+    --color-heading: #c5c9c5 !important;
+    --color-icon: #c5c9c5 !important;
+    --color-link-active: #c5c9c5 !important;
+    --color-link-hover: #8ea4a2 !important;
+    --color-link: #c5c9c5 !important;
+    --color-raised-bg: #181616 !important;
+    --color-blue: #c5c9c5 !important;
+    --color-special-blue: #c5c9c5 !important;
+    --color-orange: #c8c093 !important;
+    --color-special-orange: #c8c093 !important;
+    --color-purple: #c5c9c5 !important;
+    --color-special-purple: #c5c9c5 !important;
+    --color-red: #a292a3 !important;
+    --color-gray: #625e5a !important;
+    --color-special-gray: #625e5a !important;
+    --color-green: #c8c093 !important;
+    --color-text: #c5c9c5 !important;
+    --color-text-dark: #c5c9c5 !important;
+    --color-text-inactive: #282727 !important;
+    --color-brand-highlight: rgba(240, 240, 27, 0.25) !important;
+    --color-brand-inverted: #010409 !important;
+    --color-table-alternate-row: #181616 !important;
+    --color-table-border: #262424 !important;
+    --color-contrast: #c5c9c5 !important;
+    --color-accent-contrast: #181616 !important;
+    --color-red-highlight: rgba(161, 161, 161, 0.25) !important;
+    --color-orange-highlight: rgba(199, 199, 199, 0.25) !important;
+    --color-green-highlight: rgba(240, 240, 27, 0.25) !important;
+    --color-blue-highlight: rgba(240, 240, 25, 0.25) !important;
+    --color-purple-highlight: rgba(161, 161, 161, 0.25) !important;
+    --color-gray-highlight: rgba(240, 240, 4, 0.25) !important;
+    --color-red-bg: rgba(161, 161, 161, 0.2) !important;
+    --color-orange-bg: rgba(199, 199, 199, 0.25) !important;
+    --color-green-bg: rgba(240, 240, 27, 0.25) !important;
+    --color-blue-bg: rgba(240, 240, 25, 0.25) !important;
+    --color-purple-bg: rgba(161, 161, 161, 0.25) !important;
+    --color-brand-shadow: #c5c9c5 !important;
+    --color-warning-banner-side: #a292a3 !important;
+    --color-warning-banner-bg: rgba(161, 161, 161, 0.25) !important;
+    --color-warning-banner-text: #c5c9c5 !important;
+    --color-platform-fabric: #c5c9c5 !important;
+    --color-platform-quilt: #c5c9c5 !important;
+    --color-platform-forge: #c5c9c5 !important;
+    --color-platform-neoforge: #c8c093 !important;
+    --color-platform-liteloader: #8ea4a2 !important;
+    --color-platform-bukkit: #c8c093 !important;
+    --color-platform-bungeecord: #c8c093 !important;
+    --color-platform-folia: #c8c093 !important;
+    --color-platform-paper: #a292a3 !important;
+    --color-platform-purpur: #c5c9c5 !important;
+    --color-platform-spigot: #c8c093 !important;
+    --color-platform-velocity: #8ea4a2 !important;
+    --color-platform-waterfall: #c5c9c5 !important;
+    --color-platform-sponge: #c8c093 !important;
+    --color-platform-ornithe: #8ea4a2 !important;
+    --color-platform-bta-babric: #c8c093 !important;
+    --color-platform-legacy-fabric: #c5c9c5 !important;
+    --color-platform-nilloader: #a292a3 !important;
+    --color-button-border: rgba(240, 240, 3, 0.2) !important;
+    --color-tooltip-bg: #282727 !important;
+    --color-tooltip-text: #c5c9c5 !important;
+    --landing-green-label: #c5c9c5 !important;
+    --landing-green-label-bg: rgba(240, 240, 27, 0.1) !important;
+    --landing-blue-label: #c5c9c5 !important;
+    --landing-color-heading: #c5c9c5 !important;
+    --landing-color-subheading: #625e5a !important;
+    --landing-border-color: #262424 !important;
+    --landing-blue-label-bg: rgba(240, 240, 25, 0.1) !important;
+    --landing-border-gradient: linear-gradient(to bottom right, #262424, #393836) !important;
+    --brand-gradient-strong-bg: linear-gradient(270deg, rgba(240, 240, 27, 0.05) 10%, rgba(240, 240, 27, 0.15)) !important;
+    --brand-gradient-border: rgba(240, 240, 27, 0.1) !important;
+    --surface-1: #181616 !important;
+    --surface-1-5: #181616 !important;
+    --surface-2: #181616 !important;
+    --surface-2-5: #181616 !important;
+    --surface-3: #181616 !important;
+    --surface-4: #262424 !important;
+    --surface-5: #393836 !important;
+    --color-text-primary: #c5c9c5 !important;
+    --color-text-default: #c5c9c5 !important;
+    --color-text-tertiary: #625e5a !important;
+  }
+  .dark ::selection,
+  .dark-mode ::selection,
+  .oled-mode ::selection,
+  :root[data-theme="dark"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .dark input::placeholder,
+  .dark-mode input::placeholder,
+  .oled-mode input::placeholder,
+  :root[data-theme="dark"] input::placeholder,
+  .dark textarea::placeholder,
+  .dark-mode textarea::placeholder,
+  .oled-mode textarea::placeholder,
+  :root[data-theme="dark"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .dark .blob-demonstration,
+  .dark-mode .blob-demonstration,
+  .oled-mode .blob-demonstration,
+  :root[data-theme="dark"] .blob-demonstration,
+  .dark .blob-demonstration::after,
+  .dark-mode .blob-demonstration::after,
+  .oled-mode .blob-demonstration::after,
+  :root[data-theme="dark"] .blob-demonstration::after {
+    background: linear-gradient(0deg, rgba(240, 240, 27, 0.2), rgba(240, 240, 1, 0.1)) !important;
+  }
+  .dark .logo-banner path,
+  .dark-mode .logo-banner path,
+  .oled-mode .logo-banner path,
+  :root[data-theme="dark"] .logo-banner path {
+    fill: #c5c9c5 !important;
+  }
+  .dark .logo-banner > svg > g > rect,
+  .dark-mode .logo-banner > svg > g > rect,
+  .oled-mode .logo-banner > svg > g > rect,
+  :root[data-theme="dark"] .logo-banner > svg > g > rect {
+    display: none;
+  }
+  .dark [tabindex="0"]:focus-visible,
+  .dark-mode [tabindex="0"]:focus-visible,
+  .oled-mode [tabindex="0"]:focus-visible,
+  :root[data-theme="dark"] [tabindex="0"]:focus-visible,
+  .dark a:focus-visible,
+  .dark-mode a:focus-visible,
+  .oled-mode a:focus-visible,
+  :root[data-theme="dark"] a:focus-visible,
+  .dark button:focus-visible,
+  .dark-mode button:focus-visible,
+  .oled-mode button:focus-visible,
+  :root[data-theme="dark"] button:focus-visible {
+    outline-color: #c5c9c5;
+  }
+  .dark .BDVE3s9MFQttmbMUeYup-2 a b,
+  .dark-mode .BDVE3s9MFQttmbMUeYup-2 a b,
+  .oled-mode .BDVE3s9MFQttmbMUeYup-2 a b,
+  :root[data-theme="dark"] .BDVE3s9MFQttmbMUeYup-2 a b,
+  .dark .BDVE3s9MFQttmbMUeYup-2 a strong,
+  .dark-mode .BDVE3s9MFQttmbMUeYup-2 a strong,
+  .oled-mode .BDVE3s9MFQttmbMUeYup-2 a strong,
+  :root[data-theme="dark"] .BDVE3s9MFQttmbMUeYup-2 a strong {
+    color: #c5c9c5;
+  }
+  .dark .multiselect__select::before,
+  .dark-mode .multiselect__select::before,
+  .oled-mode .multiselect__select::before,
+  :root[data-theme="dark"] .multiselect__select::before {
+    border-color: #c5c9c5 transparent transparent;
+    color: #c5c9c5;
+  }
+  .dark .btn-wrapper:hover a,
+  .dark-mode .btn-wrapper:hover a,
+  .oled-mode .btn-wrapper:hover a,
+  :root[data-theme="dark"] .btn-wrapper:hover a,
+  .dark .btn-wrapper:hover button,
+  .dark-mode .btn-wrapper:hover button,
+  .oled-mode .btn-wrapper:hover button,
+  :root[data-theme="dark"] .btn-wrapper:hover button {
+    --tw-brightness: none !important;
+  }
+  .dark .nuxt-loading-indicator,
+  .dark-mode .nuxt-loading-indicator,
+  .oled-mode .nuxt-loading-indicator,
+  :root[data-theme="dark"] .nuxt-loading-indicator {
+    background: #c5c9c5 !important;
+  }
+}

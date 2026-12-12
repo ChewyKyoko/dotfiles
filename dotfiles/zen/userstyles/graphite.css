@@ -1,0 +1,111 @@
+/* ==UserStyle==
+@name           pwnbox-graphite
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Graphite (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("app.graphite.com") {
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --color-bg-light: #181616;
+    --color-bg-med: #181616;
+    --color-bg-dark: #181616;
+    --text-color-light: #181616;
+    --text-color-default: #c5c9c5;
+    --text-color-low-contrast: #c5c9c5;
+    --text-color-high-contrast: #c5c9c5;
+    --text-color-disabled: #625e5a;
+    --btn-color-neutral-selected: #262424;
+    --btn-color-neutral-default: #262424;
+    --btn-color-neutral-hover: #262424;
+    --icon-color-default: #c5c9c5;
+    --border-color-default: #282727;
+    --color-gray-60: #262424;
+    --color-emphasis-default: #c5c9c5;
+    --color-emphasis-lowest-contrast: #181616;
+    --color-emphasis-low-contrast: #c5c9c5;
+    --color-emphasis-high-contrast: #c5c9c5;
+    --color-emphasis-highest-contrast: #f3f34b;
+    --color-positive-default: #c8c093;
+    --color-positive-lowest-contrast: #181616;
+    --color-positive-low-contrast: #c8c093;
+    --color-positive-high-contrast: #c8c093;
+    --color-positive-highest-contrast: #f3f345;
+    --color-caution-default: #c8c093;
+    --color-caution-lowest-contrast: #181616;
+    --color-caution-low-contrast: #c8c093;
+    --color-caution-high-contrast: #c8c093;
+    --color-caution-highest-contrast: #f3f343;
+    --color-negative-default: #a292a3;
+    --color-negative-lowest-contrast: #181616;
+    --color-negative-low-contrast: #a292a3;
+    --color-negative-high-contrast: #a292a3;
+    --color-negative-highest-contrast: #f3f341;
+    --color-action-default: #c5c9c5;
+    --color-action-lowest-contrast: #181616;
+    --color-action-low-contrast: #c5c9c5;
+    --color-action-high-contrast: #c5c9c5;
+    --color-action-highest-contrast: #f3f340;
+  }
+  :root[data-theme="light"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root[data-theme="light"] input::placeholder,
+  :root[data-theme="light"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg-light: #181616;
+    --color-bg-med: #181616;
+    --color-bg-dark: #181616;
+    --text-color-light: #181616;
+    --text-color-default: #c5c9c5;
+    --text-color-low-contrast: #c5c9c5;
+    --text-color-high-contrast: #c5c9c5;
+    --text-color-disabled: #625e5a;
+    --btn-color-neutral-selected: #262424;
+    --btn-color-neutral-default: #262424;
+    --btn-color-neutral-hover: #262424;
+    --icon-color-default: #c5c9c5;
+    --border-color-default: #282727;
+    --color-gray-60: #262424;
+    --color-emphasis-default: #c5c9c5;
+    --color-emphasis-lowest-contrast: #181616;
+    --color-emphasis-low-contrast: #c5c9c5;
+    --color-emphasis-high-contrast: #c5c9c5;
+    --color-emphasis-highest-contrast: #f3f34b;
+    --color-positive-default: #c8c093;
+    --color-positive-lowest-contrast: #181616;
+    --color-positive-low-contrast: #c8c093;
+    --color-positive-high-contrast: #c8c093;
+    --color-positive-highest-contrast: #f3f345;
+    --color-caution-default: #c8c093;
+    --color-caution-lowest-contrast: #181616;
+    --color-caution-low-contrast: #c8c093;
+    --color-caution-high-contrast: #c8c093;
+    --color-caution-highest-contrast: #f3f343;
+    --color-negative-default: #a292a3;
+    --color-negative-lowest-contrast: #181616;
+    --color-negative-low-contrast: #a292a3;
+    --color-negative-high-contrast: #a292a3;
+    --color-negative-highest-contrast: #f3f341;
+    --color-action-default: #c5c9c5;
+    --color-action-lowest-contrast: #181616;
+    --color-action-low-contrast: #c5c9c5;
+    --color-action-high-contrast: #c5c9c5;
+    --color-action-highest-contrast: #f3f340;
+  }
+  :root[data-theme="dark"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root[data-theme="dark"] input::placeholder,
+  :root[data-theme="dark"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+}

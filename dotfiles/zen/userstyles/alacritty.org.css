@@ -1,0 +1,133 @@
+/* ==UserStyle==
+@name           pwnbox-alacritty.org
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for alacritty.org (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("alacritty.org") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      color: #c5c9c5 !important;
+      background-color: #181616 !important;
+    }
+    :root a {
+      color: #c5c9c5 !important;
+    }
+    :root header {
+      background-color: #181616 !important;
+      border-bottom-color: #262424 !important;
+    }
+    :root header nav > a {
+      color: #c5c9c5 !important;
+    }
+    :root em {
+      color: #c8c093 !important;
+    }
+    :root strong,
+    :root strong > a {
+      color: #c5c9c5 !important;
+    }
+    :root #pick-version select {
+      color: #c5c9c5 !important;
+      background-color: #262424;
+      border-color: #262424;
+    }
+    :root h1 {
+      color: #c5c9c5 !important;
+    }
+    :root a:not([name]) {
+      text-shadow: none !important;
+    }
+    :root code {
+      background-color: #262424;
+    }
+    :root video {
+      background-color: #262424 !important;
+    }
+    :root img:not(img#logo-img) {
+      border-color: #262424 !important;
+    }
+    :root img#logo-img {
+      border-color: #181616 !important;
+    }
+    :root kbd {
+      background-color: #282727 !important;
+      border-color: #262424 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      color: #c5c9c5 !important;
+      background-color: #181616 !important;
+    }
+    :root a {
+      color: #c5c9c5 !important;
+    }
+    :root header {
+      background-color: #181616 !important;
+      border-bottom-color: #262424 !important;
+    }
+    :root header nav > a {
+      color: #c5c9c5 !important;
+    }
+    :root em {
+      color: #c8c093 !important;
+    }
+    :root strong,
+    :root strong > a {
+      color: #c5c9c5 !important;
+    }
+    :root #pick-version select {
+      color: #c5c9c5 !important;
+      background-color: #262424;
+      border-color: #262424;
+    }
+    :root h1 {
+      color: #c5c9c5 !important;
+    }
+    :root a:not([name]) {
+      text-shadow: none !important;
+    }
+    :root code {
+      background-color: #262424;
+    }
+    :root video {
+      background-color: #262424 !important;
+    }
+    :root img:not(img#logo-img) {
+      border-color: #262424 !important;
+    }
+    :root img#logo-img {
+      border-color: #181616 !important;
+    }
+    :root kbd {
+      background-color: #282727 !important;
+      border-color: #262424 !important;
+    }
+  }
+}

@@ -1,0 +1,485 @@
+/* ==UserStyle==
+@name           pwnbox-learn-x-in-y-minutes
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Learn X in Y Minutes (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("learnxinyminutes.com") {
+  html.light {
+    color-scheme: light;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+  }
+  html.light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  html.light input::placeholder,
+  html.light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  html.light .highlight {
+    background-color: #181616;
+  }
+  html.light .highlight pre {
+    background-color: #181616 !important;
+  }
+  html.light:not(.dark, .light) p {
+    color: #625e5a !important;
+  }
+  html.light:not(.dark, .light) span {
+    color: #c5c9c5;
+  }
+  html.light .share {
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.light .share:hover {
+    background-color: #262424;
+  }
+  html.light .theme-choice button {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.light .theme-choice button:hover {
+    background-color: #262424;
+  }
+  html.light #lang-select {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.light td.lang span a {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.light td.lang span a:hover {
+    background-color: #262424;
+  }
+  html.light,
+  html.light body {
+    background-color: #181616;
+    color: #c5c9c5;
+    border-color: #181616;
+    box-shadow: none;
+  }
+  html.light td,
+  html.light th {
+    color: #c5c9c5;
+    border-bottom-color: #262424;
+  }
+  html.light footer p {
+    color: #c5c9c5;
+  }
+  html.light a {
+    color: #c5c9c5 !important;
+  }
+  html.light a code {
+    color: #c5c9c5 !important;
+  }
+  html.light a:visited {
+    color: #e3e30f !important;
+  }
+  html.light a.active {
+    color: #181616 !important;
+    background-color: #c5c9c5 !important;
+    border-color: #b3b30c !important;
+  }
+  html.light a.active:visited {
+    background-color: #e3e30f !important;
+    color: #181616 !important;
+    border-color: #cbcb0d !important;
+  }
+  html.light hr {
+    border-color: #282727;
+  }
+  html.light code {
+    background-color: #181616;
+    color: #c5c9c5;
+  }
+  html.dark {
+    color-scheme: dark;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+  }
+  html.dark ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #625e5a !important;
+  }
+  html.dark .highlight {
+    background-color: #181616;
+  }
+  html.dark .highlight pre {
+    background-color: #181616 !important;
+  }
+  html.dark:not(.dark, .light) p {
+    color: #625e5a !important;
+  }
+  html.dark:not(.dark, .light) span {
+    color: #c5c9c5;
+  }
+  html.dark .share {
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.dark .share:hover {
+    background-color: #262424;
+  }
+  html.dark .theme-choice button {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.dark .theme-choice button:hover {
+    background-color: #262424;
+  }
+  html.dark #lang-select {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.dark td.lang span a {
+    color: #c5c9c5;
+    background-color: #181616;
+    border-color: #181616;
+  }
+  html.dark td.lang span a:hover {
+    background-color: #262424;
+  }
+  html.dark,
+  html.dark body {
+    background-color: #181616;
+    color: #c5c9c5;
+    border-color: #181616;
+    box-shadow: none;
+  }
+  html.dark td,
+  html.dark th {
+    color: #c5c9c5;
+    border-bottom-color: #262424;
+  }
+  html.dark footer p {
+    color: #c5c9c5;
+  }
+  html.dark a {
+    color: #c5c9c5 !important;
+  }
+  html.dark a code {
+    color: #c5c9c5 !important;
+  }
+  html.dark a:visited {
+    color: #e3e30f !important;
+  }
+  html.dark a.active {
+    color: #181616 !important;
+    background-color: #c5c9c5 !important;
+    border-color: #b3b30c !important;
+  }
+  html.dark a.active:visited {
+    background-color: #e3e30f !important;
+    color: #181616 !important;
+    border-color: #cbcb0d !important;
+  }
+  html.dark hr {
+    border-color: #282727;
+  }
+  html.dark code {
+    background-color: #181616;
+    color: #c5c9c5;
+  }
+  @media (prefers-color-scheme: light) {
+    html:not(.dark, .light) {
+      color-scheme: light;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+    }
+    html:not(.dark, .light) ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    html:not(.dark, .light) input::placeholder,
+    html:not(.dark, .light) textarea::placeholder {
+      color: #625e5a !important;
+    }
+    html:not(.dark, .light) .highlight {
+      background-color: #181616;
+    }
+    html:not(.dark, .light) .highlight pre {
+      background-color: #181616 !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) p {
+      color: #625e5a !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) span {
+      color: #c5c9c5;
+    }
+    html:not(.dark, .light) .share {
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) .share:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light) .theme-choice button {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) .theme-choice button:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light) #lang-select {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) td.lang span a {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) td.lang span a:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light),
+    html:not(.dark, .light) body {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #181616;
+      box-shadow: none;
+    }
+    html:not(.dark, .light) td,
+    html:not(.dark, .light) th {
+      color: #c5c9c5;
+      border-bottom-color: #262424;
+    }
+    html:not(.dark, .light) footer p {
+      color: #c5c9c5;
+    }
+    html:not(.dark, .light) a {
+      color: #c5c9c5 !important;
+    }
+    html:not(.dark, .light) a code {
+      color: #c5c9c5 !important;
+    }
+    html:not(.dark, .light) a:visited {
+      color: #e3e30f !important;
+    }
+    html:not(.dark, .light) a.active {
+      color: #181616 !important;
+      background-color: #c5c9c5 !important;
+      border-color: #b3b30c !important;
+    }
+    html:not(.dark, .light) a.active:visited {
+      background-color: #e3e30f !important;
+      color: #181616 !important;
+      border-color: #cbcb0d !important;
+    }
+    html:not(.dark, .light) hr {
+      border-color: #282727;
+    }
+    html:not(.dark, .light) code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not(.dark, .light) {
+      color-scheme: dark;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+    }
+    html:not(.dark, .light) ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    html:not(.dark, .light) input::placeholder,
+    html:not(.dark, .light) textarea::placeholder {
+      color: #625e5a !important;
+    }
+    html:not(.dark, .light) .highlight {
+      background-color: #181616;
+    }
+    html:not(.dark, .light) .highlight pre {
+      background-color: #181616 !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) p {
+      color: #625e5a !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) span {
+      color: #c5c9c5;
+    }
+    html:not(.dark, .light) .share {
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) .share:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light) .theme-choice button {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) .theme-choice button:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light) #lang-select {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) td.lang span a {
+      color: #c5c9c5;
+      background-color: #181616;
+      border-color: #181616;
+    }
+    html:not(.dark, .light) td.lang span a:hover {
+      background-color: #262424;
+    }
+    html:not(.dark, .light),
+    html:not(.dark, .light) body {
+      background-color: #181616;
+      color: #c5c9c5;
+      border-color: #181616;
+      box-shadow: none;
+    }
+    html:not(.dark, .light) td,
+    html:not(.dark, .light) th {
+      color: #c5c9c5;
+      border-bottom-color: #262424;
+    }
+    html:not(.dark, .light) footer p {
+      color: #c5c9c5;
+    }
+    html:not(.dark, .light) a {
+      color: #c5c9c5 !important;
+    }
+    html:not(.dark, .light) a code {
+      color: #c5c9c5 !important;
+    }
+    html:not(.dark, .light) a:visited {
+      color: #e3e30f !important;
+    }
+    html:not(.dark, .light) a.active {
+      color: #181616 !important;
+      background-color: #c5c9c5 !important;
+      border-color: #b3b30c !important;
+    }
+    html:not(.dark, .light) a.active:visited {
+      background-color: #e3e30f !important;
+      color: #181616 !important;
+      border-color: #cbcb0d !important;
+    }
+    html:not(.dark, .light) hr {
+      border-color: #282727;
+    }
+    html:not(.dark, .light) code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+  }
+}

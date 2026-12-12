@@ -1,14 +1,16 @@
 {
 	imports = [
 		./hardware-configuration.nix
-		../../modules/system/base.nix
-		../../modules/system/network.nix
-		../../modules/system/services.nix
-		../../modules/system/desktop.nix
-		../../modules/system/sddm.nix
-		../../modules/system/performance.nix
-		../../modules/system/hardware/intel.nix
-		../../modules/system/hardware/thinkpad.nix
+		../../modules/nixos/base.nix
+		../../modules/nixos/network.nix
+		../../modules/nixos/services.nix
+		../../modules/nixos/desktop.nix
+		../../modules/nixos/ly.nix
+		../../modules/nixos/performance.nix
+		../../modules/nixos/virtualisation.nix
+		../../modules/nixos/hardware/intel.nix
+		../../modules/nixos/hardware/thinkpad.nix
+		../../modules/nixos/intel-lpmd.nix
 	];
 
 	networking.hostName = "Sakura";
@@ -16,10 +18,11 @@
 	powerManagement.enable = true;
 
 	services.thermald.enable = true;
+	systemd.services.thermald.unitConfig.ConditionPathExists = "!/sys/devices/platform/thinkpad_acpi/dytc_lapmode";
 
-	xdg.portal.wlr.settings.screencast = {
-		chooser_type = "none";
-		output_name = "eDP-1";
+	services.intel-lpmd = {
+		enable = true;
+		configFile = ./intel_lpmd.xml;
 	};
 
 	# Meteor Lake power-saver kernel parameters

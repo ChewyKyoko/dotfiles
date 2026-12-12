@@ -1,0 +1,185 @@
+/* ==UserStyle==
+@name           pwnbox-crowdin
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Crowdin (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document regexp("https://crowdin.com(?!/translate).*") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root :root:root:root:root:root {
+      --app-bg: #181616;
+      --body-bg: #181616;
+      --light-bg: #262424;
+      --search-bg: #262424;
+      --super-light-bg: #282727;
+      --body-color: #c5c9c5;
+      --link-hover: #c8c093;
+      --primary: #c8c093;
+      --secondary: #c5c9c5;
+      --tertiary: #a292a3;
+      --primary-btn: #c8c093;
+      --primary-btn-hover: #8ea4a2;
+      --warning-content: #c8c093;
+      --info: #c5c9c5;
+      --crowdin-primary-blue-gray-05: #282727;
+      --crowdin-primary-blue-gray: #262424;
+    }
+    :root .btn-primary,
+    :root .btn-primary:hover {
+      color: #181616;
+    }
+    :root .btn-outline-primary,
+    :root .btn-outline-primary:hover {
+      color: #c8c093;
+      border-color: #c8c093;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root :root:root:root:root:root {
+      --app-bg: #181616;
+      --body-bg: #181616;
+      --light-bg: #262424;
+      --search-bg: #262424;
+      --super-light-bg: #282727;
+      --body-color: #c5c9c5;
+      --link-hover: #c8c093;
+      --primary: #c8c093;
+      --secondary: #c5c9c5;
+      --tertiary: #a292a3;
+      --primary-btn: #c8c093;
+      --primary-btn-hover: #8ea4a2;
+      --warning-content: #c8c093;
+      --info: #c5c9c5;
+      --crowdin-primary-blue-gray-05: #282727;
+      --crowdin-primary-blue-gray: #262424;
+    }
+    :root .btn-primary,
+    :root .btn-primary:hover {
+      color: #181616;
+    }
+    :root .btn-outline-primary,
+    :root .btn-outline-primary:hover {
+      color: #c8c093;
+      border-color: #c8c093;
+    }
+  }
+}
+@-moz-document regexp("https://crowdin.com/translate/.*") {
+  @media (prefers-color-scheme: light) {
+    color-scheme: light;
+    ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    input::placeholder,
+    textarea::placeholder {
+      color: #625e5a !important;
+    }
+    body {
+      background-color: #181616 !important;
+      color: #c5c9c5 !important;
+    }
+    #left_panel,
+    .nav-tabs,
+    .navbar-inner.editor-navbar,
+    #discussions_control,
+    #main_menu {
+      background-color: #262424 !important;
+    }
+    #editor-center-layout,
+    .editor-pane-inner,
+    #translation_wrapper,
+    #translation_text_container,
+    .texts-to-translate-header,
+    #right_panel,
+    .texts-to-translate-paging,
+    #asset_preview_wrapper.no-preview,
+    .editor-pane-title-and-buttons-helper {
+      background-color: #181616 !important;
+      color: #c5c9c5 !important;
+    }
+    .body.dark-theme #main_menu .nav-pills > li.active > a {
+      background-color: #c5c9c5;
+    }
+    .progress .bar-validate {
+      background-color: #c5c9c5;
+    }
+    .progress .bar-translate {
+      background-color: #c5c9c5;
+    }
+    a,
+    .btn-link {
+      color: #c5c9c5 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+    ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    input::placeholder,
+    textarea::placeholder {
+      color: #625e5a !important;
+    }
+    body {
+      background-color: #181616 !important;
+      color: #c5c9c5 !important;
+    }
+    #left_panel,
+    .nav-tabs,
+    .navbar-inner.editor-navbar,
+    #discussions_control,
+    #main_menu {
+      background-color: #262424 !important;
+    }
+    #editor-center-layout,
+    .editor-pane-inner,
+    #translation_wrapper,
+    #translation_text_container,
+    .texts-to-translate-header,
+    #right_panel,
+    .texts-to-translate-paging,
+    #asset_preview_wrapper.no-preview,
+    .editor-pane-title-and-buttons-helper {
+      background-color: #181616 !important;
+      color: #c5c9c5 !important;
+    }
+    .body.dark-theme #main_menu .nav-pills > li.active > a {
+      background-color: #c5c9c5;
+    }
+    .progress .bar-validate {
+      background-color: #c5c9c5;
+    }
+    .progress .bar-translate {
+      background-color: #c5c9c5;
+    }
+    a,
+    .btn-link {
+      color: #c5c9c5 !important;
+    }
+  }
+}

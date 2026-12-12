@@ -1,0 +1,331 @@
+/* ==UserStyle==
+@name           pwnbox-wikiwand
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Wikiwand (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("wikiwand.com") {
+  @media (prefers-color-scheme: light) {
+    .theme-system {
+      color-scheme: light;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --color-bg: #181616 !important;
+      --color-text: #c5c9c5 !important;
+      --color-grey: #c5c9c5 !important;
+      --color-accent: #c5c9c5 !important;
+      --color-highlight: #393836 !important;
+      --color-ash: #393836 !important;
+      --color-border: #393836 !important;
+      --color-blue-bg: #282727 !important;
+      --color-blue-text: #c5c9c5 !important;
+      --color-purple-bg: #282727 !important;
+      --color-purple-text: #c5c9c5 !important;
+      --color-green-bg: #282727 !important;
+      --color-green-text: #c8c093 !important;
+      --color-orange-bg: #282727 !important;
+      --color-orange-text: #c8c093 !important;
+      --color-table: #262424 !important;
+      --color-link: #c5c9c5 !important;
+      --color-score-A: #c8c093 !important;
+      --color-score-B: #c5c9c5 !important;
+      --color-score-C: #c8c093 !important;
+      --color-score-F: #a292a3 !important;
+      --color-score-NA: var(--color-grey) !important;
+      --grad: linear-gradient(-45deg, #c8c093, #c5c9c5, #a292a3, #c8c093) !important;
+      --box-shadow: 0px 1px 4px 1px #181616 !important;
+      --box-shadow-dark: 0px 0px 1px 1px #181616, 0px 1px 5px 2px #181616 !important;
+      --box-shadow-strong: 0px 1px 5px 2px #181616 !important;
+      --backdrop-bg: #181616 !important;
+      --backdrop-bg-ash: rgba(140, 140, 140, 0.5) !important;
+    }
+    .theme-system ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    .theme-system input::placeholder,
+    .theme-system textarea::placeholder {
+      color: #625e5a !important;
+    }
+    .theme-system .mw-no-invert * {
+      color: #181616 !important;
+    }
+    .theme-system .notheme * {
+      --color-text: auto;
+      --color-link: auto;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    .theme-system {
+      color-scheme: dark;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --color-bg: #181616 !important;
+      --color-text: #c5c9c5 !important;
+      --color-grey: #c5c9c5 !important;
+      --color-accent: #c5c9c5 !important;
+      --color-highlight: #393836 !important;
+      --color-ash: #393836 !important;
+      --color-border: #393836 !important;
+      --color-blue-bg: #282727 !important;
+      --color-blue-text: #c5c9c5 !important;
+      --color-purple-bg: #282727 !important;
+      --color-purple-text: #c5c9c5 !important;
+      --color-green-bg: #282727 !important;
+      --color-green-text: #c8c093 !important;
+      --color-orange-bg: #282727 !important;
+      --color-orange-text: #c8c093 !important;
+      --color-table: #262424 !important;
+      --color-link: #c5c9c5 !important;
+      --color-score-A: #c8c093 !important;
+      --color-score-B: #c5c9c5 !important;
+      --color-score-C: #c8c093 !important;
+      --color-score-F: #a292a3 !important;
+      --color-score-NA: var(--color-grey) !important;
+      --grad: linear-gradient(-45deg, #c8c093, #c5c9c5, #a292a3, #c8c093) !important;
+      --box-shadow: 0px 1px 4px 1px #181616 !important;
+      --box-shadow-dark: 0px 0px 1px 1px #181616, 0px 1px 5px 2px #181616 !important;
+      --box-shadow-strong: 0px 1px 5px 2px #181616 !important;
+      --backdrop-bg: #181616 !important;
+      --backdrop-bg-ash: rgba(140, 140, 140, 0.5) !important;
+    }
+    .theme-system ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    .theme-system input::placeholder,
+    .theme-system textarea::placeholder {
+      color: #625e5a !important;
+    }
+    .theme-system .mw-no-invert * {
+      color: #181616 !important;
+    }
+    .theme-system .notheme * {
+      --color-text: auto;
+      --color-link: auto;
+    }
+  }
+  .theme-light,
+  .theme-desert,
+  .theme-calmness {
+    color-scheme: light;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    --color-bg: #181616 !important;
+    --color-text: #c5c9c5 !important;
+    --color-grey: #c5c9c5 !important;
+    --color-accent: #c5c9c5 !important;
+    --color-highlight: #393836 !important;
+    --color-ash: #393836 !important;
+    --color-border: #393836 !important;
+    --color-blue-bg: #282727 !important;
+    --color-blue-text: #c5c9c5 !important;
+    --color-purple-bg: #282727 !important;
+    --color-purple-text: #c5c9c5 !important;
+    --color-green-bg: #282727 !important;
+    --color-green-text: #c8c093 !important;
+    --color-orange-bg: #282727 !important;
+    --color-orange-text: #c8c093 !important;
+    --color-table: #262424 !important;
+    --color-link: #c5c9c5 !important;
+    --color-score-A: #c8c093 !important;
+    --color-score-B: #c5c9c5 !important;
+    --color-score-C: #c8c093 !important;
+    --color-score-F: #a292a3 !important;
+    --color-score-NA: var(--color-grey) !important;
+    --grad: linear-gradient(-45deg, #c8c093, #c5c9c5, #a292a3, #c8c093) !important;
+    --box-shadow: 0px 1px 4px 1px #181616 !important;
+    --box-shadow-dark: 0px 0px 1px 1px #181616, 0px 1px 5px 2px #181616 !important;
+    --box-shadow-strong: 0px 1px 5px 2px #181616 !important;
+    --backdrop-bg: #181616 !important;
+    --backdrop-bg-ash: rgba(140, 140, 140, 0.5) !important;
+  }
+  .theme-light ::selection,
+  .theme-desert ::selection,
+  .theme-calmness ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .theme-light input::placeholder,
+  .theme-desert input::placeholder,
+  .theme-calmness input::placeholder,
+  .theme-light textarea::placeholder,
+  .theme-desert textarea::placeholder,
+  .theme-calmness textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .theme-light .mw-no-invert *,
+  .theme-desert .mw-no-invert *,
+  .theme-calmness .mw-no-invert * {
+    color: #181616 !important;
+  }
+  .theme-light .notheme *,
+  .theme-desert .notheme *,
+  .theme-calmness .notheme * {
+    --color-text: auto;
+    --color-link: auto;
+  }
+  .theme-dark,
+  .theme-black,
+  .theme-deepOcean,
+  .theme-nature {
+    color-scheme: dark;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    --color-bg: #181616 !important;
+    --color-text: #c5c9c5 !important;
+    --color-grey: #c5c9c5 !important;
+    --color-accent: #c5c9c5 !important;
+    --color-highlight: #393836 !important;
+    --color-ash: #393836 !important;
+    --color-border: #393836 !important;
+    --color-blue-bg: #282727 !important;
+    --color-blue-text: #c5c9c5 !important;
+    --color-purple-bg: #282727 !important;
+    --color-purple-text: #c5c9c5 !important;
+    --color-green-bg: #282727 !important;
+    --color-green-text: #c8c093 !important;
+    --color-orange-bg: #282727 !important;
+    --color-orange-text: #c8c093 !important;
+    --color-table: #262424 !important;
+    --color-link: #c5c9c5 !important;
+    --color-score-A: #c8c093 !important;
+    --color-score-B: #c5c9c5 !important;
+    --color-score-C: #c8c093 !important;
+    --color-score-F: #a292a3 !important;
+    --color-score-NA: var(--color-grey) !important;
+    --grad: linear-gradient(-45deg, #c8c093, #c5c9c5, #a292a3, #c8c093) !important;
+    --box-shadow: 0px 1px 4px 1px #181616 !important;
+    --box-shadow-dark: 0px 0px 1px 1px #181616, 0px 1px 5px 2px #181616 !important;
+    --box-shadow-strong: 0px 1px 5px 2px #181616 !important;
+    --backdrop-bg: #181616 !important;
+    --backdrop-bg-ash: rgba(140, 140, 140, 0.5) !important;
+  }
+  .theme-dark ::selection,
+  .theme-black ::selection,
+  .theme-deepOcean ::selection,
+  .theme-nature ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .theme-dark input::placeholder,
+  .theme-black input::placeholder,
+  .theme-deepOcean input::placeholder,
+  .theme-nature input::placeholder,
+  .theme-dark textarea::placeholder,
+  .theme-black textarea::placeholder,
+  .theme-deepOcean textarea::placeholder,
+  .theme-nature textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .theme-dark .mw-no-invert *,
+  .theme-black .mw-no-invert *,
+  .theme-deepOcean .mw-no-invert *,
+  .theme-nature .mw-no-invert * {
+    color: #181616 !important;
+  }
+  .theme-dark .notheme *,
+  .theme-black .notheme *,
+  .theme-deepOcean .notheme *,
+  .theme-nature .notheme * {
+    --color-text: auto;
+    --color-link: auto;
+  }
+}

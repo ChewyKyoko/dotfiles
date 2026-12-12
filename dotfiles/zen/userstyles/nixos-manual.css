@@ -1,0 +1,149 @@
+/* ==UserStyle==
+@name           pwnbox-nixos-manual
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for NixOS Manual and Nixpkgs Manual (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document url-prefix("https://nixos.org/manual/"), url-prefix("https://nix-darwin.github.io/nix-darwin/manual/") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --background: #181616;
+      --main-text-color: #c5c9c5;
+      --link-color: #c5c9c5;
+      --heading-color: #c5c9c5;
+      --small-heading-color: rgba(240, 240, 27, 0.85);
+      --note-text-color: #c5c9c5;
+      --note-background: #181616;
+      --warning-text-color: #a292a3;
+      --warning-background: #181616;
+      --codeblock-background: #262424;
+      --codeblock-text-color: #c5c9c5;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root div.book .programlisting,
+    :root div.appendix .programlisting {
+      background-color: #262424 !important;
+    }
+    :root hr,
+    :root div.toc {
+      border-top-color: transparent;
+      border-bottom-color: #282727 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"] {
+      background-color: #181616 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"],
+    :root div[style^="background: #393836;color: #c5c9c5;"] dt {
+      color: #c5c9c5 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"] a {
+      color: #c5c9c5 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #c5c9c5;
+      --ctp-flamingo: #a292a3;
+      --ctp-pink: #a292a3;
+      --ctp-mauve: #c5c9c5;
+      --ctp-red: #a292a3;
+      --ctp-maroon: #a292a3;
+      --ctp-peach: #c8c093;
+      --ctp-yellow: #c8c093;
+      --ctp-green: #c8c093;
+      --ctp-teal: #8ea4a2;
+      --ctp-sky: #8ea4a2;
+      --ctp-sapphire: #c5c9c5;
+      --ctp-blue: #c5c9c5;
+      --ctp-lavender: #c5c9c5;
+      --ctp-text: #c5c9c5;
+      --ctp-subtext1: #c5c9c5;
+      --ctp-subtext0: #625e5a;
+      --ctp-overlay2: #393836;
+      --ctp-overlay1: #282727;
+      --ctp-overlay0: #262424;
+      --ctp-surface2: #393836;
+      --ctp-surface1: #282727;
+      --ctp-surface0: #262424;
+      --ctp-base: #181616;
+      --ctp-mantle: #181616;
+      --ctp-crust: #181616;
+      --background: #181616;
+      --main-text-color: #c5c9c5;
+      --link-color: #c5c9c5;
+      --heading-color: #c5c9c5;
+      --small-heading-color: rgba(240, 240, 27, 0.85);
+      --note-text-color: #c5c9c5;
+      --note-background: #181616;
+      --warning-text-color: #a292a3;
+      --warning-background: #181616;
+      --codeblock-background: #262424;
+      --codeblock-text-color: #c5c9c5;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root div.book .programlisting,
+    :root div.appendix .programlisting {
+      background-color: #262424 !important;
+    }
+    :root hr,
+    :root div.toc {
+      border-top-color: transparent;
+      border-bottom-color: #282727 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"] {
+      background-color: #181616 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"],
+    :root div[style^="background: #393836;color: #c5c9c5;"] dt {
+      color: #c5c9c5 !important;
+    }
+    :root div[style^="background: #393836;color: #c5c9c5;"] a {
+      color: #c5c9c5 !important;
+    }
+  }
+}

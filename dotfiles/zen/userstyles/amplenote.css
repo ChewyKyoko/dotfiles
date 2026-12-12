@@ -1,0 +1,283 @@
+/* ==UserStyle==
+@name           pwnbox-amplenote
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Amplenote (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("amplenote.com") {
+  body:not(.theme-light) {
+    color-scheme: dark;
+  }
+  body:not(.theme-light) ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  body:not(.theme-light) input::placeholder,
+  body:not(.theme-light) textarea::placeholder {
+    color: #625e5a !important;
+  }
+  body:not(.theme-light).themeable {
+    --color-background-primary: #181616;
+    --color-background-primary-rgb: 240, 240, 1;
+    --color-background-secondary: #181616;
+    --color-background-tertiary: #181616;
+    --color-background-popup: #181616;
+    --color-background-dialog: #181616;
+    --color-background-header: #181616;
+    --color-background-nav: #181616;
+    --color-background-nav-active: #262424;
+    --color-background-search-bar: #181616;
+    --color-background-nav-menu: #181616;
+    --color-background-nav-menu-divider: #181616;
+    --color-background-nav-avatar: #181616;
+    --color-background-popup-small: #262424;
+    --color-background-reversed: #262424;
+    --color-background-reversed-secondary: #393836;
+    --color-background-element-high-contrast: rgba(240, 240, 7, 0.4);
+    --color-background-element-medium-contrast: rgba(240, 240, 27, 0.4);
+    --color-background-element-medium-contrast-rgb: fade(#c5c9c5. 40%);
+    --color-background-element-low-contrast: #181616;
+    --color-background-note-menu-button: #262424;
+    --color-background-banner: #262424;
+    --color-background-banner-alt: #181616;
+    --color-background-nav-divider: #262424;
+    --color-background-action-low-contrast: rgba(240, 240, 27, 0.5);
+    --color-background-action-medium-contrast: rgba(240, 240, 27, 0.6);
+    --color-background-action-high-contrast: #c5c9c5;
+    --color-background-action-high-contrast-rgb: 240, 240, 27;
+    --color-background-action-high-contrast-alt: rgba(240, 240, 27, 0.75);
+    --color-background-error-high-contrast: #a292a3;
+    --color-background-error-medium-contrast: rgba(161, 161, 161, 0.5);
+    --color-border-primary: #262424;
+    --color-border-secondary: #282727;
+    --color-border-tertiary: #282727;
+    --color-text-reversed: #c5c9c5;
+    --color-text-high-contrast: #c5c9c5;
+    --color-text-nav-high-contrast: #c5c9c5;
+    --color-text-medium-contrast: #c5c9c5;
+    --color-text-nav-medium-contrast: #c5c9c5;
+    --color-text-low-contrast: #625e5a;
+    --color-text-nav-low-contrast: #625e5a;
+    --color-text-lower-contrast: #393836;
+    --color-text-nav-lower-contrast: #393836;
+    --color-text-error-low-contrast: #c8c093;
+    --color-text-error-low-contrast-rgb: 199, 199, 199;
+    --color-text-error-medium-contrast: #a292a3;
+    --color-text-error-high-contrast: #a292a3;
+    --color-text-status: #c8c093;
+    --color-text-link: #c5c9c5;
+    --color-text-button: #181616;
+    --color-background-task-value: #282727;
+    --color-background-sidebar-task: #262424;
+    --color-overlay-low-contrast: #c5c9c5;
+    --mdc-theme-surface: #181616;
+  }
+  body:not(.theme-light) header.note-header-container .logo-wrapper .ample-svg-logo .logo-icon {
+    fill: #c5c9c5;
+  }
+  body:not(.theme-light) .notes-list .notes-list-item:hover {
+    background-color: #181616;
+  }
+  body:not(.theme-light) .ample-editor .editor-tabs .tab:not(.current) {
+    border-bottom-color: #262424 !important;
+  }
+  body:not(.theme-light) .referencing-notes,
+  body:not(.theme-light) .tab.current,
+  body:not(.theme-light) .editor-title-input-wrapper textarea,
+  body:not(.theme-light) .completed-tasks,
+  body:not(.theme-light) .no-tasks-message {
+    background-color: #181616 !important;
+  }
+  body:not(.theme-light) .new-note-button {
+    color: #181616 !important;
+  }
+  body:not(.theme-light) .ample-editor .check-list-item.value-1 .row-wrapper {
+    border-left-color: #c5c9c5;
+  }
+  body:not(.theme-light) .menu-button.synced {
+    color: #c8c093 !important;
+  }
+  body:not(.theme-light) .menu-button .refreshing {
+    color: #c5c9c5 !important;
+  }
+  body:not(.theme-light) .primary-side-nav .section-link.default .shortcut-icon {
+    color: #c8c093;
+  }
+  body:not(.theme-light) .ample-editor:not(.mobile-embed) .check-list-item:hover:not(.expanded) .row-wrapper {
+    background-color: #262424;
+  }
+  body:not(.theme-light) .mdc-chip-set.mdc-chip-set--choice .mdc-chip.mdc-chip--selected .mdc-chip__icon--leading,
+  body:not(.theme-light) .mdc-chip.mdc-chip--selected .mdc-chip__icon--leading {
+    color: #181616;
+  }
+  body:not(.theme-light) .account-appearance-app .mdc-chip i.material-icons.mdc-chip__icon--leading {
+    color: #c5c9c5;
+  }
+  body:not(.theme-light) .DayPicker-Weekday {
+    color: #625e5a;
+  }
+  body:not(.theme-light) .calendar-pane .fc .fc-timegrid-now-indicator-arrow .line {
+    border-bottom-color: #c5c9c5;
+  }
+  body:not(.theme-light) .calendar-pane .fc .fc-timegrid-now-indicator-arrow .material-icons {
+    color: #c5c9c5;
+  }
+  body:not(.theme-light) .calendar-pane .fc .fc-timegrid-now-indicator-line {
+    border-color: #cbcb0d;
+  }
+  body:not(.theme-light) .calendar-pane .fc .fc-timegrid .fc-daygrid-day-events,
+  body:not(.theme-light) .calendar-pane .fc .fc-timegrid .all-day-slot {
+    background-color: #181616;
+  }
+  body:not(.theme-light) #completed-tasks-stroke-gradient [offset="0%"],
+  body:not(.theme-light) #completed-tasks-fill-gradient [offset="0%"] {
+    stop-color: #a292a3;
+  }
+  body:not(.theme-light) #completed-tasks-stroke-gradient [offset="50%"],
+  body:not(.theme-light) #completed-tasks-fill-gradient [offset="50%"] {
+    stop-color: #c8c093;
+  }
+  body:not(.theme-light) #completed-tasks-stroke-gradient [offset="100%"],
+  body:not(.theme-light) #completed-tasks-fill-gradient [offset="100%"] {
+    stop-color: #c8c093;
+  }
+  body.theme-light {
+    color-scheme: light;
+  }
+  body.theme-light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  body.theme-light input::placeholder,
+  body.theme-light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  body.theme-light.themeable {
+    --color-background-primary: #181616;
+    --color-background-primary-rgb: 240, 240, 1;
+    --color-background-secondary: #181616;
+    --color-background-tertiary: #181616;
+    --color-background-popup: #181616;
+    --color-background-dialog: #181616;
+    --color-background-header: #181616;
+    --color-background-nav: #181616;
+    --color-background-nav-active: #262424;
+    --color-background-search-bar: #181616;
+    --color-background-nav-menu: #181616;
+    --color-background-nav-menu-divider: #181616;
+    --color-background-nav-avatar: #181616;
+    --color-background-popup-small: #262424;
+    --color-background-reversed: #262424;
+    --color-background-reversed-secondary: #393836;
+    --color-background-element-high-contrast: rgba(240, 240, 7, 0.4);
+    --color-background-element-medium-contrast: rgba(240, 240, 27, 0.4);
+    --color-background-element-medium-contrast-rgb: fade(#c5c9c5. 40%);
+    --color-background-element-low-contrast: #181616;
+    --color-background-note-menu-button: #262424;
+    --color-background-banner: #262424;
+    --color-background-banner-alt: #181616;
+    --color-background-nav-divider: #262424;
+    --color-background-action-low-contrast: rgba(240, 240, 27, 0.5);
+    --color-background-action-medium-contrast: rgba(240, 240, 27, 0.6);
+    --color-background-action-high-contrast: #c5c9c5;
+    --color-background-action-high-contrast-rgb: 240, 240, 27;
+    --color-background-action-high-contrast-alt: rgba(240, 240, 27, 0.75);
+    --color-background-error-high-contrast: #a292a3;
+    --color-background-error-medium-contrast: rgba(161, 161, 161, 0.5);
+    --color-border-primary: #262424;
+    --color-border-secondary: #282727;
+    --color-border-tertiary: #282727;
+    --color-text-reversed: #c5c9c5;
+    --color-text-high-contrast: #c5c9c5;
+    --color-text-nav-high-contrast: #c5c9c5;
+    --color-text-medium-contrast: #c5c9c5;
+    --color-text-nav-medium-contrast: #c5c9c5;
+    --color-text-low-contrast: #625e5a;
+    --color-text-nav-low-contrast: #625e5a;
+    --color-text-lower-contrast: #393836;
+    --color-text-nav-lower-contrast: #393836;
+    --color-text-error-low-contrast: #c8c093;
+    --color-text-error-low-contrast-rgb: 199, 199, 199;
+    --color-text-error-medium-contrast: #a292a3;
+    --color-text-error-high-contrast: #a292a3;
+    --color-text-status: #c8c093;
+    --color-text-link: #c5c9c5;
+    --color-text-button: #181616;
+    --color-background-task-value: #282727;
+    --color-background-sidebar-task: #262424;
+    --color-overlay-low-contrast: #c5c9c5;
+    --mdc-theme-surface: #181616;
+  }
+  body.theme-light header.note-header-container .logo-wrapper .ample-svg-logo .logo-icon {
+    fill: #c5c9c5;
+  }
+  body.theme-light .notes-list .notes-list-item:hover {
+    background-color: #181616;
+  }
+  body.theme-light .ample-editor .editor-tabs .tab:not(.current) {
+    border-bottom-color: #262424 !important;
+  }
+  body.theme-light .referencing-notes,
+  body.theme-light .tab.current,
+  body.theme-light .editor-title-input-wrapper textarea,
+  body.theme-light .completed-tasks,
+  body.theme-light .no-tasks-message {
+    background-color: #181616 !important;
+  }
+  body.theme-light .new-note-button {
+    color: #181616 !important;
+  }
+  body.theme-light .ample-editor .check-list-item.value-1 .row-wrapper {
+    border-left-color: #c5c9c5;
+  }
+  body.theme-light .menu-button.synced {
+    color: #c8c093 !important;
+  }
+  body.theme-light .menu-button .refreshing {
+    color: #c5c9c5 !important;
+  }
+  body.theme-light .primary-side-nav .section-link.default .shortcut-icon {
+    color: #c8c093;
+  }
+  body.theme-light .ample-editor:not(.mobile-embed) .check-list-item:hover:not(.expanded) .row-wrapper {
+    background-color: #262424;
+  }
+  body.theme-light .mdc-chip-set.mdc-chip-set--choice .mdc-chip.mdc-chip--selected .mdc-chip__icon--leading,
+  body.theme-light .mdc-chip.mdc-chip--selected .mdc-chip__icon--leading {
+    color: #181616;
+  }
+  body.theme-light .account-appearance-app .mdc-chip i.material-icons.mdc-chip__icon--leading {
+    color: #c5c9c5;
+  }
+  body.theme-light .DayPicker-Weekday {
+    color: #625e5a;
+  }
+  body.theme-light .calendar-pane .fc .fc-timegrid-now-indicator-arrow .line {
+    border-bottom-color: #c5c9c5;
+  }
+  body.theme-light .calendar-pane .fc .fc-timegrid-now-indicator-arrow .material-icons {
+    color: #c5c9c5;
+  }
+  body.theme-light .calendar-pane .fc .fc-timegrid-now-indicator-line {
+    border-color: #cbcb0d;
+  }
+  body.theme-light .calendar-pane .fc .fc-timegrid .fc-daygrid-day-events,
+  body.theme-light .calendar-pane .fc .fc-timegrid .all-day-slot {
+    background-color: #181616;
+  }
+  body.theme-light #completed-tasks-stroke-gradient [offset="0%"],
+  body.theme-light #completed-tasks-fill-gradient [offset="0%"] {
+    stop-color: #a292a3;
+  }
+  body.theme-light #completed-tasks-stroke-gradient [offset="50%"],
+  body.theme-light #completed-tasks-fill-gradient [offset="50%"] {
+    stop-color: #c8c093;
+  }
+  body.theme-light #completed-tasks-stroke-gradient [offset="100%"],
+  body.theme-light #completed-tasks-fill-gradient [offset="100%"] {
+    stop-color: #c8c093;
+  }
+}

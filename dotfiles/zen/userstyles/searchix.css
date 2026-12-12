@@ -1,0 +1,65 @@
+/* ==UserStyle==
+@name           pwnbox-searchix
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Searchix (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("searchix.ovh") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --bg: #181616;
+      --accent-bg: #181616;
+      --text: #c5c9c5;
+      --text-light: #625e5a;
+      --accent: #c5c9c5;
+      --accent-hover: #c5c9c5;
+      --accent-error: rgba(161, 161, 161, 0.2);
+      --border: #262424;
+      --code: #c5c9c5;
+      --preformatted: #c5c9c5;
+      --disabled: #181616;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root dialog {
+      color: var(--text);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #181616;
+      --accent-bg: #181616;
+      --text: #c5c9c5;
+      --text-light: #625e5a;
+      --accent: #c5c9c5;
+      --accent-hover: #c5c9c5;
+      --accent-error: rgba(161, 161, 161, 0.2);
+      --border: #262424;
+      --code: #c5c9c5;
+      --preformatted: #c5c9c5;
+      --disabled: #181616;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root dialog {
+      color: var(--text);
+    }
+  }
+}

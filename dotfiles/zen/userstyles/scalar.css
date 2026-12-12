@@ -1,0 +1,166 @@
+/* ==UserStyle==
+@name           pwnbox-scalar
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Scalar (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("scalar.com") {
+  code.hljs {
+    background: none !important;
+  }
+  .light-mode {
+    color-scheme: light;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    --scalar-color-1: #c5c9c5;
+    --scalar-color-2: #c5c9c5;
+    --scalar-color-3: #625e5a;
+    --scalar-color-accent: #c5c9c5;
+    --scalar-background-1: #181616;
+    --scalar-background-2: #262424;
+    --scalar-background-3: #282727;
+    --scalar-background-accent: rgba(240, 240, 27, 0.12);
+    --scalar-border-color: #282727;
+    --scalar-color-green: #c8c093;
+    --scalar-color-red: #a292a3;
+    --scalar-color-yellow: #c8c093;
+    --scalar-color-blue: #c5c9c5;
+    --scalar-color-orange: #c8c093;
+    --scalar-color-purple: #c5c9c5;
+    --scalar-selection-1: rgba(240, 240, 27, 0.3);
+    --scalar-button-1: #c5c9c5;
+    --scalar-button-1-hover: #e3e30f;
+    --scalar-button-1-color: #181616;
+    background-color: #181616;
+  }
+  .light-mode ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .light-mode input::placeholder,
+  .light-mode textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .light-mode .sidebar {
+    --scalar-sidebar-background-1: #181616;
+    --scalar-sidebar-item-hover-background: #262424;
+    --scalar-sidebar-item-active-background: rgba(240, 240, 27, 0.1);
+    --scalar-sidebar-color-active: #c5c9c5;
+  }
+  .light-mode .scalar-code-block,
+  .light-mode .t-editor__code {
+    background-color: #181616;
+  }
+  .light-mode .brightness-lifted {
+    filter: none;
+  }
+  .light-mode .text-white {
+    color: #181616;
+  }
+  .light-mode .logo {
+    filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
+  }
+  .dark-mode {
+    color-scheme: dark;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    --scalar-color-1: #c5c9c5;
+    --scalar-color-2: #c5c9c5;
+    --scalar-color-3: #625e5a;
+    --scalar-color-accent: #c5c9c5;
+    --scalar-background-1: #181616;
+    --scalar-background-2: #262424;
+    --scalar-background-3: #282727;
+    --scalar-background-accent: rgba(240, 240, 27, 0.12);
+    --scalar-border-color: #282727;
+    --scalar-color-green: #c8c093;
+    --scalar-color-red: #a292a3;
+    --scalar-color-yellow: #c8c093;
+    --scalar-color-blue: #c5c9c5;
+    --scalar-color-orange: #c8c093;
+    --scalar-color-purple: #c5c9c5;
+    --scalar-selection-1: rgba(240, 240, 27, 0.3);
+    --scalar-button-1: #c5c9c5;
+    --scalar-button-1-hover: #e3e30f;
+    --scalar-button-1-color: #181616;
+    background-color: #181616;
+  }
+  .dark-mode ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .dark-mode input::placeholder,
+  .dark-mode textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .dark-mode .sidebar {
+    --scalar-sidebar-background-1: #181616;
+    --scalar-sidebar-item-hover-background: #262424;
+    --scalar-sidebar-item-active-background: rgba(240, 240, 27, 0.1);
+    --scalar-sidebar-color-active: #c5c9c5;
+  }
+  .dark-mode .scalar-code-block,
+  .dark-mode .t-editor__code {
+    background-color: #181616;
+  }
+  .dark-mode .brightness-lifted {
+    filter: none;
+  }
+  .dark-mode .text-white {
+    color: #181616;
+  }
+  .dark-mode .logo {
+    filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
+  }
+}

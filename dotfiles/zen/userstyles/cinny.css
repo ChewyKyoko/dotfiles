@@ -1,0 +1,454 @@
+/* ==UserStyle==
+@name           pwnbox-cinny
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Cinny (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("cinny.in") {
+  code .token {
+    opacity: 1 !important;
+  }
+  :root,
+  .silver-theme {
+    color-scheme: light;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    /* Legacy user colors */
+    --mx-uc-1: #c5c9c5;
+    --mx-uc-2: #a292a3;
+    --mx-uc-3: #8ea4a2;
+    --mx-uc-4: #a292a3;
+    --mx-uc-5: #c8c093;
+    --mx-uc-6: #8ea4a2;
+    --mx-uc-7: #c5c9c5;
+    --mx-uc-8: #c8c093;
+    /* Search results */
+    /* Footer */
+    /* I don't think these actually do anything anymore, but they are
+    still defined in the app. They _might_ be removed in a future release. */
+    /* Backgrounds */
+    --bg-surface: #181616;
+    --bg-surface-transparent: rgba(240, 240, 1, 0);
+    --bg-surface-low: #181616;
+    --bg-surface-low-transparent: rgba(240, 240, 2, 0);
+    --bg-surface-extra-low: #181616;
+    --bg-surface-extra-low-transparent: rgba(240, 240, 3, 0);
+    --bg-surface-border: rgba(240, 240, 3, 0.2);
+    --bg-surface-hover: #262424;
+    --bg-surface-active: #282727;
+    --bg-overlay: rgba(240, 240, 3, 0.6);
+    --bg-overlay-low: rgba(240, 240, 3, 0.8);
+    --bg-primary: #c5c9c5;
+    --bg-primary-hover: rgba(240, 240, 27, 0.8);
+    --bg-primary-active: rgba(240, 240, 27, 0.7);
+    --bg-primary-border: rgba(240, 240, 27, 0.38);
+    --bg-tooltip: #262424;
+    --bg-badge: #c5c9c5;
+    --bg-positive: #c8c093;
+    --bg-positive-hover: rgba(240, 240, 21, 0.08);
+    --bg-positive-active: rgba(240, 240, 21, 0.15);
+    --bg-positive-border: rgba(240, 240, 21, 0.4);
+    --bg-caution: #c8c093;
+    --bg-caution-hover: rgba(199, 199, 199, 0.08);
+    --bg-caution-active: rgba(199, 199, 199, 0.15);
+    --bg-caution-border: rgba(199, 199, 199, 0.4);
+    --bg-danger: #a292a3;
+    --bg-danger-hover: rgba(199, 199, 199, 0.05);
+    --bg-danger-active: rgba(199, 199, 199, 0.1);
+    --bg-danger-border: rgba(199, 199, 199, 0.2);
+    --bg-ping: rgba(240, 240, 21, 0.4);
+    --bg-ping-hover: rgba(240, 240, 21, 0.5);
+    /* Texts */
+    --tc-surface-high: #c5c9c5;
+    --tc-surface-normal: #c5c9c5;
+    --tc-surface-normal-low: #c5c9c5;
+    --tc-surface-low: #625e5a;
+    --tc-primary-high: #181616;
+    --tc-primary-normal: #c5c9c5;
+    --tc-primary-low: #c5c9c5;
+    --tc-tooltip: #625e5a;
+    --tc-code: #c5c9c5;
+    --tc-link: #c5c9c5;
+    --tc-badge: #181616;
+    --tc-positive-high: #c8c093;
+    --tc-positive-normal: #c8c093;
+    --tc-positive-low: #c8c093;
+    --tc-caution-high: #c8c093;
+    --tc-caution-normal: #c8c093;
+    --tc-caution-low: #c8c093;
+    --tc-danger-high: #a292a3;
+    --tc-danger-normal: #a292a3;
+    --tc-danger-low: #a292a3;
+    /* Icons */
+    --ic-surface-high: #c5c9c5;
+    --ic-surface-normal: #c5c9c5;
+    --ic-surface-low: #c5c9c5;
+    --ic-primary-high: #181616;
+    --ic-primary-normal: #181616;
+    --ic-primary-low: #181616;
+    --ic-positive-high: #c8c093;
+    --ic-positive-normal: #a292a3;
+    --ic-caution-high: #c8c093;
+    --ic-caution-normal: #c8c093;
+    --ic-danger-high: #a292a3;
+    --ic-danger-normal: #a292a3;
+  }
+  :root ::selection,
+  .silver-theme ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root input::placeholder,
+  .silver-theme input::placeholder,
+  :root textarea::placeholder,
+  .silver-theme textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root body.oq6d071w,
+  .silver-theme body.oq6d071w,
+  :root._15q3ngn0,
+  .silver-theme._15q3ngn0,
+  :root._15q3ngn1,
+  .silver-theme._15q3ngn1,
+  :root._15q3ngn2,
+  .silver-theme._15q3ngn2 {
+    --oq6d070: #181616;
+    --oq6d071: #181616;
+    --oq6d072: #262424;
+    --oq6d073: #282727;
+    --oq6d074: #c5c9c5;
+    --oq6d075: #181616;
+    --oq6d076: #262424;
+    --oq6d077: #282727;
+    --oq6d078: #393836;
+    --oq6d079: #c5c9c5;
+    --oq6d07a: #181616;
+    --oq6d07b: #181616;
+    --oq6d07c: #262424;
+    --oq6d07d: #282727;
+    --oq6d07e: #c5c9c5;
+    --oq6d07f: #625e5a;
+    --oq6d07g: #393836;
+    --oq6d07h: #282727;
+    --oq6d07i: #262424;
+    --oq6d07j: #181616;
+    --oq6d07k: rgba(240, 240, 27, 0.5);
+    --oq6d07l: rgba(240, 240, 27, 0.4);
+    --oq6d07m: rgba(240, 240, 27, 0.3);
+    --oq6d07n: rgba(240, 240, 27, 0.2);
+    --oq6d07o: #c5c9c5;
+    --oq6d07p: #c5c9c5;
+    --oq6d07q: #625e5a;
+    --oq6d07r: #393836;
+    --oq6d07s: #282727;
+    --oq6d07t: #181616;
+    --oq6d07u: #262424;
+    --oq6d07v: #282727;
+    --oq6d07w: #393836;
+    --oq6d07x: #262424;
+    --oq6d07y: #c5c9c5;
+    --oq6d07z: rgba(240, 240, 21, 0.9);
+    --oq6d0710: rgba(240, 240, 21, 0.95);
+    --oq6d0711: rgba(240, 240, 21, 0.975);
+    --oq6d0712: #c8c093;
+    --oq6d0713: #262424;
+    --oq6d0714: rgba(173, 173, 173, 0.975);
+    --oq6d0715: rgba(173, 173, 173, 0.95);
+    --oq6d0716: rgba(173, 173, 173, 0.9);
+    --oq6d0717: rgba(173, 173, 173, 0.8);
+    --oq6d0718: #c8c093;
+    --oq6d0719: rgba(199, 199, 199, 0.9);
+    --oq6d071a: rgba(199, 199, 199, 0.95);
+    --oq6d071b: rgba(199, 199, 199, 0.975);
+    --oq6d071c: #c8c093;
+    --oq6d071d: rgba(173, 173, 173, 0.975);
+    --oq6d071e: rgba(173, 173, 173, 0.95);
+    --oq6d071f: rgba(173, 173, 173, 0.9);
+    --oq6d071g: rgba(173, 173, 173, 0.8);
+    --oq6d071h: rgba(173, 173, 173, 0.7);
+    --oq6d071i: rgba(199, 199, 199, 0.9);
+    --oq6d071j: rgba(199, 199, 199, 0.95);
+    --oq6d071k: rgba(199, 199, 199, 0.975);
+    --oq6d071l: #a292a3;
+    --oq6d071m: rgba(173, 173, 173, 0.975);
+    --oq6d071n: rgba(173, 173, 173, 0.95);
+    --oq6d071o: rgba(173, 173, 173, 0.9);
+    --oq6d071p: rgba(173, 173, 173, 0.8);
+    --oq6d071q: rgba(173, 173, 173, 0.7);
+    --oq6d071r: rgba(173, 173, 173, 0.6);
+    --oq6d071s: rgba(199, 199, 199, 0.9);
+    --oq6d071t: rgba(240, 240, 4, 0.5);
+    --oq6d071u: #181616;
+    --oq6d071v: rgba(240, 240, 3, 0.6);
+  }
+  :root ._1m2qi7rq,
+  .silver-theme ._1m2qi7rq {
+    background-color: #c5c9c5;
+    color: #181616;
+  }
+  :root .footer,
+  .silver-theme .footer {
+    background-color: #181616;
+  }
+  :root .footer .text-s1,
+  .silver-theme .footer .text-s1,
+  :root .footer .text-h2,
+  .silver-theme .footer .text-h2,
+  :root .footer a,
+  .silver-theme .footer a {
+    color: #c5c9c5;
+  }
+  :root .footer .footer__creator,
+  .silver-theme .footer .footer__creator,
+  :root .footer .footer__menu-container .text-b3,
+  .silver-theme .footer .footer__menu-container .text-b3 {
+    color: #625e5a;
+  }
+  .dark-theme,
+  .butter-theme {
+    color-scheme: dark;
+    --ctp-rosewater: #c5c9c5;
+    --ctp-flamingo: #a292a3;
+    --ctp-pink: #a292a3;
+    --ctp-mauve: #c5c9c5;
+    --ctp-red: #a292a3;
+    --ctp-maroon: #a292a3;
+    --ctp-peach: #c8c093;
+    --ctp-yellow: #c8c093;
+    --ctp-green: #c8c093;
+    --ctp-teal: #8ea4a2;
+    --ctp-sky: #8ea4a2;
+    --ctp-sapphire: #c5c9c5;
+    --ctp-blue: #c5c9c5;
+    --ctp-lavender: #c5c9c5;
+    --ctp-text: #c5c9c5;
+    --ctp-subtext1: #c5c9c5;
+    --ctp-subtext0: #625e5a;
+    --ctp-overlay2: #393836;
+    --ctp-overlay1: #282727;
+    --ctp-overlay0: #262424;
+    --ctp-surface2: #393836;
+    --ctp-surface1: #282727;
+    --ctp-surface0: #262424;
+    --ctp-base: #181616;
+    --ctp-mantle: #181616;
+    --ctp-crust: #181616;
+    /* Legacy user colors */
+    --mx-uc-1: #c5c9c5;
+    --mx-uc-2: #a292a3;
+    --mx-uc-3: #8ea4a2;
+    --mx-uc-4: #a292a3;
+    --mx-uc-5: #c8c093;
+    --mx-uc-6: #8ea4a2;
+    --mx-uc-7: #c5c9c5;
+    --mx-uc-8: #c8c093;
+    /* Search results */
+    /* Footer */
+    /* I don't think these actually do anything anymore, but they are
+    still defined in the app. They _might_ be removed in a future release. */
+    /* Backgrounds */
+    --bg-surface: #181616;
+    --bg-surface-transparent: rgba(240, 240, 1, 0);
+    --bg-surface-low: #181616;
+    --bg-surface-low-transparent: rgba(240, 240, 2, 0);
+    --bg-surface-extra-low: #181616;
+    --bg-surface-extra-low-transparent: rgba(240, 240, 3, 0);
+    --bg-surface-border: rgba(240, 240, 3, 0.2);
+    --bg-surface-hover: #262424;
+    --bg-surface-active: #282727;
+    --bg-overlay: rgba(240, 240, 3, 0.6);
+    --bg-overlay-low: rgba(240, 240, 3, 0.8);
+    --bg-primary: #c5c9c5;
+    --bg-primary-hover: rgba(240, 240, 27, 0.8);
+    --bg-primary-active: rgba(240, 240, 27, 0.7);
+    --bg-primary-border: rgba(240, 240, 27, 0.38);
+    --bg-tooltip: #262424;
+    --bg-badge: #c5c9c5;
+    --bg-positive: #c8c093;
+    --bg-positive-hover: rgba(240, 240, 21, 0.08);
+    --bg-positive-active: rgba(240, 240, 21, 0.15);
+    --bg-positive-border: rgba(240, 240, 21, 0.4);
+    --bg-caution: #c8c093;
+    --bg-caution-hover: rgba(199, 199, 199, 0.08);
+    --bg-caution-active: rgba(199, 199, 199, 0.15);
+    --bg-caution-border: rgba(199, 199, 199, 0.4);
+    --bg-danger: #a292a3;
+    --bg-danger-hover: rgba(199, 199, 199, 0.05);
+    --bg-danger-active: rgba(199, 199, 199, 0.1);
+    --bg-danger-border: rgba(199, 199, 199, 0.2);
+    --bg-ping: rgba(240, 240, 21, 0.4);
+    --bg-ping-hover: rgba(240, 240, 21, 0.5);
+    /* Texts */
+    --tc-surface-high: #c5c9c5;
+    --tc-surface-normal: #c5c9c5;
+    --tc-surface-normal-low: #c5c9c5;
+    --tc-surface-low: #625e5a;
+    --tc-primary-high: #181616;
+    --tc-primary-normal: #c5c9c5;
+    --tc-primary-low: #c5c9c5;
+    --tc-tooltip: #625e5a;
+    --tc-code: #c5c9c5;
+    --tc-link: #c5c9c5;
+    --tc-badge: #181616;
+    --tc-positive-high: #c8c093;
+    --tc-positive-normal: #c8c093;
+    --tc-positive-low: #c8c093;
+    --tc-caution-high: #c8c093;
+    --tc-caution-normal: #c8c093;
+    --tc-caution-low: #c8c093;
+    --tc-danger-high: #a292a3;
+    --tc-danger-normal: #a292a3;
+    --tc-danger-low: #a292a3;
+    /* Icons */
+    --ic-surface-high: #c5c9c5;
+    --ic-surface-normal: #c5c9c5;
+    --ic-surface-low: #c5c9c5;
+    --ic-primary-high: #181616;
+    --ic-primary-normal: #181616;
+    --ic-primary-low: #181616;
+    --ic-positive-high: #c8c093;
+    --ic-positive-normal: #a292a3;
+    --ic-caution-high: #c8c093;
+    --ic-caution-normal: #c8c093;
+    --ic-danger-high: #a292a3;
+    --ic-danger-normal: #a292a3;
+  }
+  .dark-theme ::selection,
+  .butter-theme ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .dark-theme input::placeholder,
+  .butter-theme input::placeholder,
+  .dark-theme textarea::placeholder,
+  .butter-theme textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .dark-theme body.oq6d071w,
+  .butter-theme body.oq6d071w,
+  .dark-theme._15q3ngn0,
+  .butter-theme._15q3ngn0,
+  .dark-theme._15q3ngn1,
+  .butter-theme._15q3ngn1,
+  .dark-theme._15q3ngn2,
+  .butter-theme._15q3ngn2 {
+    --oq6d070: #181616;
+    --oq6d071: #181616;
+    --oq6d072: #262424;
+    --oq6d073: #282727;
+    --oq6d074: #c5c9c5;
+    --oq6d075: #181616;
+    --oq6d076: #262424;
+    --oq6d077: #282727;
+    --oq6d078: #393836;
+    --oq6d079: #c5c9c5;
+    --oq6d07a: #181616;
+    --oq6d07b: #181616;
+    --oq6d07c: #262424;
+    --oq6d07d: #282727;
+    --oq6d07e: #c5c9c5;
+    --oq6d07f: #625e5a;
+    --oq6d07g: #393836;
+    --oq6d07h: #282727;
+    --oq6d07i: #262424;
+    --oq6d07j: #181616;
+    --oq6d07k: rgba(240, 240, 27, 0.5);
+    --oq6d07l: rgba(240, 240, 27, 0.4);
+    --oq6d07m: rgba(240, 240, 27, 0.3);
+    --oq6d07n: rgba(240, 240, 27, 0.2);
+    --oq6d07o: #c5c9c5;
+    --oq6d07p: #c5c9c5;
+    --oq6d07q: #625e5a;
+    --oq6d07r: #393836;
+    --oq6d07s: #282727;
+    --oq6d07t: #181616;
+    --oq6d07u: #262424;
+    --oq6d07v: #282727;
+    --oq6d07w: #393836;
+    --oq6d07x: #262424;
+    --oq6d07y: #c5c9c5;
+    --oq6d07z: rgba(240, 240, 21, 0.9);
+    --oq6d0710: rgba(240, 240, 21, 0.95);
+    --oq6d0711: rgba(240, 240, 21, 0.975);
+    --oq6d0712: #c8c093;
+    --oq6d0713: #262424;
+    --oq6d0714: rgba(173, 173, 173, 0.975);
+    --oq6d0715: rgba(173, 173, 173, 0.95);
+    --oq6d0716: rgba(173, 173, 173, 0.9);
+    --oq6d0717: rgba(173, 173, 173, 0.8);
+    --oq6d0718: #c8c093;
+    --oq6d0719: rgba(199, 199, 199, 0.9);
+    --oq6d071a: rgba(199, 199, 199, 0.95);
+    --oq6d071b: rgba(199, 199, 199, 0.975);
+    --oq6d071c: #c8c093;
+    --oq6d071d: rgba(173, 173, 173, 0.975);
+    --oq6d071e: rgba(173, 173, 173, 0.95);
+    --oq6d071f: rgba(173, 173, 173, 0.9);
+    --oq6d071g: rgba(173, 173, 173, 0.8);
+    --oq6d071h: rgba(173, 173, 173, 0.7);
+    --oq6d071i: rgba(199, 199, 199, 0.9);
+    --oq6d071j: rgba(199, 199, 199, 0.95);
+    --oq6d071k: rgba(199, 199, 199, 0.975);
+    --oq6d071l: #a292a3;
+    --oq6d071m: rgba(173, 173, 173, 0.975);
+    --oq6d071n: rgba(173, 173, 173, 0.95);
+    --oq6d071o: rgba(173, 173, 173, 0.9);
+    --oq6d071p: rgba(173, 173, 173, 0.8);
+    --oq6d071q: rgba(173, 173, 173, 0.7);
+    --oq6d071r: rgba(173, 173, 173, 0.6);
+    --oq6d071s: rgba(199, 199, 199, 0.9);
+    --oq6d071t: rgba(240, 240, 4, 0.5);
+    --oq6d071u: #181616;
+    --oq6d071v: rgba(240, 240, 3, 0.6);
+  }
+  .dark-theme ._1m2qi7rq,
+  .butter-theme ._1m2qi7rq {
+    background-color: #c5c9c5;
+    color: #181616;
+  }
+  .dark-theme .footer,
+  .butter-theme .footer {
+    background-color: #181616;
+  }
+  .dark-theme .footer .text-s1,
+  .butter-theme .footer .text-s1,
+  .dark-theme .footer .text-h2,
+  .butter-theme .footer .text-h2,
+  .dark-theme .footer a,
+  .butter-theme .footer a {
+    color: #c5c9c5;
+  }
+  .dark-theme .footer .footer__creator,
+  .butter-theme .footer .footer__creator,
+  .dark-theme .footer .footer__menu-container .text-b3,
+  .butter-theme .footer .footer__menu-container .text-b3 {
+    color: #625e5a;
+  }
+}

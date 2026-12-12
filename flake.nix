@@ -1,10 +1,8 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
-    nvf = {
-      url = "github:NotAShelf/nvf";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # Upstream master (nightly compositor). Lockfile rev is the pin; check
+    # mangowm changelog before any flake update.
     mangowm = {
       url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -17,10 +15,12 @@
       url = "github:nix-community/stylix/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Personal fork publishing msnap releases; no tags. Lockfile rev is the pin.
     msnap = {
       url = "github:xtheeq/msnap";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Community Zen Browser flake. Lockfile rev is the pin.
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -29,20 +29,21 @@
       url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Fork providing the Nix packaging; compare against upstream opencode
+    # before updating. Lockfile rev is the pin.
     opencode = {
       url = "github:GutMutCode/opencode-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    pi-flake = {
-      url = "github:ChauDucToan/pi-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     herdr = {
       url = "github:herdrdev/herdr/v0.9.3";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixpkgs-unstable = {
-      url = "github:NixOS/nixpkgs/nixos-unstable";
+    # Community packaging of upstream Flea (thisisgm/flea) release binaries
+    # in an FHS env. Its nixpkgs input follows ours; lockfile rev is the pin.
+    nixarchy-flea = {
+      url = "github:olafkfreund/nixarchy-flea";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
@@ -52,16 +53,14 @@
       home-manager,
       stylix,
       mangowm,
-      nvf,
       msnap,
       zen-browser,
       firefox-addons,
       opencode,
-      pi-flake,
-      nixpkgs-unstable,
       herdr,
+      nixarchy-flea,
       ...
-    }:
+  }:
     let
       system = "x86_64-linux";
 
@@ -71,30 +70,12 @@
           allowUnfree = true;
         };
         overlays = [
-          (final: prev: {
-            xorg = {
-              inherit (prev) libxcb xcbutilwm;
-            };
-          })
-          (final: prev: {
-            gpu-screen-recorder = prev.gpu-screen-recorder.overrideAttrs (old: {
-              postFixup = (old.postFixup or "") + ''
-                							patchelf --add-rpath ${prev.libglvnd}/lib $out/bin/.wrapped/gpu-screen-recorder
-                						'';
-            });
-          })
+          (import ./overlays { })
           mangowm.overlays.default
           opencode.overlays.default
           herdr.overlays.default
-          (final: prev: {
-            # Newer llama.cpp than pinned; re-check each update.
-            llama-cpp-vulkan-next =
-              nixpkgs-unstable.legacyPackages.${system}.llama-cpp-vulkan;
-          })
-          (final: prev: {
-            enfield = final.callPackage ./assets/enfield/default.nix { };
-          })
           msnap.overlays.default
+          nixarchy-flea.overlays.default
         ];
       };
 
@@ -110,6 +91,7 @@
             home-manager.nixosModules.home-manager
             mangowm.nixosModules.mango
             stylix.nixosModules.stylix
+            nixarchy-flea.nixosModules.flea
             { nixpkgs.pkgs = pkgs; }
             {
               home-manager.useGlobalPkgs = true;
@@ -119,30 +101,46 @@
                   (import ./hosts/${hostName}/home.nix)
                   mangowm.hmModules.mango
                   zen-browser.homeModules.beta
+                  nixarchy-flea.homeManagerModules.flea
                 ];
               };
               home-manager.backupFileExtension = "backup";
-              home-manager.extraSpecialArgs = {
-                inherit
-                  nvf
-                  mangowm
-                  msnap
-                  firefox-addons
-                  pi-flake
-                  ;
-              };
+                home-manager.extraSpecialArgs = {
+                  inherit
+                    mangowm
+                    msnap
+                    firefox-addons
+                    ;
+                };
             }
           ];
         };
     in
     {
       nixosConfigurations = {
+        # Template for a future PC; fill hardware UUIDs before building.
         RoundBox = mkHost { hostName = "RoundBox"; };
         Sakura = mkHost { hostName = "Sakura"; };
       };
 
-      packages.${system} = {
-        inherit (zen-browser.packages.${system}) default;
-      };
+      overlays.default = import ./overlays { };
+
+      checks.${system}.scripts = pkgs.runCommand "script-checks" {
+        nativeBuildInputs = [
+          pkgs.shellcheck
+          pkgs.nodejs
+        ];
+      } ''
+        shellcheck ${./dotfiles/config/quickshell/scripts}/*.sh ${./dotfiles/config/quickshell/scripts/set-theme}
+        for f in ${./dotfiles/config/quickshell/scripts}/*.sh ${./dotfiles/config/quickshell/scripts/set-theme}; do
+          bash -n "$f"
+        done
+        node --check ${./dotfiles/zen/extension}/background.js
+        node --check ${./dotfiles/zen/extension}/content.js
+        node --check ${./dotfiles/zen/extension}/options.js
+        node --check ${./dotfiles/zen/extension}/popup.js
+        node --check ${./dotfiles/config/quickshell/utilities/emoji/EmojiLogic.js}
+        touch $out
+      '';
     };
 }

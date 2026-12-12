@@ -1,0 +1,165 @@
+/* ==UserStyle==
+@name           pwnbox-freedesktop
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for freedesktop.org (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("www.freedesktop.org"), domain("specifications.freedesktop.org") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root #content h1,
+    :root #content h2,
+    :root #content h3,
+    :root #content h4,
+    :root #content h5,
+    :root #content h6 {
+      color: #c5c9c5;
+    }
+    :root .pageheader {
+      background-color: #181616;
+      border-color: #181616;
+      color: #c5c9c5;
+    }
+    :root .pageheader .actions ul li a,
+    :root input[type="submit"] {
+      background-color: transparent;
+      color: #c5c9c5;
+      border-color: #c5c9c5;
+    }
+    :root input#searchbox {
+      color: #c5c9c5;
+      background-color: #262424;
+      border-color: #282727;
+      box-shadow: none;
+    }
+    :root input#searchbox:focus {
+      border-color: #c5c9c5;
+      outline-color: none;
+      outline-style: none;
+    }
+    :root .headerpath .title {
+      color: #c5c9c5;
+    }
+    :root a:link {
+      color: #c5c9c5;
+    }
+    :root a:visited {
+      color: #c5c9c5;
+    }
+    :root code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root pre {
+      background-color: #181616;
+      border-color: #262424;
+    }
+    :root pre code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root hr {
+      border-style: solid;
+      border-color: #282727;
+    }
+    :root .topnav,
+    :root tr:nth-child(2n+1) {
+      border-color: #262424;
+      background-color: #181616;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root body {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root #content h1,
+    :root #content h2,
+    :root #content h3,
+    :root #content h4,
+    :root #content h5,
+    :root #content h6 {
+      color: #c5c9c5;
+    }
+    :root .pageheader {
+      background-color: #181616;
+      border-color: #181616;
+      color: #c5c9c5;
+    }
+    :root .pageheader .actions ul li a,
+    :root input[type="submit"] {
+      background-color: transparent;
+      color: #c5c9c5;
+      border-color: #c5c9c5;
+    }
+    :root input#searchbox {
+      color: #c5c9c5;
+      background-color: #262424;
+      border-color: #282727;
+      box-shadow: none;
+    }
+    :root input#searchbox:focus {
+      border-color: #c5c9c5;
+      outline-color: none;
+      outline-style: none;
+    }
+    :root .headerpath .title {
+      color: #c5c9c5;
+    }
+    :root a:link {
+      color: #c5c9c5;
+    }
+    :root a:visited {
+      color: #c5c9c5;
+    }
+    :root code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root pre {
+      background-color: #181616;
+      border-color: #262424;
+    }
+    :root pre code {
+      background-color: #181616;
+      color: #c5c9c5;
+    }
+    :root hr {
+      border-style: solid;
+      border-color: #282727;
+    }
+    :root .topnav,
+    :root tr:nth-child(2n+1) {
+      border-color: #262424;
+      background-color: #181616;
+    }
+  }
+}

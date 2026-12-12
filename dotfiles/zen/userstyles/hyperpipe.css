@@ -1,0 +1,117 @@
+/* ==UserStyle==
+@name           pwnbox-hyperpipe
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Hyperpipe (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("hyperpipe.surge.sh") {
+  @media (prefers-color-scheme: light) {
+    body {
+      color-scheme: light;
+      --color-foreground: #c5c9c5 !important;
+      --color-background: #181616 !important;
+      --color-background-soft: #262424 !important;
+      --color-background-mute: #282727 !important;
+      --color-border: #262424 !important;
+      --color-border-hover: #262424 !important;
+      --color-shadow: #181616 !important;
+      --color-blur: rgba(240, 240, 2, 0.45) !important;
+      --color-gradient: linear-gradient(45deg, #c5c9c5, rgba(240, 240, 27, 0.45));
+      --color-scrollbar: #c5c9c5 !important;
+      --color-heading: #c5c9c5 !important;
+      --color-text: #c5c9c5 !important;
+    }
+    body ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    body input::placeholder,
+    body textarea::placeholder {
+      color: #625e5a !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    body {
+      color-scheme: dark;
+      --color-foreground: #c5c9c5 !important;
+      --color-background: #181616 !important;
+      --color-background-soft: #262424 !important;
+      --color-background-mute: #282727 !important;
+      --color-border: #262424 !important;
+      --color-border-hover: #262424 !important;
+      --color-shadow: #181616 !important;
+      --color-blur: rgba(240, 240, 2, 0.45) !important;
+      --color-gradient: linear-gradient(45deg, #c5c9c5, rgba(240, 240, 27, 0.45));
+      --color-scrollbar: #c5c9c5 !important;
+      --color-heading: #c5c9c5 !important;
+      --color-text: #c5c9c5 !important;
+    }
+    body ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    body input::placeholder,
+    body textarea::placeholder {
+      color: #625e5a !important;
+    }
+  }
+  body[data-theme^="light"] {
+    color-scheme: light;
+    --color-foreground: #c5c9c5 !important;
+    --color-background: #181616 !important;
+    --color-background-soft: #262424 !important;
+    --color-background-mute: #282727 !important;
+    --color-border: #262424 !important;
+    --color-border-hover: #262424 !important;
+    --color-shadow: #181616 !important;
+    --color-blur: rgba(240, 240, 2, 0.45) !important;
+    --color-gradient: linear-gradient(45deg, #c5c9c5, rgba(240, 240, 27, 0.45));
+    --color-scrollbar: #c5c9c5 !important;
+    --color-heading: #c5c9c5 !important;
+    --color-text: #c5c9c5 !important;
+  }
+  body[data-theme^="light"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  body[data-theme^="light"] input::placeholder,
+  body[data-theme^="light"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+  body[data-theme^="dark"],
+  body[data-theme^="black"],
+  body[data-theme^="dracula"],
+  body[data-theme^="nord"] {
+    color-scheme: dark;
+    --color-foreground: #c5c9c5 !important;
+    --color-background: #181616 !important;
+    --color-background-soft: #262424 !important;
+    --color-background-mute: #282727 !important;
+    --color-border: #262424 !important;
+    --color-border-hover: #262424 !important;
+    --color-shadow: #181616 !important;
+    --color-blur: rgba(240, 240, 2, 0.45) !important;
+    --color-gradient: linear-gradient(45deg, #c5c9c5, rgba(240, 240, 27, 0.45));
+    --color-scrollbar: #c5c9c5 !important;
+    --color-heading: #c5c9c5 !important;
+    --color-text: #c5c9c5 !important;
+  }
+  body[data-theme^="dark"] ::selection,
+  body[data-theme^="black"] ::selection,
+  body[data-theme^="dracula"] ::selection,
+  body[data-theme^="nord"] ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  body[data-theme^="dark"] input::placeholder,
+  body[data-theme^="black"] input::placeholder,
+  body[data-theme^="dracula"] input::placeholder,
+  body[data-theme^="nord"] input::placeholder,
+  body[data-theme^="dark"] textarea::placeholder,
+  body[data-theme^="black"] textarea::placeholder,
+  body[data-theme^="dracula"] textarea::placeholder,
+  body[data-theme^="nord"] textarea::placeholder {
+    color: #625e5a !important;
+  }
+}

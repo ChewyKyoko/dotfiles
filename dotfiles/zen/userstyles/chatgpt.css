@@ -1,0 +1,443 @@
+/* ==UserStyle==
+@name           pwnbox-chatgpt
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for ChatGPT (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("chatgpt.com") {
+  .light {
+    color-scheme: light;
+  }
+  .light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .light input::placeholder,
+  .light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .light * {
+    --text-primary: #c5c9c5;
+    --text-secondary: #c5c9c5;
+    --text-tertiary: #625e5a;
+    --text-quaternary: #393836;
+    --bg-primary: #181616;
+    --bg-secondary: #262424;
+    --bg-tertiary: #282727;
+    --bg-secondary-surface: #181616;
+    --bg-elevated-primary: #181616;
+    --bg-elevated-secondary: #181616;
+    --bg-tooltip: #181616;
+    --main-surface-primary: #181616;
+    --main-surface-secondary: #262424;
+    --main-surface-tertiary: #282727;
+    --interactive-bg-secondary-hover: #282727;
+    --interactive-bg-secondary-press: #262424;
+    --interactive-label-accent-default: #c5c9c5;
+    --border-light: #262424;
+    --border-default: #282727;
+    --border-medium: #393836;
+    --interactive-border-focus: #262424;
+    --theme-user-msg-bg: #262424;
+    --theme-user-msg-text: #c5c9c5;
+    --theme-submit-btn-bg: #c5c9c5;
+    --theme-submit-btn-text: #181616;
+    --theme-secondary-btn-bg: #282727;
+    --theme-secondary-btn-text: #c5c9c5;
+    --sidebar-surface: #181616;
+    --sidebar-surface-primary: #181616;
+    --surface-hover: #262424;
+    --icon-tertiary: #393836;
+    --text-status-error: #a292a3;
+    --shadow-color-1: rgba(240, 240, 2, 0.5);
+    --shadow-color-2: rgba(240, 240, 4, 0.8);
+    /* Markdown */
+    /* Inline code */
+    /* Components */
+    /* Dark Overrides */
+    /* Tailwind Utilities */
+  }
+  .light * .__menu-item[data-sidebar-item] {
+    --menu-item-highlighted: #262424;
+  }
+  .light * .__menu-item[data-color="danger"] {
+    --menu-item-highlighted: rgba(161, 161, 161, 0.2);
+    --menu-item-active: rgba(161, 161, 161, 0.3);
+    --menu-item-open: rgba(161, 161, 161, 0.3);
+  }
+  .light * code:not(pre > code) {
+    background-color: #262424;
+  }
+  .light * code[class*="language-"],
+  .light * pre[class*="language-"],
+  .light * code.hljs {
+    color: #c5c9c5 !important;
+  }
+  .light * .btn-primary {
+    background-color: #c5c9c5;
+    color: #181616;
+  }
+  .light * .btn-purple {
+    color: #181616;
+    background-color: #c5c9c5;
+  }
+  .light * .btn-purple:hover {
+    background-color: #f2f233;
+  }
+  .light * .btn-purple:focus,
+  .light * .btn-purple:active {
+    background-color: #e3e30f;
+  }
+  .light * .btn-danger-outline {
+    color: #a292a3;
+    border-color: #a292a3;
+  }
+  .light * .btn-ghost:not(:disabled):hover {
+    background-color: #262424;
+  }
+  .light * .bg-token-bg-primary {
+    background-color: var(--bg-primary);
+  }
+  .light * .bg-token-main-surface-primary {
+    background-color: var(--main-surface-primary);
+  }
+  .light * .bg-token-sidebar-surface {
+    background-color: var(--sidebar-surface);
+  }
+  .light * .text-green-600,
+  .light * .dark\:text-green-600 {
+    color: #c8c093;
+  }
+  .light * .bg-green-600,
+  .light * .dark\:bg-green-600 {
+    background-color: #c8c093;
+  }
+  .light * .border-green-600 {
+    border-color: #c8c093;
+  }
+  .light * .radix-state-checked\:bg-green-600[data-state="checked"] {
+    background-color: #c8c093;
+  }
+  .light * .text-red-500,
+  .light * .dark\:text-red-500 {
+    color: #a292a3;
+  }
+  .light * .bg-red-500,
+  .light * .dark\:bg-red-500 {
+    background-color: #a292a3;
+  }
+  .light * .border-red-500 {
+    border-color: #a292a3;
+  }
+  .light * .radix-state-checked\:bg-red-500[data-state="checked"] {
+    background-color: #a292a3;
+  }
+  .light * .text-blue-400,
+  .light * .dark\:text-blue-400 {
+    color: #c5c9c5;
+  }
+  .light * .bg-blue-400,
+  .light * .dark\:bg-blue-400 {
+    background-color: #c5c9c5;
+  }
+  .light * .border-blue-400 {
+    border-color: #c5c9c5;
+  }
+  .light * .radix-state-checked\:bg-blue-400[data-state="checked"] {
+    background-color: #c5c9c5;
+  }
+  .light * .text-gray-600,
+  .light * .dark\:text-gray-600 {
+    color: #262424;
+  }
+  .light * .bg-gray-600,
+  .light * .dark\:bg-gray-600 {
+    background-color: #262424;
+  }
+  .light * .border-gray-600 {
+    border-color: #262424;
+  }
+  .light * .radix-state-checked\:bg-gray-600[data-state="checked"] {
+    background-color: #262424;
+  }
+  .light * .text-gray-500,
+  .light * .dark\:text-gray-500 {
+    color: #393836;
+  }
+  .light * .bg-gray-500,
+  .light * .dark\:bg-gray-500 {
+    background-color: #393836;
+  }
+  .light * .border-gray-500 {
+    border-color: #393836;
+  }
+  .light * .radix-state-checked\:bg-gray-500[data-state="checked"] {
+    background-color: #393836;
+  }
+  .light * .text-white {
+    color: #181616;
+  }
+  .light * .bg-black {
+    background-color: #181616;
+  }
+  .dark {
+    color-scheme: dark;
+  }
+  .dark ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: #625e5a !important;
+  }
+  .dark * {
+    --text-primary: #c5c9c5;
+    --text-secondary: #c5c9c5;
+    --text-tertiary: #625e5a;
+    --text-quaternary: #393836;
+    --bg-primary: #181616;
+    --bg-secondary: #262424;
+    --bg-tertiary: #282727;
+    --bg-secondary-surface: #181616;
+    --bg-elevated-primary: #181616;
+    --bg-elevated-secondary: #181616;
+    --bg-tooltip: #181616;
+    --main-surface-primary: #181616;
+    --main-surface-secondary: #262424;
+    --main-surface-tertiary: #282727;
+    --interactive-bg-secondary-hover: #282727;
+    --interactive-bg-secondary-press: #262424;
+    --interactive-label-accent-default: #c5c9c5;
+    --border-light: #262424;
+    --border-default: #282727;
+    --border-medium: #393836;
+    --interactive-border-focus: #262424;
+    --theme-user-msg-bg: #262424;
+    --theme-user-msg-text: #c5c9c5;
+    --theme-submit-btn-bg: #c5c9c5;
+    --theme-submit-btn-text: #181616;
+    --theme-secondary-btn-bg: #282727;
+    --theme-secondary-btn-text: #c5c9c5;
+    --sidebar-surface: #181616;
+    --sidebar-surface-primary: #181616;
+    --surface-hover: #262424;
+    --icon-tertiary: #393836;
+    --text-status-error: #a292a3;
+    --shadow-color-1: rgba(240, 240, 2, 0.5);
+    --shadow-color-2: rgba(240, 240, 4, 0.8);
+    /* Markdown */
+    /* Inline code */
+    /* Components */
+    /* Dark Overrides */
+    /* Tailwind Utilities */
+  }
+  .dark * .__menu-item[data-sidebar-item] {
+    --menu-item-highlighted: #262424;
+  }
+  .dark * .__menu-item[data-color="danger"] {
+    --menu-item-highlighted: rgba(161, 161, 161, 0.2);
+    --menu-item-active: rgba(161, 161, 161, 0.3);
+    --menu-item-open: rgba(161, 161, 161, 0.3);
+  }
+  .dark * code:not(pre > code) {
+    background-color: #262424;
+  }
+  .dark * code[class*="language-"],
+  .dark * pre[class*="language-"],
+  .dark * code.hljs {
+    color: #c5c9c5 !important;
+  }
+  .dark * .btn-primary {
+    background-color: #c5c9c5;
+    color: #181616;
+  }
+  .dark * .btn-purple {
+    color: #181616;
+    background-color: #c5c9c5;
+  }
+  .dark * .btn-purple:hover {
+    background-color: #f2f233;
+  }
+  .dark * .btn-purple:focus,
+  .dark * .btn-purple:active {
+    background-color: #e3e30f;
+  }
+  .dark * .btn-danger-outline {
+    color: #a292a3;
+    border-color: #a292a3;
+  }
+  .dark * .btn-ghost:not(:disabled):hover {
+    background-color: #262424;
+  }
+  .dark * .bg-token-bg-primary {
+    background-color: var(--bg-primary);
+  }
+  .dark * .bg-token-main-surface-primary {
+    background-color: var(--main-surface-primary);
+  }
+  .dark * .bg-token-sidebar-surface {
+    background-color: var(--sidebar-surface);
+  }
+  .dark * .text-green-600,
+  .dark * .dark\:text-green-600 {
+    color: #c8c093;
+  }
+  .dark * .bg-green-600,
+  .dark * .dark\:bg-green-600 {
+    background-color: #c8c093;
+  }
+  .dark * .border-green-600 {
+    border-color: #c8c093;
+  }
+  .dark * .radix-state-checked\:bg-green-600[data-state="checked"] {
+    background-color: #c8c093;
+  }
+  .dark * .text-red-500,
+  .dark * .dark\:text-red-500 {
+    color: #a292a3;
+  }
+  .dark * .bg-red-500,
+  .dark * .dark\:bg-red-500 {
+    background-color: #a292a3;
+  }
+  .dark * .border-red-500 {
+    border-color: #a292a3;
+  }
+  .dark * .radix-state-checked\:bg-red-500[data-state="checked"] {
+    background-color: #a292a3;
+  }
+  .dark * .text-blue-400,
+  .dark * .dark\:text-blue-400 {
+    color: #c5c9c5;
+  }
+  .dark * .bg-blue-400,
+  .dark * .dark\:bg-blue-400 {
+    background-color: #c5c9c5;
+  }
+  .dark * .border-blue-400 {
+    border-color: #c5c9c5;
+  }
+  .dark * .radix-state-checked\:bg-blue-400[data-state="checked"] {
+    background-color: #c5c9c5;
+  }
+  .dark * .text-gray-600,
+  .dark * .dark\:text-gray-600 {
+    color: #262424;
+  }
+  .dark * .bg-gray-600,
+  .dark * .dark\:bg-gray-600 {
+    background-color: #262424;
+  }
+  .dark * .border-gray-600 {
+    border-color: #262424;
+  }
+  .dark * .radix-state-checked\:bg-gray-600[data-state="checked"] {
+    background-color: #262424;
+  }
+  .dark * .text-gray-500,
+  .dark * .dark\:text-gray-500 {
+    color: #393836;
+  }
+  .dark * .bg-gray-500,
+  .dark * .dark\:bg-gray-500 {
+    background-color: #393836;
+  }
+  .dark * .border-gray-500 {
+    border-color: #393836;
+  }
+  .dark * .radix-state-checked\:bg-gray-500[data-state="checked"] {
+    background-color: #393836;
+  }
+  .dark * .text-white {
+    color: #181616;
+  }
+  .dark * .bg-black {
+    background-color: #181616;
+  }
+}
+@-moz-document domain("auth.openai.com") {
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      color: #c5c9c5;
+      background-color: #181616;
+      --main-page-background: #181616;
+      --text-primary: #c5c9c5;
+      --text-secondary: #c5c9c5;
+      --text-tertiary: #625e5a;
+      --text-placeholder: #625e5a;
+      --accent-blue: #c5c9c5;
+      --link: #c5c9c5;
+      --border-medium: #393836;
+      --button-primary-background: #c5c9c5;
+      --button-primary-hover: #c5c9c5;
+      --button-text-on-primary: #181616;
+      --button-outline-hover: #262424;
+      --gray-100: #393836;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root a[href="https://chatgpt.com"] > svg {
+      filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
+    }
+    :root input {
+      color: #c5c9c5;
+    }
+    :root [class*="_toggleVisibilityButton"]:where(:hover, :focus-visible)::before {
+      background-color: #262424;
+    }
+    :root [data-overlay-container] [class*="_tooltip"] {
+      --tooltip-background-color: #181616 !important;
+      --tooltip-color: #c5c9c5 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      color: #c5c9c5;
+      background-color: #181616;
+      --main-page-background: #181616;
+      --text-primary: #c5c9c5;
+      --text-secondary: #c5c9c5;
+      --text-tertiary: #625e5a;
+      --text-placeholder: #625e5a;
+      --accent-blue: #c5c9c5;
+      --link: #c5c9c5;
+      --border-medium: #393836;
+      --button-primary-background: #c5c9c5;
+      --button-primary-hover: #c5c9c5;
+      --button-text-on-primary: #181616;
+      --button-outline-hover: #262424;
+      --gray-100: #393836;
+    }
+    :root ::selection {
+      background-color: rgba(240, 240, 27, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #625e5a !important;
+    }
+    :root a[href="https://chatgpt.com"] > svg {
+      filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
+    }
+    :root input {
+      color: #c5c9c5;
+    }
+    :root [class*="_toggleVisibilityButton"]:where(:hover, :focus-visible)::before {
+      background-color: #262424;
+    }
+    :root [data-overlay-container] [class*="_tooltip"] {
+      --tooltip-background-color: #181616 !important;
+      --tooltip-color: #c5c9c5 !important;
+    }
+  }
+}

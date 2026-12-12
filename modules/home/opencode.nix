@@ -4,15 +4,15 @@
 		enable = true;
 
 		extraPackages = with pkgs; [
-			ydotool
 			nodejs
+			context7-mcp
 		];
 
 		context = ''
 			# System context (NixOS 26.05, flakes + home-manager)
 			Host Sakura (laptop, Intel) and RoundBox (desktop, AMD).
 			WM: MangoWM (Wayland, nightly). Shell: Quickshell for desktop UI.
-			Colors: Tokyo Night. Font: Mononoki Nerd Font.
+			Colors: Monochrome (static palette in dotfiles/). Font: Mononoki Nerd Font.
 
 			# Behavioral rules
 			- Be concise and direct. No fluff or filler words.
@@ -56,7 +56,7 @@
 				};
 				context7 = {
 					type = "local";
-					command = [ "npx" "-y" "@upstash/context7-mcp@latest" ];
+					command = [ "context7-mcp" ];
 					enabled = true;
 				};
 				github = {
@@ -70,7 +70,7 @@
 				};
 			};
 			plugin = [
-				"@dietrichgebert/ponytail"
+				"@dietrichgebert/ponytail@5.3.3"
 			];
 		};
 

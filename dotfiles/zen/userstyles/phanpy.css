@@ -1,0 +1,133 @@
+/* ==UserStyle==
+@name           pwnbox-phanpy
+@namespace      pwnbox
+@version        2026.08.16
+@description    Soothing pastel theme for Phanpy (pywal, follows the pwnbox theme)
+@author         Catppuccin (adapted)
+@license        MIT
+==/UserStyle== */
+
+/* deno-fmt-ignore */
+/* deno-fmt-ignore */
+@-moz-document domain("phanpy.social") {
+  :root:not(:has(.is-light)) {
+    color-scheme: dark;
+    --text-color: #c5c9c5;
+    --text-insignificant-color: #625e5a;
+    --link-color: #c5c9c5;
+    --link-text-color: #c5c9c5;
+    --link-faded-color: #c5c9c5;
+    --link-light-color: #c5c9c5;
+    --button-bg-blur-color: #c5c9c5;
+    --button-bg-color: #c5c9c5;
+    --button-text-color: #181616;
+    --bg-faded-color: #181616;
+    --bg-faded-blur-color: #181616;
+    --bg-blur-color: #181616;
+    --close-button-bg-color: #181616;
+    --close-button-color: #625e5a;
+    --bg-color: #181616;
+    --link-bg-hover-color: #181616;
+    --divider-color: #262424;
+    --outline-color: #262424;
+    --outline-hover-color: #393836;
+    --reblog-faded-color: rgba(161, 161, 161, 0.2);
+    --reblog-color: #c5c9c5;
+    --reply-to-faded-color: rgba(240, 240, 20, 0.2);
+    --reply-to-text-color: #c8c093;
+    --reply-to-color: #c8c093;
+    --favourite-color: #a292a3;
+    --green-color: #c8c093;
+    --red-color: #a292a3;
+    --comment-line-color: #282727;
+    --media-bg-color: #181616;
+    --media-fg-color: #c5c9c5;
+    --media-outline-color: #c5c9c5;
+  }
+  :root:not(:has(.is-light)) ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root:not(:has(.is-light)) input::placeholder,
+  :root:not(:has(.is-light)) textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root:not(:has(.is-light)) .szh-menu__item--disabled {
+    color: #625e5a;
+  }
+  :root:not(:has(.is-light)) .button.plain2 {
+    background-color: #181616;
+  }
+  :root:not(:has(.is-light)) .replies-parent-link {
+    background-color: #262424 !important;
+  }
+  :root:not(:has(.is-light)) .account-container {
+    --original-color: #c5c9c5;
+  }
+  :root:not(:has(.is-light)) .account-container .profile-field,
+  :root:not(:has(.is-light)) .account-container .stats,
+  :root:not(:has(.is-light)) .account-container .posting-stats-button {
+    background-color: #181616;
+    -webkit-filter: none;
+    filter: none;
+  }
+  :root.is-light {
+    color-scheme: light;
+    --text-color: #c5c9c5;
+    --text-insignificant-color: #625e5a;
+    --link-color: #c5c9c5;
+    --link-text-color: #c5c9c5;
+    --link-faded-color: #c5c9c5;
+    --link-light-color: #c5c9c5;
+    --button-bg-blur-color: #c5c9c5;
+    --button-bg-color: #c5c9c5;
+    --button-text-color: #181616;
+    --bg-faded-color: #181616;
+    --bg-faded-blur-color: #181616;
+    --bg-blur-color: #181616;
+    --close-button-bg-color: #181616;
+    --close-button-color: #625e5a;
+    --bg-color: #181616;
+    --link-bg-hover-color: #181616;
+    --divider-color: #262424;
+    --outline-color: #262424;
+    --outline-hover-color: #393836;
+    --reblog-faded-color: rgba(161, 161, 161, 0.2);
+    --reblog-color: #c5c9c5;
+    --reply-to-faded-color: rgba(240, 240, 20, 0.2);
+    --reply-to-text-color: #c8c093;
+    --reply-to-color: #c8c093;
+    --favourite-color: #a292a3;
+    --green-color: #c8c093;
+    --red-color: #a292a3;
+    --comment-line-color: #282727;
+    --media-bg-color: #181616;
+    --media-fg-color: #c5c9c5;
+    --media-outline-color: #c5c9c5;
+  }
+  :root.is-light ::selection {
+    background-color: rgba(240, 240, 27, 0.3);
+  }
+  :root.is-light input::placeholder,
+  :root.is-light textarea::placeholder {
+    color: #625e5a !important;
+  }
+  :root.is-light .szh-menu__item--disabled {
+    color: #625e5a;
+  }
+  :root.is-light .button.plain2 {
+    background-color: #181616;
+  }
+  :root.is-light .replies-parent-link {
+    background-color: #262424 !important;
+  }
+  :root.is-light .account-container {
+    --original-color: #c5c9c5;
+  }
+  :root.is-light .account-container .profile-field,
+  :root.is-light .account-container .stats,
+  :root.is-light .account-container .posting-stats-button {
+    background-color: #181616;
+    -webkit-filter: none;
+    filter: none;
+  }
+}

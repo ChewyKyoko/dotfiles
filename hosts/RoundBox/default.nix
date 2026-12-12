@@ -1,20 +1,16 @@
 {
 	imports = [
 		./hardware-configuration.nix
-		../../modules/system/base.nix
-		../../modules/system/network.nix
-		../../modules/system/services.nix
-		../../modules/system/desktop.nix
-		../../modules/system/sddm.nix
-		../../modules/system/performance.nix
-		../../modules/system/hardware/amd.nix
+		../../modules/nixos/base.nix
+		../../modules/nixos/network.nix
+		../../modules/nixos/services.nix
+		../../modules/nixos/desktop.nix
+		../../modules/nixos/ly.nix
+		../../modules/nixos/performance.nix
+		../../modules/nixos/hardware/amd.nix
 	];
 
 	networking.hostName = "RoundBox";
 
 	zramSwap.memoryPercent = 25;
-
-	boot.kernel.sysctl = {
-		"kernel.sched_latency_ns" = 1000000;
-	};
 }
