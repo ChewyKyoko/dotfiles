@@ -27,16 +27,9 @@
 			- No unnecessary comments.
 			- Keep functions small and focused.
 
-			# Godot AI development
-			Godot 4 + godot-mcp (Coding-Solo/godot-mcp) for AI-assisted game dev.
-			MCP server runs on stdio, managed by OpenCode automatically.
-			Helper scripts: `gdev` (editor), `grun` (run), `gclean` (clean), `gmcp` (MCP server).
-			Default project: ~/godot-ai/test_project.
-
 			# MCP servers
 			- **context7** (MCP, local, fetches remote docs): up-to-date library docs. Use its tools before guessing any API.
 			- **github** (MCP, remote): GitHub API via Copilot. Needs `GITHUB_PERSONAL_ACCESS_TOKEN` env var.
-			- **godot** (MCP, local): Godot 4 scene/script operations.
 
 			# Installed plugins/skills
 			- **ponytail** (plugin): lazy senior dev mode. Write only what the task needs - YAGNI, stdlib, native platform first. Use `/ponytail` to set level.
@@ -49,11 +42,6 @@
 
 		settings = {
 			mcp = {
-				godot = {
-					command = [ "godot-mcp" ];
-					enabled = true;
-					type = "local";
-				};
 				context7 = {
 					type = "local";
 					command = [ "context7-mcp" ];

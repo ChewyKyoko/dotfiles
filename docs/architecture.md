@@ -93,8 +93,11 @@ display manager (Wayland-only) and does not use themes.
 
 `services.power-profiles-daemon.enable = true` in `modules/nixos/services.nix`
 exposes the standard PPD API to the bar widget and `powerprofilesctl`. Sakura
-also enables thermald. PPD's `balanced` profile is slower on battery by design
-(EPP `balance_power`); select `performance` for games.
+also runs `intel-lpmd` (MTL WLT proxy, `hosts/Sakura/intel_lpmd.xml`); PPD owns
+EPP in practice. `battery_aware=false` (seeded in
+`modules/nixos/performance.nix`) keeps `balanced` at `balance_performance` on
+battery. Wrap games in `game-performance %command%` for the `performance`
+profile during play.
 
 ## Logging tradeoff
 

@@ -25,10 +25,11 @@ Variants {
 
         anchors {
             top: true
-            bottom: true
             left: true
             right: true
         }
+
+        implicitHeight: Layout.topBarHeight + Layout.cornerRadius
 
         mask: Region {
             item: effectContainer

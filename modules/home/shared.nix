@@ -159,8 +159,6 @@ EOF
 		gh
 		uv
 		devenv
-		godot_4
-		godot-mcp
 		herdr
 		msnap
 		jq               # JSON parsing (msnap dep)
@@ -168,28 +166,12 @@ EOF
 		wayfreeze        # screen freeze before capture (msnap dep)
 		mate-polkit       # polkit auth agent (gparted, etc.)
 		gpu-screen-recorder  # screencast recording (msnap dep)
+		transmission_4-gtk
+		faugus-launcher
+		game-performance
 
-		(writeScriptBin "gdev" ''
-			#!${pkgs.dash}/bin/dash
-			PROJECT="''${1:-$HOME/godot-ai/test_project}"
-			exec godot -e --path "$PROJECT"
-		'')
-		(writeScriptBin "grun" ''
-			#!${pkgs.dash}/bin/dash
-			PROJECT="''${1:-$HOME/godot-ai/test_project}"
-			exec godot --path "$PROJECT"
-		'')
-		(writeScriptBin "gmcp" ''
-			#!${pkgs.dash}/bin/dash
-			exec godot-mcp
-		'')
-		(writeScriptBin "gclean" ''
-			#!${pkgs.dash}/bin/dash
-			PROJECT="''${1:-$HOME/godot-ai/test_project}"
-			echo "Cleaning $PROJECT..."
-			rm -rf "$PROJECT/.godot" "$PROJECT/.import" 2>/dev/null
-			echo "Done."
-		'')
+		freerdp
+		(writeScriptBin "winrdp" (builtins.readFile ../../dotfiles/config/quickshell/scripts/winrdp.sh))
 	];
 
 	xdg.configFile."equibop/settings/quickCss.css".source = ../../dotfiles/config/equibop/quickCss.css;

@@ -23,6 +23,18 @@ Item {
     signal openMenuRequested
     signal closeMenuRequested
 
+    property bool loadedOnce: false
+
+    Connections {
+        target: backend
+        function onOpenMenuRequested() {
+            if (!backend.loadedOnce) {
+                backend.loadedOnce = true;
+                updateEmojisProcess.running = true;
+            }
+        }
+    }
+
     onCurrentCategoryChanged: triggerSearch()
     onSearchTextChanged: triggerSearch()
 
@@ -101,7 +113,6 @@ Item {
     Process {
         id: updateEmojisProcess
         command: ["bash", Quickshell.shellPath("scripts/download_emojis.sh")]
-        Component.onCompleted: running = true
         onRunningChanged: if (!running)
             fetchEmojis.running = true
     }

@@ -5,6 +5,8 @@ final: prev:
 
 	swaywardlock = final.callPackage ../pkgs/swaywardlock.nix { };
 
+	game-performance = final.callPackage ../pkgs/game-performance.nix { };
+
 	gpu-screen-recorder = prev.gpu-screen-recorder.overrideAttrs (old: {
 		postFixup = (old.postFixup or "") + ''
 			patchelf --add-rpath ${prev.libglvnd}/lib $out/bin/.wrapped/gpu-screen-recorder

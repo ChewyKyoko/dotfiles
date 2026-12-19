@@ -2,9 +2,7 @@
 {
 	hardware.enableAllFirmware = true;
 	hardware.enableRedistributableFirmware = true;
-	boot.kernelParams = [ "i915.enable_guc=3" ];
 
-	# Omarchy: boost HWP immediately on I/O wakeups under powersave.
 	systemd.tmpfiles.rules = [
 		"w! /sys/devices/system/cpu/intel_pstate/hwp_dynamic_boost - - - - 1"
 	];
@@ -23,5 +21,6 @@
 	environment.sessionVariables = {
 		LIBVA_DRIVER_NAME = "iHD";
 		LD_LIBRARY_PATH = "/run/opengl-driver/lib";
+		MESA_SHADER_CACHE_MAX_SIZE = "4G";
 	};
 }

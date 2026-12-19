@@ -50,7 +50,7 @@ Variants {
             }
         }
 
-        visible: true
+        visible: surfaceMapped
         property bool hasNotifications: notifModel.count > 0
 
         Timer {

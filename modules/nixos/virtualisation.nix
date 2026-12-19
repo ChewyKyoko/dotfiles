@@ -29,6 +29,8 @@ in
 		};
 	};
 
+	systemd.services.virtchd.enable = false;
+
 	programs.virt-manager.enable = true;
 
 	# libvirtd drives virt-manager; qemu-libvirtd gets group access to the

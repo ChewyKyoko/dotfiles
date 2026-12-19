@@ -33,59 +33,39 @@
 	systemd.oomd.enableUserSlices = true;
 
 	systemd.oomd.settings.OOM = {
-		DefaultMemoryPressureLimit = "50%";
-		DefaultMemoryPressureDuration = "10s";
-		SwapUsedLimit = "80%";
-		ManagedOOMMemoryPressure = "kill";
-		DryRun = false;
+		DefaultMemoryPressureLimit = "60%";
+		DefaultMemoryPressureDurationSec = "10s";
 	};
 
 	systemd.slices."user".sliceConfig = {
-		MemoryHigh = "10G";
-		MemoryMax = "12G";
-		MemorySwapMax = "4G";
+		MemoryMin = "1G";
 		TasksMax = 2048;
-		ManagedOOMMemoryPressure = "kill";
-		MemoryPressureLimit = "60%";
-		MemoryPressureDuration = "10s";
-		SwapUsedLimit = "80%";
 	};
 
 	systemd.slices."system".sliceConfig = {
 		MemoryHigh = "3G";
 		MemoryMax = "4G";
 		TasksMax = 512;
-		ManagedOOMMemoryPressure = "kill";
-		MemoryPressureLimit = "60%";
-		MemoryPressureDuration = "10s";
 	};
 
 	systemd.user.slices."app".sliceConfig = {
 		TasksMax = 2048;
 		ManagedOOMMemoryPressure = "kill";
-		MemoryPressureLimit = "60%";
-		MemoryPressureDuration = "10s";
-		SwapUsedLimit = "80%";
 	};
 
 	systemd.user.slices."app-graphical".sliceConfig = {
 		TasksMax = 1024;
-		ManagedOOMMemoryPressure = "kill";
-		MemoryPressureLimit = "60%";
-		MemoryPressureDuration = "10s";
-		SwapUsedLimit = "80%";
 	};
 
 	systemd.user.slices."session".sliceConfig = {
-		MemoryHigh = "8G";
-		MemoryMax = "10G";
-		MemorySwapMax = "2G";
+		MemoryMin = "1G";
+		MemorySwapMax = "0";
+		CPUWeight = 500;
 		TasksMax = 2048;
-		ManagedOOMMemoryPressure = "kill";
-		MemoryPressureLimit = "60%";
-		MemoryPressureDuration = "10s";
-		SwapUsedLimit = "80%";
 	};
+
+	systemd.slices."user-".sliceConfig.MemoryMin = "1G";
+	systemd.services."user@".serviceConfig.MemoryMin = "1G";
 
 	nix = {
 		settings = {
@@ -138,6 +118,8 @@
 		priority = 100;
 		memoryPercent = lib.mkDefault 30;
 	};
+
+	environment.etc."systemd/zram-generator.conf.d/99-sakura.conf".text = "[zram0]\noptions = discard=pages\n";
 
 	# tmpfs keeps temp files in RAM and out of the disk.
 	# 25% avoids /tmp eating all RAM; raise if large builds fail.
