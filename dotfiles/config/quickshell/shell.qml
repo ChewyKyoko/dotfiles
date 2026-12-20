@@ -7,7 +7,6 @@ import QtQuick
 import "bar"
 import "theme"
 import qs.utilities.clipboard
-import qs.utilities.controlpanel
 import qs.utilities.emoji
 import qs.utilities.launcher
 import qs.utilities.wallpaper
@@ -31,10 +30,6 @@ ShellRoot {
 
     Clipboard {
         id: clipboardWindow
-    }
-
-    ControlPanel {
-        id: controlPanelWindow
     }
 
     EmojiPicker {

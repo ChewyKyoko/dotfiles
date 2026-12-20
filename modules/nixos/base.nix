@@ -22,6 +22,8 @@
 		};
 	};
 
+	environment.defaultPackages = [ ];
+
 	users.users.kyoko = {
 		isNormalUser = true;
 		uid = 1000;

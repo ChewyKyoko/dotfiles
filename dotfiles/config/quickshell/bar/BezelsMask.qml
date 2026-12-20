@@ -25,11 +25,10 @@ Variants {
 
         anchors {
             top: true
+            bottom: true
             left: true
             right: true
         }
-
-        implicitHeight: Layout.topBarHeight + Layout.cornerRadius
 
         mask: Region {
             item: effectContainer
@@ -82,11 +81,11 @@ Variants {
                         anchors {
                             leftMargin: 0
                             rightMargin: 0
-                            topMargin: Layout.topBarHeight
+                            topMargin: BarLayout.topBarHeight
                             bottomMargin: 0
                         }
 
-                        radius: Layout.cornerRadius
+                        radius: BarLayout.cornerRadius
                     }
                 }
             }

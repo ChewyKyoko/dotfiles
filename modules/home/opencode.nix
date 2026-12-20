@@ -1,4 +1,12 @@
 { pkgs, ... }:
+let
+	agentSkills = pkgs.fetchFromGitHub {
+		owner = "addyosmani";
+		repo = "agent-skills";
+		rev = "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41";
+		hash = "sha256-Gkz+AD6DP/zfLLoQlRKj0peoWZK1qmxDOypAinYpAKg=";
+	};
+in
 {
 	programs.opencode = {
 		enable = true;
@@ -32,12 +40,8 @@
 			- **github** (MCP, remote): GitHub API via Copilot. Needs `GITHUB_PERSONAL_ACCESS_TOKEN` env var.
 
 			# Installed plugins/skills
-			- **ponytail** (plugin): lazy senior dev mode. Write only what the task needs - YAGNI, stdlib, native platform first. Use `/ponytail` to set level.
-			- **improve** (skill): codebase auditor by shadcn. Use `/improve` to audit and produce implementation plans. Read-only - never modifies source.
 			- **nixos-best-practices** (skill): NixOS best practices reference. Use when writing or reviewing NixOS config.
-			- **project-architect** (skill): Converts ideas into structured, documented, AI-ready project repositories. Use when starting a new project.
-			- **pr-readiness** (skill): Validate changes from diff through merge readiness. Runs improve audit, local gates, and checks CI/review state before merge.
-			- **unslop** (skill): Cut AI tells from writing. Must always apply, including chat replies, PR text, and generated docs. No em dashes, no puffery, plain words, active voice.
+			- **agent-skills** (26 skills): Addy Osmani's production-grade engineering skills (spec-driven dev, TDD, code review, security, performance, etc.). Start with `using-agent-skills` to pick the right one.
 		'';
 
 		settings = {
@@ -57,9 +61,6 @@
 					};
 				};
 			};
-			plugin = [
-				"@dietrichgebert/ponytail@5.3.3"
-			];
 		};
 
 		# Herdr TUI integration (herdr integration install opencode).
@@ -71,26 +72,38 @@
 	};
 
 		skills = {
-			"project-architect" = "${../../skills/project-architect}";
-			"pr-readiness" = "${../../skills/pr-readiness}";
-			improve = "${(pkgs.fetchFromGitHub {
-				owner = "shadcn";
-				repo = "improve";
-				rev = "03369ee6d7cafbfcecc4346539b05b3dc0a603bb";
-				hash = "sha256-m0a1n8xguDI2nooJ856sWPofh+tZI5VvIrVZrQH6XgY=";
-			})}/skills/improve";
+			"accessibility-engineering" = "${agentSkills}/skills/accessibility-engineering";
+			"api-and-interface-design" = "${agentSkills}/skills/api-and-interface-design";
+			"browser-testing-with-devtools" = "${agentSkills}/skills/browser-testing-with-devtools";
+			"ci-cd-and-automation" = "${agentSkills}/skills/ci-cd-and-automation";
+			"code-review-and-quality" = "${agentSkills}/skills/code-review-and-quality";
+			"code-simplification" = "${agentSkills}/skills/code-simplification";
+			"constraint-driven-development" = "${agentSkills}/skills/constraint-driven-development";
+			"context-engineering" = "${agentSkills}/skills/context-engineering";
+			"debugging-and-error-recovery" = "${agentSkills}/skills/debugging-and-error-recovery";
+			"deprecation-and-migration" = "${agentSkills}/skills/deprecation-and-migration";
+			"documentation-and-adrs" = "${agentSkills}/skills/documentation-and-adrs";
+			"doubt-driven-development" = "${agentSkills}/skills/doubt-driven-development";
+			"frontend-ui-engineering" = "${agentSkills}/skills/frontend-ui-engineering";
+			"git-workflow-and-versioning" = "${agentSkills}/skills/git-workflow-and-versioning";
+			"idea-refine" = "${agentSkills}/skills/idea-refine";
+			"incremental-implementation" = "${agentSkills}/skills/incremental-implementation";
+			"interview-me" = "${agentSkills}/skills/interview-me";
+			"observability-and-instrumentation" = "${agentSkills}/skills/observability-and-instrumentation";
+			"performance-optimization" = "${agentSkills}/skills/performance-optimization";
+			"planning-and-task-breakdown" = "${agentSkills}/skills/planning-and-task-breakdown";
+			"security-and-hardening" = "${agentSkills}/skills/security-and-hardening";
+			"shipping-and-launch" = "${agentSkills}/skills/shipping-and-launch";
+			"source-driven-development" = "${agentSkills}/skills/source-driven-development";
+			"spec-driven-development" = "${agentSkills}/skills/spec-driven-development";
+			"test-driven-development" = "${agentSkills}/skills/test-driven-development";
+			"using-agent-skills" = "${agentSkills}/skills/using-agent-skills";
 			"nixos-best-practices" = "${(pkgs.fetchFromGitHub {
 				owner = "lihaoze123";
 				repo = "my-claude-code";
 				rev = "03a65e39a21137a5091738b79d3731ee83bda13a";
 				hash = "sha256-jKdSnasUZcX1LBYBXu2bM3Cv6F/McgkByxvzwVire8w=";
 			})}/skills/nixos-best-practices";
-			unslop = "${(pkgs.fetchFromGitHub {
-				owner = "backnotprop";
-				repo = "pstack";
-				rev = "18e0e908a13553b0e58d065ab26dbc9a972ec8ba";
-				hash = "sha256-NRg2kDFSV1O6v9YgHkYx2Yv8dZDs7pdQXPuyqXaGSNo=";
-			})}/skills/unslop";
 		};
 	};
 

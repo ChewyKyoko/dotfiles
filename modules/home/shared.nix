@@ -156,6 +156,7 @@ EOF
 		wl-clipboard
 		ffmpeg
 		nodejs
+		python3
 		gh
 		uv
 		devenv
@@ -177,16 +178,6 @@ EOF
 	xdg.configFile."equibop/settings/quickCss.css".source = ../../dotfiles/config/equibop/quickCss.css;
 
 	home.file = {
-		".local/share/applications/control-panel.desktop".text = lib.concatLines [
-			"[Desktop Entry]"
-			"Name=Control Panel"
-			"Comment=System settings: sound, network, bluetooth, power"
-			"Exec=quickshell --config quickshell ipc call controlPanel toggle"
-			"Icon=preferences-system"
-			"Terminal=false"
-			"Type=Application"
-			"Categories=Settings;"
-		];
 		# mpv-with-scripts bundles yt-dlp (see overlay); node is its JS runtime.
 		".config/yt-dlp/config".text = "--js-runtimes node\n";
 	};

@@ -6,6 +6,7 @@ let
 	launch = {
 		terminal   = "SUPER,Return,spawn,footclient";
 		files      = "SUPER,e,spawn,flea --gui";
+		winvm      = "SUPER+ALT,w,spawn,winrdp";
 	};
 
 	quickshell = {
@@ -13,7 +14,6 @@ let
 		clipboard = "SUPER+SHIFT,v,spawn,quickshell --config quickshell ipc call clipMenu toggle";
 		emoji     = "SUPER,period,spawn,quickshell --config quickshell ipc call emojiMenu toggle";
 		wallpaper = "SUPER+SHIFT,w,spawn,quickshell --config quickshell ipc call wallpaperSelector toggle";
-		settings  = "SUPER,i,spawn,quickshell --config quickshell ipc call controlPanel toggle";
 	};
 
 	media = {
@@ -32,7 +32,7 @@ let
 		fullscreen = "SUPER,f,togglefullscreen,";
 		minimized = "SUPER+SHIFT,minus,minimized,";
 		quit      = "SUPER,Escape,spawn,uwsm stop";
-		lock      = "SUPER+SHIFT,Escape,spawn,swaylock -f";
+		lock      = "SUPER+SHIFT,Escape,spawn,swaywardlock -f";
 		zoom      = "ALT,s,zoom,";
 		focuslast = "SUPER,u,focuslast";
 		focusstack = "SUPER,Tab,focusstack,next";
@@ -150,9 +150,13 @@ in {
 			unfocused_opacity = 1.0;
 
 			blur = 0;
+			blur_layer = 0;
 			blur_optimized = 1;
 			blur_params_radius = 5;
 			blur_params_num_passes = 2;
+
+			shadows = 0;
+			layer_shadows = 0;
 
 			animations = 1;
 			layer_animations = 1;
@@ -235,7 +239,8 @@ in {
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:blueman-manager"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:nm-connection-editor"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:xdg-desktop-portal"
-				"is_floating:1,is_overlay:1,title:Picture-in-Picture"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:xdg-desktop-portal-gtk"
+				"is_floating:1,is_overlay:1,is_global:1,width:0.31,height:0.28,title:Picture-in-Picture"
 				"is_floating:1,is_overlay:1,title:Save As..."
 				"is_floating:1,is_overlay:1,title:Open File..."
 				"is_floating:1,is_overlay:1,title:Library"
@@ -252,11 +257,11 @@ in {
 			bind = [
 				launch.terminal
 				launch.files
+				launch.winvm
 				quickshell.launcher
 				quickshell.clipboard
 				quickshell.emoji
 				quickshell.wallpaper
-				quickshell.settings
 				media.volup
 				media.voldown
 				media.mute
@@ -339,7 +344,7 @@ in {
 				${pkgs.coreutils}/bin/sleep 0.2
 				waited=$((waited + 1))
 			done
-			quickshell --config quickshell &
+			{ systemd-run --user --scope --slice=session.slice --quiet --property=CPUWeight=10000 quickshell --config quickshell || quickshell --config quickshell; } &
 		'';
 		executable = true;
 	};
@@ -349,5 +354,6 @@ in {
 		[Service]
 		Restart=on-failure
 		RestartSec=1s
+		CPUWeight=10000
 	'';
 }

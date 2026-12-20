@@ -24,7 +24,7 @@ Variants {
         }
 
         color: "transparent"
-        implicitHeight: Layout.topBarHeight
+        implicitHeight: BarLayout.topBarHeight
 
         Workspaces {
             id: workspaceModule
@@ -47,8 +47,19 @@ Variants {
             windowHandle: mainBar
 
             anchors {
+                right: settingsIcons.left
+                rightMargin: 12
+                verticalCenter: parent.verticalCenter
+            }
+        }
+
+        SettingsBar {
+            id: settingsIcons
+            bar: mainBar
+
+            anchors {
                 right: statusModule.left
-                rightMargin: 24
+                rightMargin: 12
                 verticalCenter: parent.verticalCenter
             }
         }

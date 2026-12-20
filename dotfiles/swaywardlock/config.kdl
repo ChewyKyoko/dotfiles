@@ -9,11 +9,11 @@ animations {
 }
 
 background {
-    path "~/nixos/dotfiles/wallpapers/wallpaper.jpg"
+    screenshot
     fit "cover"
     color "#181616"
-    blur { passes 3; offset 8; noise 0; saturation 0; }
-    brightness 0.45
+    blur { passes 2; offset 4; noise 0; saturation 0; }
+    brightness 0.7
     contrast 1.05
 }
 

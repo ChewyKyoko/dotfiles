@@ -31,6 +31,8 @@
 		scheduler = "scx_bpfland";
 	};
 
+	programs.nix-ld.enable = true;
+
 	boot.kernelParams = [
 		"nmi_watchdog=0"               # ~0.5W - disable hardware watchdog
 		"iwlwifi.power_save=1"         # ~0.2W - Wi-Fi power save
