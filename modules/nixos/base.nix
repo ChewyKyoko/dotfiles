@@ -115,6 +115,9 @@
 	# Electron/Wayland support (Hermes desktop, VS Code, etc.)
 	environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
+	# Pin GTK/XWayland scaling at 1x (matches Mango eDP-1 scale:1)
+	environment.sessionVariables.GDK_SCALE = "1";
+
 	zramSwap = {
 		enable = true;
 		priority = 100;

@@ -251,6 +251,8 @@ in {
 
 			tag_rule = map (n: "id:${toString n},layout_name:tile") (lib.range 1 6);
 
+			monitor_rule = [ "name:^eDP-1$,scale:1" ];
+
 			axisbind = axis;
 			gesturebind = gestures;
 
