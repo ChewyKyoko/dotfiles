@@ -47,25 +47,15 @@ Variants {
             windowHandle: mainBar
 
             anchors {
-                right: settingsIcons.left
-                rightMargin: 12
-                verticalCenter: parent.verticalCenter
-            }
-        }
-
-        SettingsBar {
-            id: settingsIcons
-            bar: mainBar
-
-            anchors {
                 right: statusModule.left
-                rightMargin: 12
+                rightMargin: 24
                 verticalCenter: parent.verticalCenter
             }
         }
 
         SystemStats {
             id: statusModule
+            windowHandle: mainBar
 
             anchors {
                 right: parent.right

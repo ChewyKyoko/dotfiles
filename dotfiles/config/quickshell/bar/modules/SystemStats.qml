@@ -2,9 +2,12 @@ import QtQuick
 import Quickshell.Services.Pipewire
 import Quickshell.Services.UPower
 import qs.theme
+import qs.bar.modules.settings
 
 Rectangle {
     id: root
+
+    required property var windowHandle
 
     implicitWidth: contentLayout.width + 30
     implicitHeight: contentLayout.height + 18
@@ -17,6 +20,35 @@ Rectangle {
 
     PwObjectTracker {
         objects: root.activeSink ? [root.activeSink] : []
+    }
+
+    // Click (outside the volume mute target) or hover opens the control center.
+    MouseArea {
+        anchors.fill: parent
+        hoverEnabled: true
+        cursorShape: Qt.PointingHandCursor
+
+        onPressed: mouse => {
+            if (mouse.button !== Qt.LeftButton)
+                return
+            var lx = contentLayout.x + volumeModule.x
+            if (mouse.x >= lx && mouse.x <= lx + volumeModule.width)
+                return
+            controlCenter.toggle()
+        }
+
+        onEntered: controlCenter.armHover()
+        onExited: controlCenter.releaseHover()
+    }
+
+    Panel {
+        id: controlCenter
+        panelId: "controlCenter"
+        title: "Control Center"
+        icon: "\uf013"
+        panelWidth: 380
+        contentHeight: 700
+        bar: root.windowHandle
     }
 
     Row {

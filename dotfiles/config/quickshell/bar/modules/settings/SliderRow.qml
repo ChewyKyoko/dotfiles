@@ -24,7 +24,7 @@ Item {
 
   readonly property real range: Math.max(0.0001, maximum - minimum)
   readonly property real progress: Math.max(0, Math.min(1, (liveValue - minimum) / range))
-  readonly property int knobSize: 14
+  readonly property int knobSize: 16
 
   onValueChanged: if (!dragging) liveValue = value
 
@@ -50,8 +50,8 @@ Item {
     anchors.right: parent.right
     anchors.leftMargin: root.knobSize / 2
     anchors.rightMargin: root.knobSize / 2
-    height: 4
-    radius: 2
+    height: 6
+    radius: 3
     color: Theme.surface_container_high
 
     Rectangle {
@@ -69,7 +69,7 @@ Item {
     implicitHeight: root.knobSize
     width: root.knobSize
     height: root.knobSize
-    radius: 7
+    radius: root.knobSize / 2
     color: Theme.primary
     border.width: 2
     border.color: Theme.surface_container

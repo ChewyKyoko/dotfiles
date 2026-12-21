@@ -117,7 +117,7 @@ Item {
     anchors { top: true; left: true }
     margins.top: (root.bar ? root.bar.implicitHeight : 50) + 5
     implicitWidth: root.panelWidth
-    implicitHeight: Math.min(contentWrap.implicitHeight, root.maxHeight)
+    implicitHeight: Math.min(contentWrap.implicitHeight + 24, root.maxHeight)
 
     color: "transparent"
 
@@ -196,7 +196,9 @@ Item {
           Loader {
             id: contentLoader
             Layout.fillWidth: true
-            Layout.preferredHeight: root.contentHeight
+            Layout.preferredHeight: contentLoader.item && contentLoader.item.preferredContentHeight > 0
+              ? Math.min(contentLoader.item.preferredContentHeight, root.contentHeight)
+              : root.contentHeight
             source: root.panelId.charAt(0).toUpperCase() + root.panelId.slice(1) + "Panel.qml"
             active: true
 
