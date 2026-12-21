@@ -52,6 +52,7 @@ Item {
   readonly property var activeSink: Pipewire.defaultAudioSink
   readonly property bool isMuted: activeSink?.audio?.muted ?? true
   readonly property int volumePct: activeSink?.audio ? Math.round(activeSink.audio.volume * 100) : 0
+  readonly property color batteryTint: (root.batteryCapacity < 20 && !root.acOnline) ? Theme.critical : Theme.on_surface
 
   PwObjectTracker {
     objects: root.activeSink ? [root.activeSink] : []
@@ -293,11 +294,27 @@ Item {
       root.activeSink.audio.volume = Math.max(0, Math.min(1.5, pct / 100))
   }
 
+  // Material Symbols ligature names (octashell style), driven by live state.
+  function wifiIconName() {
+    if (!root.wifiEnabled) return "wifi_off"
+    if (!root.activeConnection) return "wifi_find"
+    var s = root.activeConnection.signal ?? 0
+    if (s >= 80) return "signal_wifi_4_bar"
+    if (s >= 55) return "network_wifi_3_bar"
+    if (s >= 30) return "network_wifi_2_bar"
+    if (s > 0) return "network_wifi_1_bar"
+    return "signal_wifi_0_bar"
+  }
+
+  function bluetoothIconName() {
+    if (!root.btPowered) return "bluetooth_disabled"
+    return root.btDevices.some(function(d) { return d.connected }) ? "bluetooth_connected" : "bluetooth"
+  }
+
   Component.onCompleted: refresh()
 
   // Flickable (not ScrollView): ScrollView reserves ~57px of viewport width
-  // for its scrollbar, leaving a dead gutter on the right. Flickable +
-  // attached ScrollBar overlays the bar instead.
+  // for its scrollbar, leaving a dead gutter on the right.
   Flickable {
     anchors.fill: parent
     clip: true
@@ -305,17 +322,6 @@ Item {
     contentHeight: contentCol.implicitHeight
     boundsBehavior: Flickable.StopAtBounds
     flickableDirection: Flickable.VerticalFlick
-    ScrollBar.vertical: ScrollBar {
-      policy: ScrollBar.AsNeeded
-      width: 6
-      implicitWidth: 6
-      contentItem: Rectangle {
-        implicitWidth: 4
-        radius: 2
-        color: Theme.outline
-      }
-      background: Item {}
-    }
 
     ColumnLayout {
       id: contentCol
@@ -329,13 +335,13 @@ Item {
 
         Rectangle {
           Layout.fillWidth: true
-          implicitHeight: 92
-          radius: 16
-          color: root.wifiEnabled ? Theme.primary : (wifiTile.containsMouse ? Theme.surface_container : Theme.surface_container_low)
-          border.color: Theme.outline_variant
-          border.width: root.wifiEnabled ? 0 : 1
+          implicitHeight: 64
+          radius: height / 2
+          color: root.wifiEnabled ? Theme.primary : (wifiTile.containsMouse ? Qt.tint(Theme.surface_container_low, Qt.rgba(Theme.on_surface.r, Theme.on_surface.g, Theme.on_surface.b, 0.08)) : Theme.surface_container_low)
+          scale: wifiTile.pressed ? 0.97 : 1.0
 
-          Behavior on color { ColorAnimation { duration: 150 } }
+          Behavior on color { ColorAnimation { duration: 150; easing.type: Easing.OutCubic } }
+          Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutCubic } }
 
           MouseArea {
             id: wifiTile
@@ -345,13 +351,11 @@ Item {
             onClicked: root.toggleWifi()
           }
 
-          ColumnLayout {
+          RowLayout {
             anchors.fill: parent
-            anchors.leftMargin: 12
-            anchors.rightMargin: 12
-            anchors.topMargin: 10
-            anchors.bottomMargin: 10
-            spacing: 5
+            anchors.leftMargin: 8
+            anchors.rightMargin: 10
+            spacing: 8
 
             Rectangle {
               implicitWidth: 36
@@ -359,12 +363,14 @@ Item {
               radius: 18
               color: root.wifiEnabled ? Theme.on_primary : Theme.surface_container_high
 
+              Behavior on color { ColorAnimation { duration: 150; easing.type: Easing.OutCubic } }
+
               Text {
                 anchors.centerIn: parent
-                text: "\uf1eb"
-                font.family: "Mononoki Nerd Font"
-                font.pixelSize: 17
-                color: root.wifiEnabled ? Theme.primary : Theme.outline
+                text: root.wifiIconName()
+                font.family: "Material Symbols Rounded"
+                font.pixelSize: 22
+                color: root.wifiEnabled ? Theme.primary : Theme.on_surface_variant
               }
             }
 
@@ -377,14 +383,14 @@ Item {
                 text: "Wi-Fi"
                 elide: Text.ElideRight
                 font.family: "Inter SemiBold"
-                font.pixelSize: 13
+                font.pixelSize: 14
                 color: root.wifiEnabled ? Theme.on_primary : Theme.on_surface
               }
               Text {
                 Layout.fillWidth: true
                 text: root.wifiEnabled ? (root.activeConnection ? root.activeConnection.ssid : "On") : "Off"
                 elide: Text.ElideRight
-                font.family: "Mononoki Nerd Font"
+                font.family: "Inter"
                 font.pixelSize: 11
                 color: root.wifiEnabled ? Qt.rgba(Theme.on_primary.r, Theme.on_primary.g, Theme.on_primary.b, 0.62) : Theme.on_surface_variant
               }
@@ -394,13 +400,13 @@ Item {
 
         Rectangle {
           Layout.fillWidth: true
-          implicitHeight: 92
-          radius: 16
-          color: root.btPowered ? Theme.primary : (btTile.containsMouse ? Theme.surface_container : Theme.surface_container_low)
-          border.color: Theme.outline_variant
-          border.width: root.btPowered ? 0 : 1
+          implicitHeight: 64
+          radius: height / 2
+          color: root.btPowered ? Theme.primary : (btTile.containsMouse ? Qt.tint(Theme.surface_container_low, Qt.rgba(Theme.on_surface.r, Theme.on_surface.g, Theme.on_surface.b, 0.08)) : Theme.surface_container_low)
+          scale: btTile.pressed ? 0.97 : 1.0
 
-          Behavior on color { ColorAnimation { duration: 150 } }
+          Behavior on color { ColorAnimation { duration: 150; easing.type: Easing.OutCubic } }
+          Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutCubic } }
 
           MouseArea {
             id: btTile
@@ -410,13 +416,11 @@ Item {
             onClicked: root.toggleBluetooth()
           }
 
-          ColumnLayout {
+          RowLayout {
             anchors.fill: parent
-            anchors.leftMargin: 12
-            anchors.rightMargin: 12
-            anchors.topMargin: 10
-            anchors.bottomMargin: 10
-            spacing: 5
+            anchors.leftMargin: 8
+            anchors.rightMargin: 10
+            spacing: 8
 
             Rectangle {
               implicitWidth: 36
@@ -424,12 +428,14 @@ Item {
               radius: 18
               color: root.btPowered ? Theme.on_primary : Theme.surface_container_high
 
+              Behavior on color { ColorAnimation { duration: 150; easing.type: Easing.OutCubic } }
+
               Text {
                 anchors.centerIn: parent
-                text: "󰂯"
-                font.family: "Mononoki Nerd Font"
-                font.pixelSize: 21
-                color: root.btPowered ? Theme.primary : Theme.outline
+                text: root.bluetoothIconName()
+                font.family: "Material Symbols Rounded"
+                font.pixelSize: 22
+                color: root.btPowered ? Theme.primary : Theme.on_surface_variant
               }
             }
 
@@ -442,14 +448,14 @@ Item {
                 text: "Bluetooth"
                 elide: Text.ElideRight
                 font.family: "Inter SemiBold"
-                font.pixelSize: 13
+                font.pixelSize: 14
                 color: root.btPowered ? Theme.on_primary : Theme.on_surface
               }
               Text {
                 Layout.fillWidth: true
                 text: root.btPowered ? ((root.btAdapter && root.btAdapter.name) ? root.btAdapter.name : "On") : "Off"
                 elide: Text.ElideRight
-                font.family: "Mononoki Nerd Font"
+                font.family: "Inter"
                 font.pixelSize: 11
                 color: root.btPowered ? Qt.rgba(Theme.on_primary.r, Theme.on_primary.g, Theme.on_primary.b, 0.62) : Theme.on_surface_variant
               }
@@ -462,10 +468,8 @@ Item {
       Rectangle {
         Layout.fillWidth: true
         implicitHeight: slidersCol.implicitHeight + 16
-        radius: 14
+        radius: 12
         color: Theme.surface_container_low
-        border.color: Theme.outline_variant
-        border.width: 1
 
         ColumnLayout {
           id: slidersCol
@@ -503,9 +507,9 @@ Item {
             Text {
               Layout.preferredWidth: 36
               horizontalAlignment: Text.AlignRight
-              text: root.volumePct + "%"
-              font.family: "Mononoki Nerd Font"
-              font.pixelSize: 12
+            text: root.volumePct + "%"
+            font.family: "Mononoki Nerd Font"
+            font.pixelSize: 13
               color: Theme.on_surface_variant
             }
           }
@@ -551,7 +555,7 @@ Item {
               horizontalAlignment: Text.AlignRight
               text: root.brightness + "%"
               font.family: "Mononoki Nerd Font"
-              font.pixelSize: 12
+              font.pixelSize: 13
               color: Theme.on_surface_variant
             }
           }
@@ -562,10 +566,8 @@ Item {
       Rectangle {
         Layout.fillWidth: true
         implicitHeight: systemCol.implicitHeight + 16
-        radius: 14
+        radius: 12
         color: Theme.surface_container_low
-        border.color: Theme.outline_variant
-        border.width: 1
 
         ColumnLayout {
           id: systemCol
@@ -582,16 +584,16 @@ Item {
             Layout.fillWidth: true
             spacing: 10
 
-            Rectangle {
-              implicitWidth: 36
-              implicitHeight: 36
-              radius: 10
-              color: Theme.surface_container_high
-              Text {
-                anchors.centerIn: parent
-                text: root.acOnline ? "󰂄" : "󰂅"
-                font.family: "Mononoki Nerd Font"
-                font.pixelSize: 19
+          Rectangle {
+            implicitWidth: 40
+            implicitHeight: 40
+            radius: 12
+            color: Theme.surface_container_high
+            Text {
+              anchors.centerIn: parent
+              text: root.acOnline ? "󰂄" : "󰂅"
+              font.family: "Mononoki Nerd Font"
+              font.pixelSize: 21
                 color: root.acOnline ? Theme.primary : (root.batteryCapacity > 20 ? Theme.on_surface : Theme.critical)
               }
             }
@@ -604,46 +606,107 @@ Item {
                 Layout.fillWidth: true
                 spacing: 6
 
-                Text {
-                  text: root.batteryPresent ? "Battery" : "Power"
-                  font.family: "Inter SemiBold"
-                  font.pixelSize: 14
-                  color: Theme.on_surface
-                }
+              Text {
+                text: root.batteryPresent ? "Battery" : "Power"
+                font.family: "Inter SemiBold"
+                font.pixelSize: 15
+                color: Theme.on_surface
+              }
 
-                Text {
-                  visible: root.batteryPresent
-                  text: root.batteryCapacity + "%"
-                  font.family: "Inter SemiBold"
-                  font.pixelSize: 14
-                  color: Theme.primary
-                }
+              Text {
+                visible: root.batteryPresent
+                text: root.batteryCapacity + "%"
+                font.family: "Inter SemiBold"
+                font.pixelSize: 15
+                color: Theme.primary
+              }
               }
 
               Text {
                 Layout.fillWidth: true
                 elide: Text.ElideRight
-                text: root.acOnline ? (root.batteryPresent ? "Charging · " + root.batteryStatus : "AC connected") : ("On battery · " + root.batteryStatus)
+                text: root.acOnline ? (root.batteryPresent ? (root.batteryStatus === "Charging" ? "Charging" : "Charging · " + root.batteryStatus) : "AC connected") : ("On battery · " + root.batteryStatus)
                 font.family: "Mononoki Nerd Font"
-                font.pixelSize: 11
+                font.pixelSize: 12
                 color: Theme.on_surface_variant
               }
             }
 
-            Rectangle {
-              implicitWidth: 40
-              implicitHeight: 22
-              radius: 11
-              color: root.acOnline ? Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.16) : Theme.surface_container_high
-              Text {
+          // Android-style battery micro-bar: pill (0-98%) + nub (98-100%)
+          Row {
+            spacing: 2
+            visible: root.batteryPresent
+
+            Item {
+              width: 34
+              height: 18
+              anchors.verticalCenter: parent.verticalCenter
+
+              Rectangle {
+                anchors.fill: parent
+                radius: height / 2
+                color: root.batteryTint
+                opacity: 0.25
+              }
+
+              Rectangle {
+                anchors.left: parent.left
+                anchors.top: parent.top
+                anchors.bottom: parent.bottom
+                width: Math.max(height, parent.width * Math.min(1.0, root.batteryCapacity / 98))
+                radius: height / 2
+                color: root.batteryTint
+
+                Behavior on width { NumberAnimation { duration: 300; easing.type: Easing.OutCubic } }
+              }
+
+              Row {
                 anchors.centerIn: parent
-                text: root.acOnline ? "AC" : "BAT"
-                font.family: "Mononoki Nerd Font"
-                font.pixelSize: 11
-                font.bold: true
-                color: root.acOnline ? Theme.primary : Theme.on_surface_variant
+                spacing: 1
+
+                Text {
+                  visible: root.acOnline
+                  text: "bolt"
+                  font.family: "Material Symbols Rounded"
+                  font.pixelSize: 12
+                  color: root.batteryCapacity > 65 ? Theme.surface_container : root.batteryTint
+                  anchors.verticalCenter: parent.verticalCenter
+                }
+
+                Text {
+                  text: Math.round(root.batteryCapacity)
+                  font.family: "Inter SemiBold"
+                  font.pixelSize: 12
+                  color: root.batteryCapacity > (root.acOnline ? 75 : 55) ? Theme.surface_container : root.batteryTint
+                  anchors.verticalCenter: parent.verticalCenter
+                }
               }
             }
+
+            Item {
+              width: 3
+              height: 10
+              anchors.verticalCenter: parent.verticalCenter
+
+              Rectangle {
+                anchors.fill: parent
+                radius: 1.5
+                color: root.batteryTint
+                opacity: 0.25
+              }
+
+              Rectangle {
+                anchors.left: parent.left
+                anchors.top: parent.top
+                anchors.bottom: parent.bottom
+                width: parent.width * Math.max(0, Math.min(1.0, (root.batteryCapacity - 98) / 2))
+                radius: 1.5
+                color: root.batteryTint
+
+                Behavior on width { NumberAnimation { duration: 300; easing.type: Easing.OutCubic } }
+              }
+            }
+          }
           }
 
           Separator {
@@ -655,7 +718,7 @@ Item {
             Layout.fillWidth: true
             visible: root.profilesAvailable
             implicitHeight: 38
-            radius: 10
+            radius: 8
             color: Theme.surface_container
 
             RowLayout {
@@ -690,14 +753,14 @@ Item {
                     Text {
                       text: modelData.icon
                       font.family: "Mononoki Nerd Font"
-                      font.pixelSize: 12
+                      font.pixelSize: 13
                       color: modelData.id === root.profile ? Theme.on_primary : Theme.on_surface_variant
                     }
 
                     Text {
                       text: modelData.label
                       font.family: "Inter SemiBold"
-                      font.pixelSize: 11
+                      font.pixelSize: 12
                       color: modelData.id === root.profile ? Theme.on_primary : Theme.on_surface
                     }
                   }
@@ -713,7 +776,7 @@ Item {
 
           Rectangle {
             Layout.fillWidth: true
-            implicitHeight: 40
+            implicitHeight: 44
             radius: 8
             color: awakeHover ? Theme.surface_container : "transparent"
             readonly property bool awakeHover: awakeMouse.containsMouse
@@ -727,26 +790,26 @@ Item {
               spacing: 10
 
               Rectangle {
-                implicitWidth: 36
-                implicitHeight: 36
-                radius: 10
+                implicitWidth: 40
+                implicitHeight: 40
+                radius: 12
                 color: root.stayAwake ? Theme.primary : Theme.surface_container_high
 
                 Text {
                   anchors.centerIn: parent
                   text: "\uf186"
                   font.family: "Mononoki Nerd Font"
-                  font.pixelSize: 19
+                  font.pixelSize: 20
                   color: root.stayAwake ? Theme.on_primary : Theme.on_surface_variant
                 }
               }
 
-              Text { Layout.fillWidth: true; text: "Stay Awake"; font.family: "Inter SemiBold"; font.pixelSize: 13; color: Theme.on_surface }
+              Text { Layout.fillWidth: true; text: "Stay Awake"; font.family: "Inter SemiBold"; font.pixelSize: 14; color: Theme.on_surface }
 
               Text {
                 text: root.stayAwake ? "On" : "Off"
                 font.family: "Mononoki Nerd Font"
-                font.pixelSize: 11
+                font.pixelSize: 12
                 color: root.stayAwake ? Theme.primary : Theme.on_surface_variant
               }
             }
@@ -766,7 +829,7 @@ Item {
           Layout.rightMargin: 12
           spacing: 6
 
-          SectionHeader { text: "WI-FI NETWORKS" }
+          SectionHeader { text: "Wi-Fi networks" }
 
           Item { Layout.fillWidth: true }
 
@@ -780,10 +843,8 @@ Item {
           Layout.fillWidth: true
           visible: root.networks.length > 0
           implicitHeight: netList.height + 8
-          radius: 14
+          radius: 12
           color: Theme.surface_container_low
-          border.color: Theme.outline_variant
-          border.width: 1
 
           ColumnLayout {
             id: netList
@@ -801,7 +862,7 @@ Item {
 
               delegate: Rectangle {
                 Layout.fillWidth: true
-                implicitHeight: 44
+                implicitHeight: 48
                 radius: 7
                 color: modelData.inUse ? Theme.surface_container_high : (netHover ? Theme.surface_container : "transparent")
                 readonly property bool netHover: netMouse.containsMouse
@@ -822,12 +883,12 @@ Item {
                   }
 
                   ColumnLayout { Layout.fillWidth: true; spacing: 1
-                    Text { text: modelData.ssid; Layout.fillWidth: true; elide: Text.ElideRight; font.family: "Inter SemiBold"; font.pixelSize: 13; color: Theme.on_surface }
+                    Text { text: modelData.ssid; Layout.fillWidth: true; elide: Text.ElideRight; font.family: "Inter SemiBold"; font.pixelSize: 14; color: Theme.on_surface }
                     Text {
                       Layout.fillWidth: true
                       elide: Text.ElideRight
                       text: modelData.inUse ? "Connected" : (modelData.isKnown ? "Known network" : (modelData.requiresPassword ? "Secure" : "Open"))
-                      font.family: "Mononoki Nerd Font"; font.pixelSize: 11; color: modelData.inUse || modelData.isKnown ? Theme.primary : Theme.on_surface_variant
+                      font.family: "Mononoki Nerd Font"; font.pixelSize: 12; color: modelData.inUse || modelData.isKnown ? Theme.primary : Theme.on_surface_variant
                     }
                   }
 
@@ -851,7 +912,7 @@ Item {
           Layout.rightMargin: 12
           spacing: 6
 
-          SectionHeader { text: "BLUETOOTH DEVICES" }
+          SectionHeader { text: "Bluetooth devices" }
 
           Item { Layout.fillWidth: true }
 
@@ -865,10 +926,8 @@ Item {
           Layout.fillWidth: true
           visible: root.btDevices.length > 0
           implicitHeight: btList.height + 8
-          radius: 14
+          radius: 12
           color: Theme.surface_container_low
-          border.color: Theme.outline_variant
-          border.width: 1
 
           ColumnLayout {
             id: btList
@@ -886,7 +945,7 @@ Item {
 
               delegate: Rectangle {
                 Layout.fillWidth: true
-                implicitHeight: 44
+                implicitHeight: 48
                 radius: 7
                 color: devHover ? Theme.surface_container : "transparent"
                 readonly property bool devHover: devMouse.containsMouse
@@ -907,12 +966,12 @@ Item {
                   }
 
                   ColumnLayout { Layout.fillWidth: true; spacing: 1
-                    Text { text: modelData.name || modelData.mac; Layout.fillWidth: true; elide: Text.ElideRight; font.family: "Inter SemiBold"; font.pixelSize: 13; color: Theme.on_surface }
+                    Text { text: modelData.name || modelData.mac; Layout.fillWidth: true; elide: Text.ElideRight; font.family: "Inter SemiBold"; font.pixelSize: 14; color: Theme.on_surface }
                     Text {
                       Layout.fillWidth: true
                       elide: Text.ElideRight
                       text: modelData.connected ? "Connected" : (modelData.paired ? "Paired" : "Unknown")
-                      font.family: "Mononoki Nerd Font"; font.pixelSize: 11; color: modelData.connected ? Theme.primary : Theme.on_surface_variant
+                      font.family: "Mononoki Nerd Font"; font.pixelSize: 12; color: modelData.connected ? Theme.primary : Theme.on_surface_variant
                     }
                   }
 

@@ -44,10 +44,8 @@ Rectangle {
     Panel {
         id: controlCenter
         panelId: "controlCenter"
-        title: "Control Center"
-        icon: "\uf013"
-        panelWidth: 380
-        contentHeight: 700
+        panelWidth: 440
+        contentHeight: 800
         bar: root.windowHandle
     }
 

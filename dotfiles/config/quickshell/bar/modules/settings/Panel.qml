@@ -15,9 +15,6 @@ Item {
   required property var bar
 
   property string panelId: ""
-  property string title: ""
-  property string icon: ""
-  property string status: ""
   property int panelWidth: 360
   property int contentHeight: 300
 
@@ -33,22 +30,22 @@ Item {
       contentLoader.item.refresh()
   }
 
-  // Notification-style animation (from popups/NotifPopup.qml): slide with
-  // OutBack overshoot on open / InBack on close, plus a faster fade.
+  // M3-style motion: emphasized decelerate in, faster accelerate out.
+  // No overshoot/bounce on utility dropdowns.
   property real shown: opened ? 1 : 0
   property real fade: opened ? 1 : 0
 
   Behavior on shown {
     NumberAnimation {
-      duration: root.opened ? 350 : 320
-      easing.type: root.opened ? Easing.OutBack : Easing.InBack
-      easing.overshoot: root.opened ? 1.05 : 1.1
+      duration: root.opened ? 220 : 170
+      easing.type: Easing.OutCubic
     }
   }
 
   Behavior on fade {
     NumberAnimation {
-      duration: root.opened ? 250 : 220
+      duration: root.opened ? 200 : 150
+      easing.type: Easing.OutCubic
     }
   }
 
@@ -72,7 +69,7 @@ Item {
 
   Timer {
     id: hoverCloseTimer
-    interval: 450
+    interval: 650
     repeat: false
     onTriggered: root.hide()
   }
@@ -138,15 +135,7 @@ Item {
       border.color: Theme.outline_variant
       border.width: 1
       opacity: root.fade
-      transform: Translate { y: (1 - root.shown) * -18 }
-
-      MouseArea {
-        anchors.fill: parent
-        hoverEnabled: true
-        onEntered: root.show()
-        onExited: root.releaseHover()
-        onClicked: mouse => mouse.accepted = true
-      }
+      transform: Translate { y: (1 - root.shown) * -8 }
 
       Item {
         id: contentWrap
@@ -164,39 +153,6 @@ Item {
           width: contentWrap.width
           spacing: 10
 
-          RowLayout {
-            Layout.fillWidth: true
-            spacing: 10
-
-            Text {
-              text: root.icon
-              font.family: "Mononoki Nerd Font"
-              font.pixelSize: 19
-              color: Theme.primary
-            }
-
-            Text {
-              Layout.fillWidth: true
-              text: root.title
-              font.family: "Inter SemiBold"
-              font.pixelSize: 17
-              color: Theme.on_surface
-            }
-
-            Text {
-              visible: root.status !== ""
-              text: root.status
-              font.family: "Mononoki Nerd Font"
-              font.pixelSize: 14
-              color: Theme.on_surface_variant
-            }
-
-            ActionButton {
-              icon: "✕"
-              onClicked: root.hide()
-            }
-          }
-
           Loader {
             id: contentLoader
             Layout.fillWidth: true
@@ -212,6 +168,17 @@ Item {
             }
           }
         }
+      }
+
+      // Topmost hover tracker: the Flickable's internal MouseArea would
+      // otherwise win hover and entered would never fire here. NoButton
+      // keeps clicks flowing to the tiles/sliders underneath.
+      MouseArea {
+        anchors.fill: parent
+        hoverEnabled: true
+        acceptedButtons: Qt.NoButton
+        onEntered: root.show()
+        onExited: root.releaseHover()
       }
 
       Keys.onPressed: event => {

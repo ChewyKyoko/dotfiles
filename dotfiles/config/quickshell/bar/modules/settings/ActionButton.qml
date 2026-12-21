@@ -20,6 +20,9 @@ Rectangle {
   radius: 6
   color: mouse.containsMouse && enabled ? Theme.surface_container_high : "transparent"
   opacity: enabled ? 1.0 : 0.35
+  scale: mouse.pressed && enabled ? 0.92 : 1.0
+
+  Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutCubic } }
 
   Text {
     anchors.centerIn: parent
