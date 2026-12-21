@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import Quickshell
 import Quickshell.Wayland
 import QtQuick
-import QtQuick.Effects
 import "../theme"
 
 Variants {
@@ -39,54 +38,36 @@ Variants {
             id: effectContainer
             anchors.fill: parent
 
-            Item {
-                id: bezelLayer
+            // Static frame: full-surface fill minus a rounded-rect cutout below
+            // the bar. Painted once per resize; no per-frame effect passes.
+            Canvas {
+                id: frameCanvas
                 anchors.fill: parent
-                layer.enabled: true
+                antialiasing: true
 
-                layer.effect: MultiEffect {
-                    shadowEnabled: true
-                    shadowColor: "#B0000000"
-                    shadowVerticalOffset: 0
-                    shadowHorizontalOffset: 0
-                    blurMax: 20
-                    shadowBlur: 0.5
-                }
+                onWidthChanged: requestPaint()
+                onHeightChanged: requestPaint()
 
-                Rectangle {
-                    id: bezelBackground
-                    anchors.fill: parent
-                    color: Theme.surface
-                    layer.enabled: true
-
-                    layer.effect: MultiEffect {
-                        maskSource: cutoutShape
-                        maskEnabled: true
-                        maskInverted: true
-                        maskThresholdMin: 0.5
-                        maskSpreadAtMin: 1
-                    }
-                }
-
-                Item {
-                    id: cutoutShape
-                    anchors.fill: parent
-                    layer.enabled: true
-                    visible: false
-
-                    Rectangle {
-                        id: clippingRect
-                        anchors.fill: parent
-
-                        anchors {
-                            leftMargin: 0
-                            rightMargin: 0
-                            topMargin: BarLayout.topBarHeight
-                            bottomMargin: 0
-                        }
-
-                        radius: BarLayout.cornerRadius
-                    }
+                onPaint: {
+                    var ctx = getContext("2d")
+                    ctx.reset()
+                    ctx.fillStyle = "rgba(" + Math.round(Theme.surface.r * 255) + "," + Math.round(Theme.surface.g * 255) + "," + Math.round(Theme.surface.b * 255) + ",1)"
+                    ctx.fillRect(0, 0, width, height)
+                    ctx.globalCompositeOperation = "destination-out"
+                    var x = 0, y = BarLayout.topBarHeight, w = width, h = height - y, r = BarLayout.cornerRadius
+                    ctx.beginPath()
+                    ctx.moveTo(x + r, y)
+                    ctx.lineTo(x + w - r, y)
+                    ctx.quadraticCurveTo(x + w, y, x + w, y + r)
+                    ctx.lineTo(x + w, y + h - r)
+                    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h)
+                    ctx.lineTo(x + r, y + h)
+                    ctx.quadraticCurveTo(x, y + h, x, y + h - r)
+                    ctx.lineTo(x, y + r)
+                    ctx.quadraticCurveTo(x, y, x + r, y)
+                    ctx.closePath()
+                    ctx.fill()
+                    ctx.globalCompositeOperation = "source-over"
                 }
             }
         }

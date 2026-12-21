@@ -34,36 +34,39 @@ Variants {
         WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
 
         property real brightnessLevel: 0.0
+        property string backlightDevice: ""
+        property int maxBrightnessValue: 0
 
+        // One-shot backlight discovery, then inotify on sysfs brightness.
+        // No resident monitor processes.
         Process {
-            id: udevMonitor
-            command: ["sh", "-c", "udevadm monitor --subsystem-match=backlight --udev"]
-            running: true
-            stdout: SplitParser {
-                onRead: updateBrightness.running = true
-            }
-            onExited: udevRestartTimer.start()
-        }
-
-        Timer {
-            id: udevRestartTimer
-            interval: 1000
-            repeat: false
-            onTriggered: udevMonitor.running = true
-        }
-
-        Process {
-            id: updateBrightness
-            command: ["sh", "-c", "brightnessctl -m"]
+            id: discoverProc
+            command: ["sh", "-c", "ls /sys/class/backlight 2>/dev/null | head -n 1"]
             running: true
             stdout: StdioCollector {
-                onStreamFinished: {
-                    const fields = this.text.trim().split("\n")[0].split(",");
-                    const val = parseInt(fields[3]);
-                    if (!isNaN(val)) {
-                        brightnessOsdPopup.brightnessLevel = val / 100.0;
-                    }
-                }
+                onStreamFinished: brightnessOsdPopup.backlightDevice = text.trim()
+            }
+        }
+
+        FileView {
+            id: maxView
+            path: brightnessOsdPopup.backlightDevice !== "" ? "/sys/class/backlight/" + brightnessOsdPopup.backlightDevice + "/max_brightness" : ""
+            onLoaded: {
+                var v = parseInt(text().trim());
+                if (!isNaN(v) && v > 0)
+                    brightnessOsdPopup.maxBrightnessValue = v;
+            }
+        }
+
+        FileView {
+            id: brightView
+            path: brightnessOsdPopup.backlightDevice !== "" ? "/sys/class/backlight/" + brightnessOsdPopup.backlightDevice + "/brightness" : ""
+            watchChanges: true
+            onFileChanged: reload()
+            onLoaded: {
+                var v = parseInt(text().trim());
+                if (!isNaN(v) && brightnessOsdPopup.maxBrightnessValue > 0)
+                    brightnessOsdPopup.brightnessLevel = v / brightnessOsdPopup.maxBrightnessValue;
             }
         }
 

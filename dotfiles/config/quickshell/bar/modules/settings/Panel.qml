@@ -7,8 +7,8 @@ import Quickshell.Wayland
 import qs.theme
 
 // Omarchy Panel adapted: owns open state, hover/click arming from its bar
-// button, and an overlay PanelWindow anchored under the bar. Content is the
-// per-service <Id>Panel.qml in this directory, loaded lazily on open.
+// button, and an overlay PanelWindow anchored under the bar. Content
+// (<Id>Panel.qml) loads lazily on first hover-arm and stays resident.
 Item {
   id: root
 
@@ -22,6 +22,8 @@ Item {
   property int contentHeight: 300
 
   property bool opened: false
+  // Content loads lazily on first hover-arm/open, then stays resident.
+  property bool warmed: false
   readonly property bool open: opened
 
   onOpenedChanged: {
@@ -76,6 +78,7 @@ Item {
   }
 
   function show() {
+    warmed = true
     hoverCloseTimer.stop()
     var pill = root.parent
     if (pill && root.bar && root.bar.contentItem) {
@@ -101,6 +104,7 @@ Item {
   }
 
   function armHover() {
+    warmed = true
     hoverCloseTimer.stop()
     hoverOpenTimer.restart()
   }
@@ -200,7 +204,7 @@ Item {
               ? Math.min(contentLoader.item.preferredContentHeight, root.contentHeight)
               : root.contentHeight
             source: root.panelId.charAt(0).toUpperCase() + root.panelId.slice(1) + "Panel.qml"
-            active: true
+            active: root.warmed
 
             onLoaded: {
               if (item)

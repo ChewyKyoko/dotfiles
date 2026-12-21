@@ -165,11 +165,21 @@ Item {
   Process { id: setProfileProcess; onRunningChanged: if (!running) root.refreshPower() }
   Process { id: setStayAwakeProcess; onRunningChanged: if (!running) root.refreshPower() }
 
-  Timer {
-    id: netTimer
-    interval: 6000
-    repeat: true
+  // Event-driven network state: nmcli monitor emits lines on changes while
+  // the panel is open (debounced). No periodic polling.
+  Process {
+    id: netMonitor
+    command: ["nmcli", "monitor"]
     running: root.panelActive
+    stdout: SplitParser {
+      onRead: netDebounce.restart()
+    }
+  }
+
+  Timer {
+    id: netDebounce
+    interval: 250
+    repeat: false
     onTriggered: root.refreshNetwork()
   }
 
