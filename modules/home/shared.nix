@@ -160,7 +160,9 @@ EOF
 		gh
 		uv
 		devenv
-		herdr
+		herdr-app
+		herdr-core
+		google-antigravity-cli
 		msnap
 		jq               # JSON parsing (msnap dep)
 		libnotify        # notify-send (msnap dep)
@@ -176,6 +178,10 @@ EOF
 	];
 
 	xdg.configFile."equibop/settings/quickCss.css".source = ../../dotfiles/config/equibop/quickCss.css;
+
+	# herdr-core template: GUI panel launches classified opencode terminals
+	# (pane program is sh, template name carries the agent label).
+	xdg.configFile."herdr-core/templates/opencode.md".text = "---\ndescription: OpenCode agent\ncommand: exec opencode\nready: quiet\n---\n";
 
 	home.file = {
 		# mpv-with-scripts bundles yt-dlp (see overlay); node is its JS runtime.

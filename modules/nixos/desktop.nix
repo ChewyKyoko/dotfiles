@@ -88,6 +88,12 @@
 	security.pam.services.swaylock = { };
 	security.pam.services.swaywardlock = { };
 
+	# Key-only SSH (herdr mobile app connects over SSH with its own key)
+	services.openssh = {
+		enable = true;
+		settings.PasswordAuthentication = false;
+	};
+
 	# gpu-screen-recorder - GPU-based screencast (used by msnap)
 	programs.gpu-screen-recorder.enable = true;
 

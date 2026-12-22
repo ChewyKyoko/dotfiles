@@ -35,8 +35,12 @@
       url = "github:GutMutCode/opencode-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    herdr = {
-      url = "github:herdrdev/herdr/v0.9.3";
+    herdr-app-nix = {
+      url = "github:rodeyseijkens/herdr-app-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    antigravity = {
+      url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Community packaging of upstream Flea (thisisgm/flea) release binaries
@@ -57,7 +61,8 @@
       zen-browser,
       firefox-addons,
       opencode,
-      herdr,
+      herdr-app-nix,
+      antigravity,
       nixarchy-flea,
       ...
   }:
@@ -73,7 +78,8 @@
           (import ./overlays { })
           mangowm.overlays.default
           opencode.overlays.default
-          herdr.overlays.default
+          (final: prev: { herdr-app = herdr-app-nix.packages.${system}.herdr-app; herdr-core = herdr-app-nix.packages.${system}.herdr-core; })
+          antigravity.overlays.default
           msnap.overlays.default
           nixarchy-flea.overlays.default
         ];
