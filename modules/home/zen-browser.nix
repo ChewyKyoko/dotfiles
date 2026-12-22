@@ -64,6 +64,11 @@ in
 			lockPref("browser.newtabpage.enabled", false);
 			lockPref("dom.private-attribution.submission.enabled", false);
 
+			// xe GPU job timeouts (GT resets freeze the desktop) in WebRender
+			// hardware acceleration; force software rendering.
+			lockPref("gfx.webrender.software", true);
+			lockPref("layers.acceleration.disabled", true);
+
 			lockPref("app.normandy.enabled", false);
 			lockPref("app.normandy.api_url", "");
 			lockPref("app.shield.optoutstudies.enabled", false);
