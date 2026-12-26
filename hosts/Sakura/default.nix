@@ -17,7 +17,7 @@
 	networking.hostName = "Sakura";
 
 	zramSwap.memoryPercent = 100;
-	boot.kernel.sysctl."vm.swappiness" = lib.mkForce 100;
+	boot.kernel.sysctl."vm.swappiness" = lib.mkForce 150;
 
 	powerManagement.enable = true;
 

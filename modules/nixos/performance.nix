@@ -1,6 +1,6 @@
 { pkgs, lib, ... }:
 {
-	services.irqbalance.enable = true;
+	services.irqbalance.enable = false;
 
 	boot.kernel.sysctl = {
 		"vm.swappiness" = 10;
@@ -40,6 +40,7 @@
 
 	systemd.tmpfiles.rules = [
 		"w! /sys/kernel/mm/transparent_hugepage/khugepaged/defrag - - - - 0"
+		"w! /sys/kernel/mm/transparent_hugepage/defrag - - - - madvise"
 		"z /sys/class/powercap/intel-rapl:0/energy_uj 0440 root wheel - -"
 		"z /sys/class/powercap/intel-rapl:0:0/energy_uj 0440 root wheel - -"
 		"z /sys/class/powercap/intel-rapl:1/energy_uj 0440 root wheel - -"
