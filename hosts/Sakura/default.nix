@@ -36,7 +36,7 @@
 	boot.kernelParams = [
 		"nmi_watchdog=0"               # ~0.5W - disable hardware watchdog
 		"iwlwifi.power_save=1"         # ~0.2W - Wi-Fi power save
-		"snd_hda_intel.power_save=0"   # audio codec - disabled, was causing mic/audio glitches
+		"snd_hda_intel.power_save=10"  # audio codec autosuspend after 10s idle; 0 caused glitches, 1 was clicky
 		"acpi.ec_no_wakeup=1"          # ~0.1W - prevent EC spurious wakeups (ThinkPad)
 		"usbcore.autosuspend=5"        # USB devices autosuspend after 5s idle
 		"bluetooth.disable_ertm=1"

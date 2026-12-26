@@ -3,6 +3,7 @@
 	services = {
 		upower.enable = true;
 		power-profiles-daemon.enable = true;
+		thermald.enable = true;
 		gvfs.enable = true;
 		gnome.gnome-keyring.enable = true;
 		pipewire = {
