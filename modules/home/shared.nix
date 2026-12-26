@@ -177,6 +177,10 @@ EOF
 		(writeScriptBin "winrdp" (builtins.readFile ../../dotfiles/config/quickshell/scripts/winrdp.sh))
 	];
 
+	# Hide blueman/nm-applet autostarts; apps stay installed for on-demand use.
+	xdg.configFile."autostart/blueman.desktop".text = "[Desktop Entry]\nType=Application\nHidden=true\n";
+	xdg.configFile."autostart/nm-applet.desktop".text = "[Desktop Entry]\nType=Application\nHidden=true\n";
+
 	xdg.configFile."equibop/settings/quickCss.css".source = ../../dotfiles/config/equibop/quickCss.css;
 
 	# herdr-core template: GUI panel launches classified opencode terminals

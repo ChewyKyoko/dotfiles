@@ -129,7 +129,7 @@
 	# tmpfs keeps temp files in RAM and out of the disk.
 	# 25% avoids /tmp eating all RAM; raise if large builds fail.
 	boot.tmp.useTmpfs = true;
-	boot.tmp.tmpfsSize = "25%";
+	boot.tmp.tmpfsSize = "15%";
 	fileSystems."/var/tmp" = {
 		device = "none";
 		fsType = "tmpfs";

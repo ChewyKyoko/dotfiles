@@ -169,10 +169,10 @@ in {
 			zoom_end_ratio = 0.8;
 			fade_in_begin_opacity = 0.5;
 			fade_out_begin_opacity = 0.8;
-			animation_duration_move = 250;
-			animation_duration_open = 200;
-			animation_duration_tag = 200;
-			animation_duration_close = 300;
+			animation_duration_move = 120;
+			animation_duration_open = 100;
+			animation_duration_tag = 100;
+			animation_duration_close = 140;
 			animation_duration_focus = 0;
 			animation_curve_open = "0.46,1.0,0.29,1";
 			animation_curve_move = "0.46,1.0,0.29,1";

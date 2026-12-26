@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 let
 	userUid = config.users.users.kyoko.uid;
@@ -30,6 +30,10 @@ in
 	};
 
 	systemd.services.virtchd.enable = false;
+
+	# Socket-activated only: libvirtd and guests start on first connection.
+	systemd.services.libvirtd.wantedBy = lib.mkForce [ ];
+	systemd.services.libvirt-guests.wantedBy = lib.mkForce [ ];
 
 	programs.virt-manager.enable = true;
 

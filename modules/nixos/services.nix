@@ -3,8 +3,12 @@
 	# CLI only (talks to tlp-pd over D-Bus); the PPD service itself stays off.
 	environment.systemPackages = [ pkgs.power-profiles-daemon ];
 
+	networking.modemmanager.enable = false;
+
 	services = {
 		upower.enable = true;
+		usbmuxd.enable = false;
+		logrotate.enable = false;
 		# TLP replaces PPD (asserted mutually exclusive upstream); services.tlp.pd
 		# keeps the PowerProfiles D-Bus API for DE profile switchers.
 		# Revert path: power-profiles-daemon.enable = true, tlp.enable = false.
