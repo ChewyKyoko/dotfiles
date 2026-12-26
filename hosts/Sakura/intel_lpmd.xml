@@ -2,8 +2,8 @@
 
 <!--
 Omarchy configuration for Intel Energy Optimizer (LPMD) on Meteor Lake (F6_M170).
-Enables WLT Proxy dynamic EPP/EPB switching in Balanced and Power-saver modes
-without cgroup cpuset confinement (Mode=-1). Inert unless passed via -c.
+WLT proxy disabled: TLP owns EPP policy (static per-profile values). lpmd keeps
+thread placement duties only. Inert unless passed via -c.
 -->
 
 <Configuration>
@@ -13,8 +13,8 @@ without cgroup cpuset confinement (Mode=-1). Inert unless passed via -c.
   <BalancedDef>0</BalancedDef>
   <PowersaverDef>0</PowersaverDef>
   <HfiLpmEnable>0</HfiLpmEnable>
-  <WLTHintEnable>1</WLTHintEnable>
-  <WLTProxyEnable>1</WLTProxyEnable>
+  <WLTHintEnable>0</WLTHintEnable>
+  <WLTProxyEnable>0</WLTProxyEnable>
   <HfiSuvEnable>0</HfiSuvEnable>
   <util_entry_threshold></util_entry_threshold>
   <util_exit_threshold></util_exit_threshold>

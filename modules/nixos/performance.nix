@@ -3,7 +3,6 @@
 	services.irqbalance.enable = false;
 
 	boot.kernel.sysctl = {
-		"vm.swappiness" = 10;
 		"vm.dirty_bytes" = 268435456;
 		"vm.dirty_background_bytes" = 67108864;
 		"vm.dirty_writeback_centisecs" = 1500;

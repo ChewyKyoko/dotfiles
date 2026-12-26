@@ -7,7 +7,10 @@
 	boot = {
 		kernelPackages = pkgs.linuxPackages_latest;
 		initrd.systemd.enable = true;
-		kernel.sysctl = {"vm.max_map_count" = 2147483642;};
+		kernel.sysctl = {
+			"vm.max_map_count" = 2147483642;
+			"vm.swappiness" = 100;
+		};
 		loader.systemd-boot.enable = true;
 		loader.systemd-boot.configurationLimit = 10;
 		loader.efi.canTouchEfiVariables = true;
@@ -44,11 +47,8 @@
 		TasksMax = 2048;
 	};
 
-	systemd.slices."system".sliceConfig = {
-		MemoryHigh = "3G";
-		MemoryMax = "4G";
-		TasksMax = 512;
-	};
+	# No caps on system.slice: every system service shares it, so a slice-wide
+	# MemoryMax OOMs unrelated daemons and can freeze the session.
 
 	systemd.user.slices."app".sliceConfig = {
 		TasksMax = 2048;
@@ -59,14 +59,10 @@
 		TasksMax = 1024;
 	};
 
-	systemd.user.slices."session".sliceConfig = {
+	systemd.slices."user-1000".sliceConfig = {
 		MemoryMin = "1G";
 		MemorySwapMax = "0";
-		CPUWeight = 500;
-		TasksMax = 2048;
 	};
-
-	systemd.slices."user-".sliceConfig.MemoryMin = "1G";
 	systemd.services."user@".serviceConfig.MemoryMin = "1G";
 
 	nix = {
@@ -135,18 +131,16 @@
 		fsType = "tmpfs";
 		options = [ "size=512M" "mode=1777" "nosuid" "nodev" ];
 	};
-	fileSystems."/var/log" = {
-		device = "none";
-		fsType = "tmpfs";
-		options = [ "size=64M" "mode=0755" "nosuid" "nodev" "noexec" ];
-	};
+	# /var/log stays on disk: journald persistent with caps below, logrotate on.
 
 	system.stateVersion = "26.05";
 
 	# Journal to tmpfs - fewer disk writes, logs survive until reboot.
 	# Capped so a log flood cannot exhaust RAM.
-	services.journald.storage = "volatile";
+	services.journald.storage = "persistent";
 	services.journald.extraConfig = ''
+		SystemMaxUse=512M
+		SystemKeepFree=1G
 		RuntimeMaxUse=64M
 		RuntimeKeepFree=16M
 	'';

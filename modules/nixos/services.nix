@@ -8,7 +8,6 @@
 	services = {
 		upower.enable = true;
 		usbmuxd.enable = false;
-		logrotate.enable = false;
 		# TLP replaces PPD (asserted mutually exclusive upstream); services.tlp.pd
 		# keeps the PowerProfiles D-Bus API for DE profile switchers.
 		# Revert path: power-profiles-daemon.enable = true, tlp.enable = false.

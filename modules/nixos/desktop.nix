@@ -85,7 +85,6 @@
 	};
 
 	security.rtkit.enable = true;
-	security.pam.services.swaylock = { };
 	security.pam.services.swaywardlock = { };
 
 	# Key-only SSH (herdr mobile app connects over SSH with its own key)
@@ -109,7 +108,6 @@
 	environment.systemPackages = [
 		pkgs.kdePackages.qtmultimedia
 		pkgs.kdePackages.qt5compat
-		pkgs.swaylock-effects
 	];
 
 	fonts.packages = with pkgs; [

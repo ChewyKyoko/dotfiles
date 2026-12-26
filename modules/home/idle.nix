@@ -40,38 +40,6 @@ in
 
 	xdg.configFile."swaywardlock/config.kdl".source = ../../dotfiles/swaywardlock/config.kdl;
 
-	xdg.configFile."swaylock/config".text = ''
-		image=${../../dotfiles/wallpapers/wallpaper.jpg}
-		scaling=fill
-		effect-blur=8x8
-		clock
-		indicator
-		timestr=%H:%M
-		datestr=%A, %d %B
-		font=Mononoki Nerd Font
-		font-size=48
-		text-color=c5c9c5ff
-		ring-color=8ba4b0ff
-		line-color=c5c9c5ff
-		inside-color=181616cc
-		inside-clear-color=181616cc
-		inside-caps-lock-color=c4b28acc
-		inside-ver-color=181616cc
-		inside-wrong-color=181616cc
-		key-hl-color=8ba4b0ff
-		ring-ver-color=8ba4b0ff
-		ring-wrong-color=c4746eff
-		ring-clear-color=625e5aff
-		separator-color=18161600
-		bs-hl-color=8ba4b0ff
-		caps-lock-key-hl-color=181616ff
-		indicator-radius=110
-		indicator-thickness=8
-		fade-in=0.2
-		grace=1
-		dumb-layout
-	'';
-
 	services.swayidle = {
 		enable = true;
 		# no -w: it would block the later timeouts while the lock screen is running.

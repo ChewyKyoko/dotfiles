@@ -31,9 +31,9 @@ in
 
 	systemd.services.virtchd.enable = false;
 
-	# Socket-activated only: libvirtd and guests start on first connection.
+	# Socket-activated only: libvirtd starts on first connection.
+	# libvirt-guests stays wanted: its ExecStop is the graceful guest shutdown hook.
 	systemd.services.libvirtd.wantedBy = lib.mkForce [ ];
-	systemd.services.libvirt-guests.wantedBy = lib.mkForce [ ];
 
 	programs.virt-manager.enable = true;
 
