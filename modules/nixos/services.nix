@@ -1,5 +1,8 @@
-{ ... }:
+{ pkgs, ... }:
 {
+	# CLI only (talks to tlp-pd over D-Bus); the PPD service itself stays off.
+	environment.systemPackages = [ pkgs.power-profiles-daemon ];
+
 	services = {
 		upower.enable = true;
 		# TLP replaces PPD (asserted mutually exclusive upstream); services.tlp.pd
