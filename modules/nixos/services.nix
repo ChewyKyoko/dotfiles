@@ -25,7 +25,9 @@
 				SOUND_POWER_SAVE_ON_BAT = 1;
 			};
 		};
-		thermald.enable = true;
+		# thermald 2.5.11 exits on this machine: unsupported CPU model 6:aa:4
+		# (Meteor Lake) and DYTC lapmode present. ThinkPad EC + platform_profile govern thermals here.
+		thermald.enable = false;
 		gvfs.enable = true;
 		gnome.gnome-keyring.enable = true;
 		pipewire = {
