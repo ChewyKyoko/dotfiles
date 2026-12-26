@@ -2,7 +2,29 @@
 {
 	services = {
 		upower.enable = true;
-		power-profiles-daemon.enable = true;
+		# TLP replaces PPD (asserted mutually exclusive upstream); services.tlp.pd
+		# keeps the PowerProfiles D-Bus API for DE profile switchers.
+		# Revert path: power-profiles-daemon.enable = true, tlp.enable = false.
+		power-profiles-daemon.enable = false;
+		tlp = {
+			enable = true;
+			pd.enable = true;
+			settings = {
+				PLATFORM_PROFILE_ON_AC = "balanced";
+				PLATFORM_PROFILE_ON_BAT = "low-power";
+				CPU_ENERGY_PERF_POLICY_ON_AC = "balance_performance";
+				CPU_ENERGY_PERF_POLICY_ON_BAT = "balance_power";
+				CPU_BOOST_ON_BAT = 0;
+				PCIE_ASPM_ON_AC = "default";
+				PCIE_ASPM_ON_BAT = "powersupersave";
+				RUNTIME_PM_ON_AC = "on";
+				RUNTIME_PM_ON_BAT = "auto";
+				USB_AUTOSUSPEND = 1;
+				WIFI_PWR_ON_AC = "off";
+				WIFI_PWR_ON_BAT = "on";
+				SOUND_POWER_SAVE_ON_BAT = 1;
+			};
+		};
 		thermald.enable = true;
 		gvfs.enable = true;
 		gnome.gnome-keyring.enable = true;
