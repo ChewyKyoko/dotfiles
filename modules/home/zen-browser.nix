@@ -192,7 +192,7 @@ in
 						printf '%s\n' '{"border":"#625e5a","outline":"#625e5a","font":"Mononoki Nerd Font"}' > $out/theme.json
 					'';
 					cfg = pkgs.writeText "caddy-pwnbox.conf" ''
-						http://127.0.0.1:8311 {
+						http://localhost:8311 {
 							root * ${styles}
 							encode gzip
 							file_server

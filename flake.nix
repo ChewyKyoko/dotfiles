@@ -47,6 +47,9 @@
       url = "github:sadjow/codex-cli-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    t3code = {
+      url = "github:clementpoiret/t3code-flake";
+    };
     # Community packaging of upstream Flea (thisisgm/flea) release binaries
     # in an FHS env. Its nixpkgs input follows ours; lockfile rev is the pin.
     nixarchy-flea = {
@@ -68,6 +71,7 @@
       herdr-app-nix,
       antigravity,
       codex-cli-nix,
+      t3code,
       nixarchy-flea,
       ...
   }:
@@ -86,6 +90,7 @@
           (final: prev: { herdr-app = herdr-app-nix.packages.${system}.herdr-app; herdr-core = herdr-app-nix.packages.${system}.herdr-core; })
           antigravity.overlays.default
           codex-cli-nix.overlays.default
+          t3code.overlays.default
           msnap.overlays.default
           nixarchy-flea.overlays.default
         ];

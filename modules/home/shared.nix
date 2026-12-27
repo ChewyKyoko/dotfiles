@@ -164,6 +164,14 @@ EOF
 		herdr-core
 		google-antigravity-cli
 		codex
+		(t3code.override {
+			enableAntigravity = true;
+			enableOpenCode = true;
+		})
+		(t3code-desktop.override {
+			enableAntigravity = true;
+			enableOpenCode = true;
+		})
 		msnap
 		jq               # JSON parsing (msnap dep)
 		libnotify        # notify-send (msnap dep)

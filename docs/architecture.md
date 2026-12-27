@@ -91,22 +91,20 @@ display manager (Wayland-only) and does not use themes.
 
 ## Power management
 
-`services.power-profiles-daemon.enable = true` in `modules/nixos/services.nix`
-exposes the standard PPD API to the bar widget and `powerprofilesctl`. Sakura
-also runs `intel-lpmd` (MTL WLT proxy, `hosts/Sakura/intel_lpmd.xml`); PPD owns
-EPP in practice. `battery_aware=false` (seeded in
-`modules/nixos/performance.nix`) keeps `balanced` at `balance_performance` on
-battery. Wrap games in `game-performance %command%` for the `performance`
-profile during play.
+`services.tlp.pd.enable = true` in `modules/nixos/services.nix` exposes the
+standard Power Profiles D-Bus API to the bar widget and `powerprofilesctl`;
+the standalone power-profiles-daemon service is disabled because TLP provides
+the API. Sakura also runs `intel-lpmd` (MTL WLT proxy,
+`hosts/Sakura/intel_lpmd.xml`). TLP owns EPP policy. Wrap games in
+`game-performance %command%` to select the `performance` profile during play
+and restore the previous profile afterward.
 
 ## Logging tradeoff
 
-`modules/nixos/base.nix` mounts `/var/log` as a 64M tmpfs and sets journald
-to `volatile` storage capped at 64M. `modules/nixos/security.nix` disables
-coredumps. Logs therefore do not survive a reboot: a boot failure or kernel
-panic cannot be debugged from the previous boot's journal. This is a chosen
-tradeoff for fewer disk writes; switch `services.journald.storage` to
-`persistent` if post-crash evidence is ever needed.
+`modules/nixos/base.nix` uses persistent journald storage, capped at 512M,
+with an additional 64M runtime journal cap. Logs survive reboots, subject to
+the configured size and free-space limits. `modules/nixos/security.nix`
+disables coredumps.
 
 ## Session behavior
 
