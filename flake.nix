@@ -43,6 +43,10 @@
       url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    codex-cli-nix = {
+      url = "github:sadjow/codex-cli-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # Community packaging of upstream Flea (thisisgm/flea) release binaries
     # in an FHS env. Its nixpkgs input follows ours; lockfile rev is the pin.
     nixarchy-flea = {
@@ -63,6 +67,7 @@
       opencode,
       herdr-app-nix,
       antigravity,
+      codex-cli-nix,
       nixarchy-flea,
       ...
   }:
@@ -80,6 +85,7 @@
           opencode.overlays.default
           (final: prev: { herdr-app = herdr-app-nix.packages.${system}.herdr-app; herdr-core = herdr-app-nix.packages.${system}.herdr-core; })
           antigravity.overlays.default
+          codex-cli-nix.overlays.default
           msnap.overlays.default
           nixarchy-flea.overlays.default
         ];

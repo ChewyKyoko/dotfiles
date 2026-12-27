@@ -163,6 +163,7 @@ EOF
 		herdr-app
 		herdr-core
 		google-antigravity-cli
+		codex
 		msnap
 		jq               # JSON parsing (msnap dep)
 		libnotify        # notify-send (msnap dep)
