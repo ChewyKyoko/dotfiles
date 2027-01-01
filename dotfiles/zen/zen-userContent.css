@@ -1,11 +1,11 @@
 @-moz-document url-prefix("about:") {
   :root {
-    --in-content-page-color: #c5c9c5 !important;
-    --color-accent-primary: #c5c9c5 !important;
-    --color-accent-primary-hover: #c5c9c5 !important;
-    --color-accent-primary-active: #8ea4a2 !important;
-    background-color: #181616 !important;
-    --in-content-page-background: #181616 !important;
+    --in-content-page-color: #c5c5c5 !important;
+    --color-accent-primary: #c5c5c5 !important;
+    --color-accent-primary-hover: #c5c5c5 !important;
+    --color-accent-primary-active: #bbbbbb !important;
+    background-color: #181818 !important;
+    --in-content-page-background: #181818 !important;
   }
 
   * {
@@ -17,80 +17,80 @@
 /* about:newtab and about:home */
 @-moz-document url("about:newtab"), url("about:home") {
   :root {
-    --newtab-background-color: #181616 !important;
-    --newtab-background-color-secondary: #625e5a !important;
-    --newtab-element-hover-color: #625e5a !important;
-    --newtab-text-primary-color: #c5c9c5 !important;
-    --newtab-wordmark-color: #c5c9c5 !important;
-    --newtab-primary-action-background: #c5c9c5 !important;
+    --newtab-background-color: #181818 !important;
+    --newtab-background-color-secondary: #5f5f5f !important;
+    --newtab-element-hover-color: #5f5f5f !important;
+    --newtab-text-primary-color: #c5c5c5 !important;
+    --newtab-wordmark-color: #c5c5c5 !important;
+    --newtab-primary-action-background: #c5c5c5 !important;
   }
 
   .icon {
-    color: #c5c9c5 !important;
+    color: #c5c5c5 !important;
   }
 
   .top-site-outer .search-topsite {
-    background-color: #8ea4a2 !important;
+    background-color: #bbbbbb !important;
   }
 }
 
 /* about:preferences */
 @-moz-document url-prefix("about:preferences") {
   :root {
-    --zen-colors-tertiary: #181616 !important;
-    --in-content-text-color: #c5c9c5 !important;
-    --link-color: #c5c9c5 !important;
-    --link-color-hover: #c5c9c5 !important;
-    --zen-colors-primary: #625e5a !important;
-    --in-content-box-background: #625e5a !important;
-    --zen-primary-color: #c5c9c5 !important;
+    --zen-colors-tertiary: #181818 !important;
+    --in-content-text-color: #c5c5c5 !important;
+    --link-color: #c5c5c5 !important;
+    --link-color-hover: #c5c5c5 !important;
+    --zen-colors-primary: #5f5f5f !important;
+    --in-content-box-background: #5f5f5f !important;
+    --zen-primary-color: #c5c5c5 !important;
   }
 
   groupbox, moz-card {
-    background: #181616 !important;
+    background: #181818 !important;
   }
 
   button,
   groupbox menulist {
-    background: #625e5a !important;
-    color: #c5c9c5 !important;
+    background: #5f5f5f !important;
+    color: #c5c5c5 !important;
   }
 
   .main-content {
-    background-color: #181616 !important;
+    background-color: #181818 !important;
   }
 }
 
 /* about:addons */
 @-moz-document url-prefix("about:addons") {
   :root {
-    --zen-dark-color-mix-base: #181616 !important;
-    --background-color-box: #181616 !important;
+    --zen-dark-color-mix-base: #181818 !important;
+    --background-color-box: #181818 !important;
   }
 }
 
 /* about:protections */
 @-moz-document url-prefix("about:protections") {
   :root {
-    --zen-primary-color: #181616 !important;
-    --social-color: #c5c9c5 !important;
-    --coockie-color: #8ea4a2 !important;
-    --fingerprinter-color: #c8c093 !important;
-    --cryptominer-color: #c5c9c5 !important;
-    --tracker-color: #c8c093 !important;
-    --in-content-primary-button-background-hover: #c5c9c5 !important;
-    --in-content-primary-button-text-color-hover: #181616 !important;
-    --in-content-primary-button-background: #625e5a !important;
-    --in-content-primary-button-text-color: #c5c9c5 !important;
+    --zen-primary-color: #181818 !important;
+    --social-color: #c5c5c5 !important;
+    --coockie-color: #bbbbbb !important;
+    --fingerprinter-color: #d0d0d0 !important;
+    --cryptominer-color: #c5c5c5 !important;
+    --tracker-color: #d0d0d0 !important;
+    --in-content-primary-button-background-hover: #c5c5c5 !important;
+    --in-content-primary-button-text-color-hover: #181818 !important;
+    --in-content-primary-button-background: #5f5f5f !important;
+    --in-content-primary-button-text-color: #c5c5c5 !important;
   }
 
   .card {
-    background-color: #625e5a !important;
+    background-color: #5f5f5f !important;
   }
 }
 
 /* Flat borders across content, matching the pwnbox flat look */
 * {
-  border-color: #625e5a !important;
-  outline-color: #282727 !important;
+  border-color: #5f5f5f !important;
+  outline-color: #2c2c2c !important;
 }

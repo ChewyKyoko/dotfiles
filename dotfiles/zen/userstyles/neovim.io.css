@@ -13,53 +13,53 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
-      --fg-color: #c5c9c5;
-      --inverse-fg-color: #262424;
-      --bg-color: #181616;
-      --accent-bg-color: #181616;
-      --link-color: #c5c9c5;
-      --accent-color: #c5c9c5;
-      --border-color: #c5c9c5;
-      --code-color: #c5c9c5;
-      --bs-btn-active-color: #181616;
-      --tag-color: #c5c9c5;
-      --docsearch-container-background: rgba(240, 240, 1, 0.3);
-      --docsearch-modal-background: #181616;
-      --docsearch-highlight-color: #c5c9c5;
-      --docsearch-logo-color: #c5c9c5;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
+      --fg-color: #c8c8c8;
+      --inverse-fg-color: #242424;
+      --bg-color: #161616;
+      --accent-bg-color: #161616;
+      --link-color: #c8c8c8;
+      --accent-color: #c8c8c8;
+      --border-color: #c8c8c8;
+      --code-color: #c8c8c8;
+      --bs-btn-active-color: #161616;
+      --tag-color: #c8c8c8;
+      --docsearch-container-background: rgba(223, 223, 223, 0.3);
+      --docsearch-modal-background: #161616;
+      --docsearch-highlight-color: #c8c8c8;
+      --docsearch-logo-color: #c8c8c8;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root a:not([class]) {
       text-decoration-color: var(--link-color);
@@ -69,33 +69,33 @@
       color: var(--link-color);
     }
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#a)"] {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#b)"],
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#c)"] {
-      fill: #c8c093;
+      fill: #bebebe;
     }
-    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444"] path {
-      fill: #c5c9c5;
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444444"] path {
+      fill: #c8c8c8;
     }
     :root .btn {
-      color: #181616;
-      background: linear-gradient(#c5c9c5 0% 95%, #cbcb0d 95% 100%);
+      color: #161616;
+      background: linear-gradient(#c8c8c8 0% 95%, #bdbdbd 95% 100%);
     }
     :root .btn:hover,
     :root .btn:focus {
-      box-shadow: 0 0 10px #c5c9c5;
-      outline-color: #c5c9c5;
+      box-shadow: 0 0 10px #c8c8c8;
+      outline-color: #c8c8c8;
     }
     :root code,
     :root code.hljs,
     :root pre,
     :root samp {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .generator-stats {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .DocSearch-Logo .cls-1,
     :root .DocSearch-Logo .cls-2 {
@@ -105,53 +105,53 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
-      --fg-color: #c5c9c5;
-      --inverse-fg-color: #262424;
-      --bg-color: #181616;
-      --accent-bg-color: #181616;
-      --link-color: #c5c9c5;
-      --accent-color: #c5c9c5;
-      --border-color: #c5c9c5;
-      --code-color: #c5c9c5;
-      --bs-btn-active-color: #181616;
-      --tag-color: #c5c9c5;
-      --docsearch-container-background: rgba(240, 240, 1, 0.3);
-      --docsearch-modal-background: #181616;
-      --docsearch-highlight-color: #c5c9c5;
-      --docsearch-logo-color: #c5c9c5;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
+      --fg-color: #c8c8c8;
+      --inverse-fg-color: #242424;
+      --bg-color: #161616;
+      --accent-bg-color: #161616;
+      --link-color: #c8c8c8;
+      --accent-color: #c8c8c8;
+      --border-color: #c8c8c8;
+      --code-color: #c8c8c8;
+      --bs-btn-active-color: #161616;
+      --tag-color: #c8c8c8;
+      --docsearch-container-background: rgba(223, 223, 223, 0.3);
+      --docsearch-modal-background: #161616;
+      --docsearch-highlight-color: #c8c8c8;
+      --docsearch-logo-color: #c8c8c8;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root a:not([class]) {
       text-decoration-color: var(--link-color);
@@ -161,33 +161,33 @@
       color: var(--link-color);
     }
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#a)"] {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#b)"],
     :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#c)"] {
-      fill: #c8c093;
+      fill: #bebebe;
     }
-    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444"] path {
-      fill: #c5c9c5;
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444444"] path {
+      fill: #c8c8c8;
     }
     :root .btn {
-      color: #181616;
-      background: linear-gradient(#c5c9c5 0% 95%, #cbcb0d 95% 100%);
+      color: #161616;
+      background: linear-gradient(#c8c8c8 0% 95%, #bdbdbd 95% 100%);
     }
     :root .btn:hover,
     :root .btn:focus {
-      box-shadow: 0 0 10px #c5c9c5;
-      outline-color: #c5c9c5;
+      box-shadow: 0 0 10px #c8c8c8;
+      outline-color: #c8c8c8;
     }
     :root code,
     :root code.hljs,
     :root pre,
     :root samp {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .generator-stats {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .DocSearch-Logo .cls-1,
     :root .DocSearch-Logo .cls-2 {

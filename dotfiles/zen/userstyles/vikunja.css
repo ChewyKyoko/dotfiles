@@ -19,34 +19,34 @@
     --primary-dark-l: 52.35294118% !important;
     --primary-invert-l: 52.35294118% !important;
     --grey-100-hsl: 60 98.34710744% 47.45098039%;
-    --site-background: #181616;
-    --content-heading-color: #c5c9c5;
-    --card-header-color: #c5c9c5;
-    --card-color: #c5c9c5;
-    --body-color: #c5c9c5;
-    --label-color: #c5c9c5;
-    --strong-color: #c5c9c5;
-    --primary: #c5c9c5;
-    --primary-invert: #181616;
-    --switch-view-color: #181616;
-    --input-background-color: #181616;
-    --input-icon-color: #c5c9c5;
-    --table-row-hover-background-color: #181616;
-    --table-head-cell-color: #c5c9c5;
-    --input-border-color: #262424;
-    --link-hover: #c5c9c5;
-    --white: #181616;
-    --grey: #262424;
-    --card-content-background-color: #181616;
-    --success: #c8c093;
-    --danger: #a292a3;
-    --warning: #c8c093;
-    --text: #c5c9c5;
-    --text-strong: #c5c9c5;
-    --button-text-hover-background-color: #181616;
-    --table-striped-row-even-background-color: #181616;
-    --code-background: #181616;
-    --code: #c5c9c5;
+    --site-background: #161616;
+    --content-heading-color: #c8c8c8;
+    --card-header-color: #c8c8c8;
+    --card-color: #c8c8c8;
+    --body-color: #c8c8c8;
+    --label-color: #c8c8c8;
+    --strong-color: #c8c8c8;
+    --primary: #c8c8c8;
+    --primary-invert: #161616;
+    --switch-view-color: #161616;
+    --input-background-color: #161616;
+    --input-icon-color: #c8c8c8;
+    --table-row-hover-background-color: #161616;
+    --table-head-cell-color: #c8c8c8;
+    --input-border-color: #242424;
+    --link-hover: #c8c8c8;
+    --white: #161616;
+    --grey: #242424;
+    --card-content-background-color: #161616;
+    --success: #bebebe;
+    --danger: #979797;
+    --warning: #bebebe;
+    --text: #c8c8c8;
+    --text-strong: #c8c8c8;
+    --button-text-hover-background-color: #161616;
+    --table-striped-row-even-background-color: #161616;
+    --code-background: #161616;
+    --code: #c8c8c8;
     /* Gantt */
     /* Kaban */
     /* Command Palette */
@@ -55,214 +55,214 @@
     /* Vue Notifications */
   }
   :root.dark ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.dark input::placeholder,
   :root.dark textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.dark body,
   :root.dark div#app,
   :root.dark header,
   :root.dark aside.menu-container,
   :root.dark footer.card-footer {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root.dark svg.llama-cool > circle,
-  :root.dark svg.logo > path[fill="#196aff"] {
-    fill: #c5c9c5;
+  :root.dark svg.logo > path[fill="#646464"] {
+    fill: #c8c8c8;
   }
   :root.dark svg.logo,
   :root.dark h1,
   :root.dark .action-heading,
   :root.dark .subtitle a,
   :root.dark .project-menu-title {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.dark p.nothing,
   :root.dark .has-text-grey-light {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.dark h1.title.task-id,
   :root.dark div.detail-title,
   :root.dark div.detail-title span {
-    color: #262424;
+    color: #242424;
   }
   :root.dark button {
     box-shadow: none !important;
   }
   :root.dark button.is-danger {
-    color: #a292a3 !important;
+    color: #979797 !important;
     background: none;
   }
   :root.dark button.is-danger:hover {
-    background: #a292a3 !important;
-    color: #262424 !important;
+    background: #979797 !important;
+    color: #242424 !important;
   }
   :root.dark button.is-danger:active {
-    background: #c2c20c !important;
-    color: #262424 !important;
+    background: #b5b5b5 !important;
+    color: #242424 !important;
   }
   :root.dark .has-text-danger {
-    --has-text-hover-color: #a292a3;
+    --has-text-hover-color: #979797;
   }
   :root.dark button.is-success {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root.dark button.is-success:hover {
-    background: #c8c093 !important;
-    color: #262424 !important;
+    background: #bebebe !important;
+    color: #242424 !important;
   }
   :root.dark button.is-success:active {
-    background: #c5c50d !important;
+    background: #b8b8b8 !important;
   }
   :root.dark .base-button.is-primary {
-    color: #181616;
+    color: #161616;
   }
   :root.dark .base-button.is-primary:hover {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root.dark .base-button.is-primary:active {
-    background: #cbcb0d;
+    background: #bdbdbd;
   }
   :root.dark .base-button.is-primary span.icon {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   :root.dark button.base-button:not(.is-primary) {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.dark div.action-buttons > button:hover,
   :root.dark button.search-result-button:hover,
   :root.dark .button.is-text:active,
   :root.dark .single-task:hover {
-    background: #181616;
+    background: #161616;
   }
   :root.dark p.is-editor-empty::before {
-    color: #262424;
+    color: #242424;
   }
   :root.dark header > button.base-button.menu-button::before,
   :root.dark header > button.base-button.menu-button::after {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root.dark .menu .menu-list li > a,
   :root.dark .menu .menu-list li > a > span {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.dark .menu .menu-list li > a.router-link-active {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.dark .menu .menu-list li:hover {
-    background: #181616;
+    background: #161616;
   }
   :root.dark a.base-button.menu-bottom-link {
-    color: #262424;
+    color: #242424;
   }
   :root.dark a.base-button.menu-bottom-link:hover {
-    color: #393836;
+    color: #383838;
   }
   :root.dark div.is-done {
-    background: #c8c093;
-    color: #262424;
+    background: #bebebe;
+    color: #242424;
   }
   :root.dark div.tiptap__editor a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.dark div.tiptap__editor pre,
   :root.dark div.tiptap__editor code {
-    background: #262424;
-    color: #c5c9c5;
+    background: #242424;
+    color: #c8c8c8;
   }
   :root.dark blockquote,
   :root.dark hr {
-    background: #262424;
+    background: #242424;
   }
   :root.dark emoji-picker {
-    --background: #262424;
-    --border-color: #262424;
-    --button-hover-background: #262424;
-    --input-border-color: #262424;
-    scrollbar-color: #262424 #262424 !important;
+    --background: #242424;
+    --border-color: #242424;
+    --button-hover-background: #242424;
+    --input-border-color: #242424;
+    scrollbar-color: #242424 #242424 !important;
   }
   :root.dark .reaction-button.current-user-has-reacted {
-    border-color: #c5c9c5;
-    background: rgba(240, 240, 27, 0.3);
+    border-color: #c8c8c8;
+    background: rgba(225, 225, 225, 0.3);
   }
   :root.dark p.created {
-    color: #262424;
+    color: #242424;
   }
   :root.dark .progress-bar {
-    --progress-bar-background-color: #181616;
-    --progress-value-background-color: #c5c9c5;
+    --progress-bar-background-color: #161616;
+    --progress-value-background-color: #c8c8c8;
   }
   :root.dark .loader-container.is-loading::after {
-    --loader-border-color: #c5c9c5;
+    --loader-border-color: #c8c8c8;
   }
   :root.dark div.gantt-container {
-    --grey-300: #262424;
+    --grey-300: #242424;
   }
   :root.dark div.g-gantt-chart .g-upper-timeunit,
   :root.dark div.g-gantt-chart .g-timeunit {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.dark div.g-gantt-chart .g-timeunit .today {
-    color: #262424;
+    color: #242424;
   }
   :root.dark div.g-gantt-chart .g-gantt-row {
-    background: #181616;
+    background: #161616;
   }
   :root.dark div.g-gantt-chart div.g-gantt-bar div.g-gantt-bar-label > div {
-    color: #262424;
+    color: #242424;
   }
   :root.dark div.g-gantt-chart div.g-gantt-bar .g-gantt-bar-handle-left,
   :root.dark div.g-gantt-chart div.g-gantt-bar .g-gantt-bar-handle-right {
-    background: #cbcb0d;
+    background: #bdbdbd;
   }
   :root.dark div.bucket-header,
   :root.dark div.task-item,
   :root.dark div.bucket-footer,
   :root.dark div.bucket > button.base-button {
-    background: #181616;
+    background: #161616;
   }
   :root.dark div.task-item > .task {
-    background: #181616;
+    background: #161616;
   }
   :root.dark div.task-item > .task span.priority-label {
-    background: #262424;
+    background: #242424;
   }
   :root.dark span.result-title,
   :root.dark div.active-cmd.tag {
-    background: #181616;
+    background: #161616;
   }
   :root.dark kbd {
-    color: #c5c9c5;
-    border-color: #262424;
-    background: #181616;
+    color: #c8c8c8;
+    border-color: #242424;
+    background: #161616;
   }
   :root.dark div.message-wrapper > div.message.info {
-    background: #181616;
+    background: #161616;
   }
   :root.dark div.v-popper__inner {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   :root.dark div.v-popper__arrow-outer {
-    border-color: #181616;
+    border-color: #161616;
   }
   :root.dark .modal-mask span,
   :root.dark .modal-mask p,
   :root.dark .modal-mask strong {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.dark .vue-notification {
-    color: #262424 !important;
+    color: #242424 !important;
   }
   :root.dark .vue-notification button {
     background: none;
-    color: #262424 !important;
+    color: #242424 !important;
   }
   :root.dark .vue-notification.success {
-    background: #c8c093;
-    border-left-color: #dddd0e;
+    background: #bebebe;
+    border-left-color: #cecece;
   }
   :root.light {
     color-scheme: light;
@@ -273,34 +273,34 @@
     --primary-dark-l: 52.35294118% !important;
     --primary-invert-l: 52.35294118% !important;
     --grey-100-hsl: 60 98.34710744% 47.45098039%;
-    --site-background: #181616;
-    --content-heading-color: #c5c9c5;
-    --card-header-color: #c5c9c5;
-    --card-color: #c5c9c5;
-    --body-color: #c5c9c5;
-    --label-color: #c5c9c5;
-    --strong-color: #c5c9c5;
-    --primary: #c5c9c5;
-    --primary-invert: #181616;
-    --switch-view-color: #181616;
-    --input-background-color: #181616;
-    --input-icon-color: #c5c9c5;
-    --table-row-hover-background-color: #181616;
-    --table-head-cell-color: #c5c9c5;
-    --input-border-color: #262424;
-    --link-hover: #c5c9c5;
-    --white: #181616;
-    --grey: #262424;
-    --card-content-background-color: #181616;
-    --success: #c8c093;
-    --danger: #a292a3;
-    --warning: #c8c093;
-    --text: #c5c9c5;
-    --text-strong: #c5c9c5;
-    --button-text-hover-background-color: #181616;
-    --table-striped-row-even-background-color: #181616;
-    --code-background: #181616;
-    --code: #c5c9c5;
+    --site-background: #161616;
+    --content-heading-color: #c8c8c8;
+    --card-header-color: #c8c8c8;
+    --card-color: #c8c8c8;
+    --body-color: #c8c8c8;
+    --label-color: #c8c8c8;
+    --strong-color: #c8c8c8;
+    --primary: #c8c8c8;
+    --primary-invert: #161616;
+    --switch-view-color: #161616;
+    --input-background-color: #161616;
+    --input-icon-color: #c8c8c8;
+    --table-row-hover-background-color: #161616;
+    --table-head-cell-color: #c8c8c8;
+    --input-border-color: #242424;
+    --link-hover: #c8c8c8;
+    --white: #161616;
+    --grey: #242424;
+    --card-content-background-color: #161616;
+    --success: #bebebe;
+    --danger: #979797;
+    --warning: #bebebe;
+    --text: #c8c8c8;
+    --text-strong: #c8c8c8;
+    --button-text-hover-background-color: #161616;
+    --table-striped-row-even-background-color: #161616;
+    --code-background: #161616;
+    --code: #c8c8c8;
     /* Gantt */
     /* Kaban */
     /* Command Palette */
@@ -309,213 +309,213 @@
     /* Vue Notifications */
   }
   :root.light ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.light input::placeholder,
   :root.light textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.light body,
   :root.light div#app,
   :root.light header,
   :root.light aside.menu-container,
   :root.light footer.card-footer {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root.light svg.llama-cool > circle,
-  :root.light svg.logo > path[fill="#196aff"] {
-    fill: #c5c9c5;
+  :root.light svg.logo > path[fill="#646464"] {
+    fill: #c8c8c8;
   }
   :root.light svg.logo,
   :root.light h1,
   :root.light .action-heading,
   :root.light .subtitle a,
   :root.light .project-menu-title {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.light p.nothing,
   :root.light .has-text-grey-light {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.light h1.title.task-id,
   :root.light div.detail-title,
   :root.light div.detail-title span {
-    color: #262424;
+    color: #242424;
   }
   :root.light button {
     box-shadow: none !important;
   }
   :root.light button.is-danger {
-    color: #a292a3 !important;
+    color: #979797 !important;
     background: none;
   }
   :root.light button.is-danger:hover {
-    background: #a292a3 !important;
-    color: #262424 !important;
+    background: #979797 !important;
+    color: #242424 !important;
   }
   :root.light button.is-danger:active {
-    background: #c2c20c !important;
-    color: #262424 !important;
+    background: #b5b5b5 !important;
+    color: #242424 !important;
   }
   :root.light .has-text-danger {
-    --has-text-hover-color: #a292a3;
+    --has-text-hover-color: #979797;
   }
   :root.light button.is-success {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root.light button.is-success:hover {
-    background: #c8c093 !important;
-    color: #262424 !important;
+    background: #bebebe !important;
+    color: #242424 !important;
   }
   :root.light button.is-success:active {
-    background: #c5c50d !important;
+    background: #b8b8b8 !important;
   }
   :root.light .base-button.is-primary {
-    color: #181616;
+    color: #161616;
   }
   :root.light .base-button.is-primary:hover {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root.light .base-button.is-primary:active {
-    background: #cbcb0d;
+    background: #bdbdbd;
   }
   :root.light .base-button.is-primary span.icon {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   :root.light button.base-button:not(.is-primary) {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.light div.action-buttons > button:hover,
   :root.light button.search-result-button:hover,
   :root.light .button.is-text:active,
   :root.light .single-task:hover {
-    background: #181616;
+    background: #161616;
   }
   :root.light p.is-editor-empty::before {
-    color: #262424;
+    color: #242424;
   }
   :root.light header > button.base-button.menu-button::before,
   :root.light header > button.base-button.menu-button::after {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root.light .menu .menu-list li > a,
   :root.light .menu .menu-list li > a > span {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.light .menu .menu-list li > a.router-link-active {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.light .menu .menu-list li:hover {
-    background: #181616;
+    background: #161616;
   }
   :root.light a.base-button.menu-bottom-link {
-    color: #262424;
+    color: #242424;
   }
   :root.light a.base-button.menu-bottom-link:hover {
-    color: #393836;
+    color: #383838;
   }
   :root.light div.is-done {
-    background: #c8c093;
-    color: #262424;
+    background: #bebebe;
+    color: #242424;
   }
   :root.light div.tiptap__editor a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.light div.tiptap__editor pre,
   :root.light div.tiptap__editor code {
-    background: #262424;
-    color: #c5c9c5;
+    background: #242424;
+    color: #c8c8c8;
   }
   :root.light blockquote,
   :root.light hr {
-    background: #262424;
+    background: #242424;
   }
   :root.light emoji-picker {
-    --background: #262424;
-    --border-color: #262424;
-    --button-hover-background: #262424;
-    --input-border-color: #262424;
-    scrollbar-color: #262424 #262424 !important;
+    --background: #242424;
+    --border-color: #242424;
+    --button-hover-background: #242424;
+    --input-border-color: #242424;
+    scrollbar-color: #242424 #242424 !important;
   }
   :root.light .reaction-button.current-user-has-reacted {
-    border-color: #c5c9c5;
-    background: rgba(240, 240, 27, 0.3);
+    border-color: #c8c8c8;
+    background: rgba(225, 225, 225, 0.3);
   }
   :root.light p.created {
-    color: #262424;
+    color: #242424;
   }
   :root.light .progress-bar {
-    --progress-bar-background-color: #181616;
-    --progress-value-background-color: #c5c9c5;
+    --progress-bar-background-color: #161616;
+    --progress-value-background-color: #c8c8c8;
   }
   :root.light .loader-container.is-loading::after {
-    --loader-border-color: #c5c9c5;
+    --loader-border-color: #c8c8c8;
   }
   :root.light div.gantt-container {
-    --grey-300: #262424;
+    --grey-300: #242424;
   }
   :root.light div.g-gantt-chart .g-upper-timeunit,
   :root.light div.g-gantt-chart .g-timeunit {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.light div.g-gantt-chart .g-timeunit .today {
-    color: #262424;
+    color: #242424;
   }
   :root.light div.g-gantt-chart .g-gantt-row {
-    background: #181616;
+    background: #161616;
   }
   :root.light div.g-gantt-chart div.g-gantt-bar div.g-gantt-bar-label > div {
-    color: #262424;
+    color: #242424;
   }
   :root.light div.g-gantt-chart div.g-gantt-bar .g-gantt-bar-handle-left,
   :root.light div.g-gantt-chart div.g-gantt-bar .g-gantt-bar-handle-right {
-    background: #cbcb0d;
+    background: #bdbdbd;
   }
   :root.light div.bucket-header,
   :root.light div.task-item,
   :root.light div.bucket-footer,
   :root.light div.bucket > button.base-button {
-    background: #181616;
+    background: #161616;
   }
   :root.light div.task-item > .task {
-    background: #181616;
+    background: #161616;
   }
   :root.light div.task-item > .task span.priority-label {
-    background: #262424;
+    background: #242424;
   }
   :root.light span.result-title,
   :root.light div.active-cmd.tag {
-    background: #181616;
+    background: #161616;
   }
   :root.light kbd {
-    color: #c5c9c5;
-    border-color: #262424;
-    background: #181616;
+    color: #c8c8c8;
+    border-color: #242424;
+    background: #161616;
   }
   :root.light div.message-wrapper > div.message.info {
-    background: #181616;
+    background: #161616;
   }
   :root.light div.v-popper__inner {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   :root.light div.v-popper__arrow-outer {
-    border-color: #181616;
+    border-color: #161616;
   }
   :root.light .modal-mask span,
   :root.light .modal-mask p,
   :root.light .modal-mask strong {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root.light .vue-notification {
-    color: #262424 !important;
+    color: #242424 !important;
   }
   :root.light .vue-notification button {
     background: none;
-    color: #262424 !important;
+    color: #242424 !important;
   }
   :root.light .vue-notification.success {
-    background: #c8c093;
-    border-left-color: #dddd0e;
+    background: #bebebe;
+    border-left-color: #cecece;
   }
 }

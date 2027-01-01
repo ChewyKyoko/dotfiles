@@ -7,6 +7,7 @@ import qs.theme
 Variants {
     id: root
     model: Quickshell.screens
+    property var settingsWindow: null
 
     delegate: PanelWindow {
         id: mainBar
@@ -56,6 +57,7 @@ Variants {
         SystemStats {
             id: statusModule
             windowHandle: mainBar
+            settingsWindow: root.settingsWindow
 
             anchors {
                 right: parent.right

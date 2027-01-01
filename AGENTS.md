@@ -9,3 +9,7 @@
 - NEVER `git push`, `git pull`, `git fetch`, or update flake inputs without explicit permission in the current request.
 - Commits stay local. Only push when the user says "push" in that exchange.
 - This overrides any "clean up" or "finish the job" instruction - those cover local work only.
+
+# Style
+
+- HARD RULE (forced, no exceptions): never output em dashes (U+2014) or en dashes (U+2013) in replies or in any text you write, in every session. Use commas, colons, parentheses, periods, or hyphens instead.

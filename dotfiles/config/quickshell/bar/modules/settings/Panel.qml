@@ -13,6 +13,7 @@ Item {
   id: root
 
   required property var bar
+  property var settingsHost: null
 
   property string panelId: ""
   property int panelWidth: 360
@@ -37,14 +38,14 @@ Item {
 
   Behavior on shown {
     NumberAnimation {
-      duration: root.opened ? 220 : 170
+      duration: root.opened ? 160 : 120
       easing.type: Easing.OutCubic
     }
   }
 
   Behavior on fade {
     NumberAnimation {
-      duration: root.opened ? 200 : 150
+      duration: root.opened ? 140 : 110
       easing.type: Easing.OutCubic
     }
   }
@@ -135,7 +136,9 @@ Item {
       border.color: Theme.outline_variant
       border.width: 1
       opacity: root.fade
-      transform: Translate { y: (1 - root.shown) * -8 }
+      scale: 0.97 + 0.03 * root.shown
+      transformOrigin: Item.Top
+      transform: Translate { y: (1 - root.shown) * -10 }
 
       Item {
         id: contentWrap
@@ -163,8 +166,19 @@ Item {
             active: root.warmed
 
             onLoaded: {
-              if (item)
+              if (item) {
                 item.anchors.fill = contentLoader
+                if ("openSettingsRequested" in item) {
+                  item.openSettingsRequested.connect(function(page) {
+                    root.hide()
+                    if (root.settingsHost && root.settingsHost.openPage) {
+                      root.settingsHost.openPage(page)
+                    } else {
+                      Quickshell.execDetached(["quickshell", "--config", "quickshell", "ipc", "call", "connectivitySettings", "open", page || "wifi"])
+                    }
+                  })
+                }
+              }
             }
           }
         }

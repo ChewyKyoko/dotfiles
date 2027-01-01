@@ -15,187 +15,187 @@
     /* Snapchat applies the variables (overrides?) to specific elements so we need to apply to every element (with high specificity) to override those. */
   }
   :root[theme="dark"] ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root[theme="dark"] input::placeholder,
   :root[theme="dark"] textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root[theme="dark"],
   :root[theme="dark"] body > main#root * {
-    --sigMain: #181616;
-    --sigSurface: #181616;
-    --sigSurfaceRGB: 240, 240, 2;
-    --sigAboveSurface: #181616;
-    --sigSurfaceDown: #181616;
-    --sigSubscreen: #181616;
-    --sigTextField: #181616;
-    --sigDivider: #262424;
-    --sigDividerLight: #262424;
-    --sigColorBackgroundBorder: #262424;
-    --sigBackgroundPrimary: #181616;
-    --sigBackgroundSecondary: #181616;
-    --sigBackgroundSecondaryHover: #d7d702;
-    --sigBackgroundTertiary: #181616;
-    --sigBackgroundMessageHover: #282727;
-    --sigBackgroundMessageSaved: #262424;
-    --sigBackgroundMessageSavedHover: #393836;
+    --sigMain: #161616;
+    --sigSurface: #161616;
+    --sigSurfaceRGB: 223,223,223;
+    --sigAboveSurface: #161616;
+    --sigSurfaceDown: #161616;
+    --sigSubscreen: #161616;
+    --sigTextField: #161616;
+    --sigDivider: #242424;
+    --sigDividerLight: #242424;
+    --sigColorBackgroundBorder: #242424;
+    --sigBackgroundPrimary: #161616;
+    --sigBackgroundSecondary: #161616;
+    --sigBackgroundSecondaryHover: #c8c8c8;
+    --sigBackgroundTertiary: #161616;
+    --sigBackgroundMessageHover: #272727;
+    --sigBackgroundMessageSaved: #242424;
+    --sigBackgroundMessageSavedHover: #383838;
     --sigOverlay: rgba(140, 140, 140, 0.4);
     --sigOverlayHover: rgba(140, 140, 140, 0.35);
-    --sigBrandSecondary: #c5c9c5;
+    --sigBrandSecondary: #c8c8c8;
     --sigObject: rgba(255, 255, 255, 0.05);
-    --sigTextPrimary: #c5c9c5;
-    --sigButtonOnPrimary: #181616;
-    --sigTextSecondary: #625e5a;
-    --sigButtonOnSecondary: #625e5a;
-    --sigTextTertiary: #c5c9c5;
-    --sigButtonOnTertiary: #c5c9c5;
-    --sigTextNegative: #a292a3;
-    --sigButtonOnSuccess: #181616;
-    --sigButtonOnError: #181616;
-    --sigButtonOnNegative: #181616;
-    --sigButtonOnChatSurfaceCalling: #181616;
-    --sigTextPlayer: #181616;
-    --sigButtonGreyHover: #d8d80b;
-    --sigButtonGreyActive: #c9c90a;
-    --sigButtonPrimary: #c5c9c5;
-    --sigButtonPrimaryHover: #e3e30f;
-    --sigButtonPrimaryActive: #d4d40e;
-    --sigButtonSecondary: #262424;
-    --sigButtonSecondaryHover: #282727;
-    --sigButtonSecondaryActive: #393836;
-    --sigButtonNegative: #a292a3;
-    --sigButtonError: #a292a3;
-    --sigButtonErrorHover: #dada0e;
-    --sigButtonSuccess: #c8c093;
-    --sigButtonSuccessHover: #dddd0e;
-    --sigIconCalling: #c8c093;
-    --sigIconCallingHover: #dddd0e;
-    --sigChatSurfaceCalling: #c8c093;
-    --sigChatSurfaceCallingDisabled: #95950a;
-    --sigChatSurfaceCallingHover: #dddd0e;
-    --sigChat: #c5c9c5;
-    --sigChatIcon: #c5c9c5;
-    --sigSnapWithoutSound: #a292a3;
-    --sigSnapWithSound: #c5c9c5;
+    --sigTextPrimary: #c8c8c8;
+    --sigButtonOnPrimary: #161616;
+    --sigTextSecondary: #5f5f5f;
+    --sigButtonOnSecondary: #5f5f5f;
+    --sigTextTertiary: #c8c8c8;
+    --sigButtonOnTertiary: #c8c8c8;
+    --sigTextNegative: #979797;
+    --sigButtonOnSuccess: #161616;
+    --sigButtonOnError: #161616;
+    --sigButtonOnNegative: #161616;
+    --sigButtonOnChatSurfaceCalling: #161616;
+    --sigTextPlayer: #161616;
+    --sigButtonGreyHover: #c9c9c9;
+    --sigButtonGreyActive: #bbbbbb;
+    --sigButtonPrimary: #c8c8c8;
+    --sigButtonPrimaryHover: #d4d4d4;
+    --sigButtonPrimaryActive: #c6c6c6;
+    --sigButtonSecondary: #242424;
+    --sigButtonSecondaryHover: #272727;
+    --sigButtonSecondaryActive: #383838;
+    --sigButtonNegative: #979797;
+    --sigButtonError: #979797;
+    --sigButtonErrorHover: #cbcbcb;
+    --sigButtonSuccess: #bebebe;
+    --sigButtonSuccessHover: #cecece;
+    --sigIconCalling: #bebebe;
+    --sigIconCallingHover: #cecece;
+    --sigChatSurfaceCalling: #bebebe;
+    --sigChatSurfaceCallingDisabled: #8b8b8b;
+    --sigChatSurfaceCallingHover: #cecece;
+    --sigChat: #c8c8c8;
+    --sigChatIcon: #c8c8c8;
+    --sigSnapWithoutSound: #979797;
+    --sigSnapWithSound: #c8c8c8;
   }
-  :root[theme="dark"] button[title="New Chat"] path[fill="#fff"],
-  :root[theme="dark"] [id*="downshift-"] a path[fill="#fff"],
-  :root[theme="dark"] [aria-label="Unselect chosen user"] path[fill="#fff"] {
-    fill: #181616;
+  :root[theme="dark"] button[title="New Chat"] path[fill="#ffffff"],
+  :root[theme="dark"] [id*="downshift-"] a path[fill="#ffffff"],
+  :root[theme="dark"] [aria-label="Unselect chosen user"] path[fill="#ffffff"] {
+    fill: #161616;
   }
-  :root[theme="dark"] button[title="New Chat"] path[fill="#51B7FF"],
-  :root[theme="dark"] [id*="downshift-"] a path[fill="#51B7FF"],
-  :root[theme="dark"] [aria-label="Unselect chosen user"] path[fill="#51B7FF"] {
-    fill: #c5c9c5;
+  :root[theme="dark"] button[title="New Chat"] path[fill="#a7a7a7"],
+  :root[theme="dark"] [id*="downshift-"] a path[fill="#a7a7a7"],
+  :root[theme="dark"] [aria-label="Unselect chosen user"] path[fill="#a7a7a7"] {
+    fill: #c8c8c8;
   }
   :root[theme="dark"] form > div > div > div[role="searchbox"] button {
-    color: #181616;
+    color: #161616;
   }
   :root[theme="dark"] form > div > div > div[role="searchbox"] button path {
-    fill: #181616;
+    fill: #161616;
   }
   :root[theme="dark"] li button[type="button"].replyText {
     background-color: rgba(30, 30, 30, 0.8);
   }
   :root[theme="dark"] [data-projection-id] button {
-    --sigColorAlwaysWhite: #262424;
+    --sigColorAlwaysWhite: #242424;
   }
-  :root[theme="dark"] img[role="presentation"][src^="blob:"] + div > svg > path[fill="#fff"] {
-    fill: #c5c9c5;
+  :root[theme="dark"] img[role="presentation"][src^="blob:"] + div > svg > path[fill="#ffffff"] {
+    fill: #c8c8c8;
   }
   :root[theme="light"] {
     color-scheme: light;
     /* Snapchat applies the variables (overrides?) to specific elements so we need to apply to every element (with high specificity) to override those. */
   }
   :root[theme="light"] ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root[theme="light"] input::placeholder,
   :root[theme="light"] textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root[theme="light"],
   :root[theme="light"] body > main#root * {
-    --sigMain: #181616;
-    --sigSurface: #181616;
-    --sigSurfaceRGB: 240, 240, 2;
-    --sigAboveSurface: #181616;
-    --sigSurfaceDown: #181616;
-    --sigSubscreen: #181616;
-    --sigTextField: #181616;
-    --sigDivider: #262424;
-    --sigDividerLight: #262424;
-    --sigColorBackgroundBorder: #262424;
-    --sigBackgroundPrimary: #181616;
-    --sigBackgroundSecondary: #181616;
-    --sigBackgroundSecondaryHover: #d7d702;
-    --sigBackgroundTertiary: #181616;
-    --sigBackgroundMessageHover: #282727;
-    --sigBackgroundMessageSaved: #262424;
-    --sigBackgroundMessageSavedHover: #393836;
+    --sigMain: #161616;
+    --sigSurface: #161616;
+    --sigSurfaceRGB: 223,223,223;
+    --sigAboveSurface: #161616;
+    --sigSurfaceDown: #161616;
+    --sigSubscreen: #161616;
+    --sigTextField: #161616;
+    --sigDivider: #242424;
+    --sigDividerLight: #242424;
+    --sigColorBackgroundBorder: #242424;
+    --sigBackgroundPrimary: #161616;
+    --sigBackgroundSecondary: #161616;
+    --sigBackgroundSecondaryHover: #c8c8c8;
+    --sigBackgroundTertiary: #161616;
+    --sigBackgroundMessageHover: #272727;
+    --sigBackgroundMessageSaved: #242424;
+    --sigBackgroundMessageSavedHover: #383838;
     --sigOverlay: rgba(140, 140, 140, 0.4);
     --sigOverlayHover: rgba(140, 140, 140, 0.35);
-    --sigBrandSecondary: #c5c9c5;
+    --sigBrandSecondary: #c8c8c8;
     --sigObject: rgba(255, 255, 255, 0.05);
-    --sigTextPrimary: #c5c9c5;
-    --sigButtonOnPrimary: #181616;
-    --sigTextSecondary: #625e5a;
-    --sigButtonOnSecondary: #625e5a;
-    --sigTextTertiary: #c5c9c5;
-    --sigButtonOnTertiary: #c5c9c5;
-    --sigTextNegative: #a292a3;
-    --sigButtonOnSuccess: #181616;
-    --sigButtonOnError: #181616;
-    --sigButtonOnNegative: #181616;
-    --sigButtonOnChatSurfaceCalling: #181616;
-    --sigTextPlayer: #181616;
-    --sigButtonGreyHover: #d8d80b;
-    --sigButtonGreyActive: #c9c90a;
-    --sigButtonPrimary: #c5c9c5;
-    --sigButtonPrimaryHover: #e3e30f;
-    --sigButtonPrimaryActive: #d4d40e;
-    --sigButtonSecondary: #262424;
-    --sigButtonSecondaryHover: #282727;
-    --sigButtonSecondaryActive: #393836;
-    --sigButtonNegative: #a292a3;
-    --sigButtonError: #a292a3;
-    --sigButtonErrorHover: #dada0e;
-    --sigButtonSuccess: #c8c093;
-    --sigButtonSuccessHover: #dddd0e;
-    --sigIconCalling: #c8c093;
-    --sigIconCallingHover: #dddd0e;
-    --sigChatSurfaceCalling: #c8c093;
-    --sigChatSurfaceCallingDisabled: #95950a;
-    --sigChatSurfaceCallingHover: #dddd0e;
-    --sigChat: #c5c9c5;
-    --sigChatIcon: #c5c9c5;
-    --sigSnapWithoutSound: #a292a3;
-    --sigSnapWithSound: #c5c9c5;
+    --sigTextPrimary: #c8c8c8;
+    --sigButtonOnPrimary: #161616;
+    --sigTextSecondary: #5f5f5f;
+    --sigButtonOnSecondary: #5f5f5f;
+    --sigTextTertiary: #c8c8c8;
+    --sigButtonOnTertiary: #c8c8c8;
+    --sigTextNegative: #979797;
+    --sigButtonOnSuccess: #161616;
+    --sigButtonOnError: #161616;
+    --sigButtonOnNegative: #161616;
+    --sigButtonOnChatSurfaceCalling: #161616;
+    --sigTextPlayer: #161616;
+    --sigButtonGreyHover: #c9c9c9;
+    --sigButtonGreyActive: #bbbbbb;
+    --sigButtonPrimary: #c8c8c8;
+    --sigButtonPrimaryHover: #d4d4d4;
+    --sigButtonPrimaryActive: #c6c6c6;
+    --sigButtonSecondary: #242424;
+    --sigButtonSecondaryHover: #272727;
+    --sigButtonSecondaryActive: #383838;
+    --sigButtonNegative: #979797;
+    --sigButtonError: #979797;
+    --sigButtonErrorHover: #cbcbcb;
+    --sigButtonSuccess: #bebebe;
+    --sigButtonSuccessHover: #cecece;
+    --sigIconCalling: #bebebe;
+    --sigIconCallingHover: #cecece;
+    --sigChatSurfaceCalling: #bebebe;
+    --sigChatSurfaceCallingDisabled: #8b8b8b;
+    --sigChatSurfaceCallingHover: #cecece;
+    --sigChat: #c8c8c8;
+    --sigChatIcon: #c8c8c8;
+    --sigSnapWithoutSound: #979797;
+    --sigSnapWithSound: #c8c8c8;
   }
-  :root[theme="light"] button[title="New Chat"] path[fill="#fff"],
-  :root[theme="light"] [id*="downshift-"] a path[fill="#fff"],
-  :root[theme="light"] [aria-label="Unselect chosen user"] path[fill="#fff"] {
-    fill: #181616;
+  :root[theme="light"] button[title="New Chat"] path[fill="#ffffff"],
+  :root[theme="light"] [id*="downshift-"] a path[fill="#ffffff"],
+  :root[theme="light"] [aria-label="Unselect chosen user"] path[fill="#ffffff"] {
+    fill: #161616;
   }
-  :root[theme="light"] button[title="New Chat"] path[fill="#51B7FF"],
-  :root[theme="light"] [id*="downshift-"] a path[fill="#51B7FF"],
-  :root[theme="light"] [aria-label="Unselect chosen user"] path[fill="#51B7FF"] {
-    fill: #c5c9c5;
+  :root[theme="light"] button[title="New Chat"] path[fill="#a7a7a7"],
+  :root[theme="light"] [id*="downshift-"] a path[fill="#a7a7a7"],
+  :root[theme="light"] [aria-label="Unselect chosen user"] path[fill="#a7a7a7"] {
+    fill: #c8c8c8;
   }
   :root[theme="light"] form > div > div > div[role="searchbox"] button {
-    color: #181616;
+    color: #161616;
   }
   :root[theme="light"] form > div > div > div[role="searchbox"] button path {
-    fill: #181616;
+    fill: #161616;
   }
   :root[theme="light"] li button[type="button"].replyText {
     background-color: rgba(30, 30, 30, 0.8);
   }
   :root[theme="light"] [data-projection-id] button {
-    --sigColorAlwaysWhite: #262424;
+    --sigColorAlwaysWhite: #242424;
   }
-  :root[theme="light"] img[role="presentation"][src^="blob:"] + div > svg > path[fill="#fff"] {
-    fill: #c5c9c5;
+  :root[theme="light"] img[role="presentation"][src^="blob:"] + div > svg > path[fill="#ffffff"] {
+    fill: #c8c8c8;
   }
 }

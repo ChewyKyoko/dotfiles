@@ -16,113 +16,113 @@
       /* some borders on the playlist details */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .encore-dark-theme,
     :root .encore-dark-theme .encore-base-set,
     :root .encore-light-theme,
     :root .encore-light-theme .encore-base-set,
     :root .encore-dark-theme .encore-inverted-light-set {
-      --background-base: #181616;
-      --background-highlight: #262424;
-      --background-press: #181616;
-      --background-elevated-base: #262424;
-      --background-elevated-highlight: #282727;
-      --background-elevated-press: #181616;
-      --background-tinted-base: #181616;
-      --background-tinted-highlight: #181616;
-      --background-tinted-press: #181616;
-      --background-unsafe-for-small-text-base: #181616;
-      --background-unsafe-for-small-text-highlight: #181616;
-      --background-unsafe-for-small-text-press: #181616;
-      --text-base: #c5c9c5;
-      --text-subdued: #c5c9c5;
-      --text-bright-accent: #c5c9c5;
-      --text-negative: #a292a3;
-      --text-warning: #c8c093;
-      --text-positive: #c5c9c5;
-      --text-announcement: #c5c9c5;
-      --essential-base: #c5c9c5;
-      --essential-subdued: #c5c9c5;
-      --essential-bright-accent: #c5c9c5;
-      --essential-negative: #a292a3;
-      --essential-warning: #c8c093;
-      --essential-positive: #c8c093;
-      --essential-announcement: #181616;
-      --decorative-base: #c5c9c5;
-      --decorative-subdued: #393836;
+      --background-base: #161616;
+      --background-highlight: #242424;
+      --background-press: #161616;
+      --background-elevated-base: #242424;
+      --background-elevated-highlight: #272727;
+      --background-elevated-press: #161616;
+      --background-tinted-base: #161616;
+      --background-tinted-highlight: #161616;
+      --background-tinted-press: #161616;
+      --background-unsafe-for-small-text-base: #161616;
+      --background-unsafe-for-small-text-highlight: #161616;
+      --background-unsafe-for-small-text-press: #161616;
+      --text-base: #c8c8c8;
+      --text-subdued: #c8c8c8;
+      --text-bright-accent: #c8c8c8;
+      --text-negative: #979797;
+      --text-warning: #bebebe;
+      --text-positive: #c8c8c8;
+      --text-announcement: #c8c8c8;
+      --essential-base: #c8c8c8;
+      --essential-subdued: #c8c8c8;
+      --essential-bright-accent: #c8c8c8;
+      --essential-negative: #979797;
+      --essential-warning: #bebebe;
+      --essential-positive: #bebebe;
+      --essential-announcement: #161616;
+      --decorative-base: #c8c8c8;
+      --decorative-subdued: #383838;
     }
     :root .encore-dark-theme .encore-inverted-light-set {
-      --background-base: #282727;
-      --background-highlight: #262424;
-      --background-press: #282727;
+      --background-base: #272727;
+      --background-highlight: #242424;
+      --background-press: #272727;
     }
     :root .encore-dark-theme .encore-bright-accent-set {
-      --background-base: #c5c9c5;
-      --background-highlight: #c5c9c5;
-      --background-press: #c5c9c5;
-      --background-elevated-base: #c5c9c5;
-      --background-elevated-highlight: #c5c9c5;
-      --background-elevated-press: #c5c9c5;
-      --background-tinted-base: #c5c9c5;
-      --background-tinted-highlight: #c5c9c5;
-      --background-tinted-press: #c5c9c5;
-      --background-unsafe-for-small-text-base: #c5c9c5;
-      --background-unsafe-for-small-text-highlight: #c5c9c5;
-      --background-unsafe-for-small-text-press: #c5c9c5;
-      --decorative-subdued: #cbcb0d;
+      --background-base: #c8c8c8;
+      --background-highlight: #c8c8c8;
+      --background-press: #c8c8c8;
+      --background-elevated-base: #c8c8c8;
+      --background-elevated-highlight: #c8c8c8;
+      --background-elevated-press: #c8c8c8;
+      --background-tinted-base: #c8c8c8;
+      --background-tinted-highlight: #c8c8c8;
+      --background-tinted-press: #c8c8c8;
+      --background-unsafe-for-small-text-base: #c8c8c8;
+      --background-unsafe-for-small-text-highlight: #c8c8c8;
+      --background-unsafe-for-small-text-press: #c8c8c8;
+      --decorative-subdued: #bdbdbd;
     }
     :root .encore-dark-theme .encore-over-media-set {
-      --background-base: #181616;
-      --background-highlight: #181616;
-      --background-press: #181616;
-      --background-unsafe-for-small-text-base: #181616;
-      --background-unsafe-for-small-text-highlight: #181616;
-      --background-unsafe-for-small-text-press: #181616;
-      --background-elevated-base: #181616;
-      --background-elevated-highlight: #181616;
-      --background-elevated-press: #181616;
-      --background-tinted-base: #181616;
-      --background-tinted-highlight: #181616;
-      --background-tinted-press: #181616;
+      --background-base: #161616;
+      --background-highlight: #161616;
+      --background-press: #161616;
+      --background-unsafe-for-small-text-base: #161616;
+      --background-unsafe-for-small-text-highlight: #161616;
+      --background-unsafe-for-small-text-press: #161616;
+      --background-elevated-base: #161616;
+      --background-elevated-highlight: #161616;
+      --background-elevated-press: #161616;
+      --background-tinted-base: #161616;
+      --background-tinted-highlight: #161616;
+      --background-tinted-press: #161616;
     }
     :root .T1xI1RTSFU7Wu94UuvE6 * {
-      background: #262424 !important;
+      background: #242424 !important;
     }
     :root .bQthUEx0_U98DJkT1saO,
     :root .RVRoa p {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .encore-text {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ydlidzq2hSQrvGXn7yni {
-      background: #c5c9c5;
-      color: #181616;
+      background: #c8c8c8;
+      color: #161616;
     }
     :root .encore-dark-theme .encore-base-set > *,
     :root .encore-dark-theme > * {
-      --parents-essential-base: #c5c9c5;
+      --parents-essential-base: #c8c8c8;
     }
     :root .X8yW2lJbFCQfV5GjoRwL {
-      --generic-tooltip-background-color: #181616;
+      --generic-tooltip-background-color: #161616;
     }
     :root .SboKmDrCTZng7t4EgNoM {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #main > * > *,
     :root .sqKERfoKl4KwrtHqcKOd,
     :root .HkbHLcqgUfXruL5xVi28,
     :root .uhDzVbFHyCQDH6WrWZaC,
     :root .pHrwZOFBdT8FNXnmcPPI {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .ePPpO_NuGDUxVRTw7y6W {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .uWvwXlS0Da1bWsRX6KOw,
     :root .n5XwsUqagSoVk8oMiw1x {
@@ -131,18 +131,18 @@
     :root .eoWRdH,
     :root .in4OjUTflcsoj9RUpf05 *,
     :root .gpNta6i8q3KYJC6WBZQC * {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root ._EShSNaBK1wUIaZQFJJQ {
-      box-shadow: 0 4px 20px #181616;
+      box-shadow: 0 4px 20px #161616;
     }
     :root .gHImFiUWOg93pvTefeAD,
     :root .CoLO4pdSl8LGWyVZA00t {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .mjZrvVI3CxfHJXu7y0Lg,
     :root .coBkWVskipFo8KxLKief .T1xI1RTSFU7Wu94UuvE6 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .ListRowTitle__LineClamp-sc-1xe2if1-0.lmgIvZ *,
     :root .EaTxqhHk6J4ecKHwpY5m *,
@@ -185,7 +185,7 @@
     :root .zOsKPnD_9x3KJqQCSmAq,
     :root .beyOcd3p0PEzhrlKIbU1,
     :root .oORVTPvg6eTQflVKKgw8 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .IjYxRc5luMiDPhKhZVUH:focus-within:not(.tH1iuxCV8NexP4pzEBa4) .ObVor_8sQq5whKbtWs8a,
     :root .IjYxRc5luMiDPhKhZVUH:focus-within:not(.tH1iuxCV8NexP4pzEBa4) .PAqIqZXvse_3h6sDVxU0,
@@ -212,72 +212,72 @@
     :root .IjYxRc5luMiDPhKhZVUH.JgERXNoqNav5zOHiZGfG:hover ._TH6YAXEzJtzSxhkGSqu a,
     :root .IjYxRc5luMiDPhKhZVUH.JgERXNoqNav5zOHiZGfG:hover .ucB9avGYvzsmzXUOw0S7,
     :root .NPv26QCDgdnwsPOlYJmQ div:nth-child(2) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .VKCcyYujazVPj6VkksPM svg path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .ThG4UqWk7ASXCMm69Opn,
     :root .BQD_pE0Nva_z6z7CvZww *,
     :root .k2ndSrHzhAsXBcLqRKYx * {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root .gqYYMz8DkhaT3e44LcHQ span {
-      color: #181616;
+      color: #161616;
     }
     :root *[class*="ButtonInner-sc-14ud5tc-0 GBxjH encore-bright-accent-set vq0lsCoYrDUDvkuUIaRg"] * {
-      color: #181616 !important;
-      fill: #181616 !important;
+      color: #161616 !important;
+      fill: #161616 !important;
     }
     :root .bk509U3ZhZc9YBJAmoPB {
-      background: #181616;
+      background: #161616;
     }
     :root .HVCCFeUiHVwZVv74p34a *,
     :root .mXNT9H2GU7lDW4cGx0q1,
     :root .uV8q95GGAb2VDtL3gpYa {
-      background: #262424 !important;
+      background: #242424 !important;
     }
     :root ._VADS4mdajCt5Yuf6KjW,
     :root .uJjmxe0T11dUVeW6Biz8 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .QO9loc33XC50mMRUCIvf {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .QO9loc33XC50mMRUCIvf:focus {
-      -webkit-box-shadow: 0 0 0 2px #c5c9c5;
-      box-shadow: 0 0 0 2px #c5c9c5;
+      -webkit-box-shadow: 0 0 0 2px #c8c8c8;
+      box-shadow: 0 0 0 2px #c8c8c8;
     }
     :root .QO9loc33XC50mMRUCIvf:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .H6jh9Xd7DNOq3NsLDmCB:active,
     :root .H6jh9Xd7DNOq3NsLDmCB:focus,
     :root .H6jh9Xd7DNOq3NsLDmCB:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .NbcaczStd8vD2rHWwaKv,
     :root .QZhV0hWVKlExlKr266jo {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root div[role*="menuitem"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .H6jh9Xd7DNOq3NsLDmCB,
     :root .htqz7Vb8mLJvGKTi1vrs,
     :root .dsbIME {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0 svg {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .kPpCsU {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .VgSbatGBB9XwTH2_dsxg .ql0zZd7giPXSnPg75NR0 {
-      background: #181616 !important;
-      color: #c5c9c5;
+      background: #161616 !important;
+      color: #c8c8c8;
     }
     :root .HsbczDqu9qjcYr7EIdHR,
     :root .rovbQsmAS_mwvpKHaVhQ * {
@@ -285,71 +285,71 @@
     }
     :root .Z35BWOA10YGn5uc9YgAp,
     :root .pQmF4tvRpUeLWgPKUcW7 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .S4OmZ_IZexmZ5dasPqW5 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .T1xI1RTSFU7Wu94UuvE6[style*="background-color:"] {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .fIvMht6B9HdROywMNJZ4.hIFR8WDm_54EEIa1gwpC {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .kpGMQq1KFz620g_BD_dS {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .link-subtle {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .link-subtle:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .c0KyMkxeMCWQGE7cR8s_,
     :root .s58sp4t3h1uU9n_42KqD,
     :root .TextForLabel-sc-1jqya9m-0 span {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .LunqxlFIupJw_Dkx6mNx {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .bQthUEx0_U98DJkT1saO,
     :root .RVRoa p {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .kmZeYl {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .kmZeYl:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #onetrust-banner-sdk {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-policy-text,
     :root .ot-dpd-title,
     :root .onetrust-policy-title,
     :root .ot-text-bold {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .ot-dpd-desc,
     :root .ot-link-btn {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-policy-title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-banner-sdk button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-pc-btn-handler {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk,
     :root .ot-acc-txt,
     :root .ot-acc-grpdesc {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-pc-title,
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-pc-desc,
@@ -362,10 +362,10 @@
     :root .ot-acc-txt,
     :root .ot-acc-grpdesc,
     :root #onetrust-consent-sdk #onetrust-pc-sdk p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
       border-radius: 8px;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk button:not(
@@ -377,153 +377,153 @@
         [aria-expanded],
         .ot-link-btn
       ) {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk .ot-sel-all-hdr span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #onetrust-pc-sdk input[type="text"] {
-      background-color: #181616 !important;
-      border-color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk .ot-pc-header,
     :root #onetrust-pc-sdk ul li {
-      border-bottom-color: #c5c9c5 !important;
-      border-top-color: #c5c9c5 !important;
+      border-bottom-color: #c8c8c8 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #ot-ven-lst {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root .ot-pc-footer {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk li > button {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-sel-blk {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .dz_h98rH9nZCwfPdnKgr {
       background-image: none;
     }
     :root .RfidWIoz8FON2WhFoItU {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .cuLHaM {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #Desktop_LeftSidebar_Id {
       background-color: transparent;
     }
     :root .y2UicQnlTq148rL8Y0jp {
-      box-shadow: 0 6px 10px #181616;
+      box-shadow: 0 6px 10px #161616;
     }
     :root .vnCew8qzJq3cVGlYFXRI {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .vnCew8qzJq3cVGlYFXRI * {
-      fill: #181616;
+      fill: #161616;
     }
     :root .rovbQsmAS_mwvpKHaVhQ .PFgcCoJSWC3KjhZxHDYH * {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .TywOcKZEqNynWecCiATc {
-      --bg-color: #282727;
-      --fg-color: #c5c9c5;
-      --is-active-fg-color: #c5c9c5;
+      --bg-color: #272727;
+      --fg-color: #c8c8c8;
+      --is-active-fg-color: #c8c8c8;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .Ng3dPPA2_1CFYkzPukjM {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .KAZD28usA1vPz5GVpm63.EHxL6K_6WWDlTCZP6x5w::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .tippy-box[data-theme~="activation"] {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .tippy-box[data-theme~="activation"] .c0KyMkxeMCWQGE7cR8s_ *,
     :root .tippy-box[data-theme~="activation"] .TextForLabel-sc-1jqya9m-0.kIsEKW {
-      color: #181616;
+      color: #161616;
     }
     :root .YIJxiTuPgMQav316cRqP {
-      --generic-tooltip-background-color: #262424;
+      --generic-tooltip-background-color: #242424;
     }
     :root .tippy-arrow {
-      color: #262424 !important;
+      color: #242424 !important;
     }
     :root .zrvvPyoxE6wQNqnu0yWA,
     :root .mjprSb2e1tKJpqwvgFSh,
     :root .jW4eWdr_LUeOXwPpKhWG {
-      color: #c5c9c5;
-      background: #262424;
+      color: #c8c8c8;
+      background: #242424;
     }
     :root input:checked ~ .Js64TOfWtHksI6TQ6knT {
-      background: #c5c9c5 !important;
+      background: #c8c8c8 !important;
     }
     :root .bXJ77rNIJ18Y0GfegQdr + label > :first-child {
-      background: #c5c9c5 !important;
+      background: #c8c8c8 !important;
     }
     :root .Z35BWOA10YGn5uc9YgAp:focus-within,
     :root .Z35BWOA10YGn5uc9YgAp:hover,
     :root .Z35BWOA10YGn5uc9YgAp[data-context-menu-open="true"] {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .wC9sIed7pfp47wZbmU6m:hover,
     :root .wC9sIed7pfp47wZbmU6m:not([aria-checked="true"]):focus {
-      background: #262424 !important;
+      background: #242424 !important;
     }
     :root .DuEPSADpSwCcO880xjUG:not(:first-child) > .QgtQw2NJz7giDZxap2BB::before {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .pSxFsY9Fgcj5f8Gf05mh,
     :root .qyKJPLjz8o4jnbk92JOn {
-      background-color: rgba(240, 240, 3, 0.7);
+      background-color: rgba(223, 223, 223, 0.7);
     }
     :root .eG930DCaQXDFqjhxRGIs > * {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0.fIXqki svg {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0.bjlVXn svg.bneLcE {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .OF_3F0SQCsBtL1jSTlTA svg,
     :root .OF_3F0SQCsBtL1jSTlTA::after,
     :root .tP0mccyU1WAa7I9PevC1 svg,
     :root .tP0mccyU1WAa7I9PevC1::after {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-up-next {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .mbUrqWP55sK6zhspiR72 button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--previous p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--current p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--next p {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .npv-lyrics__text--credits {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root div[data-tippy-root],
     :root #context-menu,
     :root #hover-or-focus-tooltip,
     :root .nYdM55iHFByRTzJUmx9X {
       border-radius: 8px;
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -532,106 +532,106 @@
       /* some borders on the playlist details */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .encore-dark-theme,
     :root .encore-dark-theme .encore-base-set,
     :root .encore-light-theme,
     :root .encore-light-theme .encore-base-set,
     :root .encore-dark-theme .encore-inverted-light-set {
-      --background-base: #181616;
-      --background-highlight: #262424;
-      --background-press: #181616;
-      --background-elevated-base: #262424;
-      --background-elevated-highlight: #282727;
-      --background-elevated-press: #181616;
-      --background-tinted-base: #181616;
-      --background-tinted-highlight: #181616;
-      --background-tinted-press: #181616;
-      --background-unsafe-for-small-text-base: #181616;
-      --background-unsafe-for-small-text-highlight: #181616;
-      --background-unsafe-for-small-text-press: #181616;
-      --text-base: #c5c9c5;
-      --text-subdued: #c5c9c5;
-      --text-bright-accent: #c5c9c5;
-      --text-negative: #a292a3;
-      --text-warning: #c8c093;
-      --text-positive: #c5c9c5;
-      --text-announcement: #c5c9c5;
-      --essential-base: #c5c9c5;
-      --essential-subdued: #c5c9c5;
-      --essential-bright-accent: #c5c9c5;
-      --essential-negative: #a292a3;
-      --essential-warning: #c8c093;
-      --essential-positive: #c8c093;
-      --essential-announcement: #181616;
-      --decorative-base: #c5c9c5;
-      --decorative-subdued: #393836;
+      --background-base: #161616;
+      --background-highlight: #242424;
+      --background-press: #161616;
+      --background-elevated-base: #242424;
+      --background-elevated-highlight: #272727;
+      --background-elevated-press: #161616;
+      --background-tinted-base: #161616;
+      --background-tinted-highlight: #161616;
+      --background-tinted-press: #161616;
+      --background-unsafe-for-small-text-base: #161616;
+      --background-unsafe-for-small-text-highlight: #161616;
+      --background-unsafe-for-small-text-press: #161616;
+      --text-base: #c8c8c8;
+      --text-subdued: #c8c8c8;
+      --text-bright-accent: #c8c8c8;
+      --text-negative: #979797;
+      --text-warning: #bebebe;
+      --text-positive: #c8c8c8;
+      --text-announcement: #c8c8c8;
+      --essential-base: #c8c8c8;
+      --essential-subdued: #c8c8c8;
+      --essential-bright-accent: #c8c8c8;
+      --essential-negative: #979797;
+      --essential-warning: #bebebe;
+      --essential-positive: #bebebe;
+      --essential-announcement: #161616;
+      --decorative-base: #c8c8c8;
+      --decorative-subdued: #383838;
     }
     :root .encore-dark-theme .encore-inverted-light-set {
-      --background-base: #282727;
-      --background-highlight: #262424;
-      --background-press: #282727;
+      --background-base: #272727;
+      --background-highlight: #242424;
+      --background-press: #272727;
     }
     :root .encore-dark-theme .encore-bright-accent-set {
-      --background-base: #c5c9c5;
-      --background-highlight: #c5c9c5;
-      --background-press: #c5c9c5;
-      --background-elevated-base: #c5c9c5;
-      --background-elevated-highlight: #c5c9c5;
-      --background-elevated-press: #c5c9c5;
-      --background-tinted-base: #c5c9c5;
-      --background-tinted-highlight: #c5c9c5;
-      --background-tinted-press: #c5c9c5;
-      --background-unsafe-for-small-text-base: #c5c9c5;
-      --background-unsafe-for-small-text-highlight: #c5c9c5;
-      --background-unsafe-for-small-text-press: #c5c9c5;
-      --decorative-subdued: #cbcb0d;
+      --background-base: #c8c8c8;
+      --background-highlight: #c8c8c8;
+      --background-press: #c8c8c8;
+      --background-elevated-base: #c8c8c8;
+      --background-elevated-highlight: #c8c8c8;
+      --background-elevated-press: #c8c8c8;
+      --background-tinted-base: #c8c8c8;
+      --background-tinted-highlight: #c8c8c8;
+      --background-tinted-press: #c8c8c8;
+      --background-unsafe-for-small-text-base: #c8c8c8;
+      --background-unsafe-for-small-text-highlight: #c8c8c8;
+      --background-unsafe-for-small-text-press: #c8c8c8;
+      --decorative-subdued: #bdbdbd;
     }
     :root .encore-dark-theme .encore-over-media-set {
-      --background-base: #181616;
-      --background-highlight: #181616;
-      --background-press: #181616;
-      --background-unsafe-for-small-text-base: #181616;
-      --background-unsafe-for-small-text-highlight: #181616;
-      --background-unsafe-for-small-text-press: #181616;
-      --background-elevated-base: #181616;
-      --background-elevated-highlight: #181616;
-      --background-elevated-press: #181616;
-      --background-tinted-base: #181616;
-      --background-tinted-highlight: #181616;
-      --background-tinted-press: #181616;
+      --background-base: #161616;
+      --background-highlight: #161616;
+      --background-press: #161616;
+      --background-unsafe-for-small-text-base: #161616;
+      --background-unsafe-for-small-text-highlight: #161616;
+      --background-unsafe-for-small-text-press: #161616;
+      --background-elevated-base: #161616;
+      --background-elevated-highlight: #161616;
+      --background-elevated-press: #161616;
+      --background-tinted-base: #161616;
+      --background-tinted-highlight: #161616;
+      --background-tinted-press: #161616;
     }
     :root .encore-text {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ydlidzq2hSQrvGXn7yni {
-      background: #c5c9c5;
-      color: #181616;
+      background: #c8c8c8;
+      color: #161616;
     }
     :root .encore-dark-theme .encore-base-set > *,
     :root .encore-dark-theme > * {
-      --parents-essential-base: #c5c9c5;
+      --parents-essential-base: #c8c8c8;
     }
     :root .X8yW2lJbFCQfV5GjoRwL {
-      --generic-tooltip-background-color: #181616;
+      --generic-tooltip-background-color: #161616;
     }
     :root .SboKmDrCTZng7t4EgNoM {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #main > * > *,
     :root .sqKERfoKl4KwrtHqcKOd,
     :root .HkbHLcqgUfXruL5xVi28,
     :root .uhDzVbFHyCQDH6WrWZaC,
     :root .pHrwZOFBdT8FNXnmcPPI {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .ePPpO_NuGDUxVRTw7y6W {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .uWvwXlS0Da1bWsRX6KOw,
     :root .n5XwsUqagSoVk8oMiw1x {
@@ -640,18 +640,18 @@
     :root .eoWRdH,
     :root .in4OjUTflcsoj9RUpf05 *,
     :root .gpNta6i8q3KYJC6WBZQC * {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root ._EShSNaBK1wUIaZQFJJQ {
-      box-shadow: 0 4px 20px #181616;
+      box-shadow: 0 4px 20px #161616;
     }
     :root .gHImFiUWOg93pvTefeAD,
     :root .CoLO4pdSl8LGWyVZA00t {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .mjZrvVI3CxfHJXu7y0Lg,
     :root .coBkWVskipFo8KxLKief .T1xI1RTSFU7Wu94UuvE6 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .ListRowTitle__LineClamp-sc-1xe2if1-0.lmgIvZ *,
     :root .EaTxqhHk6J4ecKHwpY5m *,
@@ -694,7 +694,7 @@
     :root .zOsKPnD_9x3KJqQCSmAq,
     :root .beyOcd3p0PEzhrlKIbU1,
     :root .oORVTPvg6eTQflVKKgw8 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .IjYxRc5luMiDPhKhZVUH:focus-within:not(.tH1iuxCV8NexP4pzEBa4) .ObVor_8sQq5whKbtWs8a,
     :root .IjYxRc5luMiDPhKhZVUH:focus-within:not(.tH1iuxCV8NexP4pzEBa4) .PAqIqZXvse_3h6sDVxU0,
@@ -721,72 +721,72 @@
     :root .IjYxRc5luMiDPhKhZVUH.JgERXNoqNav5zOHiZGfG:hover ._TH6YAXEzJtzSxhkGSqu a,
     :root .IjYxRc5luMiDPhKhZVUH.JgERXNoqNav5zOHiZGfG:hover .ucB9avGYvzsmzXUOw0S7,
     :root .NPv26QCDgdnwsPOlYJmQ div:nth-child(2) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .VKCcyYujazVPj6VkksPM svg path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .ThG4UqWk7ASXCMm69Opn,
     :root .BQD_pE0Nva_z6z7CvZww *,
     :root .k2ndSrHzhAsXBcLqRKYx * {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root .gqYYMz8DkhaT3e44LcHQ span {
-      color: #181616;
+      color: #161616;
     }
     :root *[class*="ButtonInner-sc-14ud5tc-0 GBxjH encore-bright-accent-set vq0lsCoYrDUDvkuUIaRg"] * {
-      color: #181616 !important;
-      fill: #181616 !important;
+      color: #161616 !important;
+      fill: #161616 !important;
     }
     :root .bk509U3ZhZc9YBJAmoPB {
-      background: #181616;
+      background: #161616;
     }
     :root .HVCCFeUiHVwZVv74p34a *,
     :root .mXNT9H2GU7lDW4cGx0q1,
     :root .uV8q95GGAb2VDtL3gpYa {
-      background: #262424 !important;
+      background: #242424 !important;
     }
     :root ._VADS4mdajCt5Yuf6KjW,
     :root .uJjmxe0T11dUVeW6Biz8 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .QO9loc33XC50mMRUCIvf {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .QO9loc33XC50mMRUCIvf:focus {
-      -webkit-box-shadow: 0 0 0 2px #c5c9c5;
-      box-shadow: 0 0 0 2px #c5c9c5;
+      -webkit-box-shadow: 0 0 0 2px #c8c8c8;
+      box-shadow: 0 0 0 2px #c8c8c8;
     }
     :root .QO9loc33XC50mMRUCIvf:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .H6jh9Xd7DNOq3NsLDmCB:active,
     :root .H6jh9Xd7DNOq3NsLDmCB:focus,
     :root .H6jh9Xd7DNOq3NsLDmCB:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .NbcaczStd8vD2rHWwaKv,
     :root .QZhV0hWVKlExlKr266jo {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root div[role*="menuitem"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .H6jh9Xd7DNOq3NsLDmCB,
     :root .htqz7Vb8mLJvGKTi1vrs,
     :root .dsbIME {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0 svg {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .kPpCsU {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .VgSbatGBB9XwTH2_dsxg .ql0zZd7giPXSnPg75NR0 {
-      background: #181616 !important;
-      color: #c5c9c5;
+      background: #161616 !important;
+      color: #c8c8c8;
     }
     :root .HsbczDqu9qjcYr7EIdHR,
     :root .rovbQsmAS_mwvpKHaVhQ * {
@@ -794,71 +794,71 @@
     }
     :root .Z35BWOA10YGn5uc9YgAp,
     :root .pQmF4tvRpUeLWgPKUcW7 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .S4OmZ_IZexmZ5dasPqW5 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .T1xI1RTSFU7Wu94UuvE6[style*="background-color:"] {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .fIvMht6B9HdROywMNJZ4.hIFR8WDm_54EEIa1gwpC {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .kpGMQq1KFz620g_BD_dS {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .link-subtle {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .link-subtle:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .c0KyMkxeMCWQGE7cR8s_,
     :root .s58sp4t3h1uU9n_42KqD,
     :root .TextForLabel-sc-1jqya9m-0 span {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .LunqxlFIupJw_Dkx6mNx {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .bQthUEx0_U98DJkT1saO,
     :root .RVRoa p {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .kmZeYl {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .kmZeYl:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #onetrust-banner-sdk {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-policy-text,
     :root .ot-dpd-title,
     :root .onetrust-policy-title,
     :root .ot-text-bold {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .ot-dpd-desc,
     :root .ot-link-btn {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-policy-title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-banner-sdk button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-pc-btn-handler {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk,
     :root .ot-acc-txt,
     :root .ot-acc-grpdesc {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-pc-title,
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-pc-desc,
@@ -871,10 +871,10 @@
     :root .ot-acc-txt,
     :root .ot-acc-grpdesc,
     :root #onetrust-consent-sdk #onetrust-pc-sdk p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
       border-radius: 8px;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk button:not(
@@ -886,153 +886,153 @@
         [aria-expanded],
         .ot-link-btn
       ) {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk .ot-sel-all-hdr span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #onetrust-pc-sdk input[type="text"] {
-      background-color: #181616 !important;
-      border-color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk .ot-pc-header,
     :root #onetrust-pc-sdk ul li {
-      border-bottom-color: #c5c9c5 !important;
-      border-top-color: #c5c9c5 !important;
+      border-bottom-color: #c8c8c8 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #ot-ven-lst {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root .ot-pc-footer {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #onetrust-pc-sdk li > button {
-      border-top-color: #c5c9c5 !important;
+      border-top-color: #c8c8c8 !important;
     }
     :root #onetrust-consent-sdk #onetrust-pc-sdk #ot-sel-blk {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .dz_h98rH9nZCwfPdnKgr {
       background-image: none;
     }
     :root .RfidWIoz8FON2WhFoItU {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .cuLHaM {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #Desktop_LeftSidebar_Id {
       background-color: transparent;
     }
     :root .y2UicQnlTq148rL8Y0jp {
-      box-shadow: 0 6px 10px #181616;
+      box-shadow: 0 6px 10px #161616;
     }
     :root .vnCew8qzJq3cVGlYFXRI {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .vnCew8qzJq3cVGlYFXRI * {
-      fill: #181616;
+      fill: #161616;
     }
     :root .rovbQsmAS_mwvpKHaVhQ .PFgcCoJSWC3KjhZxHDYH * {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .TywOcKZEqNynWecCiATc {
-      --bg-color: #282727;
-      --fg-color: #c5c9c5;
-      --is-active-fg-color: #c5c9c5;
+      --bg-color: #272727;
+      --fg-color: #c8c8c8;
+      --is-active-fg-color: #c8c8c8;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .Ng3dPPA2_1CFYkzPukjM {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .KAZD28usA1vPz5GVpm63.EHxL6K_6WWDlTCZP6x5w::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .tippy-box[data-theme~="activation"] {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .tippy-box[data-theme~="activation"] .c0KyMkxeMCWQGE7cR8s_ *,
     :root .tippy-box[data-theme~="activation"] .TextForLabel-sc-1jqya9m-0.kIsEKW {
-      color: #181616;
+      color: #161616;
     }
     :root .YIJxiTuPgMQav316cRqP {
-      --generic-tooltip-background-color: #262424;
+      --generic-tooltip-background-color: #242424;
     }
     :root .tippy-arrow {
-      color: #262424 !important;
+      color: #242424 !important;
     }
     :root .zrvvPyoxE6wQNqnu0yWA,
     :root .mjprSb2e1tKJpqwvgFSh,
     :root .jW4eWdr_LUeOXwPpKhWG {
-      color: #c5c9c5;
-      background: #262424;
+      color: #c8c8c8;
+      background: #242424;
     }
     :root input:checked ~ .Js64TOfWtHksI6TQ6knT {
-      background: #c5c9c5 !important;
+      background: #c8c8c8 !important;
     }
     :root .bXJ77rNIJ18Y0GfegQdr + label > :first-child {
-      background: #c5c9c5 !important;
+      background: #c8c8c8 !important;
     }
     :root .Z35BWOA10YGn5uc9YgAp:focus-within,
     :root .Z35BWOA10YGn5uc9YgAp:hover,
     :root .Z35BWOA10YGn5uc9YgAp[data-context-menu-open="true"] {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .wC9sIed7pfp47wZbmU6m:hover,
     :root .wC9sIed7pfp47wZbmU6m:not([aria-checked="true"]):focus {
-      background: #262424 !important;
+      background: #242424 !important;
     }
     :root .DuEPSADpSwCcO880xjUG:not(:first-child) > .QgtQw2NJz7giDZxap2BB::before {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .pSxFsY9Fgcj5f8Gf05mh,
     :root .qyKJPLjz8o4jnbk92JOn {
-      background-color: rgba(240, 240, 3, 0.7);
+      background-color: rgba(223, 223, 223, 0.7);
     }
     :root .eG930DCaQXDFqjhxRGIs > * {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0.fIXqki svg {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .IconWrapper__Wrapper-sc-1hf1hjl-0.bjlVXn svg.bneLcE {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .OF_3F0SQCsBtL1jSTlTA svg,
     :root .OF_3F0SQCsBtL1jSTlTA::after,
     :root .tP0mccyU1WAa7I9PevC1 svg,
     :root .tP0mccyU1WAa7I9PevC1::after {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-up-next {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .mbUrqWP55sK6zhspiR72 button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--previous p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--current p {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .npv-lyrics__text-wrapper--next p {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .npv-lyrics__text--credits {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root div[data-tippy-root],
     :root #context-menu,
     :root #hover-or-focus-tooltip,
     :root .nYdM55iHFByRTzJUmx9X {
       border-radius: 8px;
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
   }
 }

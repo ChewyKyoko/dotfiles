@@ -2,69 +2,91 @@ import QtQuick
 import QtQuick.Layouts
 import qs.theme
 
-// Omarchy PanelHero adapted: big status icon left, title/meta labels, and
-// an optional trailing control (toggle switch) pinned to the right edge.
-Item {
+// Material 3 Expressive page hero / status card: rounded leading icon badge,
+// Roboto title + supporting text, and an optional trailing control (switch or
+// action button). Strictly monochrome Theme tokens.
+Rectangle {
   id: root
 
   property string icon: ""
-  property color iconColor: Theme.primary
+  property bool active: false
+  property color iconColor: active ? Theme.on_primary : Theme.on_surface_variant
+  property color badgeColor: active ? Theme.primary : Theme.surface_container_high
   property real iconSize: 28
   property string title: ""
   property string meta: ""
   property Component trailing: null
+  property bool cardStyle: true
 
-  implicitWidth: 300
-  implicitHeight: Math.max(iconText.implicitHeight, labels.implicitHeight, trailingLoader.implicitHeight)
+  implicitWidth: 360
+  implicitHeight: row.implicitHeight + (cardStyle ? 34 : 0)
+  radius: cardStyle ? 24 : 0
+  color: cardStyle ? Theme.surface_container_low : "transparent"
 
-  Text {
-    id: iconText
+  Behavior on color { ColorAnimation { duration: 160; easing.type: Easing.OutCubic } }
+
+  RowLayout {
+    id: row
     anchors.left: parent.left
-    anchors.verticalCenter: parent.verticalCenter
-    text: root.icon
-    font.family: "Mononoki Nerd Font"
-    font.pixelSize: root.iconSize
-    color: root.iconColor
-  }
-
-  Column {
-    id: labels
-    anchors.left: iconText.right
-    anchors.leftMargin: 12
-    anchors.right: trailingLoader.left
-    anchors.rightMargin: trailingLoader.item ? 12 : 0
-    anchors.verticalCenter: parent.verticalCenter
-    spacing: 2
-
-    Text {
-      width: parent.width
-      visible: root.title !== ""
-      text: root.title
-      textFormat: Text.PlainText
-      elide: Text.ElideRight
-      font.family: "Inter SemiBold"
-      font.pixelSize: 17
-      font.bold: true
-      color: Theme.on_surface
-    }
-
-    Text {
-      width: parent.width
-      visible: root.meta !== ""
-      text: root.meta
-      textFormat: Text.PlainText
-      elide: Text.ElideRight
-      font.family: "Mononoki Nerd Font"
-      font.pixelSize: 13
-      color: Theme.on_surface_variant
-    }
-  }
-
-  Loader {
-    id: trailingLoader
     anchors.right: parent.right
     anchors.verticalCenter: parent.verticalCenter
-    sourceComponent: root.trailing
-    visible: item !== null
+    anchors.leftMargin: root.cardStyle ? 20 : 0
+    anchors.rightMargin: root.cardStyle ? 20 : 0
+    spacing: 16
+
+    Rectangle {
+      id: badge
+      visible: root.icon !== ""
+      Layout.preferredWidth: 52
+      Layout.preferredHeight: 52
+      radius: root.active ? 26 : 16
+      color: root.badgeColor
+
+      Behavior on radius { NumberAnimation { duration: 180; easing.type: Easing.OutCubic } }
+      Behavior on color { ColorAnimation { duration: 160; easing.type: Easing.OutCubic } }
+
+      Text {
+        anchors.centerIn: parent
+        text: root.icon
+        font.family: "Material Symbols Rounded"
+        font.pixelSize: root.iconSize
+        color: root.iconColor
+      }
+    }
+
+    ColumnLayout {
+      Layout.fillWidth: true
+      spacing: 3
+
+      Text {
+        Layout.fillWidth: true
+        visible: root.title !== ""
+        text: root.title
+        textFormat: Text.PlainText
+        elide: Text.ElideRight
+        font.family: "Roboto"
+        font.pixelSize: 24
+        font.weight: Font.DemiBold
+        color: Theme.on_surface
+      }
+
+      Text {
+        Layout.fillWidth: true
+        visible: root.meta !== ""
+        text: root.meta
+        textFormat: Text.PlainText
+        elide: Text.ElideRight
+        font.family: "Roboto"
+        font.pixelSize: 15
+        color: Theme.on_surface_variant
+      }
+    }
+
+    Loader {
+      id: trailingLoader
+      Layout.alignment: Qt.AlignVCenter
+      sourceComponent: root.trailing
+      visible: item !== null
+    }
   }
 }

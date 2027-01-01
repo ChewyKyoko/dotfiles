@@ -55,7 +55,7 @@ Variants {
 
         Timer {
             id: exitTimer
-            interval: 350
+            interval: 220
             running: !hasNotifications
         }
 
@@ -185,7 +185,7 @@ Variants {
 
                     Behavior on y {
                         NumberAnimation {
-                            duration: 320
+                            duration: 180
                             easing.type: Easing.OutCubic
                         }
                     }
@@ -225,15 +225,15 @@ Variants {
                             target: cardDelegate
                             property: "x"
                             to: 0
-                            duration: 350
-                            easing.type: Easing.OutBack
-                            easing.overshoot: 1.05
+                            duration: 210
+                            easing.type: Easing.OutCubic
                         }
                         NumberAnimation {
                             target: cardDelegate
                             property: "opacity"
                             to: 1
-                            duration: 250
+                            duration: 150
+                            easing.type: Easing.OutCubic
                         }
                     }
 
@@ -243,15 +243,15 @@ Variants {
                             target: cardDelegate
                             property: "x"
                             to: 390
-                            duration: 320
-                            easing.type: Easing.InBack
-                            easing.overshoot: 1.1
+                            duration: 170
+                            easing.type: Easing.InCubic
                         }
                         NumberAnimation {
                             target: cardDelegate
                             property: "opacity"
                             to: 0
-                            duration: 220
+                            duration: 140
+                            easing.type: Easing.InCubic
                         }
                         onFinished: notificationPopup.disposeNotification(notifId)
                     }
@@ -340,6 +340,12 @@ Variants {
                         border.width: 1
 
                         scale: interactionArea.pressed ? 0.975 : 1.0
+                        Behavior on scale {
+                            NumberAnimation {
+                                duration: 100
+                                easing.type: Easing.OutCubic
+                            }
+                        }
 
                         Rectangle {
                             anchors.fill: parent
@@ -426,7 +432,7 @@ Variants {
                                             text: "!"
                                             color: Theme.on_primary_container
                                             font {
-                                                family: "Inter SemiBold"
+                                                family: "Mononoki Nerd Font"
                                                 pixelSize: 13
                                                 bold: true
                                             }
@@ -466,7 +472,7 @@ Variants {
                                     anchors.left: headerIconWrapper.right
                                     anchors.leftMargin: 12
                                     font {
-                                        family: "Inter SemiBold"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 14
                                     }
                                 }
@@ -591,7 +597,7 @@ Variants {
                                     text: notificationEntry.summary
                                     color: Theme.on_surface
                                     font {
-                                        family: "Inter SemiBold"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 16
                                         bold: true
                                     }
@@ -603,7 +609,7 @@ Variants {
                                     text: notificationEntry.body
                                     color: Theme.on_surface_variant
                                     font {
-                                        family: "Inter"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 14
                                     }
                                     width: parent.width

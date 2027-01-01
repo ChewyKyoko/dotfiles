@@ -13,168 +13,168 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root textarea {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
       border-style: solid;
       border-width: 1px;
       border-radius: 2px;
       padding: 3px;
     }
     :root input {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
       border-style: solid;
       border-width: 1px;
       border-radius: 4px;
       padding: 2px 5px;
     }
     :root input :hover {
-      background-color: #e6e602;
+      background-color: #d6d6d6;
     }
     :root input :active {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root textarea:hover,
     :root input:hover {
-      border-color: #d8d80a;
+      border-color: #c9c9c9;
     }
     :root .flash {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root a:not(.flash a) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited:not(.flash a) {
-      color: #e3e30f;
+      color: #d4d4d4;
     }
     :root table,
     :root th,
     :root td {
-      border-color: #282727 !important;
+      border-color: #272727 !important;
     }
     :root thead {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .forum {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .forum a {
-      color: #c9c90d !important;
+      color: #bbbbbb !important;
     }
     :root tbody,
     :root .topic > tbody > tr:nth-child(2n) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root hr {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .signature {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root a:visited:not(.flash a) {
-      color: #cbcb0d;
+      color: #bdbdbd;
     }
     :root input:active {
-      background-color: #262424;
-      border-color: #393836;
+      background-color: #242424;
+      border-color: #383838;
     }
   }
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root textarea {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
       border-style: solid;
       border-width: 1px;
       border-radius: 2px;
       padding: 3px;
     }
     :root input {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
       border-style: solid;
       border-width: 1px;
       border-radius: 4px;
       padding: 2px 5px;
     }
     :root input :hover {
-      background-color: #e6e602;
+      background-color: #d6d6d6;
     }
     :root input :active {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root textarea:hover,
     :root input:hover {
-      border-color: #d8d80a;
+      border-color: #c9c9c9;
     }
     :root .flash {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root a:not(.flash a) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited:not(.flash a) {
-      color: #e3e30f;
+      color: #d4d4d4;
     }
     :root table,
     :root th,
     :root td {
-      border-color: #282727 !important;
+      border-color: #272727 !important;
     }
     :root thead {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .forum {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .forum a {
-      color: #c9c90d !important;
+      color: #bbbbbb !important;
     }
     :root tbody,
     :root .topic > tbody > tr:nth-child(2n) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root hr {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .signature {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
   }
 }

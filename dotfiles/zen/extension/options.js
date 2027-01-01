@@ -32,7 +32,7 @@ async function load() {
     sitesEl.textContent = "";
     if (!sites.length) {
         sitesEl.textContent =
-            "no styles loaded yet — is the local server running?";
+            "No styles loaded yet. Is the local server running?";
     }
     for (const site of sites) {
         const label = document.createElement("label");

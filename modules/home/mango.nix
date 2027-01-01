@@ -14,6 +14,7 @@ let
 		clipboard = "SUPER+SHIFT,v,spawn,quickshell --config quickshell ipc call clipMenu toggle";
 		emoji     = "SUPER,period,spawn,quickshell --config quickshell ipc call emojiMenu toggle";
 		wallpaper = "SUPER+SHIFT,w,spawn,quickshell --config quickshell ipc call wallpaperSelector toggle";
+		connectivity = "SUPER+SHIFT,n,spawn,quickshell --config quickshell ipc call connectivitySettings toggle";
 	};
 
 	media = {
@@ -235,7 +236,6 @@ in {
 				# fullscreen foot/Zen hides a freshly spawned Flea.
 				"is_floating:1,is_overlay:1,is_global:1,width:0.85,height:0.85,app_id:com.thisisgm.flea"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.85,height:0.85,app_id:com.thisisgm.flea.picker"
-				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:pwvucontrol"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:blueman-manager"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:nm-connection-editor"
 				"is_floating:1,is_overlay:1,is_global:1,width:0.8,height:0.8,app_id:xdg-desktop-portal"
@@ -264,6 +264,7 @@ in {
 				quickshell.clipboard
 				quickshell.emoji
 				quickshell.wallpaper
+				quickshell.connectivity
 				media.volup
 				media.voldown
 				media.mute

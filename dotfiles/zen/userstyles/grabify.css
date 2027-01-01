@@ -13,32 +13,32 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:hover,
     :root a:focus {
-      color: #e3e30f;
+      color: #d4d4d4;
     }
     :root a[style*="color: "] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root a[style*="color: "]:hover,
     :root a[style*="color: "]:focus {
-      color: #e3e30f !important;
+      color: #d4d4d4 !important;
     }
     :root hr,
     :root .light-shaded {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root body,
     :root strong,
@@ -51,157 +51,157 @@
     :root .subtitle,
     :root .pw-post-title,
     :root .pw-post-body-paragraph {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #wrapper ~ div:has(iframe[style*="color-scheme:light"]) {
       display: none !important;
     }
     :root .has-text-white {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .has-text-white-ter {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .has-text-grey,
     :root .is-author-metadata,
     :root figcaption,
     :root article blockquote p {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .navbar {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .navbar-item,
     :root .navbar-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .navbar-item:hover,
     :root .navbar-link:hover,
     :root .navbar-item:focus,
     :root .navbar-link:focus {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .navbar-link:not(.is-arrowless)::after {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .navbar-dropdown {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-top-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-top-color: #242424;
       box-shadow: none;
     }
     :root .has-gradient-bg.to-bottom-left {
-      background: #181616;
+      background: #161616;
     }
     :root .landing-hero {
-      background: #181616;
+      background: #161616;
     }
     :root polygon[fill="white"] {
-      fill: #181616 !important;
+      fill: #161616 !important;
     }
     :root [style*="color: red"],
-    :root [style*="color: rgb(224, 36, 36);"],
-    :root [style*="color: rgb(224, 185, 36);"],
-    :root [style="color: rgb(33, 150, 243);"] {
-      color: #c5c9c5 !important;
+    :root [style*="color: rgb(76, 76, 76);"],
+    :root [style*="color: rgb(183, 183, 183);"],
+    :root [style="color: rgb(132, 132, 132);"] {
+      color: #c8c8c8 !important;
     }
-    :root [style="color: rgb(44, 62, 80);"],
+    :root [style="color: rgb(59, 59, 59);"],
     :root [style="font-style: italic; color: rgb(0, 0, 0);"] {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
-    :root [style="color: rgb(41, 182, 246);"] {
-      color: #c5c9c5 !important;
+    :root [style="color: rgb(157, 157, 157);"] {
+      color: #c8c8c8 !important;
     }
-    :root [style="color: rgb(0, 150, 136);"] {
-      color: #8ea4a2 !important;
+    :root [style="color: rgb(117, 117, 117);"] {
+      color: #9f9f9f !important;
     }
-    :root [style="color: rgb(139, 195, 74);"] {
-      color: #c8c093 !important;
+    :root [style="color: rgb(174, 174, 174);"] {
+      color: #bebebe !important;
     }
     :root .how-it-works-box {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-right::after {
-      border-right-color: #262424;
+      border-right-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-bottom::after {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-left::after {
-      border-left-color: #262424;
+      border-left-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-top::after {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root [data-tooltip]::before {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root [aria-label="Share Post"] path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .dropdown-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-content a.dropdown-item {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-content a.dropdown-item:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .footer {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .footer .footer-separator {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch[type="checkbox"] + label::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch[type="checkbox"] + label::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .switch[type="checkbox"]:checked + label::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .switch[type="checkbox"]:checked + label::after {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .message.is-primary {
       background: transparent;
     }
     :root .message.is-primary .message-header {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .message.is-primary .message-body {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root .button:not(.is-ghost),
     :root .button.is-light {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .button:not(.is-ghost),
     :root .button.is-light,
     :root .button:not(.is-ghost) strong,
     :root .button.is-light strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button:not(.is-ghost):hover,
     :root .button.is-light:hover,
     :root .button:not(.is-ghost).is-hovered,
     :root .button.is-light.is-hovered {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .button.is-primary,
     :root .button.is-info,
     :root .button.is-link {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .button.is-primary,
     :root .button.is-info,
@@ -209,7 +209,7 @@
     :root .button.is-primary strong,
     :root .button.is-info strong,
     :root .button.is-link strong {
-      color: #181616;
+      color: #161616;
     }
     :root .button.is-primary:hover,
     :root .button.is-info:hover,
@@ -217,154 +217,154 @@
     :root .button.is-primary.is-hovered,
     :root .button.is-info.is-hovered,
     :root .button.is-link.is-hovered {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root .button.is-info.is-outlined {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       background: transparent;
     }
     :root .button.is-info.is-outlined,
     :root .button.is-info.is-outlined strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button.is-info.is-outlined:hover,
     :root .button.is-info.is-outlined.is-hovered {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button.is-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .button.is-danger,
     :root .button.is-danger strong {
-      color: #181616;
+      color: #161616;
     }
     :root .button.is-danger:hover,
     :root .button.is-danger.is-hovered {
-      background-color: #dada0e;
+      background-color: #cbcbcb;
     }
     :root .input {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .card {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root .card .card__description,
     :root .card .card__title,
     :root .card .card__website {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card .card__image {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .box {
       box-shadow: none;
-      color: #c5c9c5;
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      color: #c8c8c8;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
     }
     :root .table {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table.is-hoverable tbody tr:hover,
     :root .table.is-striped tbody tr:nth-child(2n) {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .table .sortable th[data-sorted]:hover {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .table .sortable th[data-sorted]::after {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .table th,
     :root .table td {
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .table th[style*="color:"],
     :root .table td[style*="color:"] {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .log-table :is(.is-table-date, .is-table-ip, .is-table-country) div:nth-child(2),
     :root .log-table .is-table-referrer .is-no-referrer {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .notification.is-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .notification.is-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .notification.is-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .notification,
     :root .notification strong {
-      color: #181616;
+      color: #161616;
     }
     :root #ab .css1.css2,
     :root #ab .ab_footer {
-      background-color: #181616 !important;
-      box-shadow: 0 2px 12px 0 rgba(240, 240, 3, 0.2);
+      background-color: #161616 !important;
+      box-shadow: 0 2px 12px 0 rgba(223, 223, 223, 0.2);
     }
-    :root #ab [style*="color: rgb(44, 62, 80)"] {
-      color: #c5c9c5 !important;
+    :root #ab [style*="color: rgb(59, 59, 59)"] {
+      color: #c8c8c8 !important;
     }
     :root #ab,
     :root .modal-background {
-      background-color: rgba(240, 240, 3, 0.65) !important;
+      background-color: rgba(223, 223, 223, 0.65) !important;
     }
     :root .modal-card-head,
     :root .modal-card-body,
     :root .modal-card-foot {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .modal-card-title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .delete::before,
     :root .delete::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root #root .app [style="color: rgb(0, 0, 0);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #root .app .btn {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
-    :root #root .app .btn[style="background-color: rgb(23, 188, 156);"] {
-      background-color: #c5c9c5 !important;
+    :root #root .app .btn[style="background-color: rgb(151, 151, 151);"] {
+      background-color: #c8c8c8 !important;
     }
     :root #root .app .btn [style="color: rgb(255, 255, 255);"] {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #root .app .btn.btn-outline {
-      background: #181616;
-      box-shadow: inset 0 0 0 1px #262424;
+      background: #161616;
+      box-shadow: inset 0 0 0 1px #242424;
     }
     :root #root .app .blockers .blocker.selected,
     :root #root .app .blockers .blocker:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #root .app .blockers .arrow-icon path {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .select:not(.is-multiple, .is-loading)::after {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .select select {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .select select:focus {
-      box-shadow: 0 0 0 0.125em #262424;
+      box-shadow: 0 0 0 0.125em #242424;
     }
     :root img[src$="images/grabify.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20610%20132%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M65.92%20131.88c-9.22%200-17.96-1.69-25.97-5.02-8-3.32-15.06-8.01-20.99-13.94S8.33%2099.91%205.01%2091.88C1.69%2083.86%200%2075.12%200%2065.91c0-9.24%201.59-17.96%204.74-25.9%203.24-8.18%207.96-15.37%2014.06-21.37C24.86%2012.67%2032.2%208%2040.6%204.75%2048.77%201.6%2057.85%200%2067.59%200c5%200%209.81.43%2014.32%201.27%204.49.84%208.74%202.03%2012.65%203.53.81.31%201.6.63%202.38.97V1.02h48.56c8.45%200%2015.98.95%2022.38%202.81%207.12%202.08%2013.22%205.18%2018.13%209.21%205.36%204.41%209.35%209.79%2011.86%2015.98%202.24%205.54%203.38%2011.55%203.38%2017.85%200%202.37-.16%204.71-.49%207l20.46-52.85h47.02l13.37%2034.53V1.02h52.54c8.11%200%2015.02.78%2021.14%202.4%204.46%201.18%208.51%202.76%2012.1%204.72V1.02h138.57c7.52%200%2012.68%202.82%2015.69%205.19%203.22%202.54%205.8%205.73%207.68%209.49l2.29%204.71%202.1-4.37c.87-1.84%201.99-3.62%203.33-5.28%201.33-1.64%202.85-3.13%204.51-4.43a25.5%2025.5%200%200%201%206.78-3.76c2.78-1.03%205.74-1.55%208.78-1.55h50.81l-47.38%2081.03v48.8h-57.89v-48.8l-9.46-16.18V94.4h-32.01v36.45h-93.8v-7.27c-2.97%201.67-6.2%203.08-9.66%204.22-6.17%202.03-13.11%203.06-20.62%203.06h-61.84c-5.75%200-10.87-1.59-15.22-4.72-4.26-3.06-7.4-7.27-9.08-12.18l-1.39-4.12h-9.68l-1.47%204.33c-1.6%204.49-4.45%208.34-8.45%2011.45-4.43%203.43-9.84%205.24-15.65%205.24h-42.34c-6.57%200-12.48-2.02-17.14-5.73v5.73H96.96v-4.01c-1.98.76-4.03%201.43-6.11%202-3.81%201.06-7.89%201.84-12.13%202.34-4%20.45-8.31.69-12.8.69%22%20fill%3D%22%23232323%22/%3E%3Cpath%20d%3D%22M47.5%2044.24c2.29-2.61%205.07-4.64%208.32-6.07%203.26-1.44%206.92-2.15%2010.99-2.15%202.19%200%204.16.11%205.91.32%201.76.21%203.43.56%205.01%201.03s3.14%201.08%204.66%201.83%203.14%201.64%204.85%202.67q2.055%201.29%203.99%201.29c.99%200%201.9-.26%202.73-.77s1.55-1.22%202.15-2.12l6.3-9.58c-1.89-1.8-4.03-3.47-6.43-5.01s-5.05-2.87-7.94-3.99q-4.335-1.665-9.48-2.64c-3.43-.64-7.09-.96-10.99-.96-7.54%200-14.37%201.18-20.47%203.54-6.11%202.36-11.31%205.66-15.62%209.9s-7.62%209.29-9.93%2015.14-3.47%2012.27-3.47%2019.25c0%206.86%201.21%2013.21%203.63%2019.06s5.76%2010.91%2010.03%2015.17c4.26%204.26%209.31%207.61%2015.14%2010.03s12.17%203.63%2019.03%203.63c3.81%200%207.38-.19%2010.7-.58s6.45-.99%209.39-1.8%205.7-1.85%208.29-3.12c2.59-1.26%205.09-2.77%207.49-4.53V64.25h-33.3v11.96c0%201.12.39%202.04%201.16%202.76.77.73%201.84%201.09%203.21%201.09h9.26v14.21c-2.06.86-4.24%201.54-6.56%202.06-2.31.51-4.97.77-7.97.77-3.94%200-7.58-.7-10.9-2.09s-6.19-3.42-8.61-6.07c-2.42-2.66-4.32-5.91-5.69-9.77s-2.06-8.27-2.06-13.24c0-4.5.62-8.58%201.86-12.25%201.26-3.68%203.03-6.82%205.32-9.44m186.12-25.13-36.26%2093.66h16.97c1.8%200%203.32-.48%204.56-1.45%201.24-.96%202.08-2.05%202.51-3.25l5.53-16.33h35.61l5.53%2016.33c.47%201.37%201.32%202.5%202.54%203.38s2.77%201.32%204.66%201.32h16.84l-36.26-93.66zm-1.67%2057.85%208.61-25.52c.64-1.63%201.33-3.56%202.06-5.79s1.44-4.65%202.12-7.26q1.095%203.855%202.22%207.17c1.125%203.315%201.4%204.13%201.96%205.75l8.61%2025.65zm-63.53-.7a20.6%2020.6%200%200%200-4.08-2.7q4.56-1.74%208.07-4.44c3.51-2.7%204.31-3.85%205.91-6.14%201.61-2.29%202.82-4.79%203.63-7.49s1.22-5.57%201.22-8.61c0-3.99-.69-7.67-2.06-11.06s-3.57-6.32-6.59-8.81-6.92-4.42-11.7-5.82c-4.78-1.39-10.55-2.09-17.32-2.09h-30.47v93.66h21.73V78.11h5.53c1.67%200%202.97.26%203.89.77s1.72%201.37%202.41%202.57l15.56%2027.19c1.59%202.74%204.2%204.11%207.84%204.11h19.67l-19.93-32.59c-.94-1.53-2.05-2.83-3.31-3.9m-7.36-22.02c-.6%201.78-1.56%203.33-2.89%204.66s-3.03%202.37-5.11%203.12-4.6%201.13-7.55%201.13h-8.74V35.37h8.73c5.61%200%209.76%201.16%2012.44%203.47s4.02%205.53%204.02%209.64q0%203.09-.9%205.76M354.09%2064.3q4.245-1.545%207.26-3.63c3.015-2.085%203.66-2.95%204.95-4.66s2.23-3.55%202.83-5.5.9-3.97.9-6.08c0-3.86-.65-7.35-1.96-10.48s-3.4-5.79-6.27-7.97c-2.87-2.19-6.58-3.88-11.12-5.08s-10.05-1.8-16.52-1.8H299.7v93.66h37.41c5.61%200%2010.61-.72%2014.98-2.15%204.37-1.44%208.05-3.43%2011.02-5.98q4.47-3.825%206.78-8.97c2.31-5.145%202.31-7.14%202.31-11.12%200-5.27-1.48-9.59-4.44-12.95-2.94-3.36-7.5-5.79-13.67-7.29m-32.66-28.93h12.73c2.44%200%204.55.19%206.33.58s3.25%201.03%204.4%201.93c1.16.9%202.01%202.09%202.57%203.57s.84%203.33.84%205.56c0%202.27-.35%204.16-1.06%205.66s-1.74%202.68-3.09%203.54-2.99%201.46-4.92%201.8-4.09.51-6.49.51h-11.31zm28.73%2053.16c-.39%201.46-1.09%202.76-2.12%203.92s-2.45%202.1-4.28%202.83c-1.82.73-4.17%201.09-7.04%201.09h-15.3V73.04h15.17c2.74%200%205.01.26%206.81.77s3.25%201.24%204.34%202.19c1.09.94%201.86%202.1%202.31%203.47s.68%202.92.68%204.63c.01%201.5-.18%202.98-.57%204.43m71.1%2024.24h21.86V76.32h32.01V59.54h-32.01V35.82h38.44V19.11h-60.3zm135.88-93.66c-.9%200-1.73.14-2.48.42s-1.41.64-1.99%201.09-1.09.95-1.54%201.51-.8%201.12-1.06%201.67l-13.11%2027.26c-1.03%202.14-1.99%204.14-2.89%205.98s-1.67%203.69-2.31%205.53c-.69-1.8-1.48-3.62-2.38-5.46s-1.89-3.86-2.96-6.04l-13.24-27.26c-.69-1.37-1.59-2.5-2.7-3.38s-2.61-1.32-4.5-1.32h-19.16l33.94%2058.05v35.61h21.73V77.16l33.94-58.05zm-171.66%2093.66h21.86V19.11h-21.86z%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");
@@ -388,32 +388,32 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:hover,
     :root a:focus {
-      color: #e3e30f;
+      color: #d4d4d4;
     }
     :root a[style*="color: "] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root a[style*="color: "]:hover,
     :root a[style*="color: "]:focus {
-      color: #e3e30f !important;
+      color: #d4d4d4 !important;
     }
     :root hr,
     :root .light-shaded {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root body,
     :root strong,
@@ -426,157 +426,157 @@
     :root .subtitle,
     :root .pw-post-title,
     :root .pw-post-body-paragraph {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #wrapper ~ div:has(iframe[style*="color-scheme:light"]) {
       display: none !important;
     }
     :root .has-text-white {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .has-text-white-ter {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .has-text-grey,
     :root .is-author-metadata,
     :root figcaption,
     :root article blockquote p {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .navbar {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .navbar-item,
     :root .navbar-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .navbar-item:hover,
     :root .navbar-link:hover,
     :root .navbar-item:focus,
     :root .navbar-link:focus {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .navbar-link:not(.is-arrowless)::after {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .navbar-dropdown {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-top-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-top-color: #242424;
       box-shadow: none;
     }
     :root .has-gradient-bg.to-bottom-left {
-      background: #181616;
+      background: #161616;
     }
     :root .landing-hero {
-      background: #181616;
+      background: #161616;
     }
     :root polygon[fill="white"] {
-      fill: #181616 !important;
+      fill: #161616 !important;
     }
     :root [style*="color: red"],
-    :root [style*="color: rgb(224, 36, 36);"],
-    :root [style*="color: rgb(224, 185, 36);"],
-    :root [style="color: rgb(33, 150, 243);"] {
-      color: #c5c9c5 !important;
+    :root [style*="color: rgb(76, 76, 76);"],
+    :root [style*="color: rgb(183, 183, 183);"],
+    :root [style="color: rgb(132, 132, 132);"] {
+      color: #c8c8c8 !important;
     }
-    :root [style="color: rgb(44, 62, 80);"],
+    :root [style="color: rgb(59, 59, 59);"],
     :root [style="font-style: italic; color: rgb(0, 0, 0);"] {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
-    :root [style="color: rgb(41, 182, 246);"] {
-      color: #c5c9c5 !important;
+    :root [style="color: rgb(157, 157, 157);"] {
+      color: #c8c8c8 !important;
     }
-    :root [style="color: rgb(0, 150, 136);"] {
-      color: #8ea4a2 !important;
+    :root [style="color: rgb(117, 117, 117);"] {
+      color: #9f9f9f !important;
     }
-    :root [style="color: rgb(139, 195, 74);"] {
-      color: #c8c093 !important;
+    :root [style="color: rgb(174, 174, 174);"] {
+      color: #bebebe !important;
     }
     :root .how-it-works-box {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-right::after {
-      border-right-color: #262424;
+      border-right-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-bottom::after {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-left::after {
-      border-left-color: #262424;
+      border-left-color: #242424;
     }
     :root [data-tooltip].has-tooltip-arrow.has-tooltip-top::after {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root [data-tooltip]::before {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root [aria-label="Share Post"] path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .dropdown-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-content a.dropdown-item {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-content a.dropdown-item:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .footer {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .footer .footer-separator {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch[type="checkbox"] + label::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch[type="checkbox"] + label::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .switch[type="checkbox"]:checked + label::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .switch[type="checkbox"]:checked + label::after {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .message.is-primary {
       background: transparent;
     }
     :root .message.is-primary .message-header {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .message.is-primary .message-body {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root .button:not(.is-ghost),
     :root .button.is-light {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .button:not(.is-ghost),
     :root .button.is-light,
     :root .button:not(.is-ghost) strong,
     :root .button.is-light strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button:not(.is-ghost):hover,
     :root .button.is-light:hover,
     :root .button:not(.is-ghost).is-hovered,
     :root .button.is-light.is-hovered {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .button.is-primary,
     :root .button.is-info,
     :root .button.is-link {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .button.is-primary,
     :root .button.is-info,
@@ -584,7 +584,7 @@
     :root .button.is-primary strong,
     :root .button.is-info strong,
     :root .button.is-link strong {
-      color: #181616;
+      color: #161616;
     }
     :root .button.is-primary:hover,
     :root .button.is-info:hover,
@@ -592,154 +592,154 @@
     :root .button.is-primary.is-hovered,
     :root .button.is-info.is-hovered,
     :root .button.is-link.is-hovered {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root .button.is-info.is-outlined {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       background: transparent;
     }
     :root .button.is-info.is-outlined,
     :root .button.is-info.is-outlined strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button.is-info.is-outlined:hover,
     :root .button.is-info.is-outlined.is-hovered {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .button.is-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .button.is-danger,
     :root .button.is-danger strong {
-      color: #181616;
+      color: #161616;
     }
     :root .button.is-danger:hover,
     :root .button.is-danger.is-hovered {
-      background-color: #dada0e;
+      background-color: #cbcbcb;
     }
     :root .input {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .card {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root .card .card__description,
     :root .card .card__title,
     :root .card .card__website {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card .card__image {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .box {
       box-shadow: none;
-      color: #c5c9c5;
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      color: #c8c8c8;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
     }
     :root .table {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table.is-hoverable tbody tr:hover,
     :root .table.is-striped tbody tr:nth-child(2n) {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .table .sortable th[data-sorted]:hover {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .table .sortable th[data-sorted]::after {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .table th,
     :root .table td {
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .table th[style*="color:"],
     :root .table td[style*="color:"] {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .log-table :is(.is-table-date, .is-table-ip, .is-table-country) div:nth-child(2),
     :root .log-table .is-table-referrer .is-no-referrer {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .notification.is-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .notification.is-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .notification.is-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .notification,
     :root .notification strong {
-      color: #181616;
+      color: #161616;
     }
     :root #ab .css1.css2,
     :root #ab .ab_footer {
-      background-color: #181616 !important;
-      box-shadow: 0 2px 12px 0 rgba(240, 240, 3, 0.2);
+      background-color: #161616 !important;
+      box-shadow: 0 2px 12px 0 rgba(223, 223, 223, 0.2);
     }
-    :root #ab [style*="color: rgb(44, 62, 80)"] {
-      color: #c5c9c5 !important;
+    :root #ab [style*="color: rgb(59, 59, 59)"] {
+      color: #c8c8c8 !important;
     }
     :root #ab,
     :root .modal-background {
-      background-color: rgba(240, 240, 3, 0.65) !important;
+      background-color: rgba(223, 223, 223, 0.65) !important;
     }
     :root .modal-card-head,
     :root .modal-card-body,
     :root .modal-card-foot {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .modal-card-title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .delete::before,
     :root .delete::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root #root .app [style="color: rgb(0, 0, 0);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #root .app .btn {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
-    :root #root .app .btn[style="background-color: rgb(23, 188, 156);"] {
-      background-color: #c5c9c5 !important;
+    :root #root .app .btn[style="background-color: rgb(151, 151, 151);"] {
+      background-color: #c8c8c8 !important;
     }
     :root #root .app .btn [style="color: rgb(255, 255, 255);"] {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #root .app .btn.btn-outline {
-      background: #181616;
-      box-shadow: inset 0 0 0 1px #262424;
+      background: #161616;
+      box-shadow: inset 0 0 0 1px #242424;
     }
     :root #root .app .blockers .blocker.selected,
     :root #root .app .blockers .blocker:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #root .app .blockers .arrow-icon path {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .select:not(.is-multiple, .is-loading)::after {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .select select {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .select select:focus {
-      box-shadow: 0 0 0 0.125em #262424;
+      box-shadow: 0 0 0 0.125em #242424;
     }
     :root img[src$="images/grabify.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20610%20132%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M65.92%20131.88c-9.22%200-17.96-1.69-25.97-5.02-8-3.32-15.06-8.01-20.99-13.94S8.33%2099.91%205.01%2091.88C1.69%2083.86%200%2075.12%200%2065.91c0-9.24%201.59-17.96%204.74-25.9%203.24-8.18%207.96-15.37%2014.06-21.37C24.86%2012.67%2032.2%208%2040.6%204.75%2048.77%201.6%2057.85%200%2067.59%200c5%200%209.81.43%2014.32%201.27%204.49.84%208.74%202.03%2012.65%203.53.81.31%201.6.63%202.38.97V1.02h48.56c8.45%200%2015.98.95%2022.38%202.81%207.12%202.08%2013.22%205.18%2018.13%209.21%205.36%204.41%209.35%209.79%2011.86%2015.98%202.24%205.54%203.38%2011.55%203.38%2017.85%200%202.37-.16%204.71-.49%207l20.46-52.85h47.02l13.37%2034.53V1.02h52.54c8.11%200%2015.02.78%2021.14%202.4%204.46%201.18%208.51%202.76%2012.1%204.72V1.02h138.57c7.52%200%2012.68%202.82%2015.69%205.19%203.22%202.54%205.8%205.73%207.68%209.49l2.29%204.71%202.1-4.37c.87-1.84%201.99-3.62%203.33-5.28%201.33-1.64%202.85-3.13%204.51-4.43a25.5%2025.5%200%200%201%206.78-3.76c2.78-1.03%205.74-1.55%208.78-1.55h50.81l-47.38%2081.03v48.8h-57.89v-48.8l-9.46-16.18V94.4h-32.01v36.45h-93.8v-7.27c-2.97%201.67-6.2%203.08-9.66%204.22-6.17%202.03-13.11%203.06-20.62%203.06h-61.84c-5.75%200-10.87-1.59-15.22-4.72-4.26-3.06-7.4-7.27-9.08-12.18l-1.39-4.12h-9.68l-1.47%204.33c-1.6%204.49-4.45%208.34-8.45%2011.45-4.43%203.43-9.84%205.24-15.65%205.24h-42.34c-6.57%200-12.48-2.02-17.14-5.73v5.73H96.96v-4.01c-1.98.76-4.03%201.43-6.11%202-3.81%201.06-7.89%201.84-12.13%202.34-4%20.45-8.31.69-12.8.69%22%20fill%3D%22%23232323%22/%3E%3Cpath%20d%3D%22M47.5%2044.24c2.29-2.61%205.07-4.64%208.32-6.07%203.26-1.44%206.92-2.15%2010.99-2.15%202.19%200%204.16.11%205.91.32%201.76.21%203.43.56%205.01%201.03s3.14%201.08%204.66%201.83%203.14%201.64%204.85%202.67q2.055%201.29%203.99%201.29c.99%200%201.9-.26%202.73-.77s1.55-1.22%202.15-2.12l6.3-9.58c-1.89-1.8-4.03-3.47-6.43-5.01s-5.05-2.87-7.94-3.99q-4.335-1.665-9.48-2.64c-3.43-.64-7.09-.96-10.99-.96-7.54%200-14.37%201.18-20.47%203.54-6.11%202.36-11.31%205.66-15.62%209.9s-7.62%209.29-9.93%2015.14-3.47%2012.27-3.47%2019.25c0%206.86%201.21%2013.21%203.63%2019.06s5.76%2010.91%2010.03%2015.17c4.26%204.26%209.31%207.61%2015.14%2010.03s12.17%203.63%2019.03%203.63c3.81%200%207.38-.19%2010.7-.58s6.45-.99%209.39-1.8%205.7-1.85%208.29-3.12c2.59-1.26%205.09-2.77%207.49-4.53V64.25h-33.3v11.96c0%201.12.39%202.04%201.16%202.76.77.73%201.84%201.09%203.21%201.09h9.26v14.21c-2.06.86-4.24%201.54-6.56%202.06-2.31.51-4.97.77-7.97.77-3.94%200-7.58-.7-10.9-2.09s-6.19-3.42-8.61-6.07c-2.42-2.66-4.32-5.91-5.69-9.77s-2.06-8.27-2.06-13.24c0-4.5.62-8.58%201.86-12.25%201.26-3.68%203.03-6.82%205.32-9.44m186.12-25.13-36.26%2093.66h16.97c1.8%200%203.32-.48%204.56-1.45%201.24-.96%202.08-2.05%202.51-3.25l5.53-16.33h35.61l5.53%2016.33c.47%201.37%201.32%202.5%202.54%203.38s2.77%201.32%204.66%201.32h16.84l-36.26-93.66zm-1.67%2057.85%208.61-25.52c.64-1.63%201.33-3.56%202.06-5.79s1.44-4.65%202.12-7.26q1.095%203.855%202.22%207.17c1.125%203.315%201.4%204.13%201.96%205.75l8.61%2025.65zm-63.53-.7a20.6%2020.6%200%200%200-4.08-2.7q4.56-1.74%208.07-4.44c3.51-2.7%204.31-3.85%205.91-6.14%201.61-2.29%202.82-4.79%203.63-7.49s1.22-5.57%201.22-8.61c0-3.99-.69-7.67-2.06-11.06s-3.57-6.32-6.59-8.81-6.92-4.42-11.7-5.82c-4.78-1.39-10.55-2.09-17.32-2.09h-30.47v93.66h21.73V78.11h5.53c1.67%200%202.97.26%203.89.77s1.72%201.37%202.41%202.57l15.56%2027.19c1.59%202.74%204.2%204.11%207.84%204.11h19.67l-19.93-32.59c-.94-1.53-2.05-2.83-3.31-3.9m-7.36-22.02c-.6%201.78-1.56%203.33-2.89%204.66s-3.03%202.37-5.11%203.12-4.6%201.13-7.55%201.13h-8.74V35.37h8.73c5.61%200%209.76%201.16%2012.44%203.47s4.02%205.53%204.02%209.64q0%203.09-.9%205.76M354.09%2064.3q4.245-1.545%207.26-3.63c3.015-2.085%203.66-2.95%204.95-4.66s2.23-3.55%202.83-5.5.9-3.97.9-6.08c0-3.86-.65-7.35-1.96-10.48s-3.4-5.79-6.27-7.97c-2.87-2.19-6.58-3.88-11.12-5.08s-10.05-1.8-16.52-1.8H299.7v93.66h37.41c5.61%200%2010.61-.72%2014.98-2.15%204.37-1.44%208.05-3.43%2011.02-5.98q4.47-3.825%206.78-8.97c2.31-5.145%202.31-7.14%202.31-11.12%200-5.27-1.48-9.59-4.44-12.95-2.94-3.36-7.5-5.79-13.67-7.29m-32.66-28.93h12.73c2.44%200%204.55.19%206.33.58s3.25%201.03%204.4%201.93c1.16.9%202.01%202.09%202.57%203.57s.84%203.33.84%205.56c0%202.27-.35%204.16-1.06%205.66s-1.74%202.68-3.09%203.54-2.99%201.46-4.92%201.8-4.09.51-6.49.51h-11.31zm28.73%2053.16c-.39%201.46-1.09%202.76-2.12%203.92s-2.45%202.1-4.28%202.83c-1.82.73-4.17%201.09-7.04%201.09h-15.3V73.04h15.17c2.74%200%205.01.26%206.81.77s3.25%201.24%204.34%202.19c1.09.94%201.86%202.1%202.31%203.47s.68%202.92.68%204.63c.01%201.5-.18%202.98-.57%204.43m71.1%2024.24h21.86V76.32h32.01V59.54h-32.01V35.82h38.44V19.11h-60.3zm135.88-93.66c-.9%200-1.73.14-2.48.42s-1.41.64-1.99%201.09-1.09.95-1.54%201.51-.8%201.12-1.06%201.67l-13.11%2027.26c-1.03%202.14-1.99%204.14-2.89%205.98s-1.67%203.69-2.31%205.53c-.69-1.8-1.48-3.62-2.38-5.46s-1.89-3.86-2.96-6.04l-13.24-27.26c-.69-1.37-1.59-2.5-2.7-3.38s-2.61-1.32-4.5-1.32h-19.16l33.94%2058.05v35.61h21.73V77.16l33.94-58.05zm-171.66%2093.66h21.86V19.11h-21.86z%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");

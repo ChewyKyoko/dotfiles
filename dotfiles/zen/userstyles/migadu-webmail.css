@@ -13,53 +13,53 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --main-color: #c5c9c5;
-      --main-bg-color: #181616;
-      --border-color: #262424;
-      --dropdown-menu-color: #c5c9c5;
-      --dropdown-menu-bg-color: #181616;
-      --dropdown-menu-hover-bg-color: #282727;
-      --dropdown-menu-hover-color: #c5c9c5;
-      --dropdown-menu-disabled-color: #625e5a;
-      --dropdown-menu-border-clr: #262424;
-      --folders-color: #c5c9c5;
-      --folders-disabled-color: #393836;
-      --folders-selected-color: #c5c9c5;
-      --folders-selected-bg-color: rgba(240, 240, 25, 0.1);
-      --folders-focused-color: #c5c9c5;
-      --folders-hover-color: #c5c9c5;
-      --folders-hover-bg-color: #181616;
-      --folders-drop-color: #c5c9c5;
-      --settings-menu-color: #c5c9c5;
-      --settings-menu-selected-color: #c5c9c5;
-      --settings-menu-selected-bg-color: rgba(240, 240, 25, 0.1);
-      --settings-menu-hover-color: #c5c9c5;
-      --settings-menu-hover-bg-color: #181616;
-      --message-list-toolbar-bg-color: #262424;
-      --panel-bg-clr: #181616;
-      --message-header-bg-clr: #181616;
-      --hr-color: #262424;
-      --dialog-bg-clr: #181616;
-      --dialog-clr: #c5c9c5;
-      --tr-hover-bg-clr: #181616;
-      --loading-color: #c5c9c5;
-      --login-color: #c5c9c5;
-      --login-bg-color: #181616;
-      --tab-hover-border-clr: #262424;
-      --tab-active-bg-clr: #181616;
-      --tr-odd-bg-clr: #181616;
+      --main-color: #c8c8c8;
+      --main-bg-color: #161616;
+      --border-color: #242424;
+      --dropdown-menu-color: #c8c8c8;
+      --dropdown-menu-bg-color: #161616;
+      --dropdown-menu-hover-bg-color: #272727;
+      --dropdown-menu-hover-color: #c8c8c8;
+      --dropdown-menu-disabled-color: #5f5f5f;
+      --dropdown-menu-border-clr: #242424;
+      --folders-color: #c8c8c8;
+      --folders-disabled-color: #383838;
+      --folders-selected-color: #c8c8c8;
+      --folders-selected-bg-color: rgba(224, 224, 224, 0.1);
+      --folders-focused-color: #c8c8c8;
+      --folders-hover-color: #c8c8c8;
+      --folders-hover-bg-color: #161616;
+      --folders-drop-color: #c8c8c8;
+      --settings-menu-color: #c8c8c8;
+      --settings-menu-selected-color: #c8c8c8;
+      --settings-menu-selected-bg-color: rgba(224, 224, 224, 0.1);
+      --settings-menu-hover-color: #c8c8c8;
+      --settings-menu-hover-bg-color: #161616;
+      --message-list-toolbar-bg-color: #242424;
+      --panel-bg-clr: #161616;
+      --message-header-bg-clr: #161616;
+      --hr-color: #242424;
+      --dialog-bg-clr: #161616;
+      --dialog-clr: #c8c8c8;
+      --tr-hover-bg-clr: #161616;
+      --loading-color: #c8c8c8;
+      --login-color: #c8c8c8;
+      --login-bg-color: #161616;
+      --tab-hover-border-clr: #242424;
+      --tab-active-bg-clr: #161616;
+      --tr-odd-bg-clr: #161616;
       /* Login page */
       /* Inbox */
       /* Buttons */
-      --btn-clr: #c5c9c5;
-      --btn-border-clr: #262424;
+      --btn-clr: #c8c8c8;
+      --btn-border-clr: #242424;
       /* Links */
-      --link-color: #c5c9c5;
+      --link-color: #c8c8c8;
       /* Inputs */
-      --input-bg-clr: #181616;
-      --input-border-clr: #262424;
-      --input-focus-border-clr: #262424;
-      --input-clr: #c5c9c5;
+      --input-bg-clr: #161616;
+      --input-border-clr: #242424;
+      --input-focus-border-clr: #242424;
+      --input-clr: #c8c8c8;
       /* stylelint-disable property-disallowed-list */
       /* stylelint-enable property-disallowed-list */
       /* Nothing selected */
@@ -73,57 +73,57 @@
       /* Untheme message content */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .LoginView .btn,
     :root .LoginView input {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .LoginView input:focus,
     :root .LoginView input:hover {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .messageItemHeader,
     :root .bodySubHeader,
     :root .thm-message-list-top-toolbar,
     :root .thm-message-list-bottom-toolbar {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .btn [class^="icon-"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn.btn-success {
-      background-color: rgba(240, 240, 21, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .btn.btn-success,
     :root .btn.btn-success [class^="icon-"] {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn.btn-success:hover,
     :root .btn.btn-success:active {
-      background-color: rgba(240, 240, 21, 0.4);
+      background-color: rgba(224, 224, 224, 0.4);
     }
     :root .btn.btn-warning {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .btn.btn-warning,
     :root .btn.btn-warning [class^="icon-"] {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn.btn-warning:hover,
     :root .btn.btn-warning:active {
-      background-color: rgba(240, 240, 20, 0.4);
+      background-color: rgba(224, 224, 224, 0.4);
     }
     :root .btn.btn-danger {
       background-color: rgba(161, 161, 161, 0.2);
     }
     :root .btn.btn-danger,
     :root .btn.btn-danger [class^="icon-"] {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .btn.btn-danger:hover,
     :root .btn.btn-danger:active {
@@ -132,29 +132,29 @@
     :root .btn.disabled,
     :root .btn.disabled.fontastic,
     :root .btn.disabled .fontastic {
-      color: #262424 !important;
+      color: #242424 !important;
     }
     :root .btn,
     :root .btn.disabled,
     :root .btn[disabled],
     :root .btn.disabled:hover,
     :root .btn[disabled]:hover {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
       text-shadow: none !important;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .btn:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #messageItem .b-text-part a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .select,
     :root select {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2210px%22%20width%3D%2215px%22%3E%3Ctext%20x%3D%220%22%20y%3D%2210%22%20fill%3D%22%23bfbfbf%22%3E%E2%96%BE%3C/text%3E%3C/svg%3E") !important;
     }
     :root .e-checkbox.material-design input:checked + div {
-      border-color: #c5c50d;
+      border-color: #b8b8b8;
     }
     @keyframes checkmark-to-box {
       0% {
@@ -162,7 +162,7 @@
         left: 5px;
         width: 10px;
         height: 18px;
-        border: 2px solid #c5c50d;
+        border: 2px solid #b8b8b8;
         border-width: 0 2px 2px 0;
         transform: rotate(45deg);
       }
@@ -178,7 +178,7 @@
         left: 0;
         width: 18px;
         height: 18px;
-        border: 2px solid #262424;
+        border: 2px solid #242424;
         transform: rotate(0);
       }
     }
@@ -188,7 +188,7 @@
         left: 0;
         width: 18px;
         height: 18px;
-        border: 2px solid #262424;
+        border: 2px solid #242424;
         transform: rotate(0);
       }
       50% {
@@ -203,92 +203,92 @@
         left: 5px;
         width: 10px;
         height: 18px;
-        border: 2px solid #c5c50d;
+        border: 2px solid #b8b8b8;
         border-width: 0 2px 2px 0;
         transform: rotate(45deg);
       }
     }
     :root .messageView .b-message-view-desc,
     :root #V-PopupsContacts .b-view-content .b-contact-view-desc {
-      color: #262424;
+      color: #242424;
     }
     :root .messageList .b-content .listDragOver,
     :root .messageList .b-content .listEmptyMessage,
     :root .messageList .b-content .listError,
     :root .messageList .b-content .listLoading {
-      color: #262424;
+      color: #242424;
     }
     :root .messageList .b-content .listError {
-      color: #a292a3;
+      color: #979797;
     }
     :root #messageItem .loading,
     :root #V-PopupsContacts .b-list-content .listEmptyList,
     :root #V-PopupsContacts .b-list-content .listEmptyListLoading,
     :root #V-PopupsContacts .b-list-content .listEmptySearchList {
-      color: #262424;
+      color: #242424;
     }
     :root .icon-spinner {
-      border-color: #282727;
-      border-top-color: #c5c9c5;
+      border-color: #272727;
+      border-top-color: #c8c8c8;
     }
     :root .iconcolor-green {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .iconcolor-red {
-      color: #a292a3;
+      color: #979797;
     }
     :root .b-folders .is-flagged .flag-icon::after,
     :root .messageListItem.hasFlaggedSubMessage .flagParent::after,
     :root .messageListItem.msgflag-\\flagged .flagParent::after {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$important .checkboxMessage {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .msgflag-\$important.focused {
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .msgflag-\$important:not(.focused) {
-      color: #a292a3;
+      color: #979797;
     }
     :root .msgflag-\$todo .checkboxMessage {
-      background-color: #c5c9c5;
-      color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .msgflag-\$todo.focused {
-      background-color: rgba(240, 240, 25, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$todo:not(.focused) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label5 .checkboxMessage {
-      background-color: #c0c00c;
-      color: #c5c9c5;
+      background-color: #b3b3b3;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label4 .checkboxMessage {
-      background-color: #c5c9c5;
-      color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label3 .checkboxMessage {
-      background-color: #c8c093;
-      color: #c5c9c5;
+      background-color: #bebebe;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label2 .checkboxMessage {
-      background-color: #c8c093;
-      color: #c5c9c5;
+      background-color: #bebebe;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label1 .checkboxMessage {
-      background-color: #a292a3;
-      color: #c5c9c5;
+      background-color: #979797;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label5.focused {
       background-color: rgba(179, 179, 179, 0.3);
     }
     :root .msgflag-\$label4.focused {
-      background-color: rgba(240, 240, 25, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$label3.focused {
-      background-color: rgba(240, 240, 21, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$label2.focused {
       background-color: rgba(199, 199, 199, 0.3);
@@ -297,129 +297,129 @@
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .msgflag-\$label5:not(.focused) {
-      color: #c0c00c;
+      color: #b3b3b3;
     }
     :root .msgflag-\$label4:not(.focused) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label3:not(.focused) {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$label2:not(.focused) {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$label1:not(.focused) {
-      color: #a292a3;
+      color: #979797;
     }
     :root .messageList .b-content .listSearchDesc {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #V-Settings-Themes figure.selected {
-      background-color: rgba(240, 240, 21, 0.4);
-      border-color: #c5c9c5;
+      background-color: rgba(224, 224, 224, 0.4);
+      border-color: #c8c8c8;
     }
     :root #V-Settings-Themes figure:hover {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #V-PopupsContacts .e-contact-item.focused,
     :root .messageListItem.focused {
-      border-left-color: #393836;
-      background-color: #262424;
+      border-left-color: #383838;
+      background-color: #242424;
     }
     :root #V-PopupsContacts .e-contact-item.checked,
     :root .messageListItem.checked {
-      border-left-color: #f3f34b;
+      border-left-color: #e7e7e7;
     }
     :root #V-PopupsContacts .e-contact-item.checked.focused,
     :root .messageListItem.checked.focused,
     :root #V-PopupsContacts .e-contact-item.selected,
     :root .messageListItem.selected {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root #V-PopupsContacts .e-contact-item.selected,
     :root .messageListItem.selected {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root #V-PopupsContacts .e-contact-item {
-      border-left-color: #262424;
+      border-left-color: #242424;
     }
     :root .squire-toolbar,
     :root #V-PopupsCompose .attachmentAreaParent {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #V-PopupsCompose header {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #V-PopupsCompose header div.pull-right a.minimize-custom,
     :root #V-PopupsCompose .close,
     :root .close {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .emailaddresses li[draggable] {
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: 0 1px 0 rgba(240, 240, 2, 0.75) inset;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: 0 1px 0 rgba(223, 223, 223, 0.75) inset;
+      color: #c8c8c8;
     }
     :root .emailaddresses li a {
-      color: #262424;
+      color: #242424;
     }
     :root div:has(> .bodyText) {
-      color: #333;
-      background-color: #fff;
+      color: #333333;
+      background-color: #ffffff;
     }
   }
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --main-color: #c5c9c5;
-      --main-bg-color: #181616;
-      --border-color: #262424;
-      --dropdown-menu-color: #c5c9c5;
-      --dropdown-menu-bg-color: #181616;
-      --dropdown-menu-hover-bg-color: #282727;
-      --dropdown-menu-hover-color: #c5c9c5;
-      --dropdown-menu-disabled-color: #625e5a;
-      --dropdown-menu-border-clr: #262424;
-      --folders-color: #c5c9c5;
-      --folders-disabled-color: #393836;
-      --folders-selected-color: #c5c9c5;
-      --folders-selected-bg-color: rgba(240, 240, 25, 0.1);
-      --folders-focused-color: #c5c9c5;
-      --folders-hover-color: #c5c9c5;
-      --folders-hover-bg-color: #181616;
-      --folders-drop-color: #c5c9c5;
-      --settings-menu-color: #c5c9c5;
-      --settings-menu-selected-color: #c5c9c5;
-      --settings-menu-selected-bg-color: rgba(240, 240, 25, 0.1);
-      --settings-menu-hover-color: #c5c9c5;
-      --settings-menu-hover-bg-color: #181616;
-      --message-list-toolbar-bg-color: #262424;
-      --panel-bg-clr: #181616;
-      --message-header-bg-clr: #181616;
-      --hr-color: #262424;
-      --dialog-bg-clr: #181616;
-      --dialog-clr: #c5c9c5;
-      --tr-hover-bg-clr: #181616;
-      --loading-color: #c5c9c5;
-      --login-color: #c5c9c5;
-      --login-bg-color: #181616;
-      --tab-hover-border-clr: #262424;
-      --tab-active-bg-clr: #181616;
-      --tr-odd-bg-clr: #181616;
+      --main-color: #c8c8c8;
+      --main-bg-color: #161616;
+      --border-color: #242424;
+      --dropdown-menu-color: #c8c8c8;
+      --dropdown-menu-bg-color: #161616;
+      --dropdown-menu-hover-bg-color: #272727;
+      --dropdown-menu-hover-color: #c8c8c8;
+      --dropdown-menu-disabled-color: #5f5f5f;
+      --dropdown-menu-border-clr: #242424;
+      --folders-color: #c8c8c8;
+      --folders-disabled-color: #383838;
+      --folders-selected-color: #c8c8c8;
+      --folders-selected-bg-color: rgba(224, 224, 224, 0.1);
+      --folders-focused-color: #c8c8c8;
+      --folders-hover-color: #c8c8c8;
+      --folders-hover-bg-color: #161616;
+      --folders-drop-color: #c8c8c8;
+      --settings-menu-color: #c8c8c8;
+      --settings-menu-selected-color: #c8c8c8;
+      --settings-menu-selected-bg-color: rgba(224, 224, 224, 0.1);
+      --settings-menu-hover-color: #c8c8c8;
+      --settings-menu-hover-bg-color: #161616;
+      --message-list-toolbar-bg-color: #242424;
+      --panel-bg-clr: #161616;
+      --message-header-bg-clr: #161616;
+      --hr-color: #242424;
+      --dialog-bg-clr: #161616;
+      --dialog-clr: #c8c8c8;
+      --tr-hover-bg-clr: #161616;
+      --loading-color: #c8c8c8;
+      --login-color: #c8c8c8;
+      --login-bg-color: #161616;
+      --tab-hover-border-clr: #242424;
+      --tab-active-bg-clr: #161616;
+      --tr-odd-bg-clr: #161616;
       /* Login page */
       /* Inbox */
       /* Buttons */
-      --btn-clr: #c5c9c5;
-      --btn-border-clr: #262424;
+      --btn-clr: #c8c8c8;
+      --btn-border-clr: #242424;
       /* Links */
-      --link-color: #c5c9c5;
+      --link-color: #c8c8c8;
       /* Inputs */
-      --input-bg-clr: #181616;
-      --input-border-clr: #262424;
-      --input-focus-border-clr: #262424;
-      --input-clr: #c5c9c5;
+      --input-bg-clr: #161616;
+      --input-border-clr: #242424;
+      --input-focus-border-clr: #242424;
+      --input-clr: #c8c8c8;
       /* stylelint-disable property-disallowed-list */
       /* stylelint-enable property-disallowed-list */
       /* Nothing selected */
@@ -433,57 +433,57 @@
       /* Untheme message content */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .LoginView .btn,
     :root .LoginView input {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .LoginView input:focus,
     :root .LoginView input:hover {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .messageItemHeader,
     :root .bodySubHeader,
     :root .thm-message-list-top-toolbar,
     :root .thm-message-list-bottom-toolbar {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .btn [class^="icon-"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn.btn-success {
-      background-color: rgba(240, 240, 21, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .btn.btn-success,
     :root .btn.btn-success [class^="icon-"] {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn.btn-success:hover,
     :root .btn.btn-success:active {
-      background-color: rgba(240, 240, 21, 0.4);
+      background-color: rgba(224, 224, 224, 0.4);
     }
     :root .btn.btn-warning {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .btn.btn-warning,
     :root .btn.btn-warning [class^="icon-"] {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn.btn-warning:hover,
     :root .btn.btn-warning:active {
-      background-color: rgba(240, 240, 20, 0.4);
+      background-color: rgba(224, 224, 224, 0.4);
     }
     :root .btn.btn-danger {
       background-color: rgba(161, 161, 161, 0.2);
     }
     :root .btn.btn-danger,
     :root .btn.btn-danger [class^="icon-"] {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .btn.btn-danger:hover,
     :root .btn.btn-danger:active {
@@ -492,29 +492,29 @@
     :root .btn.disabled,
     :root .btn.disabled.fontastic,
     :root .btn.disabled .fontastic {
-      color: #262424 !important;
+      color: #242424 !important;
     }
     :root .btn,
     :root .btn.disabled,
     :root .btn[disabled],
     :root .btn.disabled:hover,
     :root .btn[disabled]:hover {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
       text-shadow: none !important;
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .btn:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #messageItem .b-text-part a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .select,
     :root select {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2210px%22%20width%3D%2215px%22%3E%3Ctext%20x%3D%220%22%20y%3D%2210%22%20fill%3D%22%23bfbfbf%22%3E%E2%96%BE%3C/text%3E%3C/svg%3E") !important;
     }
     :root .e-checkbox.material-design input:checked + div {
-      border-color: #c5c50d;
+      border-color: #b8b8b8;
     }
     @keyframes checkmark-to-box {
       0% {
@@ -522,7 +522,7 @@
         left: 5px;
         width: 10px;
         height: 18px;
-        border: 2px solid #c5c50d;
+        border: 2px solid #b8b8b8;
         border-width: 0 2px 2px 0;
         transform: rotate(45deg);
       }
@@ -538,7 +538,7 @@
         left: 0;
         width: 18px;
         height: 18px;
-        border: 2px solid #262424;
+        border: 2px solid #242424;
         transform: rotate(0);
       }
     }
@@ -548,7 +548,7 @@
         left: 0;
         width: 18px;
         height: 18px;
-        border: 2px solid #262424;
+        border: 2px solid #242424;
         transform: rotate(0);
       }
       50% {
@@ -563,92 +563,92 @@
         left: 5px;
         width: 10px;
         height: 18px;
-        border: 2px solid #c5c50d;
+        border: 2px solid #b8b8b8;
         border-width: 0 2px 2px 0;
         transform: rotate(45deg);
       }
     }
     :root .messageView .b-message-view-desc,
     :root #V-PopupsContacts .b-view-content .b-contact-view-desc {
-      color: #262424;
+      color: #242424;
     }
     :root .messageList .b-content .listDragOver,
     :root .messageList .b-content .listEmptyMessage,
     :root .messageList .b-content .listError,
     :root .messageList .b-content .listLoading {
-      color: #262424;
+      color: #242424;
     }
     :root .messageList .b-content .listError {
-      color: #a292a3;
+      color: #979797;
     }
     :root #messageItem .loading,
     :root #V-PopupsContacts .b-list-content .listEmptyList,
     :root #V-PopupsContacts .b-list-content .listEmptyListLoading,
     :root #V-PopupsContacts .b-list-content .listEmptySearchList {
-      color: #262424;
+      color: #242424;
     }
     :root .icon-spinner {
-      border-color: #282727;
-      border-top-color: #c5c9c5;
+      border-color: #272727;
+      border-top-color: #c8c8c8;
     }
     :root .iconcolor-green {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .iconcolor-red {
-      color: #a292a3;
+      color: #979797;
     }
     :root .b-folders .is-flagged .flag-icon::after,
     :root .messageListItem.hasFlaggedSubMessage .flagParent::after,
     :root .messageListItem.msgflag-\\flagged .flagParent::after {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$important .checkboxMessage {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .msgflag-\$important.focused {
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .msgflag-\$important:not(.focused) {
-      color: #a292a3;
+      color: #979797;
     }
     :root .msgflag-\$todo .checkboxMessage {
-      background-color: #c5c9c5;
-      color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .msgflag-\$todo.focused {
-      background-color: rgba(240, 240, 25, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$todo:not(.focused) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label5 .checkboxMessage {
-      background-color: #c0c00c;
-      color: #c5c9c5;
+      background-color: #b3b3b3;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label4 .checkboxMessage {
-      background-color: #c5c9c5;
-      color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label3 .checkboxMessage {
-      background-color: #c8c093;
-      color: #c5c9c5;
+      background-color: #bebebe;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label2 .checkboxMessage {
-      background-color: #c8c093;
-      color: #c5c9c5;
+      background-color: #bebebe;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label1 .checkboxMessage {
-      background-color: #a292a3;
-      color: #c5c9c5;
+      background-color: #979797;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label5.focused {
       background-color: rgba(179, 179, 179, 0.3);
     }
     :root .msgflag-\$label4.focused {
-      background-color: rgba(240, 240, 25, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$label3.focused {
-      background-color: rgba(240, 240, 21, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .msgflag-\$label2.focused {
       background-color: rgba(199, 199, 199, 0.3);
@@ -657,77 +657,77 @@
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .msgflag-\$label5:not(.focused) {
-      color: #c0c00c;
+      color: #b3b3b3;
     }
     :root .msgflag-\$label4:not(.focused) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .msgflag-\$label3:not(.focused) {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$label2:not(.focused) {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .msgflag-\$label1:not(.focused) {
-      color: #a292a3;
+      color: #979797;
     }
     :root .messageList .b-content .listSearchDesc {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #V-Settings-Themes figure.selected {
-      background-color: rgba(240, 240, 21, 0.4);
-      border-color: #c5c9c5;
+      background-color: rgba(224, 224, 224, 0.4);
+      border-color: #c8c8c8;
     }
     :root #V-Settings-Themes figure:hover {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #V-PopupsContacts .e-contact-item.focused,
     :root .messageListItem.focused {
-      border-left-color: #393836;
-      background-color: #262424;
+      border-left-color: #383838;
+      background-color: #242424;
     }
     :root #V-PopupsContacts .e-contact-item.checked,
     :root .messageListItem.checked {
-      border-left-color: #f3f34b;
+      border-left-color: #e7e7e7;
     }
     :root #V-PopupsContacts .e-contact-item.checked.focused,
     :root .messageListItem.checked.focused,
     :root #V-PopupsContacts .e-contact-item.selected,
     :root .messageListItem.selected {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root #V-PopupsContacts .e-contact-item.selected,
     :root .messageListItem.selected {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root #V-PopupsContacts .e-contact-item {
-      border-left-color: #262424;
+      border-left-color: #242424;
     }
     :root .squire-toolbar,
     :root #V-PopupsCompose .attachmentAreaParent {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #V-PopupsCompose header {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #V-PopupsCompose header div.pull-right a.minimize-custom,
     :root #V-PopupsCompose .close,
     :root .close {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .emailaddresses li[draggable] {
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: 0 1px 0 rgba(240, 240, 2, 0.75) inset;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: 0 1px 0 rgba(223, 223, 223, 0.75) inset;
+      color: #c8c8c8;
     }
     :root .emailaddresses li a {
-      color: #262424;
+      color: #242424;
     }
     :root div:has(> .bodyText) {
-      color: #333;
-      background-color: #fff;
+      color: #333333;
+      background-color: #ffffff;
     }
   }
 }

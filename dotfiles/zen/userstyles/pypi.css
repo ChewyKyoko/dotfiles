@@ -13,53 +13,53 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root ::selection {
       color: unset;
     }
     :root body {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root input,
     :root select,
     :root textarea {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
     :root input:active,
     :root select:active,
@@ -70,8 +70,8 @@
     :root input:hover,
     :root select:hover,
     :root textarea:hover {
-      border-color: #c5c9c5 !important;
-      box-shadow: inset 0 0 0 1px #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      box-shadow: inset 0 0 0 1px #c8c8c8 !important;
     }
     :root input:disabled,
     :root select:disabled,
@@ -81,58 +81,58 @@
     :root select:disabled:focus,
     :root input:disabled:hover,
     :root select:disabled:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root hr {
-      background-color: #262424 !important;
-      background-image: linear-gradient(90deg, #262424, #262424) !important;
+      background-color: #242424 !important;
+      background-image: linear-gradient(90deg, #242424, #242424) !important;
     }
     :root .project-description blockquote {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .project-description table tr {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .project-description table tr:nth-child(odd) {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .project-description table,
     :root .project-description table tr,
     :root .project-description table th,
     :root .project-description table td {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .verified .check {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .banner,
     :root .footer {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .accordion__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .password-strength {
-      border-color: #393836 !important;
+      border-color: #383838 !important;
     }
     :root .accordion__link:active,
     :root .accordion__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
       outline-style: solid;
     }
     :root .footer__divider {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root a:active,
     :root .footer__menu li a:active,
     :root a:focus,
     :root .footer__menu li a:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .skip-to-content:focus {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root a:not(.site-header__logo, .button, .dropdown__link, .badge, .release__card),
     :root a:hover:not(
@@ -145,316 +145,316 @@
     :root .footer__menu li a,
     :root .footer__text a,
     :root .language-switcher ul button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .footer__text a:active,
     :root .language-switcher ul button:active,
     :root .footer__text a:focus,
     :root .language-switcher ul button:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .footer__menu h2,
     :root .footer__text,
     :root .language-switcher ul button.language-switcher__selected::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .language-switcher {
-      background-color: #181616 !important;
-      border-top-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-top-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-section--grey {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
-      border-top-color: #181616 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
+      border-top-color: #161616 !important;
     }
     :root .statistics-bar__statistic {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .lede-paragraph {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .site-header {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
     }
     :root .site-header__logo:active,
     :root .site-header__logo:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .dropdown__content {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
       box-shadow: none !important;
     }
     :root .dropdown__content li:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .dropdown button.dropdown__link:not(:hover),
     :root .dropdown__link {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown__link:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root a.dropdown__link,
     :root a.dropdown__link:hover {
       background-image: none !important;
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu__link:active,
     :root .horizontal-menu__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .horizontal-menu--light .horizontal-menu__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu--light .horizontal-menu__link:hover {
-      text-decoration-color: #c5c9c5 !important;
+      text-decoration-color: #c8c8c8 !important;
     }
     :root .sponsors,
     :root .sidebar-section.loaded {
       display: none;
     }
     :root .package-snippet {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
       box-shadow: none !important;
     }
     :root .package-snippet__created {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .package-snippet__description {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .search-form__search {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .search-form__button {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .button {
-      border-color: #625e5a !important;
-      color: #c5c9c5 !important;
+      border-color: #5f5f5f !important;
+      color: #c8c8c8 !important;
     }
     :root .button:active,
     :root .button:focus,
     :root .button:hover {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .button--primary,
     :root .button--primary:active,
     :root .button--primary:focus,
     :root .button--primary:hover {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
-      color: #181616 !important;
-      outline-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
+      color: #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .danger {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .notification-bar {
-      background-color: #c5c9c5 !important;
-      border-bottom-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      border-bottom-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .notification-bar--danger {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .notification-bar--success {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .notification-bar--banner .button {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge--warning {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .badge--warning:hover {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge--warning:active,
     :root .badge--warning:focus {
       outline-color: invisible !important;
     }
     :root .callout-block--warning {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .callout-block--warning > :not(.modal, .button, a) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--warning::before {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .callout-block--warning .callout-block__dismiss:active,
     :root .callout-block--warning .callout-block__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .callout-block {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .callout-block::before {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .callout-block--danger {
-      border-color: #a292a3 !important;
+      border-color: #979797 !important;
     }
     :root .callout-block--danger > :not(.modal, .button) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--danger::before {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .callout-block--danger .callout-block__dismiss:active,
     :root .callout-block--danger .callout-block__dismiss:focus {
-      outline-color: #a292a3 !important;
+      outline-color: #979797 !important;
     }
     :root .callout-block--success {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .callout-block--success > :not(.modal, .button) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--success::before {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .callout-block--success .callout-block__dismiss:active,
     :root .callout-block--success .callout-block__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .faq-group h3::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .badge {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .badge:hover {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge:active,
     :root .badge:focus {
-      border-color: #181616 !important;
-      outline-color: #c5c9c5 !important;
+      border-color: #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .badge--success {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
     }
     :root .badge--success:active,
     :root .badge--success:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .notification-bar--warning {
-      background-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .notification-bar--warning .notification-bar__dismiss:active,
     :root .notification-bar--warning .notification-bar__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .table td,
     :root .table th {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
     :root .table--collaborators .table__user-text > * {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .table--collaborators .table__user-text > :hover {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .table--collaborators .table__user-text > :active,
     :root .table--collaborators .table__user-text > :focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sponsor-grid__sponsor {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .sponsor-grid__sponsor:active,
     :root .sponsor-grid__sponsor:hover {
-      border-color: #625e5a !important;
+      border-color: #5f5f5f !important;
     }
     :root .sponsor-grid__sponsor--invitation,
     :root .sponsor-grid__sponsor--invitation:hover {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .sponsor-grid__sponsor-activity {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .sponsor-package {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .sponsor-package__header {
-      background-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .sponsor-package__icon {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .mobile-search {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .hooray-list {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
     :root .hooray-list li {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .hooray-list li::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .button--tertiary {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .button--danger {
-      background-color: #a292a3 !important;
-      border-color: #a292a3 !important;
-      color: #181616 !important;
+      background-color: #979797 !important;
+      border-color: #979797 !important;
+      color: #161616 !important;
     }
     :root .button--danger:active,
     :root .button--danger:focus,
     :root .button--danger:hover {
-      background-color: #a292a3 !important;
-      border-color: #a292a3 !important;
-      color: #181616 !important;
-      text-decoration-color: #a292a3 !important;
+      background-color: #979797 !important;
+      border-color: #979797 !important;
+      color: #161616 !important;
+      text-decoration-color: #979797 !important;
     }
     :root .button--danger:active,
     :root .button--danger:focus {
-      border-color: #a292a3 !important;
+      border-color: #979797 !important;
     }
     :root .button--danger:active:active,
     :root .button--danger:active:focus,
     :root .button--danger:focus:active,
     :root .button--danger:focus:focus {
-      outline-color: #a292a3 !important;
+      outline-color: #979797 !important;
     }
     :root .button--warning {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .button--warning:active,
     :root .button--warning:focus,
     :root .button--warning:hover {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
-      text-decoration-color: #c8c093 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
+      text-decoration-color: #bebebe !important;
     }
     :root .button--warning:active,
     :root .button--warning:focus {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .button--disabled,
     :root .button--disabled:active,
@@ -464,47 +464,47 @@
     :root .button[disabled]:active,
     :root .button[disabled]:focus,
     :root .button[disabled]:hover {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
-      color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
+      color: #5f5f5f !important;
     }
     :root .button--switch-to-desktop,
     :root .button--switch-to-desktop:active,
     :root .button--switch-to-desktop:focus,
     :root .button--switch-to-desktop:hover {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .password-strength .password-strength__gauge--0 {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .password-strength .password-strength__gauge--1 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .password-strength .password-strength__gauge--2 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .password-strength .password-strength__gauge--3 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .password-strength .password-strength__gauge--4 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .package-header__pip-instructions span {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .package-header__pip-instructions button {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
+      color: #c8c8c8 !important;
     }
     :root .package-header__pip-instructions button:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .package-header__pip-instructions button:active,
     :root .package-header__pip-instructions button:focus {
-      outline-color: #181616 !important;
+      outline-color: #161616 !important;
     }
     :root .docutils.literal,
     :root code,
@@ -512,104 +512,104 @@
     :root pre,
     :root samp,
     :root tt {
-      background-color: #181616 !important;
-      border-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab:active,
     :root .vertical-tabs__tab:focus {
-      box-shadow: 0 0 0 2px #181616 !important;
-      outline-color: #c5c9c5 !important;
+      box-shadow: 0 0 0 2px #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab--is-active,
     :root .vertical-tabs__tab--is-active:hover {
-      background: #181616 !important;
-      color: #c5c9c5 !important;
+      background: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__content:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .verified small,
     :root .unverified small {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .sidebar-section .sidebar-section__user-gravatar:active,
     :root .sidebar-section .sidebar-section__user-gravatar:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sidebar-section__user-gravatar-text,
     :root .sidebar-section__user-gravatar-text:hover {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .sidebar-section__user-gravatar-text:active,
     :root .sidebar-section__user-gravatar-text:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sidebar-section {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .status-badge {
-      background-color: #181616 !important;
-      border-color: #181616 !important;
+      background-color: #161616 !important;
+      border-color: #161616 !important;
     }
     :root .status-badge span {
-      color: #181616 !important;
+      color: #161616 !important;
       text-decoration: none !important;
     }
     :root .status-badge:active,
     :root .status-badge:focus {
-      outline-color: #181616 !important;
+      outline-color: #161616 !important;
     }
     :root .status-badge::before {
-      color: #181616 !important;
-      border-right-color: #181616 !important;
+      color: #161616 !important;
+      border-right-color: #161616 !important;
     }
     :root .status-badge--good {
-      background-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .status-badge--warn {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .status-badge--bad {
-      background-color: #a292a3 !important;
-      color: #181616 !important;
+      background-color: #979797 !important;
+      color: #161616 !important;
     }
     :root .viewport-section__rule {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .viewport-section--dark {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .viewport-section--ee .viewport-section__heading {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .viewport-section--ee .viewport-section__video .viewport-section__video-container {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
       outline-color: invisible !important;
     }
     :root .form-errors,
     :root .form-errors li::before {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .form-errors .form-error--valid,
     :root .form-errors .form-error--valid::before {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .breadcrumbs__breadcrumb {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .breadcrumbs__breadcrumb:first-child {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .breadcrumbs__breadcrumb:not(:last-child)::after {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu__link--with-icon:hover .fa,
     :root .horizontal-menu__link--with-icon:hover .user-image {
@@ -619,40 +619,40 @@
       background-image: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%222%22%20height%3D%221%22%3E%3Crect%20width%3D%222%22%20height%3D%221%22%20fill%3D%22%23232323%22/%3E%3C/svg%3E") !important;
     }
     :root .release__node[src*="white"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .release__card {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
     :root .release__version-date {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .release--current {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
     }
     :root .release {
-      border-left-color: #181616 !important;
+      border-left-color: #161616 !important;
     }
     :root .checkbox-tree li::before,
     :root .checkbox-tree li::after {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root .filter-badge {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .filter-badge,
     :root .filter-badge .filter-badge__remove-button,
     :root .filter-badge .filter-badge__icon {
-      color: #181616;
+      color: #161616;
     }
     :root .filter-badge .filter-badge__remove-button {
-      border-left-color: #f3f34b;
+      border-left-color: #e7e7e7;
     }
     :root .filter-badge .filter-badge__remove-button:hover {
-      background-color: #cbcb0d;
+      background-color: #bdbdbd;
     }
     :root .site-header__logo img {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2265.812%22%20height%3D%2258%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2018.826%209.324%203.395v10.954l-9.323-3.392zM9.473%2022.27v10.957l9.459-3.445V18.826zm-.001%2010.958%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2022.271%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2025.664v10.957l9.461-3.446V22.218z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2022.271%209.32%203.393v10.957L9.47%2033.225z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2011.165%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V11.165z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2025.567%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2014.61%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2018.003V28.96l9.461-3.446V14.557z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2014.61%209.32%203.393V28.96l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m9.568%2033.296%209.323%203.395v10.954l-9.323-3.392zM.109%2036.74v10.957l9.459-3.445V33.296z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2047.698%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2036.741%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M9.43%2040.134v10.957l9.461-3.446V36.688z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2036.741%209.32%203.393v10.957L.106%2047.695z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2036.7%209.324%203.396V51.05l-9.323-3.392zm-9.458%203.446v10.957l9.459-3.445V36.7zm0%2010.957%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.146%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2043.539v10.957l9.461-3.446V40.093z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.146%209.32%203.393v10.957L9.47%2051.1z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2025.635%209.324%203.395v10.954l-9.323-3.392zM9.473%2029.08v10.957l9.459-3.445V25.635z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.037%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2029.08%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2032.473V43.43l9.461-3.446V29.027z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2029.08%209.32%203.393V43.43L9.47%2040.034z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%2029.89%209.323%203.396V44.24l-9.323-3.392zm-9.459%203.446v10.957l9.459-3.445V29.89z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2044.293%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2033.336%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M56.246%2036.729v10.957l9.461-3.446V33.283z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2033.336%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-1683.66%20-513.275%29scale%28.65177%29%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m2655.35%20838.592%2014.304%205.21v16.807l-14.305-5.206zm-14.512%205.287v16.81l14.511-5.286v-16.81z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20860.69%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20843.879%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22M2655.138%20849.084v16.811l14.516-5.286v-16.811z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20843.879%2014.3%205.205v16.811l-14.305-5.21z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3C/g%3E%3Ccircle%20cx%3D%222835.218%22%20cy%3D%221823.899%22%20r%3D%222.967%22%20transform%3D%22scale%28.9397%201%29skewY%28-18.882%29%22%20fill%3D%22%23363636%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2036.7%209.323%203.396V51.05l-9.323-3.392zm-9.459%203.446v10.957l9.459-3.445V36.7z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2051.103%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.146%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2043.539v10.957l9.461-3.446V40.093z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.146%209.32%203.393v10.957L28.196%2051.1z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2040.106%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V40.106z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2054.508%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.551%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2046.944v10.957l9.461-3.446V43.498z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.551%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%2018.826%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V18.826zm0%2010.957%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.271%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M56.246%2025.664v10.957l9.461-3.446V22.218z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.271%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%207.76%209.323%203.395V22.11l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V7.76z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.162%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2011.205%209.32%203.393%209.462-3.446-9.323-3.392zm9.321%203.393v10.957l9.461-3.446V11.152z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2011.205%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02%2022.23%209.324%203.395V36.58l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V22.23z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2036.632%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.675%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M46.883%2029.068v10.957l9.461-3.446V25.622z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.675%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02%2011.165%209.324%203.395v10.954l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V11.165z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.567%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.61%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M46.883%2018.003V28.96l9.461-3.446V14.557z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.61%209.32%203.393V28.96l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02.099%209.324%203.395v10.954l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V.099z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.501%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%203.544%209.32%203.393%209.462-3.446L47.021.1zm9.321%203.393v10.957l9.461-3.446V3.491z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%203.544%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2025.635%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V25.635z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.037%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2029.08%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2032.473V43.43l9.461-3.446V29.027z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2029.08%209.32%203.393V43.43l-9.324-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2014.57%209.323%203.395V28.92l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V14.57z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2028.972%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2018.015%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2021.408v10.957l9.461-3.446V17.962z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2018.015%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2029.04%209.323%203.395V43.39l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V29.04z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.442%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2032.485%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2035.878v10.957l9.461-3.446V32.432zm-9.32-3.393%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2017.974%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V17.974z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2032.376%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2021.42%209.32%203.392%209.462-3.446-9.323-3.392z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2024.812v10.957l9.461-3.446V21.366zm-9.32-3.393%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-1683.66%20-513.275%29scale%28.65177%29%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m2640.983%20792.883%2014.305%205.21V814.9l-14.305-5.206zm-14.511%205.287v16.81l14.511-5.286v-16.81z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2626.472%20814.98%2014.3%205.206%2014.516-5.286-14.305-5.206z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2626.472%20798.17%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22M2640.772%20803.375v16.811l14.516-5.286v-16.811zm-14.3-5.205%2014.3%205.205v16.811l-14.305-5.21z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3C/g%3E%3Ccircle%20cx%3D%222816.017%22%20cy%3D%221772.922%22%20r%3D%222.967%22%20transform%3D%22scale%28.9397%201%29skewY%28-18.882%29%22%20fill%3D%22%23363636%22/%3E%3C/g%3E%3C/svg%3E");
@@ -666,16 +666,16 @@
     }
     :root .release__node[src*="blue"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2233.809%22%20height%3D%2232.025%22%20viewBox%3D%220%200%2031.696%2030.024%22%3E%3Cg%20stroke%3D%22%230d0d0d%22%20stroke-linejoin%3D%22bevel%22%20stroke-width%3D%22.355%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22m.178%205.912%2015.555%205.662L31.519%205.83%2015.963.167z%22/%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M15.733%2011.574v18.283l15.786-5.746V5.83zM.178%205.912l15.555%205.662v18.283L.178%2024.195z%22/%3E%3C/g%3E%3C/svg%3E");
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 1000px) {
     :root .accordion__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .accordion__link:active,
     :root .accordion__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 600px) {
@@ -686,7 +686,7 @@
     :root .table--2fa,
     :root .table--api-tokens,
     :root .table--publisher-list {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
     :root .table--security-logs tbody tr td:first-child,
     :root .table--security-logs tbody tr th:first-child,
@@ -702,14 +702,14 @@
     :root .table--api-tokens tbody tr th:first-child,
     :root .table--publisher-list tbody tr td:first-child,
     :root .table--publisher-list tbody tr th:first-child {
-      border-top-color: #262424 !important;
+      border-top-color: #242424 !important;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 800px) {
     :root .table--files,
     :root .table--history,
     :root .table--downloads {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .table--files tbody tr td:first-child,
     :root .table--files tbody tr th:first-child,
@@ -717,16 +717,16 @@
     :root .table--history tbody tr th:first-child,
     :root .table--downloads tbody tr td:first-child,
     :root .table--downloads tbody tr th:first-child {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 400px) {
     :root .table--hashes {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .table--hashes tbody tr td:first-child,
     :root .table--hashes tbody tr th:first-child {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
     :root .table--hashes td .button::before {
       border-color: transparent !important;
@@ -735,7 +735,7 @@
   @media (prefers-color-scheme: light) and (max-width: 800px) {
     :root .vertical-tabs__tab--mobile,
     :root .vertical-tabs__tab--mobile:last-of-type {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
   }
   @media (prefers-color-scheme: light) and (min-width: 801px) {
@@ -747,53 +747,53 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root ::selection {
       color: unset;
     }
     :root body {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root input,
     :root select,
     :root textarea {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
     :root input:active,
     :root select:active,
@@ -804,8 +804,8 @@
     :root input:hover,
     :root select:hover,
     :root textarea:hover {
-      border-color: #c5c9c5 !important;
-      box-shadow: inset 0 0 0 1px #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      box-shadow: inset 0 0 0 1px #c8c8c8 !important;
     }
     :root input:disabled,
     :root select:disabled,
@@ -815,58 +815,58 @@
     :root select:disabled:focus,
     :root input:disabled:hover,
     :root select:disabled:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root hr {
-      background-color: #262424 !important;
-      background-image: linear-gradient(90deg, #262424, #262424) !important;
+      background-color: #242424 !important;
+      background-image: linear-gradient(90deg, #242424, #242424) !important;
     }
     :root .project-description blockquote {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .project-description table tr {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .project-description table tr:nth-child(odd) {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .project-description table,
     :root .project-description table tr,
     :root .project-description table th,
     :root .project-description table td {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .verified .check {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .banner,
     :root .footer {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .accordion__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .password-strength {
-      border-color: #393836 !important;
+      border-color: #383838 !important;
     }
     :root .accordion__link:active,
     :root .accordion__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
       outline-style: solid;
     }
     :root .footer__divider {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root a:active,
     :root .footer__menu li a:active,
     :root a:focus,
     :root .footer__menu li a:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .skip-to-content:focus {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root a:not(.site-header__logo, .button, .dropdown__link, .badge, .release__card),
     :root a:hover:not(
@@ -879,316 +879,316 @@
     :root .footer__menu li a,
     :root .footer__text a,
     :root .language-switcher ul button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .footer__text a:active,
     :root .language-switcher ul button:active,
     :root .footer__text a:focus,
     :root .language-switcher ul button:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .footer__menu h2,
     :root .footer__text,
     :root .language-switcher ul button.language-switcher__selected::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .language-switcher {
-      background-color: #181616 !important;
-      border-top-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-top-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-section--grey {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
-      border-top-color: #181616 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
+      border-top-color: #161616 !important;
     }
     :root .statistics-bar__statistic {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .lede-paragraph {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .site-header {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
     }
     :root .site-header__logo:active,
     :root .site-header__logo:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .dropdown__content {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
       box-shadow: none !important;
     }
     :root .dropdown__content li:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .dropdown button.dropdown__link:not(:hover),
     :root .dropdown__link {
-      background-color: #181616 !important;
-      border-bottom-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown__link:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root a.dropdown__link,
     :root a.dropdown__link:hover {
       background-image: none !important;
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu__link:active,
     :root .horizontal-menu__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .horizontal-menu--light .horizontal-menu__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu--light .horizontal-menu__link:hover {
-      text-decoration-color: #c5c9c5 !important;
+      text-decoration-color: #c8c8c8 !important;
     }
     :root .sponsors,
     :root .sidebar-section.loaded {
       display: none;
     }
     :root .package-snippet {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
       box-shadow: none !important;
     }
     :root .package-snippet__created {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .package-snippet__description {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .search-form__search {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .search-form__button {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .button {
-      border-color: #625e5a !important;
-      color: #c5c9c5 !important;
+      border-color: #5f5f5f !important;
+      color: #c8c8c8 !important;
     }
     :root .button:active,
     :root .button:focus,
     :root .button:hover {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .button--primary,
     :root .button--primary:active,
     :root .button--primary:focus,
     :root .button--primary:hover {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
-      color: #181616 !important;
-      outline-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
+      color: #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .danger {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .notification-bar {
-      background-color: #c5c9c5 !important;
-      border-bottom-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      border-bottom-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .notification-bar--danger {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .notification-bar--success {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .notification-bar--banner .button {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge--warning {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .badge--warning:hover {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge--warning:active,
     :root .badge--warning:focus {
       outline-color: invisible !important;
     }
     :root .callout-block--warning {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .callout-block--warning > :not(.modal, .button, a) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--warning::before {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .callout-block--warning .callout-block__dismiss:active,
     :root .callout-block--warning .callout-block__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .callout-block {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .callout-block::before {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .callout-block--danger {
-      border-color: #a292a3 !important;
+      border-color: #979797 !important;
     }
     :root .callout-block--danger > :not(.modal, .button) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--danger::before {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .callout-block--danger .callout-block__dismiss:active,
     :root .callout-block--danger .callout-block__dismiss:focus {
-      outline-color: #a292a3 !important;
+      outline-color: #979797 !important;
     }
     :root .callout-block--success {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .callout-block--success > :not(.modal, .button) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .callout-block--success::before {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .callout-block--success .callout-block__dismiss:active,
     :root .callout-block--success .callout-block__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .faq-group h3::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .badge {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .badge:hover {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .badge:active,
     :root .badge:focus {
-      border-color: #181616 !important;
-      outline-color: #c5c9c5 !important;
+      border-color: #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .badge--success {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
     }
     :root .badge--success:active,
     :root .badge--success:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .notification-bar--warning {
-      background-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .notification-bar--warning .notification-bar__dismiss:active,
     :root .notification-bar--warning .notification-bar__dismiss:focus {
-      outline-color: #c8c093 !important;
+      outline-color: #bebebe !important;
     }
     :root .table td,
     :root .table th {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
     :root .table--collaborators .table__user-text > * {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .table--collaborators .table__user-text > :hover {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .table--collaborators .table__user-text > :active,
     :root .table--collaborators .table__user-text > :focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sponsor-grid__sponsor {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .sponsor-grid__sponsor:active,
     :root .sponsor-grid__sponsor:hover {
-      border-color: #625e5a !important;
+      border-color: #5f5f5f !important;
     }
     :root .sponsor-grid__sponsor--invitation,
     :root .sponsor-grid__sponsor--invitation:hover {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .sponsor-grid__sponsor-activity {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .sponsor-package {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .sponsor-package__header {
-      background-color: #c5c9c5 !important;
-      color: #181616 !important;
+      background-color: #c8c8c8 !important;
+      color: #161616 !important;
     }
     :root .sponsor-package__icon {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .mobile-search {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .hooray-list {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
     :root .hooray-list li {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .hooray-list li::before {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .button--tertiary {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .button--danger {
-      background-color: #a292a3 !important;
-      border-color: #a292a3 !important;
-      color: #181616 !important;
+      background-color: #979797 !important;
+      border-color: #979797 !important;
+      color: #161616 !important;
     }
     :root .button--danger:active,
     :root .button--danger:focus,
     :root .button--danger:hover {
-      background-color: #a292a3 !important;
-      border-color: #a292a3 !important;
-      color: #181616 !important;
-      text-decoration-color: #a292a3 !important;
+      background-color: #979797 !important;
+      border-color: #979797 !important;
+      color: #161616 !important;
+      text-decoration-color: #979797 !important;
     }
     :root .button--danger:active,
     :root .button--danger:focus {
-      border-color: #a292a3 !important;
+      border-color: #979797 !important;
     }
     :root .button--danger:active:active,
     :root .button--danger:active:focus,
     :root .button--danger:focus:active,
     :root .button--danger:focus:focus {
-      outline-color: #a292a3 !important;
+      outline-color: #979797 !important;
     }
     :root .button--warning {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .button--warning:active,
     :root .button--warning:focus,
     :root .button--warning:hover {
-      background-color: #c8c093 !important;
-      border-color: #c8c093 !important;
-      color: #181616 !important;
-      text-decoration-color: #c8c093 !important;
+      background-color: #bebebe !important;
+      border-color: #bebebe !important;
+      color: #161616 !important;
+      text-decoration-color: #bebebe !important;
     }
     :root .button--warning:active,
     :root .button--warning:focus {
-      border-color: #c8c093 !important;
+      border-color: #bebebe !important;
     }
     :root .button--disabled,
     :root .button--disabled:active,
@@ -1198,47 +1198,47 @@
     :root .button[disabled]:active,
     :root .button[disabled]:focus,
     :root .button[disabled]:hover {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
-      color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
+      color: #5f5f5f !important;
     }
     :root .button--switch-to-desktop,
     :root .button--switch-to-desktop:active,
     :root .button--switch-to-desktop:focus,
     :root .button--switch-to-desktop:hover {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .password-strength .password-strength__gauge--0 {
-      background-color: #a292a3 !important;
+      background-color: #979797 !important;
     }
     :root .password-strength .password-strength__gauge--1 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .password-strength .password-strength__gauge--2 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .password-strength .password-strength__gauge--3 {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
     :root .password-strength .password-strength__gauge--4 {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .package-header__pip-instructions span {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
     }
     :root .package-header__pip-instructions button {
-      background-color: #181616 !important;
-      border-color: #625e5a !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #5f5f5f !important;
+      color: #c8c8c8 !important;
     }
     :root .package-header__pip-instructions button:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .package-header__pip-instructions button:active,
     :root .package-header__pip-instructions button:focus {
-      outline-color: #181616 !important;
+      outline-color: #161616 !important;
     }
     :root .docutils.literal,
     :root code,
@@ -1246,104 +1246,104 @@
     :root pre,
     :root samp,
     :root tt {
-      background-color: #181616 !important;
-      border-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab:active,
     :root .vertical-tabs__tab:focus {
-      box-shadow: 0 0 0 2px #181616 !important;
-      outline-color: #c5c9c5 !important;
+      box-shadow: 0 0 0 2px #161616 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .vertical-tabs__tab--is-active,
     :root .vertical-tabs__tab--is-active:hover {
-      background: #181616 !important;
-      color: #c5c9c5 !important;
+      background: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .vertical-tabs__content:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .verified small,
     :root .unverified small {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .sidebar-section .sidebar-section__user-gravatar:active,
     :root .sidebar-section .sidebar-section__user-gravatar:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sidebar-section__user-gravatar-text,
     :root .sidebar-section__user-gravatar-text:hover {
-      background-image: linear-gradient(90deg, #c5c9c5, #c5c9c5) !important;
-      color: #c5c9c5 !important;
+      background-image: linear-gradient(90deg, #c8c8c8, #c8c8c8) !important;
+      color: #c8c8c8 !important;
     }
     :root .sidebar-section__user-gravatar-text:active,
     :root .sidebar-section__user-gravatar-text:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
     :root .sidebar-section {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .status-badge {
-      background-color: #181616 !important;
-      border-color: #181616 !important;
+      background-color: #161616 !important;
+      border-color: #161616 !important;
     }
     :root .status-badge span {
-      color: #181616 !important;
+      color: #161616 !important;
       text-decoration: none !important;
     }
     :root .status-badge:active,
     :root .status-badge:focus {
-      outline-color: #181616 !important;
+      outline-color: #161616 !important;
     }
     :root .status-badge::before {
-      color: #181616 !important;
-      border-right-color: #181616 !important;
+      color: #161616 !important;
+      border-right-color: #161616 !important;
     }
     :root .status-badge--good {
-      background-color: #c8c093 !important;
-      color: #181616 !important;
+      background-color: #bebebe !important;
+      color: #161616 !important;
     }
     :root .status-badge--warn {
-      background-color: #c8c093 !important;
+      background-color: #bebebe !important;
     }
     :root .status-badge--bad {
-      background-color: #a292a3 !important;
-      color: #181616 !important;
+      background-color: #979797 !important;
+      color: #161616 !important;
     }
     :root .viewport-section__rule {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .viewport-section--dark {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .viewport-section--ee .viewport-section__heading {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .viewport-section--ee .viewport-section__video .viewport-section__video-container {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
       outline-color: invisible !important;
     }
     :root .form-errors,
     :root .form-errors li::before {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .form-errors .form-error--valid,
     :root .form-errors .form-error--valid::before {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .breadcrumbs__breadcrumb {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .breadcrumbs__breadcrumb:first-child {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .breadcrumbs__breadcrumb:not(:last-child)::after {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .horizontal-menu__link--with-icon:hover .fa,
     :root .horizontal-menu__link--with-icon:hover .user-image {
@@ -1353,40 +1353,40 @@
       background-image: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%222%22%20height%3D%221%22%3E%3Crect%20width%3D%222%22%20height%3D%221%22%20fill%3D%22%23232323%22/%3E%3C/svg%3E") !important;
     }
     :root .release__node[src*="white"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .release__card {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
     :root .release__version-date {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .release--current {
-      background-color: #181616 !important;
-      border-color: #262424 !important;
+      background-color: #161616 !important;
+      border-color: #242424 !important;
     }
     :root .release {
-      border-left-color: #181616 !important;
+      border-left-color: #161616 !important;
     }
     :root .checkbox-tree li::before,
     :root .checkbox-tree li::after {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root .filter-badge {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .filter-badge,
     :root .filter-badge .filter-badge__remove-button,
     :root .filter-badge .filter-badge__icon {
-      color: #181616;
+      color: #161616;
     }
     :root .filter-badge .filter-badge__remove-button {
-      border-left-color: #e3e30f;
+      border-left-color: #d4d4d4;
     }
     :root .filter-badge .filter-badge__remove-button:hover {
-      background-color: #cbcb0d;
+      background-color: #bdbdbd;
     }
     :root .site-header__logo img {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2265.812%22%20height%3D%2258%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2018.826%209.324%203.395v10.954l-9.323-3.392zM9.473%2022.27v10.957l9.459-3.445V18.826zm-.001%2010.958%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2022.271%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2025.664v10.957l9.461-3.446V22.218z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2022.271%209.32%203.393v10.957L9.47%2033.225z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2011.165%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V11.165z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2025.567%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2014.61%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2018.003V28.96l9.461-3.446V14.557z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2014.61%209.32%203.393V28.96l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m9.568%2033.296%209.323%203.395v10.954l-9.323-3.392zM.109%2036.74v10.957l9.459-3.445V33.296z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2047.698%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2036.741%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M9.43%2040.134v10.957l9.461-3.446V36.688z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m.11%2036.741%209.32%203.393v10.957L.106%2047.695z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2036.7%209.324%203.396V51.05l-9.323-3.392zm-9.458%203.446v10.957l9.459-3.445V36.7zm0%2010.957%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.146%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2043.539v10.957l9.461-3.446V40.093z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.146%209.32%203.393v10.957L9.47%2051.1z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m18.93%2025.635%209.324%203.395v10.954l-9.323-3.392zM9.473%2029.08v10.957l9.459-3.445V25.635z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2040.037%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2029.08%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M18.793%2032.473V43.43l9.461-3.446V29.027z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m9.472%2029.08%209.32%203.393V43.43L9.47%2040.034z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%2029.89%209.323%203.396V44.24l-9.323-3.392zm-9.459%203.446v10.957l9.459-3.445V29.89z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2044.293%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2033.336%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M56.246%2036.729v10.957l9.461-3.446V33.283z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2033.336%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-1683.66%20-513.275%29scale%28.65177%29%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m2655.35%20838.592%2014.304%205.21v16.807l-14.305-5.206zm-14.512%205.287v16.81l14.511-5.286v-16.81z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20860.69%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20843.879%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22M2655.138%20849.084v16.811l14.516-5.286v-16.811z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2640.838%20843.879%2014.3%205.205v16.811l-14.305-5.21z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3C/g%3E%3Ccircle%20cx%3D%222835.218%22%20cy%3D%221823.899%22%20r%3D%222.967%22%20transform%3D%22scale%28.9397%201%29skewY%28-18.882%29%22%20fill%3D%22%23363636%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2036.7%209.323%203.396V51.05l-9.323-3.392zm-9.459%203.446v10.957l9.459-3.445V36.7z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2051.103%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.146%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2043.539v10.957l9.461-3.446V40.093z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.146%209.32%203.393v10.957L28.196%2051.1z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2040.106%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V40.106z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2054.508%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.551%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2046.944v10.957l9.461-3.446V43.498z%22%20fill%3D%22%23363636%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.551%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%2018.826%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V18.826zm0%2010.957%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.271%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M56.246%2025.664v10.957l9.461-3.446V22.218z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.271%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m56.384%207.76%209.323%203.395V22.11l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V7.76z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2022.162%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2011.205%209.32%203.393%209.462-3.446-9.323-3.392zm9.321%203.393v10.957l9.461-3.446V11.152z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m46.925%2011.205%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02%2022.23%209.324%203.395V36.58l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V22.23z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2036.632%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.675%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M46.883%2029.068v10.957l9.461-3.446V25.622z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.675%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02%2011.165%209.324%203.395v10.954l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V11.165z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2025.567%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.61%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M46.883%2018.003V28.96l9.461-3.446V14.557z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.61%209.32%203.393V28.96l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m47.02.099%209.324%203.395v10.954l-9.323-3.392zm-9.458%203.445v10.957l9.459-3.445V.099z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%2014.501%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%203.544%209.32%203.393%209.462-3.446L47.021.1zm9.321%203.393v10.957l9.461-3.446V3.491z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m37.562%203.544%209.32%203.393v10.957l-9.323-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2025.635%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V25.635z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2040.037%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2029.08%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2032.473V43.43l9.461-3.446V29.027z%22%20fill%3D%22%23999999%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2029.08%209.32%203.393V43.43l-9.324-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m37.658%2014.57%209.323%203.395V28.92l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V14.57z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2028.972%209.32%203.393%209.461-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2018.015%209.32%203.393%209.461-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M37.52%2021.408v10.957l9.461-3.446V17.962z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m28.2%2018.015%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2029.04%209.323%203.395V43.39l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V29.04z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2043.442%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2032.485%209.32%203.393%209.462-3.446-9.323-3.392z%22%20fill%3D%22%232d2d2d%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2035.878v10.957l9.461-3.446V32.432zm-9.32-3.393%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m28.294%2017.974%209.323%203.395v10.954l-9.323-3.392zm-9.459%203.445v10.957l9.459-3.445V17.974z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2032.376%209.32%203.393%209.462-3.446-9.323-3.392z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22m18.835%2021.42%209.32%203.392%209.462-3.446-9.323-3.392z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3Cpath%20d%3D%22M28.156%2024.812v10.957l9.461-3.446V21.366zm-9.32-3.393%209.32%203.393v10.957l-9.324-3.396z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.2128005857719%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-1683.66%20-513.275%29scale%28.65177%29%22%3E%3Cg%20stroke%3D%22%23232323%22%20stroke-width%3D%22.07269443%22%3E%3Cpath%20d%3D%22m2640.983%20792.883%2014.305%205.21V814.9l-14.305-5.206zm-14.511%205.287v16.81l14.511-5.286v-16.81z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2626.472%20814.98%2014.3%205.206%2014.516-5.286-14.305-5.206z%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22m2626.472%20798.17%2014.3%205.205%2014.516-5.286-14.305-5.206z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3Cpath%20d%3D%22M2640.772%20803.375v16.811l14.516-5.286v-16.811zm-14.3-5.205%2014.3%205.205v16.811l-14.305-5.21z%22%20fill%3D%22%23c7c7c7%22%20stroke%3D%22%23232323%22%20stroke-width%3D%22.3264961281805%22/%3E%3C/g%3E%3Ccircle%20cx%3D%222816.017%22%20cy%3D%221772.922%22%20r%3D%222.967%22%20transform%3D%22scale%28.9397%201%29skewY%28-18.882%29%22%20fill%3D%22%23363636%22/%3E%3C/g%3E%3C/svg%3E");
@@ -1400,16 +1400,16 @@
     }
     :root .release__node[src*="blue"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2233.809%22%20height%3D%2232.025%22%20viewBox%3D%220%200%2031.696%2030.024%22%3E%3Cg%20stroke%3D%22%230d0d0d%22%20stroke-linejoin%3D%22bevel%22%20stroke-width%3D%22.355%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22m.178%205.912%2015.555%205.662L31.519%205.83%2015.963.167z%22/%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M15.733%2011.574v18.283l15.786-5.746V5.83zM.178%205.912l15.555%205.662v18.283L.178%2024.195z%22/%3E%3C/g%3E%3C/svg%3E");
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 1000px) {
     :root .accordion__link {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .accordion__link:active,
     :root .accordion__link:focus {
-      outline-color: #c5c9c5 !important;
+      outline-color: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 600px) {
@@ -1420,7 +1420,7 @@
     :root .table--2fa,
     :root .table--api-tokens,
     :root .table--publisher-list {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
     :root .table--security-logs tbody tr td:first-child,
     :root .table--security-logs tbody tr th:first-child,
@@ -1436,14 +1436,14 @@
     :root .table--api-tokens tbody tr th:first-child,
     :root .table--publisher-list tbody tr td:first-child,
     :root .table--publisher-list tbody tr th:first-child {
-      border-top-color: #262424 !important;
+      border-top-color: #242424 !important;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 800px) {
     :root .table--files,
     :root .table--history,
     :root .table--downloads {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .table--files tbody tr td:first-child,
     :root .table--files tbody tr th:first-child,
@@ -1451,16 +1451,16 @@
     :root .table--history tbody tr th:first-child,
     :root .table--downloads tbody tr td:first-child,
     :root .table--downloads tbody tr th:first-child {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 400px) {
     :root .table--hashes {
-      border-bottom-color: #625e5a !important;
+      border-bottom-color: #5f5f5f !important;
     }
     :root .table--hashes tbody tr td:first-child,
     :root .table--hashes tbody tr th:first-child {
-      border-top-color: #625e5a !important;
+      border-top-color: #5f5f5f !important;
     }
     :root .table--hashes td .button::before {
       border-color: transparent !important;
@@ -1469,7 +1469,7 @@
   @media (prefers-color-scheme: dark) and (max-width: 800px) {
     :root .vertical-tabs__tab--mobile,
     :root .vertical-tabs__tab--mobile:last-of-type {
-      border-bottom-color: #262424 !important;
+      border-bottom-color: #242424 !important;
     }
   }
   @media (prefers-color-scheme: dark) and (min-width: 801px) {

@@ -144,7 +144,7 @@ PanelWindow {
                             text: "Clipboard"
                             color: Theme.on_surface
                             font {
-                                family: "Inter SemiBold"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 26
                             }
                         }
@@ -175,7 +175,7 @@ PanelWindow {
                                 text: "Clear"
                                 color: clearMouseArea.containsMouse ? Theme.on_critical : Theme.on_surface_variant
                                 font {
-                                    family: "Inter SemiBold"
+                                    family: "Mononoki Nerd Font"
                                     pixelSize: 16
                                 }
                             }
@@ -208,7 +208,7 @@ PanelWindow {
                             leftPadding: 48
                             rightPadding: searchField.text !== "" ? 48 : 16
                             font {
-                                family: "Inter"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 17
                             }
                             color: Theme.on_surface
@@ -301,7 +301,7 @@ PanelWindow {
                                     text: "All Clips"
                                     color: ctrl.currentTab === 0 ? Theme.on_primary : Theme.on_surface_variant
                                     font {
-                                        family: "Inter SemiBold"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 15
                                     }
                                 }
@@ -330,7 +330,7 @@ PanelWindow {
                                     text: "Pinned"
                                     color: ctrl.currentTab === 1 ? Theme.on_primary : Theme.on_surface_variant
                                     font {
-                                        family: "Inter SemiBold"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 15
                                     }
                                 }
@@ -418,7 +418,7 @@ PanelWindow {
                         visible: ctrl.filteredItems.length === 0
                         color: Theme.on_surface_variant
                         font {
-                            family: "Inter SemiBold"
+                            family: "Mononoki Nerd Font"
                             pixelSize: 18
                         }
                     }

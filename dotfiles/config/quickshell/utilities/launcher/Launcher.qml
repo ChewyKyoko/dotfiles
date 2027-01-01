@@ -75,6 +75,13 @@ PanelWindow {
 
                 Component.onCompleted: {
                     searchField.forceActiveFocus();
+                    openAnim.start();
+                }
+
+                ParallelAnimation {
+                    id: openAnim
+                    NumberAnimation { target: mainUi; property: "opacity"; from: 0.0; to: 1.0; duration: 140; easing.type: Easing.OutCubic }
+                    NumberAnimation { target: mainUi; property: "scale"; from: 0.96; to: 1.0; duration: 150; easing.type: Easing.OutCubic }
                 }
 
                 Rectangle {
@@ -190,7 +197,7 @@ PanelWindow {
                             leftPadding: 48
                             rightPadding: searchField.text !== "" ? 48 : 16
                             font {
-                                family: "Inter"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 17
                             }
                             color: Theme.on_surface
@@ -307,7 +314,7 @@ PanelWindow {
                         visible: listView.count === 0
                         color: Theme.on_surface_variant
                         font {
-                            family: "Inter SemiBold"
+                            family: "Mononoki Nerd Font"
                             pixelSize: 18
                         }
                     }
@@ -327,7 +334,7 @@ PanelWindow {
                             color: Theme.on_surface_variant
                             opacity: 0.7
                             font {
-                                family: "Inter"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 12
                                 weight: Font.Medium
                                 letterSpacing: 0.5

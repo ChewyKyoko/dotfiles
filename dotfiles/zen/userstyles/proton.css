@@ -16,233 +16,233 @@
       /* Proton Lumo */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root svg.logo {
       /* deno-fmt-ignore */
       /* deno-fmt-ignore */
     }
-    :root svg.logo path[fill="#B8D7FF"] {
-      fill: hsl(22.20060696, 70%, 86.07843137%);
+    :root svg.logo path[fill="#d3d3d3"] {
+      fill: hsl(22.20060696, 0%, 86.07843137%);
     }
-    :root svg.logo path[fill="#8F69FF"] {
-      fill: hsl(63.59779006, 70%, 70.58823529%);
+    :root svg.logo path[fill="#7c7c7c"] {
+      fill: hsl(63.59779006, 0%, 70.58823529%);
     }
-    :root svg.logo path[fill="#6D4AFF"] {
-      fill: hsl(60, 70%, 64.50980392%);
+    :root svg.logo path[fill="#5f5f5f"] {
+      fill: hsl(60, 0%, 64.50980392%);
     }
-    :root svg.logo path[fill="#FFBB93"] {
-      fill: hsl(190.62001228, 70%, 78.82352941%);
+    :root svg.logo path[fill="#c7c7c7"] {
+      fill: hsl(190.62001228, 0%, 78.82352941%);
     }
-    :root svg.logo path[fill="#85D4F5"] {
-      fill: hsl(6.07636148, 54.84848485%, 74.11764706%);
+    :root svg.logo path[fill="#c6c6c6"] {
+      fill: hsl(6.07636148, 0%, 74.11764706%);
     }
-    :root svg.logo path[fill="#D6F1FC"] {
-      fill: hsl(5.76621111, 56.36363636%, 91.37254902%);
+    :root svg.logo path[fill="#ececec"] {
+      fill: hsl(5.76621111, 0%, 91.37254902%);
     }
-    :root svg.logo defs stop[stop-color="#E3D9FF"] {
-      stop-color: hsl(64.18726374, 70%, 92.54901961%);
+    :root svg.logo defs stop[stop-color="#dedede"] {
+      stop-color: hsl(64.18726374, 0%, 92.54901961%);
     }
-    :root svg.logo defs stop[stop-color="#7341FF"] {
-      stop-color: hsl(64.18726374, 70%, 62.74509804%);
+    :root svg.logo defs stop[stop-color="#595959"] {
+      stop-color: hsl(64.18726374, 0%, 62.74509804%);
     }
-    :root svg.logo defs stop[stop-color="#6D4AFF"] {
-      stop-color: hsl(60, 70%, 64.50980392%);
+    :root svg.logo defs stop[stop-color="#5f5f5f"] {
+      stop-color: hsl(60, 0%, 64.50980392%);
     }
-    :root svg.logo defs stop[stop-color="#AA8EFF"] {
-      stop-color: hsl(63.26504669, 70%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#9c9c9c"] {
+      stop-color: hsl(63.26504669, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#06B8FF"] {
-      stop-color: hsl(5.50622379, 70%, 51.17647059%);
+    :root svg.logo defs stop[stop-color="#979797"] {
+      stop-color: hsl(5.50622379, 0%, 51.17647059%);
     }
-    :root svg.logo defs stop[stop-color="#BFE8FF"] {
-      stop-color: hsl(9.96029006, 70%, 87.45098039%);
+    :root svg.logo defs stop[stop-color="#e1e1e1"] {
+      stop-color: hsl(9.96029006, 0%, 87.45098039%);
     }
-    :root svg.logo defs stop[stop-color="#BFABFF"] {
-      stop-color: hsl(62.68350434, 70%, 83.52941176%);
+    :root svg.logo defs stop[stop-color="#b5b5b5"] {
+      stop-color: hsl(62.68350434, 0%, 83.52941176%);
     }
-    :root svg.logo defs stop[stop-color="#FF50C3"] {
-      stop-color: hsl(128.96921863, 70%, 65.68627451%);
+    :root svg.logo defs stop[stop-color="#7e7e7e"] {
+      stop-color: hsl(128.96921863, 0%, 65.68627451%);
     }
-    :root svg.logo defs stop[stop-color="#B487FF"] {
-      stop-color: hsl(70.89779006, 70%, 76.47058824%);
+    :root svg.logo defs stop[stop-color="#999999"] {
+      stop-color: hsl(70.89779006, 0%, 76.47058824%);
     }
-    :root svg.logo defs stop[stop-color="#FFC8FF"] {
-      stop-color: hsl(108.39779006, 70%, 89.21568627%);
+    :root svg.logo defs stop[stop-color="#d8d8d8"] {
+      stop-color: hsl(108.39779006, 0%, 89.21568627%);
     }
-    :root svg.logo defs stop[stop-color="#8EFFEE"] {
-      stop-color: hsl(339.37124138, 70%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#e6e6e6"] {
+      stop-color: hsl(339.37124138, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#C9C7FF"] {
-      stop-color: hsl(50.5406472, 70%, 89.01960784%);
+    :root svg.logo defs stop[stop-color="#cbcbcb"] {
+      stop-color: hsl(50.5406472, 0%, 89.01960784%);
     }
-    :root svg.logo defs stop[stop-color="#00F0C3"] {
-      stop-color: hsl(337.14779006, 70%, 47.05882353%);
+    :root svg.logo defs stop[stop-color="#bababa"] {
+      stop-color: hsl(337.14779006, 0%, 47.05882353%);
     }
-    :root svg.logo defs stop[stop-color="#FFD580"] {
-      stop-color: hsl(208.55527037, 70%, 75.09803922%);
+    :root svg.logo defs stop[stop-color="#d8d8d8"] {
+      stop-color: hsl(208.55527037, 0%, 75.09803922%);
     }
-    :root svg.logo defs stop[stop-color="#F6C592"] {
-      stop-color: hsl(198.99779006, 54.74576271%, 76.8627451%);
+    :root svg.logo defs stop[stop-color="#cccccc"] {
+      stop-color: hsl(198.99779006, 0%, 76.8627451%);
     }
-    :root svg.logo defs stop[stop-color="#EBB6A2"] {
-      stop-color: hsl(184.83614622, 34.60176991%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#c0c0c0"] {
+      stop-color: hsl(184.83614622, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#DFA5AF"] {
-      stop-color: hsl(158.05296247, 17.54098361%, 76.07843137%);
+    :root svg.logo defs stop[stop-color="#b2b2b2"] {
+      stop-color: hsl(158.05296247, 0%, 76.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#D397BE"] {
-      stop-color: hsl(129.39779006, 10.54054054%, 70.98039216%);
+    :root svg.logo defs stop[stop-color="#a7a7a7"] {
+      stop-color: hsl(129.39779006, 0%, 70.98039216%);
     }
-    :root svg.logo defs stop[stop-color="#C486CB"] {
-      stop-color: hsl(102.31083353, 9.88439306%, 66.07843137%);
+    :root svg.logo defs stop[stop-color="#989898"] {
+      stop-color: hsl(102.31083353, 0%, 66.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#B578D9"] {
-      stop-color: hsl(86.12974882, 26.06936416%, 66.07843137%);
+    :root svg.logo defs stop[stop-color="#8c8c8c"] {
+      stop-color: hsl(86.12974882, 0%, 66.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#A166E5"] {
-      stop-color: hsl(76.2718058, 40.94972067%, 64.90196078%);
+    :root svg.logo defs stop[stop-color="#7c7c7c"] {
+      stop-color: hsl(76.2718058, 0%, 64.90196078%);
     }
-    :root svg.logo defs stop[stop-color="#8B57F2"] {
-      stop-color: hsl(68.52682231, 55.63535912%, 64.50980392%);
+    :root svg.logo defs stop[stop-color="#6d6d6d"] {
+      stop-color: hsl(68.52682231, 0%, 64.50980392%);
     }
-    :root svg.logo defs stop[stop-color="#704CFF"] {
-      stop-color: hsl(60.46482916, 70%, 64.90196078%);
+    :root svg.logo defs stop[stop-color="#616161"] {
+      stop-color: hsl(60.46482916, 0%, 64.90196078%);
     }
-    :root svg.logo defs stop[stop-color="#B39FFB"] {
-      stop-color: hsl(61.44126832, 62%, 80.39215686%);
+    :root svg.logo defs stop[stop-color="#aaaaaa"] {
+      stop-color: hsl(61.44126832, 0%, 80.39215686%);
     }
-    :root svg.logo defs stop[stop-color="#FFE8DB"] {
-      stop-color: hsl(190.06445672, 70%, 92.94117647%);
+    :root svg.logo defs stop[stop-color="#ececec"] {
+      stop-color: hsl(190.06445672, 0%, 92.94117647%);
     }
-    :root svg.logo defs stop[stop-color="#957AFD"] {
-      stop-color: hsl(60.76420227, 67.03703704%, 73.52941176%);
+    :root svg.logo defs stop[stop-color="#898989"] {
+      stop-color: hsl(60.76420227, 0%, 73.52941176%);
     }
-    :root svg.logo defs stop[stop-color="#FFC6C6"] {
-      stop-color: hsl(168.39779006, 70%, 88.82352941%);
+    :root svg.logo defs stop[stop-color="#d2d2d2"] {
+      stop-color: hsl(168.39779006, 0%, 88.82352941%);
     }
-    :root svg.logo defs stop[stop-color="#FA528E"] {
-      stop-color: hsl(146.96921863, 64.38202247%, 65.09803922%);
+    :root svg.logo defs stop[stop-color="#7a7a7a"] {
+      stop-color: hsl(146.96921863, 0%, 65.09803922%);
     }
-    :root svg.logo defs stop[stop-color="#FF8065"] {
-      stop-color: hsl(178.91727057, 70%, 69.80392157%);
+    :root svg.logo defs stop[stop-color="#999999"] {
+      stop-color: hsl(178.91727057, 0%, 69.80392157%);
     }
-    :root svg.logo defs stop[stop-color="#FFA51F"] {
-      stop-color: hsl(204.2906472, 70%, 56.07843137%);
+    :root svg.logo defs stop[stop-color="#aeaeae"] {
+      stop-color: hsl(204.2906472, 0%, 56.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#34B8EE"] {
-      stop-color: hsl(5.81714489, 54.54545455%, 56.8627451%);
+    :root svg.logo defs stop[stop-color="#a0a0a0"] {
+      stop-color: hsl(5.81714489, 0%, 56.8627451%);
     }
     :root,
     :root .ui-prominent,
     :root .ui-standard {
-      --primary-minor-2: #c5c9c5;
-      --primary-minor-1: #c5c9c5;
-      --primary: #c5c9c5;
-      --primary-major-1: #e7e70f;
-      --primary-major-2: #d4d40e;
-      --primary-major-3: #c1c10d;
-      --primary-contrast: #181616;
-      --signal-danger-minor-2: #fcfcd2;
-      --signal-danger-minor-1: #f9f9a2;
-      --signal-danger: #a292a3;
-      --signal-danger-major-1: #dfdf0e;
-      --signal-danger-major-2: #cccc0d;
-      --signal-danger-major-3: #b9b90c;
-      --signal-danger-contrast: #181616;
-      --signal-warning-minor-2: #fcfcd3;
-      --signal-warning-minor-1: #f9f9a3;
-      --signal-warning: #c8c093;
-      --signal-warning-major-1: #e0e00e;
-      --signal-warning-major-2: #cdcd0d;
-      --signal-warning-major-3: #baba0c;
-      --signal-warning-contrast: #181616;
-      --signal-success-minor-2: #fcfcd5;
-      --signal-success-minor-1: #f9f9a5;
-      --signal-success: #c8c093;
-      --signal-success-major-1: #e2e20e;
-      --signal-success-major-2: #cfcf0d;
-      --signal-success-major-3: #bcbc0c;
-      --signal-success-contrast: #181616;
-      --signal-info-minor-2: #fcfcd9;
-      --signal-info-minor-1: #f9f9a9;
-      --signal-info: #c5c9c5;
-      --signal-info-major-1: #e6e60f;
-      --signal-info-major-2: #d2d20e;
-      --signal-info-major-3: #bfbf0c;
-      --signal-info-contrast: #181616;
-      --interaction-norm-minor-2: #fdfdda;
-      --interaction-norm-minor-1: #f9f9ab;
-      --interaction-norm: #c5c9c5;
-      --interaction-norm-major-1: #e7e70f;
-      --interaction-norm-major-2: #d4d40e;
-      --interaction-norm-major-3: #c1c10d;
-      --interaction-norm-contrast: #181616;
-      --interaction-weak-minor-2: #f8f86a;
-      --interaction-weak-minor-1: #f5f53a;
-      --interaction-weak: #262424;
-      --interaction-weak-major-1: #dddd0b;
-      --interaction-weak-major-2: #c9c90a;
-      --interaction-weak-major-3: #b6b609;
-      --interaction-weak-contrast: #c5c9c5;
-      --text-norm: #c5c9c5;
-      --text-weak: #625e5a;
-      --text-hint: #c5c9c5;
-      --text-disabled: #282727;
-      --text-invert: #181616;
-      --text-markdown: #c5c9c5;
-      --field-norm: #393836;
-      --field-hover: #282727;
-      --field-disabled: #262424;
-      --field-focus: #c5c9c5;
-      --field-highlight: rgba(240, 240, 27, 0.7);
-      --focus-outline: #c5c9c5;
-      --focus-ring: rgba(240, 240, 27, 0.4);
-      --link-norm: #c5c9c5;
-      --link-hover: #c5c9c5;
-      --link-active: #8ea4a2;
-      --markdown-pre-background: #181616;
-      --border-norm: #262424;
-      --border-weak: #282727;
-      --background-norm: #181616;
-      --background-weak: #181616;
-      --background-strong: #181616;
-      --background-invert: #c5c9c5;
+      --primary-minor-2: #c8c8c8;
+      --primary-minor-1: #c8c8c8;
+      --primary: #c8c8c8;
+      --primary-major-1: #d7d7d7;
+      --primary-major-2: #c6c6c6;
+      --primary-major-3: #b4b4b4;
+      --primary-contrast: #161616;
+      --signal-danger-minor-2: #f9f9f9;
+      --signal-danger-minor-1: #f3f3f3;
+      --signal-danger: #979797;
+      --signal-danger-major-1: #d0d0d0;
+      --signal-danger-major-2: #bebebe;
+      --signal-danger-major-3: #adadad;
+      --signal-danger-contrast: #161616;
+      --signal-warning-minor-2: #f9f9f9;
+      --signal-warning-minor-1: #f3f3f3;
+      --signal-warning: #bebebe;
+      --signal-warning-major-1: #d1d1d1;
+      --signal-warning-major-2: #bfbfbf;
+      --signal-warning-major-3: #adadad;
+      --signal-warning-contrast: #161616;
+      --signal-success-minor-2: #f9f9f9;
+      --signal-success-minor-1: #f3f3f3;
+      --signal-success: #bebebe;
+      --signal-success-major-1: #d3d3d3;
+      --signal-success-major-2: #c1c1c1;
+      --signal-success-major-3: #afafaf;
+      --signal-success-contrast: #161616;
+      --signal-info-minor-2: #f9f9f9;
+      --signal-info-minor-1: #f3f3f3;
+      --signal-info: #c8c8c8;
+      --signal-info-major-1: #d6d6d6;
+      --signal-info-major-2: #c4c4c4;
+      --signal-info-major-3: #b2b2b2;
+      --signal-info-contrast: #161616;
+      --interaction-norm-minor-2: #fafafa;
+      --interaction-norm-minor-1: #f3f3f3;
+      --interaction-norm: #c8c8c8;
+      --interaction-norm-major-1: #d7d7d7;
+      --interaction-norm-major-2: #c6c6c6;
+      --interaction-norm-major-3: #b4b4b4;
+      --interaction-norm-contrast: #161616;
+      --interaction-weak-minor-2: #eeeeee;
+      --interaction-weak-minor-1: #e7e7e7;
+      --interaction-weak: #242424;
+      --interaction-weak-major-1: #cecece;
+      --interaction-weak-major-2: #bbbbbb;
+      --interaction-weak-major-3: #aaaaaa;
+      --interaction-weak-contrast: #c8c8c8;
+      --text-norm: #c8c8c8;
+      --text-weak: #5f5f5f;
+      --text-hint: #c8c8c8;
+      --text-disabled: #272727;
+      --text-invert: #161616;
+      --text-markdown: #c8c8c8;
+      --field-norm: #383838;
+      --field-hover: #272727;
+      --field-disabled: #242424;
+      --field-focus: #c8c8c8;
+      --field-highlight: rgba(225, 225, 225, 0.7);
+      --focus-outline: #c8c8c8;
+      --focus-ring: rgba(225, 225, 225, 0.4);
+      --link-norm: #c8c8c8;
+      --link-hover: #c8c8c8;
+      --link-active: #9f9f9f;
+      --markdown-pre-background: #161616;
+      --border-norm: #242424;
+      --border-weak: #272727;
+      --background-norm: #161616;
+      --background-weak: #161616;
+      --background-strong: #161616;
+      --background-invert: #c8c8c8;
       --interaction-default: transparent;
-      --interaction-default-hover: rgba(240, 240, 8, 0.2);
-      --interaction-default-active: rgba(240, 240, 8, 0.4);
+      --interaction-default-hover: rgba(223, 223, 223, 0.2);
+      --interaction-default-active: rgba(223, 223, 223, 0.4);
       --shadow-primary-color: 240 240 27;
       --shadow-norm-opacity: 0.5;
       --shadow-raised-opacity: 1;
       --shadow-lifted-opacity: 0.75;
-      --backdrop-norm: rgba(240, 240, 3, 0.5);
-      --optional-scrollbar-thumb-color: #262424;
-      --optional-scrollbar-thumb-hover-color: #393836;
+      --backdrop-norm: rgba(223, 223, 223, 0.5);
+      --optional-scrollbar-thumb-color: #242424;
+      --optional-scrollbar-thumb-hover-color: #383838;
       --optional-link-norm: var(--interaction-norm-major-1);
       --optional-link-hover: var(--interaction-norm-major-2);
       --optional-link-active: var(--interaction-norm-major-3);
-      --optional-background-elevated: #262424;
+      --optional-background-elevated: #242424;
       --optional-background-lowered: var(--background-norm);
       --optional-email-item-unread-background-color: var(--background-weak);
       --optional-email-item-read-background-color: var(--background-norm);
       --optional-email-item-read-text-color: var(--text-weak);
-      --optional-mini-calendar-today-color: #c5c9c5;
-      --optional-logo-text-proton-color: #c5c9c5;
-      --optional-logo-text-product-color: #c5c9c5;
-      --favorite-icon-color: #c8c093;
+      --optional-mini-calendar-today-color: #c8c8c8;
+      --optional-logo-text-proton-color: #c8c8c8;
+      --optional-logo-text-product-color: #c8c8c8;
+      --favorite-icon-color: #bebebe;
     }
     :root .ui-prominent {
-      --background-norm: #181616;
-      --background-weak: #181616;
-      --background-strong: #181616;
+      --background-norm: #161616;
+      --background-weak: #161616;
+      --background-strong: #161616;
     }
     :root .button-promotion {
-      --upgrade-color-stop-1: #a292a3;
-      --upgrade-color-stop-2: #c5c9c5;
+      --upgrade-color-stop-1: #979797;
+      --upgrade-color-stop-2: #c8c8c8;
     }
     :root .item-container-row:not(.item-is-selected):hover,
     :root .item-container:not(.item-is-selected):hover {
@@ -257,74 +257,74 @@
       filter: brightness(0) saturate(100%) invert(26%) sepia(31%) saturate(3766%) hue-rotate(247deg) brightness(114%) contrast(114%);
     }
     :root .whats-new-section {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .new-label {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .lumo-sidebar {
-      background: #181616;
+      background: #161616;
     }
     :root .lumo-sidebar a.lumo-plus-button svg path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .lumo-input-container.ghost-mode {
-      background-color: #181616;
-      --ghost-text: #c5c9c5;
-      --ghost-text-weak: #625e5a;
+      background-color: #161616;
+      --ghost-text: #c8c8c8;
+      --ghost-text-weak: #5f5f5f;
     }
     :root .lumo-input-container.ghost-mode .lumo-input {
-      background-color: #181616;
+      background-color: #161616;
     }
-    :root div[style*="background: rgb(40, 44, 52);"],
+    :root div[style*="background: rgb(44, 44, 44);"],
     :root div[style*="background: rgb(250, 250, 250);"] {
-      background: #181616 !important;
+      background: #161616 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span,
+    :root div[style*="background: rgb(44, 44, 44);"] span,
     :root div[style*="background: rgb(250, 250, 250);"] span {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(92, 99, 112);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(92, 99, 112);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(160, 161, 167);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(160, 161, 167);"] {
-      color: #393836 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(98, 98, 98);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(98, 98, 98);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(161, 161, 161);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(161, 161, 161);"] {
+      color: #383838 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(97, 175, 239);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(97, 175, 239);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(64, 120, 242);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(64, 120, 242);"] {
-      color: #c5c9c5 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(163, 163, 163);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(163, 163, 163);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(117, 117, 117);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(117, 117, 117);"] {
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(152, 195, 121);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(152, 195, 121);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(80, 161, 79);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(80, 161, 79);"] {
-      color: #c8c093 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(181, 181, 181);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(181, 181, 181);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(138, 138, 138);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(138, 138, 138);"] {
+      color: #bebebe !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(209, 154, 102);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(209, 154, 102);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(183, 107, 1);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(183, 107, 1);"] {
-      color: #c8c093 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(162, 162, 162);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(162, 162, 162);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(116, 116, 116);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(116, 116, 116);"] {
+      color: #bebebe !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(198, 120, 221);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(198, 120, 221);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(166, 38, 164);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(166, 38, 164);"] {
-      color: #c5c9c5 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(144, 144, 144);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(144, 144, 144);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(74, 74, 74);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(74, 74, 74);"] {
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(224, 108, 117);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(224, 108, 117);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(228, 86, 73);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(228, 86, 73);"] {
-      color: #a292a3 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(133, 133, 133);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(133, 133, 133);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(115, 115, 115);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(115, 115, 115);"] {
+      color: #979797 !important;
     }
   }
   @media (prefers-color-scheme: light) and (min-width: 28.135em) {
     :root .sign-layout-bg {
-      background: linear-gradient(68.66deg, #eaea08 1.3%, #eaea07 50%);
+      background: linear-gradient(68.66deg, #dadada 1.3%, #dadada 50%);
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -333,233 +333,233 @@
       /* Proton Lumo */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root svg.logo {
       /* deno-fmt-ignore */
       /* deno-fmt-ignore */
     }
-    :root svg.logo path[fill="#B8D7FF"] {
-      fill: hsl(22.20060696, 70%, 86.07843137%);
+    :root svg.logo path[fill="#d3d3d3"] {
+      fill: hsl(22.20060696, 0%, 86.07843137%);
     }
-    :root svg.logo path[fill="#8F69FF"] {
-      fill: hsl(63.59779006, 70%, 70.58823529%);
+    :root svg.logo path[fill="#7c7c7c"] {
+      fill: hsl(63.59779006, 0%, 70.58823529%);
     }
-    :root svg.logo path[fill="#6D4AFF"] {
-      fill: hsl(60, 70%, 64.50980392%);
+    :root svg.logo path[fill="#5f5f5f"] {
+      fill: hsl(60, 0%, 64.50980392%);
     }
-    :root svg.logo path[fill="#FFBB93"] {
-      fill: hsl(190.62001228, 70%, 78.82352941%);
+    :root svg.logo path[fill="#c7c7c7"] {
+      fill: hsl(190.62001228, 0%, 78.82352941%);
     }
-    :root svg.logo path[fill="#85D4F5"] {
-      fill: hsl(6.07636148, 54.84848485%, 74.11764706%);
+    :root svg.logo path[fill="#c6c6c6"] {
+      fill: hsl(6.07636148, 0%, 74.11764706%);
     }
-    :root svg.logo path[fill="#D6F1FC"] {
-      fill: hsl(5.76621111, 56.36363636%, 91.37254902%);
+    :root svg.logo path[fill="#ececec"] {
+      fill: hsl(5.76621111, 0%, 91.37254902%);
     }
-    :root svg.logo defs stop[stop-color="#E3D9FF"] {
-      stop-color: hsl(64.18726374, 70%, 92.54901961%);
+    :root svg.logo defs stop[stop-color="#dedede"] {
+      stop-color: hsl(64.18726374, 0%, 92.54901961%);
     }
-    :root svg.logo defs stop[stop-color="#7341FF"] {
-      stop-color: hsl(64.18726374, 70%, 62.74509804%);
+    :root svg.logo defs stop[stop-color="#595959"] {
+      stop-color: hsl(64.18726374, 0%, 62.74509804%);
     }
-    :root svg.logo defs stop[stop-color="#6D4AFF"] {
-      stop-color: hsl(60, 70%, 64.50980392%);
+    :root svg.logo defs stop[stop-color="#5f5f5f"] {
+      stop-color: hsl(60, 0%, 64.50980392%);
     }
-    :root svg.logo defs stop[stop-color="#AA8EFF"] {
-      stop-color: hsl(63.26504669, 70%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#9c9c9c"] {
+      stop-color: hsl(63.26504669, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#06B8FF"] {
-      stop-color: hsl(5.50622379, 70%, 51.17647059%);
+    :root svg.logo defs stop[stop-color="#979797"] {
+      stop-color: hsl(5.50622379, 0%, 51.17647059%);
     }
-    :root svg.logo defs stop[stop-color="#BFE8FF"] {
-      stop-color: hsl(9.96029006, 70%, 87.45098039%);
+    :root svg.logo defs stop[stop-color="#e1e1e1"] {
+      stop-color: hsl(9.96029006, 0%, 87.45098039%);
     }
-    :root svg.logo defs stop[stop-color="#BFABFF"] {
-      stop-color: hsl(62.68350434, 70%, 83.52941176%);
+    :root svg.logo defs stop[stop-color="#b5b5b5"] {
+      stop-color: hsl(62.68350434, 0%, 83.52941176%);
     }
-    :root svg.logo defs stop[stop-color="#FF50C3"] {
-      stop-color: hsl(128.96921863, 70%, 65.68627451%);
+    :root svg.logo defs stop[stop-color="#7e7e7e"] {
+      stop-color: hsl(128.96921863, 0%, 65.68627451%);
     }
-    :root svg.logo defs stop[stop-color="#B487FF"] {
-      stop-color: hsl(70.89779006, 70%, 76.47058824%);
+    :root svg.logo defs stop[stop-color="#999999"] {
+      stop-color: hsl(70.89779006, 0%, 76.47058824%);
     }
-    :root svg.logo defs stop[stop-color="#FFC8FF"] {
-      stop-color: hsl(108.39779006, 70%, 89.21568627%);
+    :root svg.logo defs stop[stop-color="#d8d8d8"] {
+      stop-color: hsl(108.39779006, 0%, 89.21568627%);
     }
-    :root svg.logo defs stop[stop-color="#8EFFEE"] {
-      stop-color: hsl(339.37124138, 70%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#e6e6e6"] {
+      stop-color: hsl(339.37124138, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#C9C7FF"] {
-      stop-color: hsl(50.5406472, 70%, 89.01960784%);
+    :root svg.logo defs stop[stop-color="#cbcbcb"] {
+      stop-color: hsl(50.5406472, 0%, 89.01960784%);
     }
-    :root svg.logo defs stop[stop-color="#00F0C3"] {
-      stop-color: hsl(337.14779006, 70%, 47.05882353%);
+    :root svg.logo defs stop[stop-color="#bababa"] {
+      stop-color: hsl(337.14779006, 0%, 47.05882353%);
     }
-    :root svg.logo defs stop[stop-color="#FFD580"] {
-      stop-color: hsl(208.55527037, 70%, 75.09803922%);
+    :root svg.logo defs stop[stop-color="#d8d8d8"] {
+      stop-color: hsl(208.55527037, 0%, 75.09803922%);
     }
-    :root svg.logo defs stop[stop-color="#F6C592"] {
-      stop-color: hsl(198.99779006, 54.74576271%, 76.8627451%);
+    :root svg.logo defs stop[stop-color="#cccccc"] {
+      stop-color: hsl(198.99779006, 0%, 76.8627451%);
     }
-    :root svg.logo defs stop[stop-color="#EBB6A2"] {
-      stop-color: hsl(184.83614622, 34.60176991%, 77.84313725%);
+    :root svg.logo defs stop[stop-color="#c0c0c0"] {
+      stop-color: hsl(184.83614622, 0%, 77.84313725%);
     }
-    :root svg.logo defs stop[stop-color="#DFA5AF"] {
-      stop-color: hsl(158.05296247, 17.54098361%, 76.07843137%);
+    :root svg.logo defs stop[stop-color="#b2b2b2"] {
+      stop-color: hsl(158.05296247, 0%, 76.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#D397BE"] {
-      stop-color: hsl(129.39779006, 10.54054054%, 70.98039216%);
+    :root svg.logo defs stop[stop-color="#a7a7a7"] {
+      stop-color: hsl(129.39779006, 0%, 70.98039216%);
     }
-    :root svg.logo defs stop[stop-color="#C486CB"] {
-      stop-color: hsl(102.31083353, 9.88439306%, 66.07843137%);
+    :root svg.logo defs stop[stop-color="#989898"] {
+      stop-color: hsl(102.31083353, 0%, 66.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#B578D9"] {
-      stop-color: hsl(86.12974882, 26.06936416%, 66.07843137%);
+    :root svg.logo defs stop[stop-color="#8c8c8c"] {
+      stop-color: hsl(86.12974882, 0%, 66.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#A166E5"] {
-      stop-color: hsl(76.2718058, 40.94972067%, 64.90196078%);
+    :root svg.logo defs stop[stop-color="#7c7c7c"] {
+      stop-color: hsl(76.2718058, 0%, 64.90196078%);
     }
-    :root svg.logo defs stop[stop-color="#8B57F2"] {
-      stop-color: hsl(68.52682231, 55.63535912%, 64.50980392%);
+    :root svg.logo defs stop[stop-color="#6d6d6d"] {
+      stop-color: hsl(68.52682231, 0%, 64.50980392%);
     }
-    :root svg.logo defs stop[stop-color="#704CFF"] {
-      stop-color: hsl(60.46482916, 70%, 64.90196078%);
+    :root svg.logo defs stop[stop-color="#616161"] {
+      stop-color: hsl(60.46482916, 0%, 64.90196078%);
     }
-    :root svg.logo defs stop[stop-color="#B39FFB"] {
-      stop-color: hsl(61.44126832, 62%, 80.39215686%);
+    :root svg.logo defs stop[stop-color="#aaaaaa"] {
+      stop-color: hsl(61.44126832, 0%, 80.39215686%);
     }
-    :root svg.logo defs stop[stop-color="#FFE8DB"] {
-      stop-color: hsl(190.06445672, 70%, 92.94117647%);
+    :root svg.logo defs stop[stop-color="#ececec"] {
+      stop-color: hsl(190.06445672, 0%, 92.94117647%);
     }
-    :root svg.logo defs stop[stop-color="#957AFD"] {
-      stop-color: hsl(60.76420227, 67.03703704%, 73.52941176%);
+    :root svg.logo defs stop[stop-color="#898989"] {
+      stop-color: hsl(60.76420227, 0%, 73.52941176%);
     }
-    :root svg.logo defs stop[stop-color="#FFC6C6"] {
-      stop-color: hsl(168.39779006, 70%, 88.82352941%);
+    :root svg.logo defs stop[stop-color="#d2d2d2"] {
+      stop-color: hsl(168.39779006, 0%, 88.82352941%);
     }
-    :root svg.logo defs stop[stop-color="#FA528E"] {
-      stop-color: hsl(146.96921863, 64.38202247%, 65.09803922%);
+    :root svg.logo defs stop[stop-color="#7a7a7a"] {
+      stop-color: hsl(146.96921863, 0%, 65.09803922%);
     }
-    :root svg.logo defs stop[stop-color="#FF8065"] {
-      stop-color: hsl(178.91727057, 70%, 69.80392157%);
+    :root svg.logo defs stop[stop-color="#999999"] {
+      stop-color: hsl(178.91727057, 0%, 69.80392157%);
     }
-    :root svg.logo defs stop[stop-color="#FFA51F"] {
-      stop-color: hsl(204.2906472, 70%, 56.07843137%);
+    :root svg.logo defs stop[stop-color="#aeaeae"] {
+      stop-color: hsl(204.2906472, 0%, 56.07843137%);
     }
-    :root svg.logo defs stop[stop-color="#34B8EE"] {
-      stop-color: hsl(5.81714489, 54.54545455%, 56.8627451%);
+    :root svg.logo defs stop[stop-color="#a0a0a0"] {
+      stop-color: hsl(5.81714489, 0%, 56.8627451%);
     }
     :root,
     :root .ui-prominent,
     :root .ui-standard {
-      --primary-minor-2: #181616;
-      --primary-minor-1: #0b0b01;
-      --primary: #c5c9c5;
-      --primary-major-1: #f1f12e;
-      --primary-major-2: #f3f341;
-      --primary-major-3: #f4f454;
-      --primary-contrast: #181616;
-      --signal-danger-minor-2: #333303;
-      --signal-danger-minor-1: #636306;
-      --signal-danger: #a292a3;
-      --signal-danger-major-1: #f1f125;
-      --signal-danger-major-2: #f2f238;
-      --signal-danger-major-3: #f4f44c;
-      --signal-danger-contrast: #181616;
-      --signal-warning-minor-2: #343403;
-      --signal-warning-minor-1: #646406;
-      --signal-warning: #c8c093;
-      --signal-warning-major-1: #f1f126;
-      --signal-warning-major-2: #f2f239;
-      --signal-warning-major-3: #f4f44d;
-      --signal-warning-contrast: #181616;
-      --signal-success-minor-2: #363603;
-      --signal-success-minor-1: #656507;
-      --signal-success: #c8c093;
-      --signal-success-major-1: #f1f128;
-      --signal-success-major-2: #f2f23b;
-      --signal-success-major-3: #f4f44f;
-      --signal-success-contrast: #181616;
-      --signal-info-minor-2: #393904;
-      --signal-info-minor-1: #696907;
-      --signal-info: #c5c9c5;
-      --signal-info-major-1: #f1f12c;
-      --signal-info-major-2: #f2f23f;
-      --signal-info-major-3: #f4f452;
-      --signal-info-contrast: #181616;
-      --interaction-norm-minor-2: #3b3b04;
-      --interaction-norm-minor-1: #6b6b07;
-      --interaction-norm: #c5c9c5;
-      --interaction-norm-major-1: #f1f12e;
-      --interaction-norm-major-2: #f3f341;
-      --interaction-norm-major-3: #f4f454;
-      --interaction-norm-contrast: #181616;
-      --interaction-weak-minor-2: #8f8f07;
-      --interaction-weak-minor-1: #bfbf0a;
-      --interaction-weak: #262424;
-      --interaction-weak-major-1: #f4f41d;
-      --interaction-weak-major-2: #f5f530;
-      --interaction-weak-major-3: #f6f644;
-      --interaction-weak-contrast: #c5c9c5;
-      --text-norm: #c5c9c5;
-      --text-weak: #625e5a;
-      --text-hint: #c5c9c5;
-      --text-disabled: #282727;
-      --text-invert: #181616;
-      --text-markdown: #c5c9c5;
-      --field-norm: #393836;
-      --field-hover: #282727;
-      --field-disabled: #262424;
-      --field-focus: #c5c9c5;
-      --field-highlight: rgba(240, 240, 27, 0.7);
-      --focus-outline: #c5c9c5;
-      --focus-ring: rgba(240, 240, 27, 0.4);
-      --link-norm: #c5c9c5;
-      --link-hover: #c5c9c5;
-      --link-active: #8ea4a2;
-      --markdown-pre-background: #181616;
-      --border-norm: #262424;
-      --border-weak: #282727;
-      --background-norm: #181616;
-      --background-weak: #181616;
-      --background-strong: #181616;
-      --background-invert: #c5c9c5;
+      --primary-minor-2: #161616;
+      --primary-minor-1: #0a0a0a;
+      --primary: #c8c8c8;
+      --primary-major-1: #e3e3e3;
+      --primary-major-2: #e6e6e6;
+      --primary-major-3: #e8e8e8;
+      --primary-contrast: #161616;
+      --signal-danger-minor-2: #303030;
+      --signal-danger-minor-1: #5c5c5c;
+      --signal-danger: #979797;
+      --signal-danger-major-1: #e2e2e2;
+      --signal-danger-major-2: #e5e5e5;
+      --signal-danger-major-3: #e8e8e8;
+      --signal-danger-contrast: #161616;
+      --signal-warning-minor-2: #303030;
+      --signal-warning-minor-1: #5d5d5d;
+      --signal-warning: #bebebe;
+      --signal-warning-major-1: #e2e2e2;
+      --signal-warning-major-2: #e5e5e5;
+      --signal-warning-major-3: #e8e8e8;
+      --signal-warning-contrast: #161616;
+      --signal-success-minor-2: #323232;
+      --signal-success-minor-1: #5e5e5e;
+      --signal-success: #bebebe;
+      --signal-success-major-1: #e2e2e2;
+      --signal-success-major-2: #e5e5e5;
+      --signal-success-major-3: #e8e8e8;
+      --signal-success-contrast: #161616;
+      --signal-info-minor-2: #353535;
+      --signal-info-minor-1: #626262;
+      --signal-info: #c8c8c8;
+      --signal-info-major-1: #e3e3e3;
+      --signal-info-major-2: #e5e5e5;
+      --signal-info-major-3: #e8e8e8;
+      --signal-info-contrast: #161616;
+      --interaction-norm-minor-2: #373737;
+      --interaction-norm-minor-1: #646464;
+      --interaction-norm: #c8c8c8;
+      --interaction-norm-major-1: #e3e3e3;
+      --interaction-norm-major-2: #e6e6e6;
+      --interaction-norm-major-3: #e8e8e8;
+      --interaction-norm-contrast: #161616;
+      --interaction-weak-minor-2: #858585;
+      --interaction-weak-minor-1: #b2b2b2;
+      --interaction-weak: #242424;
+      --interaction-weak-major-1: #e4e4e4;
+      --interaction-weak-major-2: #e7e7e7;
+      --interaction-weak-major-3: #e9e9e9;
+      --interaction-weak-contrast: #c8c8c8;
+      --text-norm: #c8c8c8;
+      --text-weak: #5f5f5f;
+      --text-hint: #c8c8c8;
+      --text-disabled: #272727;
+      --text-invert: #161616;
+      --text-markdown: #c8c8c8;
+      --field-norm: #383838;
+      --field-hover: #272727;
+      --field-disabled: #242424;
+      --field-focus: #c8c8c8;
+      --field-highlight: rgba(225, 225, 225, 0.7);
+      --focus-outline: #c8c8c8;
+      --focus-ring: rgba(225, 225, 225, 0.4);
+      --link-norm: #c8c8c8;
+      --link-hover: #c8c8c8;
+      --link-active: #9f9f9f;
+      --markdown-pre-background: #161616;
+      --border-norm: #242424;
+      --border-weak: #272727;
+      --background-norm: #161616;
+      --background-weak: #161616;
+      --background-strong: #161616;
+      --background-invert: #c8c8c8;
       --interaction-default: transparent;
-      --interaction-default-hover: rgba(240, 240, 8, 0.2);
-      --interaction-default-active: rgba(240, 240, 8, 0.4);
+      --interaction-default-hover: rgba(223, 223, 223, 0.2);
+      --interaction-default-active: rgba(223, 223, 223, 0.4);
       --shadow-primary-color: 240 240 27;
       --shadow-norm-opacity: 0.5;
       --shadow-raised-opacity: 1;
       --shadow-lifted-opacity: 0.75;
-      --backdrop-norm: rgba(240, 240, 3, 0.5);
-      --optional-scrollbar-thumb-color: #262424;
-      --optional-scrollbar-thumb-hover-color: #393836;
+      --backdrop-norm: rgba(223, 223, 223, 0.5);
+      --optional-scrollbar-thumb-color: #242424;
+      --optional-scrollbar-thumb-hover-color: #383838;
       --optional-link-norm: var(--interaction-norm-major-1);
       --optional-link-hover: var(--interaction-norm-major-2);
       --optional-link-active: var(--interaction-norm-major-3);
-      --optional-background-elevated: #262424;
+      --optional-background-elevated: #242424;
       --optional-background-lowered: var(--background-norm);
       --optional-email-item-unread-background-color: var(--background-weak);
       --optional-email-item-read-background-color: var(--background-norm);
       --optional-email-item-read-text-color: var(--text-weak);
-      --optional-mini-calendar-today-color: #c5c9c5;
-      --optional-logo-text-proton-color: #c5c9c5;
-      --optional-logo-text-product-color: #c5c9c5;
-      --favorite-icon-color: #c8c093;
+      --optional-mini-calendar-today-color: #c8c8c8;
+      --optional-logo-text-proton-color: #c8c8c8;
+      --optional-logo-text-product-color: #c8c8c8;
+      --favorite-icon-color: #bebebe;
     }
     :root .ui-prominent {
-      --background-norm: #181616;
-      --background-weak: #181616;
-      --background-strong: #181616;
+      --background-norm: #161616;
+      --background-weak: #161616;
+      --background-strong: #161616;
     }
     :root .button-promotion {
-      --upgrade-color-stop-1: #a292a3;
-      --upgrade-color-stop-2: #c5c9c5;
+      --upgrade-color-stop-1: #979797;
+      --upgrade-color-stop-2: #c8c8c8;
     }
     :root .item-container-row:not(.item-is-selected):hover,
     :root .item-container:not(.item-is-selected):hover {
@@ -574,74 +574,74 @@
       filter: brightness(0) saturate(100%) invert(63%) sepia(71%) saturate(1021%) hue-rotate(208deg) brightness(110%) contrast(94%);
     }
     :root .whats-new-section {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .new-label {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .lumo-sidebar {
-      background: #181616;
+      background: #161616;
     }
     :root .lumo-sidebar a.lumo-plus-button svg path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .lumo-input-container.ghost-mode {
-      background-color: #181616;
-      --ghost-text: #c5c9c5;
-      --ghost-text-weak: #625e5a;
+      background-color: #161616;
+      --ghost-text: #c8c8c8;
+      --ghost-text-weak: #5f5f5f;
     }
     :root .lumo-input-container.ghost-mode .lumo-input {
-      background-color: #181616;
+      background-color: #161616;
     }
-    :root div[style*="background: rgb(40, 44, 52);"],
+    :root div[style*="background: rgb(44, 44, 44);"],
     :root div[style*="background: rgb(250, 250, 250);"] {
-      background: #181616 !important;
+      background: #161616 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span,
+    :root div[style*="background: rgb(44, 44, 44);"] span,
     :root div[style*="background: rgb(250, 250, 250);"] span {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(92, 99, 112);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(92, 99, 112);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(160, 161, 167);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(160, 161, 167);"] {
-      color: #393836 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(98, 98, 98);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(98, 98, 98);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(161, 161, 161);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(161, 161, 161);"] {
+      color: #383838 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(97, 175, 239);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(97, 175, 239);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(64, 120, 242);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(64, 120, 242);"] {
-      color: #c5c9c5 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(163, 163, 163);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(163, 163, 163);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(117, 117, 117);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(117, 117, 117);"] {
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(152, 195, 121);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(152, 195, 121);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(80, 161, 79);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(80, 161, 79);"] {
-      color: #c8c093 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(181, 181, 181);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(181, 181, 181);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(138, 138, 138);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(138, 138, 138);"] {
+      color: #bebebe !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(209, 154, 102);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(209, 154, 102);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(183, 107, 1);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(183, 107, 1);"] {
-      color: #c8c093 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(162, 162, 162);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(162, 162, 162);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(116, 116, 116);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(116, 116, 116);"] {
+      color: #bebebe !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(198, 120, 221);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(198, 120, 221);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(166, 38, 164);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(166, 38, 164);"] {
-      color: #c5c9c5 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(144, 144, 144);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(144, 144, 144);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(74, 74, 74);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(74, 74, 74);"] {
+      color: #c8c8c8 !important;
     }
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(224, 108, 117);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(224, 108, 117);"],
-    :root div[style*="background: rgb(40, 44, 52);"] span.token[style*="color: rgb(228, 86, 73);"],
-    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(228, 86, 73);"] {
-      color: #a292a3 !important;
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(133, 133, 133);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(133, 133, 133);"],
+    :root div[style*="background: rgb(44, 44, 44);"] span.token[style*="color: rgb(115, 115, 115);"],
+    :root div[style*="background: rgb(250, 250, 250);"] span.token[style*="color: rgb(115, 115, 115);"] {
+      color: #979797 !important;
     }
   }
   @media (prefers-color-scheme: dark) and (min-width: 28.135em) {
     :root .sign-layout-bg {
-      background: linear-gradient(68.66deg, #eaea08 1.3%, #eaea07 50%);
+      background: linear-gradient(68.66deg, #dadada 1.3%, #dadada 50%);
     }
   }
 }

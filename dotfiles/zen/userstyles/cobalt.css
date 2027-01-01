@@ -12,142 +12,142 @@
 @-moz-document domain("cobalt.tools") {
   [data-theme="dark"] {
     color-scheme: dark;
-    --primary: #181616;
-    --secondary: #c5c9c5;
-    --gray: #625e5a;
-    --blue: #c5c9c5;
-    --green: #c8c093;
-    --red: #a292a3;
-    --medium-red: #a292a3;
-    --dark-red: #a292a3;
-    --white: #181616;
-    --button: #262424;
-    --button-hover: #d8d80b;
-    --button-active-hover: #d7d705;
-    --button-elevated: #282727;
-    --button-elevated-hover: #d8d80a;
-    --button-text: #c5c9c5;
-    --sidebar-bg: #181616;
-    --sidebar-hover: #262424;
-    --sidebar-highlight: #c5c9c5;
-    --input-border: #393836;
-    --popup-bg: #181616;
-    --toggle-bg-enabled: #c5c9c5;
+    --primary: #161616;
+    --secondary: #c8c8c8;
+    --gray: #5f5f5f;
+    --blue: #c8c8c8;
+    --green: #bebebe;
+    --red: #979797;
+    --medium-red: #979797;
+    --dark-red: #979797;
+    --white: #161616;
+    --button: #242424;
+    --button-hover: #c9c9c9;
+    --button-active-hover: #c8c8c8;
+    --button-elevated: #272727;
+    --button-elevated-hover: #c9c9c9;
+    --button-text: #c8c8c8;
+    --sidebar-bg: #161616;
+    --sidebar-hover: #242424;
+    --sidebar-highlight: #c8c8c8;
+    --input-border: #383838;
+    --popup-bg: #161616;
+    --toggle-bg-enabled: #c8c8c8;
   }
   [data-theme="dark"] ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   [data-theme="dark"] input::placeholder,
   [data-theme="dark"] textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   [data-theme="dark"] #donate-page {
-    --donate-gradient-start: #282727 !important;
-    --donate-gradient-end: #262424 !important;
+    --donate-gradient-start: #272727 !important;
+    --donate-gradient-end: #242424 !important;
   }
   [data-theme="dark"] #banner-left {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="dark"] #banner-subtitle {
-    color: #625e5a;
+    color: #5f5f5f;
     opacity: 1;
   }
   [data-theme="dark"] .donate-card button {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   [data-theme="dark"] .donate-card {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="dark"] .donate-card-title {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="dark"] .donate-card-subtitle {
-    color: #625e5a;
+    color: #5f5f5f;
     opacity: 1;
   }
   [data-theme="dark"] #input-container.focused {
-    box-shadow: 0 0 0 2px #c5c9c5 inset !important;
+    box-shadow: 0 0 0 2px #c8c8c8 inset !important;
   }
   [data-theme="dark"] #input-dollar-sign {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="dark"] #donation-custom-input {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   [data-theme="dark"] #cobalt-logo path {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   [data-theme="dark"] .sidebar-tab.active {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   [data-theme="light"] {
     color-scheme: light;
-    --primary: #181616;
-    --secondary: #c5c9c5;
-    --gray: #625e5a;
-    --blue: #c5c9c5;
-    --green: #c8c093;
-    --red: #a292a3;
-    --medium-red: #a292a3;
-    --dark-red: #a292a3;
-    --white: #181616;
-    --button: #262424;
-    --button-hover: #d8d80b;
-    --button-active-hover: #d7d705;
-    --button-elevated: #282727;
-    --button-elevated-hover: #d8d80a;
-    --button-text: #c5c9c5;
-    --sidebar-bg: #181616;
-    --sidebar-hover: #262424;
-    --sidebar-highlight: #c5c9c5;
-    --input-border: #393836;
-    --popup-bg: #181616;
-    --toggle-bg-enabled: #c5c9c5;
+    --primary: #161616;
+    --secondary: #c8c8c8;
+    --gray: #5f5f5f;
+    --blue: #c8c8c8;
+    --green: #bebebe;
+    --red: #979797;
+    --medium-red: #979797;
+    --dark-red: #979797;
+    --white: #161616;
+    --button: #242424;
+    --button-hover: #c9c9c9;
+    --button-active-hover: #c8c8c8;
+    --button-elevated: #272727;
+    --button-elevated-hover: #c9c9c9;
+    --button-text: #c8c8c8;
+    --sidebar-bg: #161616;
+    --sidebar-hover: #242424;
+    --sidebar-highlight: #c8c8c8;
+    --input-border: #383838;
+    --popup-bg: #161616;
+    --toggle-bg-enabled: #c8c8c8;
   }
   [data-theme="light"] ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   [data-theme="light"] input::placeholder,
   [data-theme="light"] textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   [data-theme="light"] #donate-page {
-    --donate-gradient-start: #282727 !important;
-    --donate-gradient-end: #262424 !important;
+    --donate-gradient-start: #272727 !important;
+    --donate-gradient-end: #242424 !important;
   }
   [data-theme="light"] #banner-left {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="light"] #banner-subtitle {
-    color: #625e5a;
+    color: #5f5f5f;
     opacity: 1;
   }
   [data-theme="light"] .donate-card button {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   [data-theme="light"] .donate-card {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="light"] .donate-card-title {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="light"] .donate-card-subtitle {
-    color: #625e5a;
+    color: #5f5f5f;
     opacity: 1;
   }
   [data-theme="light"] #input-container.focused {
-    box-shadow: 0 0 0 2px #c5c9c5 inset !important;
+    box-shadow: 0 0 0 2px #c8c8c8 inset !important;
   }
   [data-theme="light"] #input-dollar-sign {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   [data-theme="light"] #donation-custom-input {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   [data-theme="light"] #cobalt-logo path {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   [data-theme="light"] .sidebar-tab.active {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
 }

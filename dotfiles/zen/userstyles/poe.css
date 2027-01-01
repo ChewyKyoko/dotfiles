@@ -13,58 +13,58 @@
   @media (prefers-color-scheme: light) {
     :root:not(.dark, .light) {
       color-scheme: light;
-      --pdl-bg-base: #181616;
-      --pdl-bg-faint: #181616;
-      --pdl-bg-muted: #262424;
-      --pdl-bg-subtle: #282727;
-      --pdl-bg-emphasis: #393836;
-      --pdl-fg-base: #c5c9c5;
-      --pdl-fg-muted: #c5c9c5;
-      --pdl-fg-subtle: #625e5a;
-      --pdl-bg-reverse: #c5c9c5;
-      --pdl-fg-reverse: #181616;
-      --pdl-border-base: #282727;
-      --pdl-border-emphasis: #262424;
-      --pdl-accent-base: #c5c9c5;
-      --pdl-accent-on-accent: #181616;
-      --pdl-fg-white: #181616;
-      --code-block-bg: #181616;
-      --pdl-error-base: #a292a3;
-      --pdl-success-base: #c8c093;
-      --pdl-success-muted: rgba(240, 240, 21, 0.6);
-      --pdl-success-on-success: #181616;
-      --pdl-action-default-bg: #181616;
-      --pdl-action-disabled-bg: #262424;
-      --pdl-action-default-border: #393836;
-      --pdl-action-hover-border: #262424;
-      --pdl-action-hover-border-accent: #c5c9c5;
-      --pdl-action-default-fg: #c5c9c5;
-      --pdl-action-disabled-fg: #393836;
-      --violet-9: #c5c9c5;
-      --violet-10: #c5c9c5;
-      --violet-11: #c5c9c5;
-      --ruby-10: #a292a3;
-      --ruby-11: #a292a3;
-      --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(240, 240, 3, 0.5) 60%, #181616 90%, #181616 100%);
-      --fg-base--ignore-light-mode: #c5c9c5;
+      --pdl-bg-base: #161616;
+      --pdl-bg-faint: #161616;
+      --pdl-bg-muted: #242424;
+      --pdl-bg-subtle: #272727;
+      --pdl-bg-emphasis: #383838;
+      --pdl-fg-base: #c8c8c8;
+      --pdl-fg-muted: #c8c8c8;
+      --pdl-fg-subtle: #5f5f5f;
+      --pdl-bg-reverse: #c8c8c8;
+      --pdl-fg-reverse: #161616;
+      --pdl-border-base: #272727;
+      --pdl-border-emphasis: #242424;
+      --pdl-accent-base: #c8c8c8;
+      --pdl-accent-on-accent: #161616;
+      --pdl-fg-white: #161616;
+      --code-block-bg: #161616;
+      --pdl-error-base: #979797;
+      --pdl-success-base: #bebebe;
+      --pdl-success-muted: rgba(224, 224, 224, 0.6);
+      --pdl-success-on-success: #161616;
+      --pdl-action-default-bg: #161616;
+      --pdl-action-disabled-bg: #242424;
+      --pdl-action-default-border: #383838;
+      --pdl-action-hover-border: #242424;
+      --pdl-action-hover-border-accent: #c8c8c8;
+      --pdl-action-default-fg: #c8c8c8;
+      --pdl-action-disabled-fg: #383838;
+      --violet-9: #c8c8c8;
+      --violet-10: #c8c8c8;
+      --violet-11: #c8c8c8;
+      --ruby-10: #979797;
+      --ruby-11: #979797;
+      --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(223, 223, 223, 0.5) 60%, #161616 90%, #161616 100%);
+      --fg-base--ignore-light-mode: #c8c8c8;
     }
     :root:not(.dark, .light) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:not(.dark, .light) input::placeholder,
     :root:not(.dark, .light) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:not(.dark, .light) textarea {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:not(.dark, .light) [class^="Tooltip_root"] {
-      --pdl-tooltip-bg: #262424;
-      --pdl-tooltip-color: #c5c9c5;
+      --pdl-tooltip-bg: #242424;
+      --pdl-tooltip-color: #c8c8c8;
     }
     :root:not(.dark, .light) ul[data-pdl-sidebar-menu] li[data-pdl-sidebar-menu-item] {
-      --item-active-bg-color: #262424;
-      --item-hover-bg-color: #282727;
+      --item-active-bg-color: #242424;
+      --item-hover-bg-color: #272727;
     }
     :root:not(.dark, .light) img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullMultibot"],
     :root:not(.dark, .light) img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullWhiteMultibot"] {
@@ -74,58 +74,58 @@
   @media (prefers-color-scheme: dark) {
     :root:not(.dark, .light) {
       color-scheme: dark;
-      --pdl-bg-base: #181616;
-      --pdl-bg-faint: #181616;
-      --pdl-bg-muted: #262424;
-      --pdl-bg-subtle: #282727;
-      --pdl-bg-emphasis: #393836;
-      --pdl-fg-base: #c5c9c5;
-      --pdl-fg-muted: #c5c9c5;
-      --pdl-fg-subtle: #625e5a;
-      --pdl-bg-reverse: #c5c9c5;
-      --pdl-fg-reverse: #181616;
-      --pdl-border-base: #282727;
-      --pdl-border-emphasis: #262424;
-      --pdl-accent-base: #c5c9c5;
-      --pdl-accent-on-accent: #181616;
-      --pdl-fg-white: #181616;
-      --code-block-bg: #181616;
-      --pdl-error-base: #a292a3;
-      --pdl-success-base: #c8c093;
-      --pdl-success-muted: rgba(240, 240, 21, 0.6);
-      --pdl-success-on-success: #181616;
-      --pdl-action-default-bg: #181616;
-      --pdl-action-disabled-bg: #262424;
-      --pdl-action-default-border: #393836;
-      --pdl-action-hover-border: #262424;
-      --pdl-action-hover-border-accent: #c5c9c5;
-      --pdl-action-default-fg: #c5c9c5;
-      --pdl-action-disabled-fg: #393836;
-      --violet-9: #c5c9c5;
-      --violet-10: #c5c9c5;
-      --violet-11: #c5c9c5;
-      --ruby-10: #a292a3;
-      --ruby-11: #a292a3;
-      --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(240, 240, 3, 0.5) 60%, #181616 90%, #181616 100%);
-      --fg-base--ignore-light-mode: #c5c9c5;
+      --pdl-bg-base: #161616;
+      --pdl-bg-faint: #161616;
+      --pdl-bg-muted: #242424;
+      --pdl-bg-subtle: #272727;
+      --pdl-bg-emphasis: #383838;
+      --pdl-fg-base: #c8c8c8;
+      --pdl-fg-muted: #c8c8c8;
+      --pdl-fg-subtle: #5f5f5f;
+      --pdl-bg-reverse: #c8c8c8;
+      --pdl-fg-reverse: #161616;
+      --pdl-border-base: #272727;
+      --pdl-border-emphasis: #242424;
+      --pdl-accent-base: #c8c8c8;
+      --pdl-accent-on-accent: #161616;
+      --pdl-fg-white: #161616;
+      --code-block-bg: #161616;
+      --pdl-error-base: #979797;
+      --pdl-success-base: #bebebe;
+      --pdl-success-muted: rgba(224, 224, 224, 0.6);
+      --pdl-success-on-success: #161616;
+      --pdl-action-default-bg: #161616;
+      --pdl-action-disabled-bg: #242424;
+      --pdl-action-default-border: #383838;
+      --pdl-action-hover-border: #242424;
+      --pdl-action-hover-border-accent: #c8c8c8;
+      --pdl-action-default-fg: #c8c8c8;
+      --pdl-action-disabled-fg: #383838;
+      --violet-9: #c8c8c8;
+      --violet-10: #c8c8c8;
+      --violet-11: #c8c8c8;
+      --ruby-10: #979797;
+      --ruby-11: #979797;
+      --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(223, 223, 223, 0.5) 60%, #161616 90%, #161616 100%);
+      --fg-base--ignore-light-mode: #c8c8c8;
     }
     :root:not(.dark, .light) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:not(.dark, .light) input::placeholder,
     :root:not(.dark, .light) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:not(.dark, .light) textarea {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:not(.dark, .light) [class^="Tooltip_root"] {
-      --pdl-tooltip-bg: #262424;
-      --pdl-tooltip-color: #c5c9c5;
+      --pdl-tooltip-bg: #242424;
+      --pdl-tooltip-color: #c8c8c8;
     }
     :root:not(.dark, .light) ul[data-pdl-sidebar-menu] li[data-pdl-sidebar-menu-item] {
-      --item-active-bg-color: #262424;
-      --item-hover-bg-color: #282727;
+      --item-active-bg-color: #242424;
+      --item-hover-bg-color: #272727;
     }
     :root:not(.dark, .light) img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullMultibot"],
     :root:not(.dark, .light) img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullWhiteMultibot"] {
@@ -134,58 +134,58 @@
   }
   :root.dark {
     color-scheme: dark;
-    --pdl-bg-base: #181616;
-    --pdl-bg-faint: #181616;
-    --pdl-bg-muted: #262424;
-    --pdl-bg-subtle: #282727;
-    --pdl-bg-emphasis: #393836;
-    --pdl-fg-base: #c5c9c5;
-    --pdl-fg-muted: #c5c9c5;
-    --pdl-fg-subtle: #625e5a;
-    --pdl-bg-reverse: #c5c9c5;
-    --pdl-fg-reverse: #181616;
-    --pdl-border-base: #282727;
-    --pdl-border-emphasis: #262424;
-    --pdl-accent-base: #c5c9c5;
-    --pdl-accent-on-accent: #181616;
-    --pdl-fg-white: #181616;
-    --code-block-bg: #181616;
-    --pdl-error-base: #a292a3;
-    --pdl-success-base: #c8c093;
-    --pdl-success-muted: rgba(240, 240, 21, 0.6);
-    --pdl-success-on-success: #181616;
-    --pdl-action-default-bg: #181616;
-    --pdl-action-disabled-bg: #262424;
-    --pdl-action-default-border: #393836;
-    --pdl-action-hover-border: #262424;
-    --pdl-action-hover-border-accent: #c5c9c5;
-    --pdl-action-default-fg: #c5c9c5;
-    --pdl-action-disabled-fg: #393836;
-    --violet-9: #c5c9c5;
-    --violet-10: #c5c9c5;
-    --violet-11: #c5c9c5;
-    --ruby-10: #a292a3;
-    --ruby-11: #a292a3;
-    --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(240, 240, 3, 0.5) 60%, #181616 90%, #181616 100%);
-    --fg-base--ignore-light-mode: #c5c9c5;
+    --pdl-bg-base: #161616;
+    --pdl-bg-faint: #161616;
+    --pdl-bg-muted: #242424;
+    --pdl-bg-subtle: #272727;
+    --pdl-bg-emphasis: #383838;
+    --pdl-fg-base: #c8c8c8;
+    --pdl-fg-muted: #c8c8c8;
+    --pdl-fg-subtle: #5f5f5f;
+    --pdl-bg-reverse: #c8c8c8;
+    --pdl-fg-reverse: #161616;
+    --pdl-border-base: #272727;
+    --pdl-border-emphasis: #242424;
+    --pdl-accent-base: #c8c8c8;
+    --pdl-accent-on-accent: #161616;
+    --pdl-fg-white: #161616;
+    --code-block-bg: #161616;
+    --pdl-error-base: #979797;
+    --pdl-success-base: #bebebe;
+    --pdl-success-muted: rgba(224, 224, 224, 0.6);
+    --pdl-success-on-success: #161616;
+    --pdl-action-default-bg: #161616;
+    --pdl-action-disabled-bg: #242424;
+    --pdl-action-default-border: #383838;
+    --pdl-action-hover-border: #242424;
+    --pdl-action-hover-border-accent: #c8c8c8;
+    --pdl-action-default-fg: #c8c8c8;
+    --pdl-action-disabled-fg: #383838;
+    --violet-9: #c8c8c8;
+    --violet-10: #c8c8c8;
+    --violet-11: #c8c8c8;
+    --ruby-10: #979797;
+    --ruby-11: #979797;
+    --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(223, 223, 223, 0.5) 60%, #161616 90%, #161616 100%);
+    --fg-base--ignore-light-mode: #c8c8c8;
   }
   :root.dark ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.dark input::placeholder,
   :root.dark textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.dark textarea {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.dark [class^="Tooltip_root"] {
-    --pdl-tooltip-bg: #262424;
-    --pdl-tooltip-color: #c5c9c5;
+    --pdl-tooltip-bg: #242424;
+    --pdl-tooltip-color: #c8c8c8;
   }
   :root.dark ul[data-pdl-sidebar-menu] li[data-pdl-sidebar-menu-item] {
-    --item-active-bg-color: #262424;
-    --item-hover-bg-color: #282727;
+    --item-active-bg-color: #242424;
+    --item-hover-bg-color: #272727;
   }
   :root.dark img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullMultibot"],
   :root.dark img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullWhiteMultibot"] {
@@ -193,58 +193,58 @@
   }
   :root.light {
     color-scheme: light;
-    --pdl-bg-base: #181616;
-    --pdl-bg-faint: #181616;
-    --pdl-bg-muted: #262424;
-    --pdl-bg-subtle: #282727;
-    --pdl-bg-emphasis: #393836;
-    --pdl-fg-base: #c5c9c5;
-    --pdl-fg-muted: #c5c9c5;
-    --pdl-fg-subtle: #625e5a;
-    --pdl-bg-reverse: #c5c9c5;
-    --pdl-fg-reverse: #181616;
-    --pdl-border-base: #282727;
-    --pdl-border-emphasis: #262424;
-    --pdl-accent-base: #c5c9c5;
-    --pdl-accent-on-accent: #181616;
-    --pdl-fg-white: #181616;
-    --code-block-bg: #181616;
-    --pdl-error-base: #a292a3;
-    --pdl-success-base: #c8c093;
-    --pdl-success-muted: rgba(240, 240, 21, 0.6);
-    --pdl-success-on-success: #181616;
-    --pdl-action-default-bg: #181616;
-    --pdl-action-disabled-bg: #262424;
-    --pdl-action-default-border: #393836;
-    --pdl-action-hover-border: #262424;
-    --pdl-action-hover-border-accent: #c5c9c5;
-    --pdl-action-default-fg: #c5c9c5;
-    --pdl-action-disabled-fg: #393836;
-    --violet-9: #c5c9c5;
-    --violet-10: #c5c9c5;
-    --violet-11: #c5c9c5;
-    --ruby-10: #a292a3;
-    --ruby-11: #a292a3;
-    --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(240, 240, 3, 0.5) 60%, #181616 90%, #181616 100%);
-    --fg-base--ignore-light-mode: #c5c9c5;
+    --pdl-bg-base: #161616;
+    --pdl-bg-faint: #161616;
+    --pdl-bg-muted: #242424;
+    --pdl-bg-subtle: #272727;
+    --pdl-bg-emphasis: #383838;
+    --pdl-fg-base: #c8c8c8;
+    --pdl-fg-muted: #c8c8c8;
+    --pdl-fg-subtle: #5f5f5f;
+    --pdl-bg-reverse: #c8c8c8;
+    --pdl-fg-reverse: #161616;
+    --pdl-border-base: #272727;
+    --pdl-border-emphasis: #242424;
+    --pdl-accent-base: #c8c8c8;
+    --pdl-accent-on-accent: #161616;
+    --pdl-fg-white: #161616;
+    --code-block-bg: #161616;
+    --pdl-error-base: #979797;
+    --pdl-success-base: #bebebe;
+    --pdl-success-muted: rgba(224, 224, 224, 0.6);
+    --pdl-success-on-success: #161616;
+    --pdl-action-default-bg: #161616;
+    --pdl-action-disabled-bg: #242424;
+    --pdl-action-default-border: #383838;
+    --pdl-action-hover-border: #242424;
+    --pdl-action-hover-border-accent: #c8c8c8;
+    --pdl-action-default-fg: #c8c8c8;
+    --pdl-action-disabled-fg: #383838;
+    --violet-9: #c8c8c8;
+    --violet-10: #c8c8c8;
+    --violet-11: #c8c8c8;
+    --ruby-10: #979797;
+    --ruby-11: #979797;
+    --fade-bottom-gradual: linear-gradient(to bottom, transparent 0%, rgba(223, 223, 223, 0.5) 60%, #161616 90%, #161616 100%);
+    --fg-base--ignore-light-mode: #c8c8c8;
   }
   :root.light ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.light input::placeholder,
   :root.light textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.light textarea {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root.light [class^="Tooltip_root"] {
-    --pdl-tooltip-bg: #262424;
-    --pdl-tooltip-color: #c5c9c5;
+    --pdl-tooltip-bg: #242424;
+    --pdl-tooltip-color: #c8c8c8;
   }
   :root.light ul[data-pdl-sidebar-menu] li[data-pdl-sidebar-menu-item] {
-    --item-active-bg-color: #262424;
-    --item-hover-bg-color: #282727;
+    --item-active-bg-color: #242424;
+    --item-hover-bg-color: #272727;
   }
   :root.light img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullMultibot"],
   :root.light img[src^="https://psc2.cf2.poecdn.net/assets/_next/static/media/poeFullWhiteMultibot"] {

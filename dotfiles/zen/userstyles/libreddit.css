@@ -13,35 +13,35 @@
   .light,
   .gruvboxlight {
     color-scheme: light;
-    --accent: #c5c9c5 !important;
-    --green: #c8c093 !important;
-    --text: #c5c9c5 !important;
-    --foreground: #181616 !important;
-    --background: #181616 !important;
-    --outside: #181616 !important;
-    --post: #181616 !important;
+    --accent: #c8c8c8 !important;
+    --green: #bebebe !important;
+    --text: #c8c8c8 !important;
+    --foreground: #161616 !important;
+    --background: #161616 !important;
+    --outside: #161616 !important;
+    --post: #161616 !important;
     --panel-border: none !important;
-    --highlighted: #262424 !important;
-    --visited: #262424 !important;
+    --highlighted: #242424 !important;
+    --visited: #242424 !important;
     --shadow: 0 5px 15px 0 transparent !important;
-    --nsfw: #c8c093 !important;
-    --admin: #a292a3 !important;
+    --nsfw: #bebebe !important;
+    --admin: #979797 !important;
     /* thumbnail titles */
   }
   .light ::selection,
   .gruvboxlight ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .light input::placeholder,
   .gruvboxlight input::placeholder,
   .light textarea::placeholder,
   .gruvboxlight textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .light .post_thumbnail span,
   .gruvboxlight .post_thumbnail span {
-    background-color: #181616;
-    color: #c5c9c5;
+    background-color: #161616;
+    color: #c8c8c8;
   }
   .dark,
   .black,
@@ -55,19 +55,19 @@
   .violet,
   :root {
     color-scheme: dark;
-    --accent: #c5c9c5 !important;
-    --green: #c8c093 !important;
-    --text: #c5c9c5 !important;
-    --foreground: #181616 !important;
-    --background: #181616 !important;
-    --outside: #181616 !important;
-    --post: #181616 !important;
+    --accent: #c8c8c8 !important;
+    --green: #bebebe !important;
+    --text: #c8c8c8 !important;
+    --foreground: #161616 !important;
+    --background: #161616 !important;
+    --outside: #161616 !important;
+    --post: #161616 !important;
     --panel-border: none !important;
-    --highlighted: #262424 !important;
-    --visited: #262424 !important;
+    --highlighted: #242424 !important;
+    --visited: #242424 !important;
     --shadow: 0 5px 15px 0 transparent !important;
-    --nsfw: #c8c093 !important;
-    --admin: #a292a3 !important;
+    --nsfw: #bebebe !important;
+    --admin: #979797 !important;
     /* thumbnail titles */
   }
   .dark ::selection,
@@ -81,7 +81,7 @@
   .rosebox ::selection,
   .violet ::selection,
   :root ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .dark input::placeholder,
   .black input::placeholder,
@@ -105,7 +105,7 @@
   .rosebox textarea::placeholder,
   .violet textarea::placeholder,
   :root textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .dark .post_thumbnail span,
   .black .post_thumbnail span,
@@ -118,7 +118,7 @@
   .rosebox .post_thumbnail span,
   .violet .post_thumbnail span,
   :root .post_thumbnail span {
-    background-color: #181616;
-    color: #c5c9c5;
+    background-color: #161616;
+    color: #c8c8c8;
   }
 }

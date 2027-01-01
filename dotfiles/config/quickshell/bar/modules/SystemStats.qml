@@ -1,4 +1,6 @@
 import QtQuick
+import Quickshell.Networking
+import Quickshell.Bluetooth
 import Quickshell.Services.Pipewire
 import Quickshell.Services.UPower
 import qs.theme
@@ -8,6 +10,7 @@ Rectangle {
     id: root
 
     required property var windowHandle
+    property var settingsWindow: null
 
     implicitWidth: contentLayout.width + 30
     implicitHeight: contentLayout.height + 18
@@ -18,6 +21,39 @@ Rectangle {
     readonly property bool isMuted: activeSink?.audio?.muted ?? true
     readonly property real volumeLevel: activeSink?.audio?.volume ?? 0.0
 
+    readonly property var wifiDevice: {
+        var devs = Networking.devices ? Networking.devices.values : [];
+        for (var i = 0; i < devs.length; i++) {
+            if (devs[i] && devs[i].type === DeviceType.Wifi)
+                return devs[i];
+        }
+        return null;
+    }
+
+    readonly property var activeWifi: {
+        if (!wifiDevice || !wifiDevice.networks)
+            return null;
+        var nets = wifiDevice.networks.values;
+        for (var i = 0; i < nets.length; i++) {
+            if (nets[i] && nets[i].connected)
+                return nets[i];
+        }
+        return null;
+    }
+
+    readonly property var btAdapter: Bluetooth.defaultAdapter
+    readonly property bool btPowered: btAdapter ? btAdapter.enabled : false
+    readonly property bool btConnected: {
+        if (!btAdapter || !btAdapter.devices)
+            return false;
+        var devs = btAdapter.devices.values;
+        for (var i = 0; i < devs.length; i++) {
+            if (devs[i] && devs[i].connected)
+                return true;
+        }
+        return false;
+    }
+
     PwObjectTracker {
         objects: root.activeSink ? [root.activeSink] : []
     }
@@ -26,9 +62,16 @@ Rectangle {
     MouseArea {
         anchors.fill: parent
         hoverEnabled: true
+        acceptedButtons: Qt.LeftButton | Qt.RightButton
         cursorShape: Qt.PointingHandCursor
 
         onPressed: mouse => {
+            if (mouse.button === Qt.RightButton) {
+                controlCenter.hide()
+                if (root.settingsWindow && root.settingsWindow.openPage)
+                    root.settingsWindow.openPage("wifi")
+                return
+            }
             if (mouse.button !== Qt.LeftButton)
                 return
             var lx = contentLayout.x + volumeModule.x
@@ -44,9 +87,10 @@ Rectangle {
     Panel {
         id: controlCenter
         panelId: "controlCenter"
-        panelWidth: 440
-        contentHeight: 800
+        panelWidth: 420
+        contentHeight: 520
         bar: root.windowHandle
+        settingsHost: root.settingsWindow
     }
 
     Row {
@@ -55,12 +99,44 @@ Rectangle {
         spacing: 16
 
         Row {
+            id: connectivityIcons
+            anchors.verticalCenter: parent.verticalCenter
+            spacing: 12
+
+            Text {
+                anchors.verticalCenter: parent.verticalCenter
+                font.family: "Material Symbols Rounded"
+                font.pixelSize: 18
+                color: (Networking.wifiEnabled && root.activeWifi) ? Theme.primary : Theme.on_surface_variant
+                text: {
+                    if (!Networking.wifiEnabled) return "wifi_off";
+                    if (!root.activeWifi) return "wifi_find";
+                    var s = Math.round((root.activeWifi.signalStrength || 0) * 100);
+                    if (s >= 80) return "signal_wifi_4_bar";
+                    if (s >= 55) return "network_wifi_3_bar";
+                    if (s >= 30) return "network_wifi_2_bar";
+                    return "network_wifi_1_bar";
+                }
+            }
+
+            Text {
+                anchors.verticalCenter: parent.verticalCenter
+                font.family: "Material Symbols Rounded"
+                font.pixelSize: 18
+                color: root.btConnected ? Theme.primary : Theme.on_surface_variant
+                text: !root.btPowered ? "bluetooth_disabled" : (root.btConnected ? "bluetooth_connected" : "bluetooth")
+            }
+        }
+
+        Item {
             id: volumeModule
-            spacing: 8
+            width: volumeIcon.implicitWidth
+            height: Math.max(volumeIcon.implicitHeight, 22)
+            anchors.verticalCenter: parent.verticalCenter
 
             Text {
                 id: volumeIcon
-                anchors.verticalCenter: parent.verticalCenter
+                anchors.centerIn: parent
                 font {
                     family: "Mononoki Nerd Font"
                     pixelSize: 16
@@ -78,17 +154,6 @@ Rectangle {
                         return "";
                     return "";
                 }
-            }
-
-            Text {
-                id: volumeLabel
-                anchors.verticalCenter: parent.verticalCenter
-                color: Theme.on_surface
-                font {
-                    family: "Inter SemiBold"
-                    pixelSize: 16
-                }
-                text: root.activeSink?.audio ? Math.round(root.volumeLevel * 100) + "%" : "--%"
             }
 
             TapHandler {
@@ -151,8 +216,9 @@ Rectangle {
                 anchors.verticalCenter: parent.verticalCenter
                 color: Theme.on_surface
                 font {
-                    family: "Inter SemiBold"
+                    family: "Roboto"
                     pixelSize: 16
+                    weight: Font.Bold
                 }
                 text: Math.round(batteryModule.capacity) + "%"
             }

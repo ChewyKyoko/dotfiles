@@ -13,24 +13,24 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --bg: #181616;
-      --accent-bg: #181616;
-      --text: #c5c9c5;
-      --text-light: #625e5a;
-      --accent: #c5c9c5;
-      --accent-hover: #c5c9c5;
+      --bg: #161616;
+      --accent-bg: #161616;
+      --text: #c8c8c8;
+      --text-light: #5f5f5f;
+      --accent: #c8c8c8;
+      --accent-hover: #c8c8c8;
       --accent-error: rgba(161, 161, 161, 0.2);
-      --border: #262424;
-      --code: #c5c9c5;
-      --preformatted: #c5c9c5;
-      --disabled: #181616;
+      --border: #242424;
+      --code: #c8c8c8;
+      --preformatted: #c8c8c8;
+      --disabled: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root dialog {
       color: var(--text);
@@ -39,24 +39,24 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --bg: #181616;
-      --accent-bg: #181616;
-      --text: #c5c9c5;
-      --text-light: #625e5a;
-      --accent: #c5c9c5;
-      --accent-hover: #c5c9c5;
+      --bg: #161616;
+      --accent-bg: #161616;
+      --text: #c8c8c8;
+      --text-light: #5f5f5f;
+      --accent: #c8c8c8;
+      --accent-hover: #c8c8c8;
       --accent-error: rgba(161, 161, 161, 0.2);
-      --border: #262424;
-      --code: #c5c9c5;
-      --preformatted: #c5c9c5;
-      --disabled: #181616;
+      --border: #242424;
+      --code: #c8c8c8;
+      --preformatted: #c8c8c8;
+      --disabled: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root dialog {
       color: var(--text);

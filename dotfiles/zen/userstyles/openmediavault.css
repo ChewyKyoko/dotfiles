@@ -15,117 +15,117 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .omv-dark-theme {
-      --mat-color-text: #c5c9c5;
-      --mat-color-secondary-text: #625e5a;
-      --mat-color-disabled-text: #a292a3;
-      --mat-color-hint-text: #c5c9c5;
-      --mat-background-color-hover: #c5c9c5;
-      --mat-background-color-selected-button: #c5c9c5;
-      --mat-background-color-card: #181616;
-      --mat-background-color-background: #181616;
-      --mat-primary-color-text: #c5c9c5;
-      --mat-background-color-body: #181616;
+      --mat-color-text: #c8c8c8;
+      --mat-color-secondary-text: #5f5f5f;
+      --mat-color-disabled-text: #979797;
+      --mat-color-hint-text: #c8c8c8;
+      --mat-background-color-hover: #c8c8c8;
+      --mat-background-color-selected-button: #c8c8c8;
+      --mat-background-color-card: #161616;
+      --mat-background-color-background: #161616;
+      --mat-primary-color-text: #c8c8c8;
+      --mat-background-color-body: #161616;
     }
     :root .omv-dark-theme .mat-toolbar.mat-primary {
-      background: #c5c9c5;
-      color: #c5c9c5;
+      background: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-drawer-container {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-card {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-flat-button,
     :root .mat-fab,
     :root .mat-mini-fab {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-flat-button.mat-button-disabled.mat-button-disabled {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-input-element:disabled {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .omv-dark-theme .mat-select-placeholder,
     :root .omv-dark-theme .mat-select-disabled .mat-select-value {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .omv-dark-theme .mat-form-field-appearance-legacy .mat-form-field-label,
     :root .omv-dark-theme .mat-form-field-appearance-legacy .mat-hint {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-toolbar {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-top-bar[_ngcontent-ydq-c112] button[_ngcontent-ydq-c112] .mat-icon[_ngcontent-ydq-c112] {
-      color: #181616;
+      color: #161616;
     }
     :root .omv-top-bar[_ngcontent-ydq-c112] .hostname[_ngcontent-ydq-c112] {
-      color: #181616;
+      color: #161616;
     }
     :root .omv-dark-theme .mat-icon-button.mat-button-disabled.mat-button-disabled {
-      color: #262424;
+      color: #242424;
     }
     :root .omv-dark-theme .mat-chip.omv-background-color-pair-green {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-scrollable-xy,
     :root .omv-scrollable-y {
-      scrollbar-color: #c5c9c5 transparent;
-      --scrollbar-thumb-color: #c5c9c5 !important;
-      --scrollbar-thumb-hover-color: #c5c9c5;
+      scrollbar-color: #c8c8c8 transparent;
+      --scrollbar-thumb-color: #c8c8c8 !important;
+      --scrollbar-thumb-hover-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-button,
     :root .omv-dark-theme .mat-icon-button,
     :root .omv-dark-theme .mat-stroked-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background: inherit;
     }
     :root .omv-dark-theme .mat-pseudo-checkbox-checked,
     :root .omv-dark-theme .mat-pseudo-checkbox-indeterminate,
     :root .omv-dark-theme .mat-accent .mat-pseudo-checkbox-checked,
     :root .omv-dark-theme .mat-accent .mat-pseudo-checkbox-indeterminate {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .omv-dark-theme .mat-checkbox-indeterminate.mat-accent .mat-checkbox-background,
     :root .omv-dark-theme .mat-checkbox-checked.mat-accent .mat-checkbox-background {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-thumb {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-badge-accent .mat-badge-content {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-select-panel {
-      scrollbar-color: #c5c9c5 transparent;
-      --scrollbar-thumb-color: #c5c9c5 !important;
-      --scrollbar-thumb-hover-color: #c5c9c5 !important;
-      background: #181616;
+      scrollbar-color: #c8c8c8 transparent;
+      --scrollbar-thumb-color: #c8c8c8 !important;
+      --scrollbar-thumb-hover-color: #c8c8c8 !important;
+      background: #161616;
     }
     :root .omv-background-color-pair-success {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-dark-theme .mat-primary .mat-option.mat-selected:not(.mat-option-disabled) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ngx-datatable.single-selection .datatable-body-row.active,
     :root .ngx-datatable.single-selection .datatable-body-row.active .datatable-row-group,
@@ -133,13 +133,13 @@
     :root .ngx-datatable.multi-selection .datatable-body-row.active .datatable-row-group,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active .datatable-row-group {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .ngx-datatable:not(.cell-selection) .datatable-body-row:hover,
     :root .ngx-datatable:not(.cell-selection) .datatable-body-row:hover .datatable-row-group {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     :root .ngx-datatable.single-selection .datatable-body-row.active:hover,
     :root .ngx-datatable.single-selection .datatable-body-row.active:hover .datatable-row-group,
@@ -147,31 +147,31 @@
     :root .ngx-datatable.multi-selection .datatable-body-row.active:hover .datatable-row-group,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active:hover,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active:hover .datatable-row-group {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-dark-theme .mat-menu-item {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-menu-panel {
-      background: #181616;
+      background: #161616;
     }
     :root [_nghost-ckr-c138] .content[_ngcontent-ckr-c138] omv-intuition-form-page[_ngcontent-ckr-c138] .mat-card {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .mat-flat-button.omv-background-color-pair-primary {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-dialog-container {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-background-color-pair-terminal {
-      color: #c8c093;
-      background-color: #181616;
+      color: #bebebe;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -179,117 +179,117 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .omv-dark-theme {
-      --mat-color-text: #c5c9c5;
-      --mat-color-secondary-text: #625e5a;
-      --mat-color-disabled-text: #a292a3;
-      --mat-color-hint-text: #c5c9c5;
-      --mat-background-color-hover: #c5c9c5;
-      --mat-background-color-selected-button: #c5c9c5;
-      --mat-background-color-card: #181616;
-      --mat-background-color-background: #181616;
-      --mat-primary-color-text: #c5c9c5;
-      --mat-background-color-body: #181616;
+      --mat-color-text: #c8c8c8;
+      --mat-color-secondary-text: #5f5f5f;
+      --mat-color-disabled-text: #979797;
+      --mat-color-hint-text: #c8c8c8;
+      --mat-background-color-hover: #c8c8c8;
+      --mat-background-color-selected-button: #c8c8c8;
+      --mat-background-color-card: #161616;
+      --mat-background-color-background: #161616;
+      --mat-primary-color-text: #c8c8c8;
+      --mat-background-color-body: #161616;
     }
     :root .omv-dark-theme .mat-toolbar.mat-primary {
-      background: #c5c9c5;
-      color: #c5c9c5;
+      background: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-drawer-container {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-card {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-flat-button,
     :root .mat-fab,
     :root .mat-mini-fab {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-flat-button.mat-button-disabled.mat-button-disabled {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-input-element:disabled {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .omv-dark-theme .mat-select-placeholder,
     :root .omv-dark-theme .mat-select-disabled .mat-select-value {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .omv-dark-theme .mat-form-field-appearance-legacy .mat-form-field-label,
     :root .omv-dark-theme .mat-form-field-appearance-legacy .mat-hint {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-toolbar {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-top-bar[_ngcontent-ydq-c112] button[_ngcontent-ydq-c112] .mat-icon[_ngcontent-ydq-c112] {
-      color: #181616;
+      color: #161616;
     }
     :root .omv-top-bar[_ngcontent-ydq-c112] .hostname[_ngcontent-ydq-c112] {
-      color: #181616;
+      color: #161616;
     }
     :root .omv-dark-theme .mat-icon-button.mat-button-disabled.mat-button-disabled {
-      color: #262424;
+      color: #242424;
     }
     :root .omv-dark-theme .mat-chip.omv-background-color-pair-green {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-scrollable-xy,
     :root .omv-scrollable-y {
-      scrollbar-color: #c5c9c5 transparent;
-      --scrollbar-thumb-color: #c5c9c5 !important;
-      --scrollbar-thumb-hover-color: #c5c9c5;
+      scrollbar-color: #c8c8c8 transparent;
+      --scrollbar-thumb-color: #c8c8c8 !important;
+      --scrollbar-thumb-hover-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-button,
     :root .omv-dark-theme .mat-icon-button,
     :root .omv-dark-theme .mat-stroked-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background: inherit;
     }
     :root .omv-dark-theme .mat-pseudo-checkbox-checked,
     :root .omv-dark-theme .mat-pseudo-checkbox-indeterminate,
     :root .omv-dark-theme .mat-accent .mat-pseudo-checkbox-checked,
     :root .omv-dark-theme .mat-accent .mat-pseudo-checkbox-indeterminate {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root .omv-dark-theme .mat-checkbox-indeterminate.mat-accent .mat-checkbox-background,
     :root .omv-dark-theme .mat-checkbox-checked.mat-accent .mat-checkbox-background {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-thumb {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-badge-accent .mat-badge-content {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-select-panel {
-      scrollbar-color: #c5c9c5 transparent;
-      --scrollbar-thumb-color: #c5c9c5 !important;
-      --scrollbar-thumb-hover-color: #c5c9c5 !important;
-      background: #181616;
+      scrollbar-color: #c8c8c8 transparent;
+      --scrollbar-thumb-color: #c8c8c8 !important;
+      --scrollbar-thumb-hover-color: #c8c8c8 !important;
+      background: #161616;
     }
     :root .omv-background-color-pair-success {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-dark-theme .mat-primary .mat-option.mat-selected:not(.mat-option-disabled) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ngx-datatable.single-selection .datatable-body-row.active,
     :root .ngx-datatable.single-selection .datatable-body-row.active .datatable-row-group,
@@ -297,13 +297,13 @@
     :root .ngx-datatable.multi-selection .datatable-body-row.active .datatable-row-group,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active .datatable-row-group {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .ngx-datatable:not(.cell-selection) .datatable-body-row:hover,
     :root .ngx-datatable:not(.cell-selection) .datatable-body-row:hover .datatable-row-group {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     :root .ngx-datatable.single-selection .datatable-body-row.active:hover,
     :root .ngx-datatable.single-selection .datatable-body-row.active:hover .datatable-row-group,
@@ -311,31 +311,31 @@
     :root .ngx-datatable.multi-selection .datatable-body-row.active:hover .datatable-row-group,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active:hover,
     :root .ngx-datatable.multi-click-selection .datatable-body-row.active:hover .datatable-row-group {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .omv-dark-theme .mat-menu-item {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-dark-theme .mat-menu-panel {
-      background: #181616;
+      background: #161616;
     }
     :root [_nghost-ckr-c138] .content[_ngcontent-ckr-c138] omv-intuition-form-page[_ngcontent-ckr-c138] .mat-card {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .mat-flat-button.omv-background-color-pair-primary {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .omv-dark-theme .mat-dialog-container {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .omv-background-color-pair-terminal {
-      color: #c8c093;
-      background-color: #181616;
+      color: #bebebe;
+      background-color: #161616;
     }
   }
 }

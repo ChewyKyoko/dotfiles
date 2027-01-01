@@ -13,8 +13,8 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      color: #c5c9c5;
-      background-color: #181616 !important;
+      color: #c8c8c8;
+      background-color: #161616 !important;
       /* Substack logos */
       /* Inverted logo colors */
       /* Footer */
@@ -27,184 +27,184 @@
       /* Editor */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root .dark-mode,
     :root .dark-theme,
     :root [class*="_pubTheme_"] {
-      --color-bg-primary: #181616;
-      --color-bg-primary-rgb: 240, 240, 1;
-      --color-bg-primary-raw: 240, 240, 1;
-      --color-bg-primary-hover: #262424;
-      --color-bg-secondary: #262424;
-      --color-bg-tertiary: #282727;
-      --color-bg-elevated-primary: #181616;
-      --color-bg-elevated-secondary: #181616;
-      --color-fg-primary: #c5c9c5;
-      --color-fg-secondary: #c5c9c5;
-      --color-fg-tertiary: #625e5a;
-      --color-utility-detail: #282727;
-      --color-utility-white: #c5c9c5;
-      --color-detail-themed: #282727;
-      --color-accent-themed: #c5c9c5;
-      --color-accent-fg-red: #a292a3;
+      --color-bg-primary: #161616;
+      --color-bg-primary-rgb: 223,223,223;
+      --color-bg-primary-raw: 223,223,223;
+      --color-bg-primary-hover: #242424;
+      --color-bg-secondary: #242424;
+      --color-bg-tertiary: #272727;
+      --color-bg-elevated-primary: #161616;
+      --color-bg-elevated-secondary: #161616;
+      --color-fg-primary: #c8c8c8;
+      --color-fg-secondary: #c8c8c8;
+      --color-fg-tertiary: #5f5f5f;
+      --color-utility-detail: #272727;
+      --color-utility-white: #c8c8c8;
+      --color-detail-themed: #272727;
+      --color-accent-themed: #c8c8c8;
+      --color-accent-fg-red: #979797;
       --color-accent-bg-red: rgba(161, 161, 161, 0.2);
-      --color-semantic-error-bg-primary: #a292a3;
-      --color-semantic-error-utility-contrast: #181616;
-      --color-accent-fg-orange: #c5c9c5;
-      --color-accent-bg-orange: rgba(240, 240, 27, 0.2);
-      --color-accent-fg-green: #c8c093;
-      --color-accent-bg-green: rgba(240, 240, 21, 0.2);
-      --color-accent-fg-cyan: #c5c9c5;
-      --color-accent-bg-cyan: rgba(240, 240, 25, 0.2);
+      --color-semantic-error-bg-primary: #979797;
+      --color-semantic-error-utility-contrast: #161616;
+      --color-accent-fg-orange: #c8c8c8;
+      --color-accent-bg-orange: rgba(225, 225, 225, 0.2);
+      --color-accent-fg-green: #bebebe;
+      --color-accent-bg-green: rgba(224, 224, 224, 0.2);
+      --color-accent-fg-cyan: #c8c8c8;
+      --color-accent-bg-cyan: rgba(224, 224, 224, 0.2);
       /* Buttons */
-      --color-button-primary-bg: #c5c9c5;
-      --color-button-primary-bg-hover: #e3e30f;
-      --color-button-primary-fg: #181616;
-      --color-button-secondary-bg: #262424;
-      --color-button-secondary-bg-hover: #282727;
-      --color-button-secondary-fg: #c5c9c5;
-      --color-button-tertiary-bg-hover: #282727;
-      --color-button-tertiary-fg: #c5c9c5;
-      --color-button-mono-bg: #c5c9c5;
-      --color-button-mono-bg-hover: #c5c9c5;
-      --color-button-mono-fg: #181616;
-      --color-button-disabled-fg: #625e5a;
+      --color-button-primary-bg: #c8c8c8;
+      --color-button-primary-bg-hover: #d4d4d4;
+      --color-button-primary-fg: #161616;
+      --color-button-secondary-bg: #242424;
+      --color-button-secondary-bg-hover: #272727;
+      --color-button-secondary-fg: #c8c8c8;
+      --color-button-tertiary-bg-hover: #272727;
+      --color-button-tertiary-fg: #c8c8c8;
+      --color-button-mono-bg: #c8c8c8;
+      --color-button-mono-bg-hover: #c8c8c8;
+      --color-button-mono-fg: #161616;
+      --color-button-disabled-fg: #5f5f5f;
       /* Tooltips & Toasts */
-      --color-bg-tooltip: #181616;
-      --material-thick: #181616;
-      --print_pop: #c5c9c5;
-      --print_secondary: #c5c9c5;
-      --background_pop: #c5c9c5;
-      --print_on_pop: #181616;
-      --color_theme_bg_pop: #c5c9c5;
-      --color_theme_bg_pop_darken: #e3e30f;
-      --color_theme_print_on_pop: #181616;
-      --border_subtle: #282727;
-      --background_contrast_1: #181616;
-      --background_contrast_2: #393836;
-      --color_theme_bg_contrast_1: #282727;
-      --color_theme_bg_contrast_2: #262424;
-      --color_theme_bg_contrast_4: #625e5a;
-      --color-chat-other-fg-secondary: #c5c9c5;
-      --color-semantic-select-fg-primary: #c5c9c5;
-      --color-semantic-select-utility-detail: rgba(240, 240, 27, 0.2);
-      --color-semantic-highlight-fg-primary: #c5c9c5;
+      --color-bg-tooltip: #161616;
+      --material-thick: #161616;
+      --print_pop: #c8c8c8;
+      --print_secondary: #c8c8c8;
+      --background_pop: #c8c8c8;
+      --print_on_pop: #161616;
+      --color_theme_bg_pop: #c8c8c8;
+      --color_theme_bg_pop_darken: #d4d4d4;
+      --color_theme_print_on_pop: #161616;
+      --border_subtle: #272727;
+      --background_contrast_1: #161616;
+      --background_contrast_2: #383838;
+      --color_theme_bg_contrast_1: #272727;
+      --color_theme_bg_contrast_2: #242424;
+      --color_theme_bg_contrast_4: #5f5f5f;
+      --color-chat-other-fg-secondary: #c8c8c8;
+      --color-semantic-select-fg-primary: #c8c8c8;
+      --color-semantic-select-utility-detail: rgba(225, 225, 225, 0.2);
+      --color-semantic-highlight-fg-primary: #c8c8c8;
       /* Weird variables issue fixes */
-      --color-light-bg-primary: #181616;
+      --color-light-bg-primary: #161616;
       /* Was text, changing to mantle for (select text) -> Share -> Download button color. Might break things */
-      --color-light-bg-secondary: #262424;
+      --color-light-bg-secondary: #242424;
       /* substack.com homepage sections */
-      --color-dark-bg-primary: #181616;
-      --color-dark-bg-secondary: #181616;
-      --color-dark-bg-tertiary: #262424;
+      --color-dark-bg-primary: #161616;
+      --color-dark-bg-secondary: #161616;
+      --color-dark-bg-tertiary: #242424;
       /* Publications with different variables */
-      --color-primary-themed: #c5c9c5;
-      --color-secondary-themed: #c5c9c5;
-      --color-bg-secondary-themed: #262424;
-      --web_bg_color: #181616;
-      --print_on_web_bg_color: #c5c9c5;
-      --print_secondary_on_web_bg_color: #c5c9c5;
+      --color-primary-themed: #c8c8c8;
+      --color-secondary-themed: #c8c8c8;
+      --color-bg-secondary-themed: #242424;
+      --web_bg_color: #161616;
+      --print_on_web_bg_color: #c8c8c8;
+      --print_secondary_on_web_bg_color: #c8c8c8;
       /* Share button */
-      --material-dark-regular: #181616;
+      --material-dark-regular: #161616;
       /* Copy (heading link) to clipboard notification */
-      --material-dark-thick: #181616;
+      --material-dark-thick: #161616;
       /* Button hover, faded to 0.1 */
-      --color-primitive-white-rgb: 240, 240, 4;
+      --color-primitive-white-rgb: 223,223,223;
       /* Various full screen modals for singing up, subscribing etc */
-      --cover_print_primary: #c5c9c5;
-      --cover_print_secondary: #c5c9c5;
-      --cover_print_tertiary: #625e5a;
-      --cover_bg_color: #181616;
-      --cover_input_background: #181616;
+      --cover_print_primary: #c8c8c8;
+      --cover_print_secondary: #c8c8c8;
+      --cover_print_tertiary: #5f5f5f;
+      --cover_bg_color: #161616;
+      --cover_input_background: #161616;
     }
-    :root [fill="#ff6719" i] {
-      fill: #c5c9c5 !important;
+    :root [fill="#828282" i] {
+      fill: #c8c8c8 !important;
     }
-    :root [fill="#c5c9c5" i] {
-      fill: #181616 !important;
+    :root [fill="#c8c8c8" i] {
+      fill: #161616 !important;
     }
     :root .footer-wrap,
     :root .footer-wrap .footer {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .footer-wrap .home-footer,
     :root .footer-wrap .home-footer a,
     :root .footer-wrap .home-footer .footer-info .footer-info-col h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .subscribe-footer .button.primary {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .homepage-nav .homepage-nav-bar .homepage-nav-wrap.grey {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .signup-page {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .signup-page .signup-box-wrap .error {
-      color: #a292a3;
+      color: #979797;
     }
     :root .onboarding-profile-page .accept-tos * {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .onboarding-profile-page .skip-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .profile-page .set-up-profile-button {
-      color: #181616;
+      color: #161616;
     }
     :root .edit-profile-page .publication-section .all-toggle {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[role="switch"],
     :root input[type="radio"] + span {
-      --color-utility-white: #262424;
+      --color-utility-white: #242424;
     }
     :root input[type="text"],
     :root input[type="date"],
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .themed-select > div {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .themed-select > div * {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root [aria-label="File Picker"] {
-      background-color: #181616;
+      background-color: #161616;
     }
-    :root [stroke="#a292a3"],
-    :root [stroke="#625e5a"] {
-      stroke: #c5c9c5 !important;
+    :root [stroke="#979797"],
+    :root [stroke="#5f5f5f"] {
+      stroke: #c8c8c8 !important;
     }
     :root .signup-page > .container .signup-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .subscriber-stats-page .heading .options .header-option .header-button {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .subscriber-stats-page table td,
     :root .subscriber-stats-page table th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .tw-bg-pub-accent {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      color: #c5c9c5;
-      background-color: #181616 !important;
+      color: #c8c8c8;
+      background-color: #161616 !important;
       /* Substack logos */
       /* Inverted logo colors */
       /* Footer */
@@ -217,177 +217,177 @@
       /* Editor */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root .dark-mode,
     :root .dark-theme,
     :root [class*="_pubTheme_"] {
-      --color-bg-primary: #181616;
-      --color-bg-primary-rgb: 240, 240, 1;
-      --color-bg-primary-raw: 240, 240, 1;
-      --color-bg-primary-hover: #262424;
-      --color-bg-secondary: #262424;
-      --color-bg-tertiary: #282727;
-      --color-bg-elevated-primary: #181616;
-      --color-bg-elevated-secondary: #181616;
-      --color-fg-primary: #c5c9c5;
-      --color-fg-secondary: #c5c9c5;
-      --color-fg-tertiary: #625e5a;
-      --color-utility-detail: #282727;
-      --color-utility-white: #c5c9c5;
-      --color-detail-themed: #282727;
-      --color-accent-themed: #c5c9c5;
-      --color-accent-fg-red: #a292a3;
+      --color-bg-primary: #161616;
+      --color-bg-primary-rgb: 223,223,223;
+      --color-bg-primary-raw: 223,223,223;
+      --color-bg-primary-hover: #242424;
+      --color-bg-secondary: #242424;
+      --color-bg-tertiary: #272727;
+      --color-bg-elevated-primary: #161616;
+      --color-bg-elevated-secondary: #161616;
+      --color-fg-primary: #c8c8c8;
+      --color-fg-secondary: #c8c8c8;
+      --color-fg-tertiary: #5f5f5f;
+      --color-utility-detail: #272727;
+      --color-utility-white: #c8c8c8;
+      --color-detail-themed: #272727;
+      --color-accent-themed: #c8c8c8;
+      --color-accent-fg-red: #979797;
       --color-accent-bg-red: rgba(161, 161, 161, 0.2);
-      --color-semantic-error-bg-primary: #a292a3;
-      --color-semantic-error-utility-contrast: #181616;
-      --color-accent-fg-orange: #c5c9c5;
-      --color-accent-bg-orange: rgba(240, 240, 27, 0.2);
-      --color-accent-fg-green: #c8c093;
-      --color-accent-bg-green: rgba(240, 240, 21, 0.2);
-      --color-accent-fg-cyan: #c5c9c5;
-      --color-accent-bg-cyan: rgba(240, 240, 25, 0.2);
+      --color-semantic-error-bg-primary: #979797;
+      --color-semantic-error-utility-contrast: #161616;
+      --color-accent-fg-orange: #c8c8c8;
+      --color-accent-bg-orange: rgba(225, 225, 225, 0.2);
+      --color-accent-fg-green: #bebebe;
+      --color-accent-bg-green: rgba(224, 224, 224, 0.2);
+      --color-accent-fg-cyan: #c8c8c8;
+      --color-accent-bg-cyan: rgba(224, 224, 224, 0.2);
       /* Buttons */
-      --color-button-primary-bg: #c5c9c5;
-      --color-button-primary-bg-hover: #e3e30f;
-      --color-button-primary-fg: #181616;
-      --color-button-secondary-bg: #262424;
-      --color-button-secondary-bg-hover: #282727;
-      --color-button-secondary-fg: #c5c9c5;
-      --color-button-tertiary-bg-hover: #282727;
-      --color-button-tertiary-fg: #c5c9c5;
-      --color-button-mono-bg: #c5c9c5;
-      --color-button-mono-bg-hover: #c5c9c5;
-      --color-button-mono-fg: #181616;
-      --color-button-disabled-fg: #625e5a;
+      --color-button-primary-bg: #c8c8c8;
+      --color-button-primary-bg-hover: #d4d4d4;
+      --color-button-primary-fg: #161616;
+      --color-button-secondary-bg: #242424;
+      --color-button-secondary-bg-hover: #272727;
+      --color-button-secondary-fg: #c8c8c8;
+      --color-button-tertiary-bg-hover: #272727;
+      --color-button-tertiary-fg: #c8c8c8;
+      --color-button-mono-bg: #c8c8c8;
+      --color-button-mono-bg-hover: #c8c8c8;
+      --color-button-mono-fg: #161616;
+      --color-button-disabled-fg: #5f5f5f;
       /* Tooltips & Toasts */
-      --color-bg-tooltip: #181616;
-      --material-thick: #181616;
-      --print_pop: #c5c9c5;
-      --print_secondary: #c5c9c5;
-      --background_pop: #c5c9c5;
-      --print_on_pop: #181616;
-      --color_theme_bg_pop: #c5c9c5;
-      --color_theme_bg_pop_darken: #e3e30f;
-      --color_theme_print_on_pop: #181616;
-      --border_subtle: #282727;
-      --background_contrast_1: #181616;
-      --background_contrast_2: #393836;
-      --color_theme_bg_contrast_1: #282727;
-      --color_theme_bg_contrast_2: #262424;
-      --color_theme_bg_contrast_4: #625e5a;
-      --color-chat-other-fg-secondary: #c5c9c5;
-      --color-semantic-select-fg-primary: #c5c9c5;
-      --color-semantic-select-utility-detail: rgba(240, 240, 27, 0.2);
-      --color-semantic-highlight-fg-primary: #c5c9c5;
+      --color-bg-tooltip: #161616;
+      --material-thick: #161616;
+      --print_pop: #c8c8c8;
+      --print_secondary: #c8c8c8;
+      --background_pop: #c8c8c8;
+      --print_on_pop: #161616;
+      --color_theme_bg_pop: #c8c8c8;
+      --color_theme_bg_pop_darken: #d4d4d4;
+      --color_theme_print_on_pop: #161616;
+      --border_subtle: #272727;
+      --background_contrast_1: #161616;
+      --background_contrast_2: #383838;
+      --color_theme_bg_contrast_1: #272727;
+      --color_theme_bg_contrast_2: #242424;
+      --color_theme_bg_contrast_4: #5f5f5f;
+      --color-chat-other-fg-secondary: #c8c8c8;
+      --color-semantic-select-fg-primary: #c8c8c8;
+      --color-semantic-select-utility-detail: rgba(225, 225, 225, 0.2);
+      --color-semantic-highlight-fg-primary: #c8c8c8;
       /* Weird variables issue fixes */
-      --color-light-bg-primary: #181616;
+      --color-light-bg-primary: #161616;
       /* Was text, changing to mantle for (select text) -> Share -> Download button color. Might break things */
-      --color-light-bg-secondary: #262424;
+      --color-light-bg-secondary: #242424;
       /* substack.com homepage sections */
-      --color-dark-bg-primary: #181616;
-      --color-dark-bg-secondary: #181616;
-      --color-dark-bg-tertiary: #262424;
+      --color-dark-bg-primary: #161616;
+      --color-dark-bg-secondary: #161616;
+      --color-dark-bg-tertiary: #242424;
       /* Publications with different variables */
-      --color-primary-themed: #c5c9c5;
-      --color-secondary-themed: #c5c9c5;
-      --color-bg-secondary-themed: #262424;
-      --web_bg_color: #181616;
-      --print_on_web_bg_color: #c5c9c5;
-      --print_secondary_on_web_bg_color: #c5c9c5;
+      --color-primary-themed: #c8c8c8;
+      --color-secondary-themed: #c8c8c8;
+      --color-bg-secondary-themed: #242424;
+      --web_bg_color: #161616;
+      --print_on_web_bg_color: #c8c8c8;
+      --print_secondary_on_web_bg_color: #c8c8c8;
       /* Share button */
-      --material-dark-regular: #181616;
+      --material-dark-regular: #161616;
       /* Copy (heading link) to clipboard notification */
-      --material-dark-thick: #181616;
+      --material-dark-thick: #161616;
       /* Button hover, faded to 0.1 */
-      --color-primitive-white-rgb: 240, 240, 4;
+      --color-primitive-white-rgb: 223,223,223;
       /* Various full screen modals for singing up, subscribing etc */
-      --cover_print_primary: #c5c9c5;
-      --cover_print_secondary: #c5c9c5;
-      --cover_print_tertiary: #625e5a;
-      --cover_bg_color: #181616;
-      --cover_input_background: #181616;
+      --cover_print_primary: #c8c8c8;
+      --cover_print_secondary: #c8c8c8;
+      --cover_print_tertiary: #5f5f5f;
+      --cover_bg_color: #161616;
+      --cover_input_background: #161616;
     }
-    :root [fill="#ff6719" i] {
-      fill: #c5c9c5 !important;
+    :root [fill="#828282" i] {
+      fill: #c8c8c8 !important;
     }
-    :root [fill="#c5c9c5" i] {
-      fill: #181616 !important;
+    :root [fill="#c8c8c8" i] {
+      fill: #161616 !important;
     }
     :root .footer-wrap,
     :root .footer-wrap .footer {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .footer-wrap .home-footer,
     :root .footer-wrap .home-footer a,
     :root .footer-wrap .home-footer .footer-info .footer-info-col h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .subscribe-footer .button.primary {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .homepage-nav .homepage-nav-bar .homepage-nav-wrap.grey {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .signup-page {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .signup-page .signup-box-wrap .error {
-      color: #a292a3;
+      color: #979797;
     }
     :root .onboarding-profile-page .accept-tos * {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .onboarding-profile-page .skip-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .profile-page .set-up-profile-button {
-      color: #181616;
+      color: #161616;
     }
     :root .edit-profile-page .publication-section .all-toggle {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[role="switch"],
     :root input[type="radio"] + span {
-      --color-utility-white: #262424;
+      --color-utility-white: #242424;
     }
     :root input[type="text"],
     :root input[type="date"],
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .themed-select > div {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .themed-select > div * {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root [aria-label="File Picker"] {
-      background-color: #181616;
+      background-color: #161616;
     }
-    :root [stroke="#a292a3"],
-    :root [stroke="#625e5a"] {
-      stroke: #c5c9c5 !important;
+    :root [stroke="#979797"],
+    :root [stroke="#5f5f5f"] {
+      stroke: #c8c8c8 !important;
     }
     :root .signup-page > .container .signup-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .subscriber-stats-page .heading .options .header-option .header-button {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .subscriber-stats-page table td,
     :root .subscriber-stats-page table th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .tw-bg-pub-accent {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
   }
 }

@@ -20,8 +20,9 @@ Rectangle {
         color: Theme.on_surface_variant
 
         font {
-            family: "Inter SemiBold"
+            family: "Roboto"
             pointSize: 14
+            weight: Font.Bold
         }
     }
 }

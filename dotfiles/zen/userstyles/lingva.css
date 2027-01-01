@@ -14,126 +14,126 @@
     color-scheme: light;
   }
   .chakra-ui-light ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .chakra-ui-light input::placeholder,
   .chakra-ui-light textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .chakra-ui-light body {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   .chakra-ui-light header {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   .chakra-ui-light header .chakra-button {
-    color: #0b0b01;
-    background: #f2f233;
+    color: #0a0a0a;
+    background: #e4e4e4;
   }
   .chakra-ui-light header .chakra-button:hover {
-    background: #e3e30f;
+    background: #d4d4d4;
   }
   .chakra-ui-light footer {
-    background-color: #c5c9c5;
-    color: #0b0b01;
+    background-color: #c8c8c8;
+    color: #0a0a0a;
   }
   .chakra-ui-light #__next > div {
-    background: #181616;
+    background: #161616;
   }
   .chakra-ui-light main {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   .chakra-ui-light main select {
-    border-color: #c5c9c5;
-    color: #c5c9c5;
+    border-color: #c8c8c8;
+    color: #c8c8c8;
   }
   .chakra-ui-light main .chakra-select__icon {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .chakra-ui-light main .chakra-button {
-    color: #c5c9c5;
-    border-color: #c5c9c5;
+    color: #c8c8c8;
+    border-color: #c8c8c8;
   }
   .chakra-ui-light main .chakra-button:hover:not(:disabled) {
-    background-color: rgba(240, 240, 27, 0.12);
+    background-color: rgba(225, 225, 225, 0.12);
   }
   .chakra-ui-light main .chakra-button.css-1huvcr7,
   .chakra-ui-light main .chakra-button.css-q22xb2 {
-    background: #c5c9c5;
-    color: #181616;
+    background: #c8c8c8;
+    color: #161616;
   }
   .chakra-ui-light main .chakra-stack {
-    border-color: #c5c9c5;
+    border-color: #c8c8c8;
   }
   .chakra-ui-light main textarea {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .chakra-ui-light main .chakra-text {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .chakra-ui-dark {
     color-scheme: dark;
   }
   .chakra-ui-dark ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .chakra-ui-dark input::placeholder,
   .chakra-ui-dark textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .chakra-ui-dark body {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   .chakra-ui-dark header {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   .chakra-ui-dark header .chakra-button {
-    color: #0b0b01;
-    background: #f2f233;
+    color: #0a0a0a;
+    background: #e4e4e4;
   }
   .chakra-ui-dark header .chakra-button:hover {
-    background: #e3e30f;
+    background: #d4d4d4;
   }
   .chakra-ui-dark footer {
-    background-color: #c5c9c5;
-    color: #0b0b01;
+    background-color: #c8c8c8;
+    color: #0a0a0a;
   }
   .chakra-ui-dark #__next > div {
-    background: #181616;
+    background: #161616;
   }
   .chakra-ui-dark main {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   .chakra-ui-dark main select {
-    border-color: #c5c9c5;
-    color: #c5c9c5;
+    border-color: #c8c8c8;
+    color: #c8c8c8;
   }
   .chakra-ui-dark main .chakra-select__icon {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .chakra-ui-dark main .chakra-button {
-    color: #c5c9c5;
-    border-color: #c5c9c5;
+    color: #c8c8c8;
+    border-color: #c8c8c8;
   }
   .chakra-ui-dark main .chakra-button:hover:not(:disabled) {
-    background-color: rgba(240, 240, 27, 0.12);
+    background-color: rgba(225, 225, 225, 0.12);
   }
   .chakra-ui-dark main .chakra-button.css-1huvcr7,
   .chakra-ui-dark main .chakra-button.css-q22xb2 {
-    background: #c5c9c5;
-    color: #181616;
+    background: #c8c8c8;
+    color: #161616;
   }
   .chakra-ui-dark main .chakra-stack {
-    border-color: #c5c9c5;
+    border-color: #c8c8c8;
   }
   .chakra-ui-dark main textarea {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .chakra-ui-dark main .chakra-text {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
 }

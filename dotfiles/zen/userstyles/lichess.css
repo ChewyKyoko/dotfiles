@@ -39,38 +39,38 @@
     /* Settings */
   }
   :root:has(body[data-theme="light"]) ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root:has(body[data-theme="light"]) input::placeholder,
   :root:has(body[data-theme="light"]) textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(body[data-theme="light"]),
   :root:has(body[data-theme="light"]) body {
-    background: #181616 linear-gradient(to bottom, #181616, #181616 116px) no-repeat;
-    color: #c5c9c5 !important;
+    background: #161616 linear-gradient(to bottom, #161616, #161616 116px) no-repeat;
+    color: #c8c8c8 !important;
   }
   :root:has(body[data-theme="light"]) .site-title a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .site-title span {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .hooks__list td {
-    background-color: rgba(240, 240, 9, 0.5);
+    background-color: rgba(223, 223, 223, 0.5);
   }
   :root:has(body[data-theme="light"]) .hooks__list tr.join:hover td {
-    background-color: rgba(240, 240, 27, 0.5);
+    background-color: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="light"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="light"]) #topnav section:active > a,
   :root:has(body[data-theme="light"]) #topnav div,
   :root:has(body[data-theme="light"]) .site-buttons .shown .toggle,
   :root:has(body[data-theme="light"]) .site-buttons .dropdown {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) #topnav section > a {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="light"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="light"]) #topnav section:active > a,
@@ -84,32 +84,32 @@
   :root:has(body[data-theme="light"]) #dasher_app .subs .sub,
   :root:has(body[data-theme="light"]) .site-buttons .dropdown a,
   :root:has(body[data-theme="light"]) .site-buttons .dropdown button {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="light"]) #topnav section:active > a,
   :root:has(body[data-theme="light"]) #topnav div {
-    border-left-color: #c5c9c5;
+    border-left-color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) signal > i {
-    background-color: #c8c093;
+    background-color: #bebebe;
   }
   :root:has(body[data-theme="light"]) #dasher_app .sub::before,
   :root:has(body[data-theme="light"]) .is-green::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="light"]) #challenge-app .empty {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) dialog {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .game-setup .optional-config,
   :root:has(body[data-theme="light"]) .game-setup .ratings {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .game-setup .radio input:checked + label {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="light"]) .site-buttons .link,
   :root:has(body[data-theme="light"]) .button,
@@ -139,60 +139,60 @@
   :root:has(body[data-theme="light"]) optgroup,
   :root:has(body[data-theme="light"]) select,
   :root:has(body[data-theme="light"]) textarea {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="light"]) .site-buttons .link:hover,
   :root:has(body[data-theme="light"]) .button.button-metal:hover,
   :root:has(body[data-theme="light"]) .radio input:checked + label {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .site-title-nav__donate,
   :root:has(body[data-theme="light"]) .lobby__streams .stream.highlight strong,
   :root:has(body[data-theme="light"]) .utitle,
   :root:has(body[data-theme="light"]) .lobby__support__text,
   :root:has(body[data-theme="light"]) .lobby__support i::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="light"]) .mini-game__clock.clock--run,
   :root:has(body[data-theme="light"]) .tabs-horiz span.active {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="light"]) .tabs-horiz span.active,
   :root:has(body[data-theme="light"]) .tabs-horiz span:hover {
-    border-color: #a292a3;
+    border-color: #979797;
   }
   :root:has(body[data-theme="light"]) a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .lobby__timeline .entry:hover a,
   :root:has(body[data-theme="light"]) a:hover,
   :root:has(body[data-theme="light"]) a:active,
   :root:has(body[data-theme="light"]) a:focus {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .lobby__app__content,
   :root:has(body[data-theme="light"]) .box {
-    background-color: #181616;
+    background-color: #161616;
   }
   :root:has(body[data-theme="light"]) .lpools > div {
-    background: rgba(240, 240, 3, 0.2);
-    border-color: #262424;
+    background: rgba(223, 223, 223, 0.2);
+    border-color: #242424;
   }
   :root:has(body[data-theme="light"]) .lpools > div:hover {
-    background-color: rgba(240, 240, 27, 0.2);
+    background-color: rgba(225, 225, 225, 0.2);
   }
   :root:has(body[data-theme="light"]) .hook__filters {
-    background-color: rgba(240, 240, 2, 0.5);
+    background-color: rgba(223, 223, 223, 0.5);
   }
   :root:has(body[data-theme="light"]) .lobby__support a {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .lobby__support a:hover {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="light"]) .lobby__support a:hover i::before,
   :root:has(body[data-theme="light"]) .lobby__support a:hover .lobby__support__text {
-    color: #181616;
+    color: #161616;
   }
   :root:has(body[data-theme="light"]) .lobby__box__top,
   :root:has(body[data-theme="light"]) #hook .opponent,
@@ -200,33 +200,33 @@
   :root:has(body[data-theme="light"]) .ublog-post-card,
   :root:has(body[data-theme="light"]) .button,
   :root:has(body[data-theme="light"]) .tour-spotlight {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="light"]) .unread {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="light"]) .lobby__box tr:nth-child(even) {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .subnav a.active {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="light"]) .subnav a.active::after,
   :root:has(body[data-theme="light"]) .subnav a:hover::after {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="light"]) .blog-cards > a {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .learn-stages .stage.done {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="light"]) .learn-stages .stage.ongoing,
   :root:has(body[data-theme="light"]) .learn__side-home {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .learn-stages .stage.future {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="light"]) .is2d cg-board::before {
     background-image: url("data:image/svg+xml,%3Csvg%20shape-rendering%3D%22crispEdges%22%20viewBox%3D%220%200%208%208%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%3E%3Cg%20id%3D%22f%22%3E%3Cg%20id%3D%22e%22%3E%3Cg%20id%3D%22d%22%3E%3Cg%20id%3D%22c%22%3E%3Cpath%20id%3D%22a%22%20d%3D%22M0%200h1v1H0z%22%20fill%3D%22%23232323%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23a%22%20y%3D%221%22/%3E%3Cpath%20id%3D%22b%22%20d%3D%22M0%201h1v1H0z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23b%22%20y%3D%22-1%22/%3E%3C/g%3E%3Cuse%20x%3D%222%22%20xlink%3Ahref%3D%22%23c%22/%3E%3C/g%3E%3Cuse%20x%3D%224%22%20xlink%3Ahref%3D%22%23d%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23e%22%20y%3D%222%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23f%22%20y%3D%224%22/%3E%3C/svg%3E") !important;
@@ -235,31 +235,31 @@
   :root:has(body[data-theme="light"]) .orientation-white .ranks coord:nth-child(2n),
   :root:has(body[data-theme="light"]) .orientation-black .files coord:nth-child(2n),
   :root:has(body[data-theme="light"]) .orientation-black .ranks coord:nth-child(2n+1) {
-    color: #262424;
+    color: #242424;
   }
   :root:has(body[data-theme="light"]) .orientation-white .files coord:nth-child(2n),
   :root:has(body[data-theme="light"]) .orientation-white .ranks coord:nth-child(2n+1),
   :root:has(body[data-theme="light"]) .orientation-black .files coord:nth-child(2n+1),
   :root:has(body[data-theme="light"]) .orientation-black .ranks coord:nth-child(2n) {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) square {
     /* Capture indicator */
   }
   :root:has(body[data-theme="light"]) square.move-dest {
-    background: radial-gradient(#282727 19%, rgba(0, 0, 0, 0) 20%);
+    background: radial-gradient(#272727 19%, rgba(0, 0, 0, 0) 20%);
   }
   :root:has(body[data-theme="light"]) square.selected {
-    background: rgba(240, 240, 27, 0.5);
+    background: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="light"]) square.last-move {
-    background-color: rgba(210, 15, 57, 0.75);
+    background-color: rgba(59, 59, 59, 0.75);
   }
   :root:has(body[data-theme="light"]) square.check {
-    background: radial-gradient(ellipse at center, #a292a3 0%, #a292a3 25%, rgba(210, 15, 57, 0) 89%, rgba(210, 15, 57, 0) 100%);
+    background: radial-gradient(ellipse at center, #979797 0%, #979797 25%, rgba(59, 59, 59, 0) 89%, rgba(59, 59, 59, 0) 100%);
   }
   :root:has(body[data-theme="light"]) square.oc.move-dest {
-    background: radial-gradient(transparent 0%, transparent 79%, rgba(240, 240, 8, 0.5) 80%);
+    background: radial-gradient(transparent 0%, transparent 79%, rgba(223, 223, 223, 0.5) 80%);
   }
   :root:has(body[data-theme="light"]) svg.cg-shapes g[cgHash*="green"] {
     filter: brightness(0) saturate(100%) invert(60%) sepia(63%) saturate(538%) hue-rotate(63deg) brightness(76%) contrast(90%);
@@ -307,50 +307,50 @@
     background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2245%22%20height%3D%2245%22%3E%3Cg%20fill%3D%22%23101010%22%20fill-rule%3D%22evenodd%22%20stroke%3D%22%23e8e8e8%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200m16.5-4.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M41%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200M16%208.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M33%209a2%202%200%201%201-4%200%202%202%200%201%201%204%200%22/%3E%3Cpath%20d%3D%22M9%2026c8.5-1.5%2021-1.5%2027%200l2-12-7%2011V11l-5.5%2013.5-3-15-3%2015-5.5-14V25L7%2014z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M9%2026c0%202%201.5%202%202.5%204%201%201.5%201%201%20.5%203.5-1.5%201-1.5%202.5-1.5%202.5-1.5%201.5.5%202.5.5%202.5%206.5%201%2016.5%201%2023%200%200%200%201.5-1%200-2.5%200%200%20.5-1.5-1-2.5-.5-2.5-.5-2%20.5-3.5%201-2%202.5-2%202.5-4-8.5-1.5-18.5-1.5-27%200z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M11.5%2030c3.5-1%2018.5-1%2022%200M12%2033.5c6-1%2015-1%2021%200%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/svg%3E") !important;
   }
   :root:has(body[data-theme="light"]) .rclock .time {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .rclock.running .time {
-    background: #384722;
+    background: #414141;
     /* putting it back to default so that the time on the clock is readable */
   }
   :root:has(body[data-theme="light"]) .rclock .bar {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .game__meta,
   :root:has(body[data-theme="light"]) .round__app__table {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) rm6 {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) rm6 .buttons,
   :root:has(body[data-theme="light"]) rm6 i5z {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .msg-app__convo__head,
   :root:has(body[data-theme="light"]) .msg-app__side__search,
   :root:has(body[data-theme="light"]) .msg-app__convo__reply {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .msg-app__side {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .msg-app__side__search input,
   :root:has(body[data-theme="light"]) .msg-app__convo__post__text {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .msg-app__side__contact__name {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .msg-app__side__contact__msg,
   :root:has(body[data-theme="light"]) .msg-app__side__contact__date time {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="light"]) #powerTip,
   :root:has(body[data-theme="light"]) #miniGame,
   :root:has(body[data-theme="light"]) #miniBoard {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .btn-rack__btn,
   :root:has(body[data-theme="light"]) .btn-rack form,
@@ -359,7 +359,7 @@
   :root:has(body[data-theme="light"]) .button.button-empty:not(.disabled):hover,
   :root:has(body[data-theme="light"]) .button.button-empty.button-green:not(.disabled):hover,
   :root:has(body[data-theme="light"]) .button.button-empty.button-red:not(.disabled):hover {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .user-show__header,
   :root:has(body[data-theme="light"]) .user-show__social,
@@ -371,21 +371,21 @@
   :root:has(body[data-theme="light"]) .crosstable__score,
   :root:has(body[data-theme="light"]) .game-row:nth-child(odd),
   :root:has(body[data-theme="light"]) .number-menu--tabs .nm-item.active {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .number-menu--tabs .nm-item.active,
   :root:has(body[data-theme="light"]) .user-show .number-menu .to-games.active,
   :root:has(body[data-theme="light"]) .user-show #games.number-menu {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="light"]) .perf-stat .counter tr.full td:last-child {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .sub-ratings a.active {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .sub-ratings a[href]:hover {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .analyse__clock,
   :root:has(body[data-theme="light"]) #analyse-cm .title,
@@ -404,91 +404,91 @@
   :root:has(body[data-theme="light"]) .mchat__content,
   :root:has(body[data-theme="light"]) .mchat__tab-active,
   :root:has(body[data-theme="light"]) .crosstable fill {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="light"]) .analyse__tools,
   :root:has(body[data-theme="light"]) .copyable,
   :root:has(body[data-theme="light"]) .pv_box,
   :root:has(body[data-theme="light"]) #ceval-settings {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .ceval .settings-gear.active {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) #ceval-settings {
-    border-top-color: #c5c9c5;
+    border-top-color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .mchat__tab:hover {
-    background: rgba(240, 240, 27, 0.5);
+    background: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="light"]) .ceval .bar span {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="light"]) .ceval .bar span.threat {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="light"]) .show-threat.active,
   :root:has(body[data-theme="light"]) .show-threat:hover:not(.hidden) {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="light"]) .opening__config,
   :root:has(body[data-theme="light"]) .opening__next {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .opening__next {
-    outline-color: #181616;
+    outline-color: #161616;
   }
   :root:has(body[data-theme="light"]) .opening__next:hover {
-    outline-color: #c5c9c5;
+    outline-color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .opening__next__popularity span {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .opening__next__title {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="light"]) .tview2-column > index {
-    background: #181616;
-    color: #625e5a !important;
+    background: #161616;
+    color: #5f5f5f !important;
   }
   :root:has(body[data-theme="light"]) .puzzle__feedback {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .puzzle__tools,
   :root:has(body[data-theme="light"]) .puzzle__side__metas,
   :root:has(body[data-theme="light"]) .puzzle__side__user,
   :root:has(body[data-theme="light"]) .puzzle__side__config,
   :root:has(body[data-theme="light"]) .puzzle__side__theme {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) input,
   :root:has(body[data-theme="light"]) textarea,
   :root:has(body[data-theme="light"]) select {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .cmn-toggle:checked + label {
-    background-color: #c8c093;
+    background-color: #bebebe;
   }
   :root:has(body[data-theme="light"]) .cmn-toggle:checked + label::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="light"]) .slist tbody tr:nth-child(even),
   :root:has(body[data-theme="light"]) .team-show__desc,
   :root:has(body[data-theme="light"]) .team-show__forum__post:nth-child(odd) {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .account .radio input:checked + label,
   :root:has(body[data-theme="light"]) .account table.allows tr:nth-child(odd) td {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .radio label {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="light"]) .flash-warning {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="light"]) .form-control:invalid {
-    border-color: #a292a3;
+    border-color: #979797;
   }
   :root:has(body[data-theme="dark"]) {
     color-scheme: dark;
@@ -519,38 +519,38 @@
     /* Settings */
   }
   :root:has(body[data-theme="dark"]) ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root:has(body[data-theme="dark"]) input::placeholder,
   :root:has(body[data-theme="dark"]) textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(body[data-theme="dark"]),
   :root:has(body[data-theme="dark"]) body {
-    background: #181616 linear-gradient(to bottom, #181616, #181616 116px) no-repeat;
-    color: #c5c9c5 !important;
+    background: #161616 linear-gradient(to bottom, #161616, #161616 116px) no-repeat;
+    color: #c8c8c8 !important;
   }
   :root:has(body[data-theme="dark"]) .site-title a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .site-title span {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .hooks__list td {
-    background-color: rgba(240, 240, 9, 0.5);
+    background-color: rgba(223, 223, 223, 0.5);
   }
   :root:has(body[data-theme="dark"]) .hooks__list tr.join:hover td {
-    background-color: rgba(240, 240, 27, 0.5);
+    background-color: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="dark"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="dark"]) #topnav section:active > a,
   :root:has(body[data-theme="dark"]) #topnav div,
   :root:has(body[data-theme="dark"]) .site-buttons .shown .toggle,
   :root:has(body[data-theme="dark"]) .site-buttons .dropdown {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) #topnav section > a {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="dark"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="dark"]) #topnav section:active > a,
@@ -564,32 +564,32 @@
   :root:has(body[data-theme="dark"]) #dasher_app .subs .sub,
   :root:has(body[data-theme="dark"]) .site-buttons .dropdown a,
   :root:has(body[data-theme="dark"]) .site-buttons .dropdown button {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) #topnav.hover section:hover > a,
   :root:has(body[data-theme="dark"]) #topnav section:active > a,
   :root:has(body[data-theme="dark"]) #topnav div {
-    border-left-color: #c5c9c5;
+    border-left-color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) signal > i {
-    background-color: #c8c093;
+    background-color: #bebebe;
   }
   :root:has(body[data-theme="dark"]) #dasher_app .sub::before,
   :root:has(body[data-theme="dark"]) .is-green::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="dark"]) #challenge-app .empty {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) dialog {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .game-setup .optional-config,
   :root:has(body[data-theme="dark"]) .game-setup .ratings {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .game-setup .radio input:checked + label {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .site-buttons .link,
   :root:has(body[data-theme="dark"]) .button,
@@ -619,60 +619,60 @@
   :root:has(body[data-theme="dark"]) optgroup,
   :root:has(body[data-theme="dark"]) select,
   :root:has(body[data-theme="dark"]) textarea {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="dark"]) .site-buttons .link:hover,
   :root:has(body[data-theme="dark"]) .button.button-metal:hover,
   :root:has(body[data-theme="dark"]) .radio input:checked + label {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .site-title-nav__donate,
   :root:has(body[data-theme="dark"]) .lobby__streams .stream.highlight strong,
   :root:has(body[data-theme="dark"]) .utitle,
   :root:has(body[data-theme="dark"]) .lobby__support__text,
   :root:has(body[data-theme="dark"]) .lobby__support i::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .mini-game__clock.clock--run,
   :root:has(body[data-theme="dark"]) .tabs-horiz span.active {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="dark"]) .tabs-horiz span.active,
   :root:has(body[data-theme="dark"]) .tabs-horiz span:hover {
-    border-color: #a292a3;
+    border-color: #979797;
   }
   :root:has(body[data-theme="dark"]) a {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .lobby__timeline .entry:hover a,
   :root:has(body[data-theme="dark"]) a:hover,
   :root:has(body[data-theme="dark"]) a:active,
   :root:has(body[data-theme="dark"]) a:focus {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .lobby__app__content,
   :root:has(body[data-theme="dark"]) .box {
-    background-color: #181616;
+    background-color: #161616;
   }
   :root:has(body[data-theme="dark"]) .lpools > div {
-    background: rgba(240, 240, 3, 0.2);
-    border-color: #262424;
+    background: rgba(223, 223, 223, 0.2);
+    border-color: #242424;
   }
   :root:has(body[data-theme="dark"]) .lpools > div:hover {
-    background-color: rgba(240, 240, 27, 0.2);
+    background-color: rgba(225, 225, 225, 0.2);
   }
   :root:has(body[data-theme="dark"]) .hook__filters {
-    background-color: rgba(240, 240, 2, 0.5);
+    background-color: rgba(223, 223, 223, 0.5);
   }
   :root:has(body[data-theme="dark"]) .lobby__support a {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .lobby__support a:hover {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .lobby__support a:hover i::before,
   :root:has(body[data-theme="dark"]) .lobby__support a:hover .lobby__support__text {
-    color: #181616;
+    color: #161616;
   }
   :root:has(body[data-theme="dark"]) .lobby__box__top,
   :root:has(body[data-theme="dark"]) #hook .opponent,
@@ -680,33 +680,33 @@
   :root:has(body[data-theme="dark"]) .ublog-post-card,
   :root:has(body[data-theme="dark"]) .button,
   :root:has(body[data-theme="dark"]) .tour-spotlight {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="dark"]) .unread {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="dark"]) .lobby__box tr:nth-child(even) {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .subnav a.active {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="dark"]) .subnav a.active::after,
   :root:has(body[data-theme="dark"]) .subnav a:hover::after {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="dark"]) .blog-cards > a {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .learn-stages .stage.done {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .learn-stages .stage.ongoing,
   :root:has(body[data-theme="dark"]) .learn__side-home {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .learn-stages .stage.future {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="dark"]) .is2d cg-board::before {
     background-image: url("data:image/svg+xml,%3Csvg%20shape-rendering%3D%22crispEdges%22%20viewBox%3D%220%200%208%208%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%3E%3Cg%20id%3D%22f%22%3E%3Cg%20id%3D%22e%22%3E%3Cg%20id%3D%22d%22%3E%3Cg%20id%3D%22c%22%3E%3Cpath%20id%3D%22a%22%20d%3D%22M0%200h1v1H0z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23a%22%20y%3D%221%22/%3E%3Cpath%20id%3D%22b%22%20d%3D%22M0%201h1v1H0z%22%20fill%3D%22%23232323%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23b%22%20y%3D%22-1%22/%3E%3C/g%3E%3Cuse%20x%3D%222%22%20xlink%3Ahref%3D%22%23c%22/%3E%3C/g%3E%3Cuse%20x%3D%224%22%20xlink%3Ahref%3D%22%23d%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23e%22%20y%3D%222%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23f%22%20y%3D%224%22/%3E%3C/svg%3E") !important;
@@ -715,31 +715,31 @@
   :root:has(body[data-theme="dark"]) .orientation-white .ranks coord:nth-child(2n),
   :root:has(body[data-theme="dark"]) .orientation-black .files coord:nth-child(2n),
   :root:has(body[data-theme="dark"]) .orientation-black .ranks coord:nth-child(2n+1) {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .orientation-white .files coord:nth-child(2n),
   :root:has(body[data-theme="dark"]) .orientation-white .ranks coord:nth-child(2n+1),
   :root:has(body[data-theme="dark"]) .orientation-black .files coord:nth-child(2n+1),
   :root:has(body[data-theme="dark"]) .orientation-black .ranks coord:nth-child(2n) {
-    color: #262424;
+    color: #242424;
   }
   :root:has(body[data-theme="dark"]) square {
     /* Capture indicator */
   }
   :root:has(body[data-theme="dark"]) square.move-dest {
-    background: radial-gradient(#282727 19%, rgba(0, 0, 0, 0) 20%);
+    background: radial-gradient(#272727 19%, rgba(0, 0, 0, 0) 20%);
   }
   :root:has(body[data-theme="dark"]) square.selected {
-    background: rgba(240, 240, 27, 0.5);
+    background: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="dark"]) square.last-move {
-    background-color: rgba(243, 139, 168, 0.75);
+    background-color: rgba(163, 163, 163, 0.75);
   }
   :root:has(body[data-theme="dark"]) square.check {
-    background: radial-gradient(ellipse at center, #a292a3 0%, #a292a3 25%, rgba(243, 139, 168, 0) 89%, rgba(243, 139, 168, 0) 100%);
+    background: radial-gradient(ellipse at center, #979797 0%, #979797 25%, rgba(163, 163, 163, 0) 89%, rgba(163, 163, 163, 0) 100%);
   }
   :root:has(body[data-theme="dark"]) square.oc.move-dest {
-    background: radial-gradient(transparent 0%, transparent 79%, rgba(240, 240, 8, 0.5) 80%);
+    background: radial-gradient(transparent 0%, transparent 79%, rgba(223, 223, 223, 0.5) 80%);
   }
   :root:has(body[data-theme="dark"]) svg.cg-shapes g[cgHash*="green"] {
     filter: brightness(0) saturate(100%) invert(86%) sepia(22%) saturate(538%) hue-rotate(63deg) brightness(97%) contrast(88%);
@@ -787,50 +787,50 @@
     background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2245%22%20height%3D%2245%22%3E%3Cg%20fill%3D%22%23e8e8e8%22%20fill-rule%3D%22evenodd%22%20stroke%3D%22%23101010%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200m16.5-4.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M41%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200M16%208.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M33%209a2%202%200%201%201-4%200%202%202%200%201%201%204%200%22/%3E%3Cpath%20d%3D%22M9%2026c8.5-1.5%2021-1.5%2027%200l2-12-7%2011V11l-5.5%2013.5-3-15-3%2015-5.5-14V25L7%2014z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M9%2026c0%202%201.5%202%202.5%204%201%201.5%201%201%20.5%203.5-1.5%201-1.5%202.5-1.5%202.5-1.5%201.5.5%202.5.5%202.5%206.5%201%2016.5%201%2023%200%200%200%201.5-1%200-2.5%200%200%20.5-1.5-1-2.5-.5-2.5-.5-2%20.5-3.5%201-2%202.5-2%202.5-4-8.5-1.5-18.5-1.5-27%200z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M11.5%2030c3.5-1%2018.5-1%2022%200M12%2033.5c6-1%2015-1%2021%200%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/svg%3E") !important;
   }
   :root:has(body[data-theme="dark"]) .rclock .time {
-    background: #181616;
-    color: #c5c9c5;
+    background: #161616;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .rclock.running .time {
-    background: #384722;
+    background: #414141;
     /* putting it back to default so that the time on the clock is readable */
   }
   :root:has(body[data-theme="dark"]) .rclock .bar {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .game__meta,
   :root:has(body[data-theme="dark"]) .round__app__table {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) rm6 {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) rm6 .buttons,
   :root:has(body[data-theme="dark"]) rm6 i5z {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .msg-app__convo__head,
   :root:has(body[data-theme="dark"]) .msg-app__side__search,
   :root:has(body[data-theme="dark"]) .msg-app__convo__reply {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .msg-app__side {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .msg-app__side__search input,
   :root:has(body[data-theme="dark"]) .msg-app__convo__post__text {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .msg-app__side__contact__name {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .msg-app__side__contact__msg,
   :root:has(body[data-theme="dark"]) .msg-app__side__contact__date time {
-    color: #625e5a;
+    color: #5f5f5f;
   }
   :root:has(body[data-theme="dark"]) #powerTip,
   :root:has(body[data-theme="dark"]) #miniGame,
   :root:has(body[data-theme="dark"]) #miniBoard {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .btn-rack__btn,
   :root:has(body[data-theme="dark"]) .btn-rack form,
@@ -839,7 +839,7 @@
   :root:has(body[data-theme="dark"]) .button.button-empty:not(.disabled):hover,
   :root:has(body[data-theme="dark"]) .button.button-empty.button-green:not(.disabled):hover,
   :root:has(body[data-theme="dark"]) .button.button-empty.button-red:not(.disabled):hover {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .user-show__header,
   :root:has(body[data-theme="dark"]) .user-show__social,
@@ -851,21 +851,21 @@
   :root:has(body[data-theme="dark"]) .crosstable__score,
   :root:has(body[data-theme="dark"]) .game-row:nth-child(odd),
   :root:has(body[data-theme="dark"]) .number-menu--tabs .nm-item.active {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .number-menu--tabs .nm-item.active,
   :root:has(body[data-theme="dark"]) .user-show .number-menu .to-games.active,
   :root:has(body[data-theme="dark"]) .user-show #games.number-menu {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="dark"]) .perf-stat .counter tr.full td:last-child {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .sub-ratings a.active {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .sub-ratings a[href]:hover {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .analyse__clock,
   :root:has(body[data-theme="dark"]) #analyse-cm .title,
@@ -884,91 +884,91 @@
   :root:has(body[data-theme="dark"]) .mchat__content,
   :root:has(body[data-theme="dark"]) .mchat__tab-active,
   :root:has(body[data-theme="dark"]) .crosstable fill {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(body[data-theme="dark"]) .analyse__tools,
   :root:has(body[data-theme="dark"]) .copyable,
   :root:has(body[data-theme="dark"]) .pv_box,
   :root:has(body[data-theme="dark"]) #ceval-settings {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .ceval .settings-gear.active {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) #ceval-settings {
-    border-top-color: #c5c9c5;
+    border-top-color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .mchat__tab:hover {
-    background: rgba(240, 240, 27, 0.5);
+    background: rgba(225, 225, 225, 0.5);
   }
   :root:has(body[data-theme="dark"]) .ceval .bar span {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .ceval .bar span.threat {
-    background: #a292a3;
+    background: #979797;
   }
   :root:has(body[data-theme="dark"]) .show-threat.active,
   :root:has(body[data-theme="dark"]) .show-threat:hover:not(.hidden) {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(body[data-theme="dark"]) .opening__config,
   :root:has(body[data-theme="dark"]) .opening__next {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .opening__next {
-    outline-color: #181616;
+    outline-color: #161616;
   }
   :root:has(body[data-theme="dark"]) .opening__next:hover {
-    outline-color: #c5c9c5;
+    outline-color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .opening__next__popularity span {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .opening__next__title {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(body[data-theme="dark"]) .tview2-column > index {
-    background: #181616;
-    color: #625e5a !important;
+    background: #161616;
+    color: #5f5f5f !important;
   }
   :root:has(body[data-theme="dark"]) .puzzle__feedback {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .puzzle__tools,
   :root:has(body[data-theme="dark"]) .puzzle__side__metas,
   :root:has(body[data-theme="dark"]) .puzzle__side__user,
   :root:has(body[data-theme="dark"]) .puzzle__side__config,
   :root:has(body[data-theme="dark"]) .puzzle__side__theme {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) input,
   :root:has(body[data-theme="dark"]) textarea,
   :root:has(body[data-theme="dark"]) select {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .cmn-toggle:checked + label {
-    background-color: #c8c093;
+    background-color: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .cmn-toggle:checked + label::before {
-    color: #c8c093;
+    color: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .slist tbody tr:nth-child(even),
   :root:has(body[data-theme="dark"]) .team-show__desc,
   :root:has(body[data-theme="dark"]) .team-show__forum__post:nth-child(odd) {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .account .radio input:checked + label,
   :root:has(body[data-theme="dark"]) .account table.allows tr:nth-child(odd) td {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .radio label {
-    background: #181616;
+    background: #161616;
   }
   :root:has(body[data-theme="dark"]) .flash-warning {
-    background: #c8c093;
+    background: #bebebe;
   }
   :root:has(body[data-theme="dark"]) .form-control:invalid {
-    border-color: #a292a3;
+    border-color: #979797;
   }
   @media (prefers-color-scheme: light) {
     :root:has(body[data-theme="system"]) {
@@ -1000,38 +1000,38 @@
       /* Settings */
     }
     :root:has(body[data-theme="system"]) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:has(body[data-theme="system"]) input::placeholder,
     :root:has(body[data-theme="system"]) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:has(body[data-theme="system"]),
     :root:has(body[data-theme="system"]) body {
-      background: #181616 linear-gradient(to bottom, #181616, #181616 116px) no-repeat;
-      color: #c5c9c5 !important;
+      background: #161616 linear-gradient(to bottom, #161616, #161616 116px) no-repeat;
+      color: #c8c8c8 !important;
     }
     :root:has(body[data-theme="system"]) .site-title a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .site-title span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .hooks__list td {
-      background-color: rgba(240, 240, 9, 0.5);
+      background-color: rgba(223, 223, 223, 0.5);
     }
     :root:has(body[data-theme="system"]) .hooks__list tr.join:hover td {
-      background-color: rgba(240, 240, 27, 0.5);
+      background-color: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
     :root:has(body[data-theme="system"]) #topnav div,
     :root:has(body[data-theme="system"]) .site-buttons .shown .toggle,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) #topnav section > a {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
@@ -1045,32 +1045,32 @@
     :root:has(body[data-theme="system"]) #dasher_app .subs .sub,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown a,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
     :root:has(body[data-theme="system"]) #topnav div {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) signal > i {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root:has(body[data-theme="system"]) #dasher_app .sub::before,
     :root:has(body[data-theme="system"]) .is-green::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) #challenge-app .empty {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) dialog {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .game-setup .optional-config,
     :root:has(body[data-theme="system"]) .game-setup .ratings {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .game-setup .radio input:checked + label {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .site-buttons .link,
     :root:has(body[data-theme="system"]) .button,
@@ -1100,60 +1100,60 @@
     :root:has(body[data-theme="system"]) optgroup,
     :root:has(body[data-theme="system"]) select,
     :root:has(body[data-theme="system"]) textarea {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) .site-buttons .link:hover,
     :root:has(body[data-theme="system"]) .button.button-metal:hover,
     :root:has(body[data-theme="system"]) .radio input:checked + label {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .site-title-nav__donate,
     :root:has(body[data-theme="system"]) .lobby__streams .stream.highlight strong,
     :root:has(body[data-theme="system"]) .utitle,
     :root:has(body[data-theme="system"]) .lobby__support__text,
     :root:has(body[data-theme="system"]) .lobby__support i::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .mini-game__clock.clock--run,
     :root:has(body[data-theme="system"]) .tabs-horiz span.active {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .tabs-horiz span.active,
     :root:has(body[data-theme="system"]) .tabs-horiz span:hover {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root:has(body[data-theme="system"]) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .lobby__timeline .entry:hover a,
     :root:has(body[data-theme="system"]) a:hover,
     :root:has(body[data-theme="system"]) a:active,
     :root:has(body[data-theme="system"]) a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .lobby__app__content,
     :root:has(body[data-theme="system"]) .box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root:has(body[data-theme="system"]) .lpools > div {
-      background: rgba(240, 240, 3, 0.2);
-      border-color: #262424;
+      background: rgba(223, 223, 223, 0.2);
+      border-color: #242424;
     }
     :root:has(body[data-theme="system"]) .lpools > div:hover {
-      background-color: rgba(240, 240, 27, 0.2);
+      background-color: rgba(225, 225, 225, 0.2);
     }
     :root:has(body[data-theme="system"]) .hook__filters {
-      background-color: rgba(240, 240, 2, 0.5);
+      background-color: rgba(223, 223, 223, 0.5);
     }
     :root:has(body[data-theme="system"]) .lobby__support a {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .lobby__support a:hover {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .lobby__support a:hover i::before,
     :root:has(body[data-theme="system"]) .lobby__support a:hover .lobby__support__text {
-      color: #181616;
+      color: #161616;
     }
     :root:has(body[data-theme="system"]) .lobby__box__top,
     :root:has(body[data-theme="system"]) #hook .opponent,
@@ -1161,33 +1161,33 @@
     :root:has(body[data-theme="system"]) .ublog-post-card,
     :root:has(body[data-theme="system"]) .button,
     :root:has(body[data-theme="system"]) .tour-spotlight {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .unread {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .lobby__box tr:nth-child(even) {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .subnav a.active {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .subnav a.active::after,
     :root:has(body[data-theme="system"]) .subnav a:hover::after {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .blog-cards > a {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.done {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.ongoing,
     :root:has(body[data-theme="system"]) .learn__side-home {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.future {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .is2d cg-board::before {
       background-image: url("data:image/svg+xml,%3Csvg%20shape-rendering%3D%22crispEdges%22%20viewBox%3D%220%200%208%208%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%3E%3Cg%20id%3D%22f%22%3E%3Cg%20id%3D%22e%22%3E%3Cg%20id%3D%22d%22%3E%3Cg%20id%3D%22c%22%3E%3Cpath%20id%3D%22a%22%20d%3D%22M0%200h1v1H0z%22%20fill%3D%22%23232323%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23a%22%20y%3D%221%22/%3E%3Cpath%20id%3D%22b%22%20d%3D%22M0%201h1v1H0z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23b%22%20y%3D%22-1%22/%3E%3C/g%3E%3Cuse%20x%3D%222%22%20xlink%3Ahref%3D%22%23c%22/%3E%3C/g%3E%3Cuse%20x%3D%224%22%20xlink%3Ahref%3D%22%23d%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23e%22%20y%3D%222%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23f%22%20y%3D%224%22/%3E%3C/svg%3E") !important;
@@ -1196,31 +1196,31 @@
     :root:has(body[data-theme="system"]) .orientation-white .ranks coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-black .files coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-black .ranks coord:nth-child(2n+1) {
-      color: #262424;
+      color: #242424;
     }
     :root:has(body[data-theme="system"]) .orientation-white .files coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-white .ranks coord:nth-child(2n+1),
     :root:has(body[data-theme="system"]) .orientation-black .files coord:nth-child(2n+1),
     :root:has(body[data-theme="system"]) .orientation-black .ranks coord:nth-child(2n) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) square {
       /* Capture indicator */
     }
     :root:has(body[data-theme="system"]) square.move-dest {
-      background: radial-gradient(#282727 19%, rgba(0, 0, 0, 0) 20%);
+      background: radial-gradient(#272727 19%, rgba(0, 0, 0, 0) 20%);
     }
     :root:has(body[data-theme="system"]) square.selected {
-      background: rgba(240, 240, 27, 0.5);
+      background: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) square.last-move {
-      background-color: rgba(210, 15, 57, 0.75);
+      background-color: rgba(59, 59, 59, 0.75);
     }
     :root:has(body[data-theme="system"]) square.check {
-      background: radial-gradient(ellipse at center, #a292a3 0%, #a292a3 25%, rgba(210, 15, 57, 0) 89%, rgba(210, 15, 57, 0) 100%);
+      background: radial-gradient(ellipse at center, #979797 0%, #979797 25%, rgba(59, 59, 59, 0) 89%, rgba(59, 59, 59, 0) 100%);
     }
     :root:has(body[data-theme="system"]) square.oc.move-dest {
-      background: radial-gradient(transparent 0%, transparent 79%, rgba(240, 240, 8, 0.5) 80%);
+      background: radial-gradient(transparent 0%, transparent 79%, rgba(223, 223, 223, 0.5) 80%);
     }
     :root:has(body[data-theme="system"]) svg.cg-shapes g[cgHash*="green"] {
       filter: brightness(0) saturate(100%) invert(60%) sepia(63%) saturate(538%) hue-rotate(63deg) brightness(76%) contrast(90%);
@@ -1268,50 +1268,50 @@
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2245%22%20height%3D%2245%22%3E%3Cg%20fill%3D%22%23101010%22%20fill-rule%3D%22evenodd%22%20stroke%3D%22%23e8e8e8%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200m16.5-4.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M41%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200M16%208.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M33%209a2%202%200%201%201-4%200%202%202%200%201%201%204%200%22/%3E%3Cpath%20d%3D%22M9%2026c8.5-1.5%2021-1.5%2027%200l2-12-7%2011V11l-5.5%2013.5-3-15-3%2015-5.5-14V25L7%2014z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M9%2026c0%202%201.5%202%202.5%204%201%201.5%201%201%20.5%203.5-1.5%201-1.5%202.5-1.5%202.5-1.5%201.5.5%202.5.5%202.5%206.5%201%2016.5%201%2023%200%200%200%201.5-1%200-2.5%200%200%20.5-1.5-1-2.5-.5-2.5-.5-2%20.5-3.5%201-2%202.5-2%202.5-4-8.5-1.5-18.5-1.5-27%200z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M11.5%2030c3.5-1%2018.5-1%2022%200M12%2033.5c6-1%2015-1%2021%200%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/svg%3E") !important;
     }
     :root:has(body[data-theme="system"]) .rclock .time {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .rclock.running .time {
-      background: #384722;
+      background: #414141;
       /* putting it back to default so that the time on the clock is readable */
     }
     :root:has(body[data-theme="system"]) .rclock .bar {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .game__meta,
     :root:has(body[data-theme="system"]) .round__app__table {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) rm6 {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) rm6 .buttons,
     :root:has(body[data-theme="system"]) rm6 i5z {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__convo__head,
     :root:has(body[data-theme="system"]) .msg-app__side__search,
     :root:has(body[data-theme="system"]) .msg-app__convo__reply {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__search input,
     :root:has(body[data-theme="system"]) .msg-app__convo__post__text {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__contact__name {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__contact__msg,
     :root:has(body[data-theme="system"]) .msg-app__side__contact__date time {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) #powerTip,
     :root:has(body[data-theme="system"]) #miniGame,
     :root:has(body[data-theme="system"]) #miniBoard {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .btn-rack__btn,
     :root:has(body[data-theme="system"]) .btn-rack form,
@@ -1320,7 +1320,7 @@
     :root:has(body[data-theme="system"]) .button.button-empty:not(.disabled):hover,
     :root:has(body[data-theme="system"]) .button.button-empty.button-green:not(.disabled):hover,
     :root:has(body[data-theme="system"]) .button.button-empty.button-red:not(.disabled):hover {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .user-show__header,
     :root:has(body[data-theme="system"]) .user-show__social,
@@ -1332,21 +1332,21 @@
     :root:has(body[data-theme="system"]) .crosstable__score,
     :root:has(body[data-theme="system"]) .game-row:nth-child(odd),
     :root:has(body[data-theme="system"]) .number-menu--tabs .nm-item.active {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .number-menu--tabs .nm-item.active,
     :root:has(body[data-theme="system"]) .user-show .number-menu .to-games.active,
     :root:has(body[data-theme="system"]) .user-show #games.number-menu {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .perf-stat .counter tr.full td:last-child {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .sub-ratings a.active {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .sub-ratings a[href]:hover {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .analyse__clock,
     :root:has(body[data-theme="system"]) #analyse-cm .title,
@@ -1365,91 +1365,91 @@
     :root:has(body[data-theme="system"]) .mchat__content,
     :root:has(body[data-theme="system"]) .mchat__tab-active,
     :root:has(body[data-theme="system"]) .crosstable fill {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .analyse__tools,
     :root:has(body[data-theme="system"]) .copyable,
     :root:has(body[data-theme="system"]) .pv_box,
     :root:has(body[data-theme="system"]) #ceval-settings {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .ceval .settings-gear.active {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) #ceval-settings {
-      border-top-color: #c5c9c5;
+      border-top-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .mchat__tab:hover {
-      background: rgba(240, 240, 27, 0.5);
+      background: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) .ceval .bar span {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .ceval .bar span.threat {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .show-threat.active,
     :root:has(body[data-theme="system"]) .show-threat:hover:not(.hidden) {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .opening__config,
     :root:has(body[data-theme="system"]) .opening__next {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .opening__next {
-      outline-color: #181616;
+      outline-color: #161616;
     }
     :root:has(body[data-theme="system"]) .opening__next:hover {
-      outline-color: #c5c9c5;
+      outline-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .opening__next__popularity span {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .opening__next__title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .tview2-column > index {
-      background: #181616;
-      color: #625e5a !important;
+      background: #161616;
+      color: #5f5f5f !important;
     }
     :root:has(body[data-theme="system"]) .puzzle__feedback {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .puzzle__tools,
     :root:has(body[data-theme="system"]) .puzzle__side__metas,
     :root:has(body[data-theme="system"]) .puzzle__side__user,
     :root:has(body[data-theme="system"]) .puzzle__side__config,
     :root:has(body[data-theme="system"]) .puzzle__side__theme {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) input,
     :root:has(body[data-theme="system"]) textarea,
     :root:has(body[data-theme="system"]) select {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .cmn-toggle:checked + label {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .cmn-toggle:checked + label::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .slist tbody tr:nth-child(even),
     :root:has(body[data-theme="system"]) .team-show__desc,
     :root:has(body[data-theme="system"]) .team-show__forum__post:nth-child(odd) {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .account .radio input:checked + label,
     :root:has(body[data-theme="system"]) .account table.allows tr:nth-child(odd) td {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .radio label {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .flash-warning {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .form-control:invalid {
-      border-color: #a292a3;
+      border-color: #979797;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -1482,38 +1482,38 @@
       /* Settings */
     }
     :root:has(body[data-theme="system"]) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:has(body[data-theme="system"]) input::placeholder,
     :root:has(body[data-theme="system"]) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:has(body[data-theme="system"]),
     :root:has(body[data-theme="system"]) body {
-      background: #181616 linear-gradient(to bottom, #181616, #181616 116px) no-repeat;
-      color: #c5c9c5 !important;
+      background: #161616 linear-gradient(to bottom, #161616, #161616 116px) no-repeat;
+      color: #c8c8c8 !important;
     }
     :root:has(body[data-theme="system"]) .site-title a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .site-title span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .hooks__list td {
-      background-color: rgba(240, 240, 9, 0.5);
+      background-color: rgba(223, 223, 223, 0.5);
     }
     :root:has(body[data-theme="system"]) .hooks__list tr.join:hover td {
-      background-color: rgba(240, 240, 27, 0.5);
+      background-color: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
     :root:has(body[data-theme="system"]) #topnav div,
     :root:has(body[data-theme="system"]) .site-buttons .shown .toggle,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) #topnav section > a {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
@@ -1527,32 +1527,32 @@
     :root:has(body[data-theme="system"]) #dasher_app .subs .sub,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown a,
     :root:has(body[data-theme="system"]) .site-buttons .dropdown button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) #topnav.hover section:hover > a,
     :root:has(body[data-theme="system"]) #topnav section:active > a,
     :root:has(body[data-theme="system"]) #topnav div {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) signal > i {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root:has(body[data-theme="system"]) #dasher_app .sub::before,
     :root:has(body[data-theme="system"]) .is-green::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) #challenge-app .empty {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) dialog {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .game-setup .optional-config,
     :root:has(body[data-theme="system"]) .game-setup .ratings {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .game-setup .radio input:checked + label {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .site-buttons .link,
     :root:has(body[data-theme="system"]) .button,
@@ -1582,60 +1582,60 @@
     :root:has(body[data-theme="system"]) optgroup,
     :root:has(body[data-theme="system"]) select,
     :root:has(body[data-theme="system"]) textarea {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) .site-buttons .link:hover,
     :root:has(body[data-theme="system"]) .button.button-metal:hover,
     :root:has(body[data-theme="system"]) .radio input:checked + label {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .site-title-nav__donate,
     :root:has(body[data-theme="system"]) .lobby__streams .stream.highlight strong,
     :root:has(body[data-theme="system"]) .utitle,
     :root:has(body[data-theme="system"]) .lobby__support__text,
     :root:has(body[data-theme="system"]) .lobby__support i::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .mini-game__clock.clock--run,
     :root:has(body[data-theme="system"]) .tabs-horiz span.active {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .tabs-horiz span.active,
     :root:has(body[data-theme="system"]) .tabs-horiz span:hover {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root:has(body[data-theme="system"]) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .lobby__timeline .entry:hover a,
     :root:has(body[data-theme="system"]) a:hover,
     :root:has(body[data-theme="system"]) a:active,
     :root:has(body[data-theme="system"]) a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .lobby__app__content,
     :root:has(body[data-theme="system"]) .box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root:has(body[data-theme="system"]) .lpools > div {
-      background: rgba(240, 240, 3, 0.2);
-      border-color: #262424;
+      background: rgba(223, 223, 223, 0.2);
+      border-color: #242424;
     }
     :root:has(body[data-theme="system"]) .lpools > div:hover {
-      background-color: rgba(240, 240, 27, 0.2);
+      background-color: rgba(225, 225, 225, 0.2);
     }
     :root:has(body[data-theme="system"]) .hook__filters {
-      background-color: rgba(240, 240, 2, 0.5);
+      background-color: rgba(223, 223, 223, 0.5);
     }
     :root:has(body[data-theme="system"]) .lobby__support a {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .lobby__support a:hover {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .lobby__support a:hover i::before,
     :root:has(body[data-theme="system"]) .lobby__support a:hover .lobby__support__text {
-      color: #181616;
+      color: #161616;
     }
     :root:has(body[data-theme="system"]) .lobby__box__top,
     :root:has(body[data-theme="system"]) #hook .opponent,
@@ -1643,33 +1643,33 @@
     :root:has(body[data-theme="system"]) .ublog-post-card,
     :root:has(body[data-theme="system"]) .button,
     :root:has(body[data-theme="system"]) .tour-spotlight {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .unread {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .lobby__box tr:nth-child(even) {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .subnav a.active {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .subnav a.active::after,
     :root:has(body[data-theme="system"]) .subnav a:hover::after {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .blog-cards > a {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.done {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.ongoing,
     :root:has(body[data-theme="system"]) .learn__side-home {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .learn-stages .stage.future {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .is2d cg-board::before {
       background-image: url("data:image/svg+xml,%3Csvg%20shape-rendering%3D%22crispEdges%22%20viewBox%3D%220%200%208%208%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%3E%3Cg%20id%3D%22f%22%3E%3Cg%20id%3D%22e%22%3E%3Cg%20id%3D%22d%22%3E%3Cg%20id%3D%22c%22%3E%3Cpath%20id%3D%22a%22%20d%3D%22M0%200h1v1H0z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23a%22%20y%3D%221%22/%3E%3Cpath%20id%3D%22b%22%20d%3D%22M0%201h1v1H0z%22%20fill%3D%22%23232323%22/%3E%3Cuse%20x%3D%221%22%20xlink%3Ahref%3D%22%23b%22%20y%3D%22-1%22/%3E%3C/g%3E%3Cuse%20x%3D%222%22%20xlink%3Ahref%3D%22%23c%22/%3E%3C/g%3E%3Cuse%20x%3D%224%22%20xlink%3Ahref%3D%22%23d%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23e%22%20y%3D%222%22/%3E%3C/g%3E%3Cuse%20xlink%3Ahref%3D%22%23f%22%20y%3D%224%22/%3E%3C/svg%3E") !important;
@@ -1678,31 +1678,31 @@
     :root:has(body[data-theme="system"]) .orientation-white .ranks coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-black .files coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-black .ranks coord:nth-child(2n+1) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .orientation-white .files coord:nth-child(2n),
     :root:has(body[data-theme="system"]) .orientation-white .ranks coord:nth-child(2n+1),
     :root:has(body[data-theme="system"]) .orientation-black .files coord:nth-child(2n+1),
     :root:has(body[data-theme="system"]) .orientation-black .ranks coord:nth-child(2n) {
-      color: #262424;
+      color: #242424;
     }
     :root:has(body[data-theme="system"]) square {
       /* Capture indicator */
     }
     :root:has(body[data-theme="system"]) square.move-dest {
-      background: radial-gradient(#282727 19%, rgba(0, 0, 0, 0) 20%);
+      background: radial-gradient(#272727 19%, rgba(0, 0, 0, 0) 20%);
     }
     :root:has(body[data-theme="system"]) square.selected {
-      background: rgba(240, 240, 27, 0.5);
+      background: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) square.last-move {
-      background-color: rgba(243, 139, 168, 0.75);
+      background-color: rgba(163, 163, 163, 0.75);
     }
     :root:has(body[data-theme="system"]) square.check {
-      background: radial-gradient(ellipse at center, #a292a3 0%, #a292a3 25%, rgba(243, 139, 168, 0) 89%, rgba(243, 139, 168, 0) 100%);
+      background: radial-gradient(ellipse at center, #979797 0%, #979797 25%, rgba(163, 163, 163, 0) 89%, rgba(163, 163, 163, 0) 100%);
     }
     :root:has(body[data-theme="system"]) square.oc.move-dest {
-      background: radial-gradient(transparent 0%, transparent 79%, rgba(240, 240, 8, 0.5) 80%);
+      background: radial-gradient(transparent 0%, transparent 79%, rgba(223, 223, 223, 0.5) 80%);
     }
     :root:has(body[data-theme="system"]) svg.cg-shapes g[cgHash*="green"] {
       filter: brightness(0) saturate(100%) invert(86%) sepia(22%) saturate(538%) hue-rotate(63deg) brightness(97%) contrast(88%);
@@ -1750,50 +1750,50 @@
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2245%22%20height%3D%2245%22%3E%3Cg%20fill%3D%22%23e8e8e8%22%20fill-rule%3D%22evenodd%22%20stroke%3D%22%23101010%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200m16.5-4.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M41%2012a2%202%200%201%201-4%200%202%202%200%201%201%204%200M16%208.5a2%202%200%201%201-4%200%202%202%200%201%201%204%200M33%209a2%202%200%201%201-4%200%202%202%200%201%201%204%200%22/%3E%3Cpath%20d%3D%22M9%2026c8.5-1.5%2021-1.5%2027%200l2-12-7%2011V11l-5.5%2013.5-3-15-3%2015-5.5-14V25L7%2014z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M9%2026c0%202%201.5%202%202.5%204%201%201.5%201%201%20.5%203.5-1.5%201-1.5%202.5-1.5%202.5-1.5%201.5.5%202.5.5%202.5%206.5%201%2016.5%201%2023%200%200%200%201.5-1%200-2.5%200%200%20.5-1.5-1-2.5-.5-2.5-.5-2%20.5-3.5%201-2%202.5-2%202.5-4-8.5-1.5-18.5-1.5-27%200z%22%20stroke-linecap%3D%22butt%22/%3E%3Cpath%20d%3D%22M11.5%2030c3.5-1%2018.5-1%2022%200M12%2033.5c6-1%2015-1%2021%200%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/svg%3E") !important;
     }
     :root:has(body[data-theme="system"]) .rclock .time {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .rclock.running .time {
-      background: #384722;
+      background: #414141;
       /* putting it back to default so that the time on the clock is readable */
     }
     :root:has(body[data-theme="system"]) .rclock .bar {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .game__meta,
     :root:has(body[data-theme="system"]) .round__app__table {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) rm6 {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) rm6 .buttons,
     :root:has(body[data-theme="system"]) rm6 i5z {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__convo__head,
     :root:has(body[data-theme="system"]) .msg-app__side__search,
     :root:has(body[data-theme="system"]) .msg-app__convo__reply {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__search input,
     :root:has(body[data-theme="system"]) .msg-app__convo__post__text {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__contact__name {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .msg-app__side__contact__msg,
     :root:has(body[data-theme="system"]) .msg-app__side__contact__date time {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root:has(body[data-theme="system"]) #powerTip,
     :root:has(body[data-theme="system"]) #miniGame,
     :root:has(body[data-theme="system"]) #miniBoard {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .btn-rack__btn,
     :root:has(body[data-theme="system"]) .btn-rack form,
@@ -1802,7 +1802,7 @@
     :root:has(body[data-theme="system"]) .button.button-empty:not(.disabled):hover,
     :root:has(body[data-theme="system"]) .button.button-empty.button-green:not(.disabled):hover,
     :root:has(body[data-theme="system"]) .button.button-empty.button-red:not(.disabled):hover {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .user-show__header,
     :root:has(body[data-theme="system"]) .user-show__social,
@@ -1814,21 +1814,21 @@
     :root:has(body[data-theme="system"]) .crosstable__score,
     :root:has(body[data-theme="system"]) .game-row:nth-child(odd),
     :root:has(body[data-theme="system"]) .number-menu--tabs .nm-item.active {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .number-menu--tabs .nm-item.active,
     :root:has(body[data-theme="system"]) .user-show .number-menu .to-games.active,
     :root:has(body[data-theme="system"]) .user-show #games.number-menu {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .perf-stat .counter tr.full td:last-child {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .sub-ratings a.active {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .sub-ratings a[href]:hover {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .analyse__clock,
     :root:has(body[data-theme="system"]) #analyse-cm .title,
@@ -1847,91 +1847,91 @@
     :root:has(body[data-theme="system"]) .mchat__content,
     :root:has(body[data-theme="system"]) .mchat__tab-active,
     :root:has(body[data-theme="system"]) .crosstable fill {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root:has(body[data-theme="system"]) .analyse__tools,
     :root:has(body[data-theme="system"]) .copyable,
     :root:has(body[data-theme="system"]) .pv_box,
     :root:has(body[data-theme="system"]) #ceval-settings {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .ceval .settings-gear.active {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) #ceval-settings {
-      border-top-color: #c5c9c5;
+      border-top-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .mchat__tab:hover {
-      background: rgba(240, 240, 27, 0.5);
+      background: rgba(225, 225, 225, 0.5);
     }
     :root:has(body[data-theme="system"]) .ceval .bar span {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .ceval .bar span.threat {
-      background: #a292a3;
+      background: #979797;
     }
     :root:has(body[data-theme="system"]) .show-threat.active,
     :root:has(body[data-theme="system"]) .show-threat:hover:not(.hidden) {
-      color: #a292a3;
+      color: #979797;
     }
     :root:has(body[data-theme="system"]) .opening__config,
     :root:has(body[data-theme="system"]) .opening__next {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .opening__next {
-      outline-color: #181616;
+      outline-color: #161616;
     }
     :root:has(body[data-theme="system"]) .opening__next:hover {
-      outline-color: #c5c9c5;
+      outline-color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .opening__next__popularity span {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .opening__next__title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root:has(body[data-theme="system"]) .tview2-column > index {
-      background: #181616;
-      color: #625e5a !important;
+      background: #161616;
+      color: #5f5f5f !important;
     }
     :root:has(body[data-theme="system"]) .puzzle__feedback {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .puzzle__tools,
     :root:has(body[data-theme="system"]) .puzzle__side__metas,
     :root:has(body[data-theme="system"]) .puzzle__side__user,
     :root:has(body[data-theme="system"]) .puzzle__side__config,
     :root:has(body[data-theme="system"]) .puzzle__side__theme {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) input,
     :root:has(body[data-theme="system"]) textarea,
     :root:has(body[data-theme="system"]) select {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .cmn-toggle:checked + label {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .cmn-toggle:checked + label::before {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root:has(body[data-theme="system"]) .slist tbody tr:nth-child(even),
     :root:has(body[data-theme="system"]) .team-show__desc,
     :root:has(body[data-theme="system"]) .team-show__forum__post:nth-child(odd) {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .account .radio input:checked + label,
     :root:has(body[data-theme="system"]) .account table.allows tr:nth-child(odd) td {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .radio label {
-      background: #181616;
+      background: #161616;
     }
     :root:has(body[data-theme="system"]) .flash-warning {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root:has(body[data-theme="system"]) .form-control:invalid {
-      border-color: #a292a3;
+      border-color: #979797;
     }
   }
 }

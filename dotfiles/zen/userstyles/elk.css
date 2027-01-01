@@ -12,37 +12,37 @@
 @-moz-document domain("elk.zone") {
   :root.dark {
     color-scheme: dark;
-    --c-primary: #c5c9c5 !important;
-    --c-primary-active: #f3f34b !important;
-    --c-primary-light: #262424 !important;
-    --c-border: #262424 !important;
-    --c-border-dark: #282727 !important;
-    --c-bg-base: #181616 !important;
+    --c-primary: #c8c8c8 !important;
+    --c-primary-active: #e7e7e7 !important;
+    --c-primary-light: #242424 !important;
+    --c-border: #242424 !important;
+    --c-border-dark: #272727 !important;
+    --c-bg-base: #161616 !important;
     --rgb-bg-base: 240, 240, 2 !important;
-    --c-bg-active: #262424 !important;
-    --c-bg-code: #262424 !important;
-    --c-bg-selection: #c5c9c5 !important;
-    --c-bg-fade: #262424 !important;
-    --c-text-base: #c5c9c5 !important;
-    --c-text-code: #c5c9c5 !important;
-    --c-text-secondary: #625e5a !important;
-    --c-text-secondary-light: #c5c9c5 !important;
-    --c-bg-btn-disabled: #282727 !important;
-    --c-text-btn-disabled: #c5c9c5 !important;
-    --c-text-btn: #c5c9c5 !important;
-    --c-success: #c8c093 !important;
-    --c-warning: #c8c093 !important;
-    --c-error: #a292a3 !important;
-    --c-danger: #a292a3 !important;
-    --c-danger-active: #f3f341 !important;
-    --c-bg-dm: #262424 !important;
+    --c-bg-active: #242424 !important;
+    --c-bg-code: #242424 !important;
+    --c-bg-selection: #c8c8c8 !important;
+    --c-bg-fade: #242424 !important;
+    --c-text-base: #c8c8c8 !important;
+    --c-text-code: #c8c8c8 !important;
+    --c-text-secondary: #5f5f5f !important;
+    --c-text-secondary-light: #c8c8c8 !important;
+    --c-bg-btn-disabled: #272727 !important;
+    --c-text-btn-disabled: #c8c8c8 !important;
+    --c-text-btn: #c8c8c8 !important;
+    --c-success: #bebebe !important;
+    --c-warning: #bebebe !important;
+    --c-error: #979797 !important;
+    --c-danger: #979797 !important;
+    --c-danger-active: #e6e6e6 !important;
+    --c-bg-dm: #242424 !important;
   }
   :root.dark ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.dark input::placeholder,
   :root.dark textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.dark .btn-solid,
   :root.dark [btn-solid=""] {
@@ -61,22 +61,22 @@
   }
   :root.dark [text-blue],
   :root.dark [hover^="text-blue"]:hover {
-    color: rgba(240, 240, 25, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.dark [text-green],
   :root.dark [hover^="text-green"]:hover {
-    color: rgba(240, 240, 21, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.dark [text-yellow],
   :root.dark [hover^="text-yellow"]:hover {
-    color: rgba(240, 240, 20, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.dark [text-purple],
   :root.dark [hover^="text-purple"]:hover {
-    color: rgba(240, 240, 26, var(--un-text-opacity));
+    color: rgba(225, 225, 225, var(--un-text-opacity));
   }
   :root.dark [group-hover^="bg-purple/10"]:hover {
-    background-color: rgba(240, 240, 26, 0.1);
+    background-color: rgba(225, 225, 225, 0.1);
   }
   :root.dark .filter-saturate-0,
   :root.dark [filter-saturate-0=""] {
@@ -84,37 +84,37 @@
   }
   :root.light {
     color-scheme: light;
-    --c-primary: #c5c9c5 !important;
-    --c-primary-active: #f3f34b !important;
-    --c-primary-light: #262424 !important;
-    --c-border: #262424 !important;
-    --c-border-dark: #282727 !important;
-    --c-bg-base: #181616 !important;
+    --c-primary: #c8c8c8 !important;
+    --c-primary-active: #e7e7e7 !important;
+    --c-primary-light: #242424 !important;
+    --c-border: #242424 !important;
+    --c-border-dark: #272727 !important;
+    --c-bg-base: #161616 !important;
     --rgb-bg-base: 240, 240, 2 !important;
-    --c-bg-active: #262424 !important;
-    --c-bg-code: #262424 !important;
-    --c-bg-selection: #c5c9c5 !important;
-    --c-bg-fade: #262424 !important;
-    --c-text-base: #c5c9c5 !important;
-    --c-text-code: #c5c9c5 !important;
-    --c-text-secondary: #625e5a !important;
-    --c-text-secondary-light: #c5c9c5 !important;
-    --c-bg-btn-disabled: #282727 !important;
-    --c-text-btn-disabled: #c5c9c5 !important;
-    --c-text-btn: #c5c9c5 !important;
-    --c-success: #c8c093 !important;
-    --c-warning: #c8c093 !important;
-    --c-error: #a292a3 !important;
-    --c-danger: #a292a3 !important;
-    --c-danger-active: #f3f341 !important;
-    --c-bg-dm: #262424 !important;
+    --c-bg-active: #242424 !important;
+    --c-bg-code: #242424 !important;
+    --c-bg-selection: #c8c8c8 !important;
+    --c-bg-fade: #242424 !important;
+    --c-text-base: #c8c8c8 !important;
+    --c-text-code: #c8c8c8 !important;
+    --c-text-secondary: #5f5f5f !important;
+    --c-text-secondary-light: #c8c8c8 !important;
+    --c-bg-btn-disabled: #272727 !important;
+    --c-text-btn-disabled: #c8c8c8 !important;
+    --c-text-btn: #c8c8c8 !important;
+    --c-success: #bebebe !important;
+    --c-warning: #bebebe !important;
+    --c-error: #979797 !important;
+    --c-danger: #979797 !important;
+    --c-danger-active: #e6e6e6 !important;
+    --c-bg-dm: #242424 !important;
   }
   :root.light ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.light input::placeholder,
   :root.light textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.light .btn-solid,
   :root.light [btn-solid=""] {
@@ -133,22 +133,22 @@
   }
   :root.light [text-blue],
   :root.light [hover^="text-blue"]:hover {
-    color: rgba(240, 240, 25, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.light [text-green],
   :root.light [hover^="text-green"]:hover {
-    color: rgba(240, 240, 21, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.light [text-yellow],
   :root.light [hover^="text-yellow"]:hover {
-    color: rgba(240, 240, 20, var(--un-text-opacity));
+    color: rgba(224, 224, 224, var(--un-text-opacity));
   }
   :root.light [text-purple],
   :root.light [hover^="text-purple"]:hover {
-    color: rgba(240, 240, 26, var(--un-text-opacity));
+    color: rgba(225, 225, 225, var(--un-text-opacity));
   }
   :root.light [group-hover^="bg-purple/10"]:hover {
-    background-color: rgba(240, 240, 26, 0.1);
+    background-color: rgba(225, 225, 225, 0.1);
   }
   :root.light .filter-saturate-0,
   :root.light [filter-saturate-0=""] {

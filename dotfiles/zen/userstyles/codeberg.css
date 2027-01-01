@@ -16,12 +16,12 @@
     [data-theme="codeberg-dark"],
     [data-theme="codeberg-light"],
     [data-theme="codeberg-auto"] {
-      --color-body: #181616;
-      --color-nav-text: #181616;
-      --color-nav-hover-bg: #e3e30f;
-      --color-secondary-nav-bg: #262424;
-      --color-link: #c5c9c5;
-      --color-footer-text: #c5c9c5;
+      --color-body: #161616;
+      --color-nav-text: #161616;
+      --color-nav-hover-bg: #d4d4d4;
+      --color-secondary-nav-bg: #242424;
+      --color-link: #c8c8c8;
+      --color-footer-text: #c8c8c8;
     }
     [data-theme="codeberg-dark"] .ui.basic.red.buttons .button:hover,
     [data-theme="codeberg-light"] .ui.basic.red.buttons .button:hover,
@@ -35,9 +35,9 @@
     [data-theme="codeberg-dark"] .ui.basic.red.button:focus,
     [data-theme="codeberg-light"] .ui.basic.red.button:focus,
     [data-theme="codeberg-auto"] .ui.basic.red.button:focus {
-      background-color: #a292a3;
+      background-color: #979797;
       border-color: var(--color-light-border);
-      color: #181616;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] .branding img[src^="https://design.codeberg.org/logo-kit/"],
     [data-theme="codeberg-light"] .branding img[src^="https://design.codeberg.org/logo-kit/"],
@@ -58,40 +58,40 @@
     [data-theme="codeberg-dark"] #navbar .menu details > summary,
     [data-theme="codeberg-light"] #navbar .menu details > summary,
     [data-theme="codeberg-auto"] #navbar .menu details > summary {
-      color: #181616;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] #navbar .menu .donation-pretty,
     [data-theme="codeberg-light"] #navbar .menu .donation-pretty,
     [data-theme="codeberg-auto"] #navbar .menu .donation-pretty {
-      --color-secondary-alpha-60: rgba(203, 203, 13, 0.6) !important;
+      --color-secondary-alpha-60: rgba(189, 189, 189, 0.6) !important;
     }
     [data-theme="codeberg-dark"] #navbar .menu .donation-pretty:hover,
     [data-theme="codeberg-light"] #navbar .menu .donation-pretty:hover,
     [data-theme="codeberg-auto"] #navbar .menu .donation-pretty:hover {
-      background: #ecec10 !important;
+      background: #dcdcdc !important;
     }
     [data-theme="codeberg-dark"] footer .button:hover,
     [data-theme="codeberg-light"] footer .button:hover,
     [data-theme="codeberg-auto"] footer .button:hover {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] footer a:hover,
     [data-theme="codeberg-light"] footer a:hover,
     [data-theme="codeberg-auto"] footer a:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: dark) {
     [data-theme="codeberg-dark"],
     [data-theme="codeberg-light"],
     [data-theme="codeberg-auto"] {
-      --color-body: #181616;
-      --color-nav-text: #181616;
-      --color-nav-hover-bg: #e3e30f;
-      --color-secondary-nav-bg: #262424;
-      --color-link: #c5c9c5;
-      --color-footer-text: #c5c9c5;
+      --color-body: #161616;
+      --color-nav-text: #161616;
+      --color-nav-hover-bg: #d4d4d4;
+      --color-secondary-nav-bg: #242424;
+      --color-link: #c8c8c8;
+      --color-footer-text: #c8c8c8;
     }
     [data-theme="codeberg-dark"] .ui.basic.red.buttons .button:hover,
     [data-theme="codeberg-light"] .ui.basic.red.buttons .button:hover,
@@ -105,9 +105,9 @@
     [data-theme="codeberg-dark"] .ui.basic.red.button:focus,
     [data-theme="codeberg-light"] .ui.basic.red.button:focus,
     [data-theme="codeberg-auto"] .ui.basic.red.button:focus {
-      background-color: #a292a3;
+      background-color: #979797;
       border-color: var(--color-light-border);
-      color: #181616;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] .branding img[src^="https://design.codeberg.org/logo-kit/"],
     [data-theme="codeberg-light"] .branding img[src^="https://design.codeberg.org/logo-kit/"],
@@ -128,28 +128,28 @@
     [data-theme="codeberg-dark"] #navbar .menu details > summary,
     [data-theme="codeberg-light"] #navbar .menu details > summary,
     [data-theme="codeberg-auto"] #navbar .menu details > summary {
-      color: #181616;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] #navbar .menu .donation-pretty,
     [data-theme="codeberg-light"] #navbar .menu .donation-pretty,
     [data-theme="codeberg-auto"] #navbar .menu .donation-pretty {
-      --color-secondary-alpha-60: rgba(203, 203, 13, 0.6) !important;
+      --color-secondary-alpha-60: rgba(189, 189, 189, 0.6) !important;
     }
     [data-theme="codeberg-dark"] #navbar .menu .donation-pretty:hover,
     [data-theme="codeberg-light"] #navbar .menu .donation-pretty:hover,
     [data-theme="codeberg-auto"] #navbar .menu .donation-pretty:hover {
-      background: #ecec10 !important;
+      background: #dcdcdc !important;
     }
     [data-theme="codeberg-dark"] footer .button:hover,
     [data-theme="codeberg-light"] footer .button:hover,
     [data-theme="codeberg-auto"] footer .button:hover {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     [data-theme="codeberg-dark"] footer a:hover,
     [data-theme="codeberg-light"] footer a:hover,
     [data-theme="codeberg-auto"] footer a:hover {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
   }
 }

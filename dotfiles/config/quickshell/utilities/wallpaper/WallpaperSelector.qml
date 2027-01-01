@@ -128,7 +128,7 @@ PanelWindow {
                     }
                 }
 
-                // Main panel — layer enables radius-based clipping of children (fade edges, etc.)
+                // Main panel - layer enables radius-based clipping of children (fade edges, etc.)
                 Rectangle {
                     id: mainUi
 
@@ -194,7 +194,7 @@ PanelWindow {
                             anchors.rightMargin: 12
 
                             color: Theme.on_surface
-                            font.family: "Inter"
+                            font.family: "Mononoki Nerd Font"
                             font.pixelSize: 18
                             verticalAlignment: TextInput.AlignVCenter
                             selectByMouse: true
@@ -410,7 +410,7 @@ PanelWindow {
 
                             color: Theme.on_surface_variant
                             font {
-                                family: "Inter SemiBold"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 18
                             }
                         }

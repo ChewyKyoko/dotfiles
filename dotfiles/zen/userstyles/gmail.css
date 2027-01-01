@@ -62,10 +62,10 @@
       /* Floating toolbar (expanded window) */
       /* Send button */
       /* Contact autofill */
-      --pkw-background: #181616;
-      --pkw-outline: #262424;
-      --pkw-outline-variant: #262424;
-      --pkw-on-surface-variant: #c5c9c5;
+      --pkw-background: #161616;
+      --pkw-outline: #242424;
+      --pkw-outline-variant: #242424;
+      --pkw-on-surface-variant: #c8c8c8;
       /* Contact chip */
       /* Settings */
       /* Navigation header */
@@ -74,22 +74,22 @@
       /* Confirm popup modal */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root input,
     :root textarea {
-      caret-color: #c5c9c5;
+      caret-color: #c8c8c8;
     }
     :root #input-styling input,
     :root #input-styling select,
     :root #input-styling button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
@@ -105,45 +105,45 @@
     }
     :root .T-ays-iP,
     :root .gb_Ac {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .T-I-atl {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .l0,
     :root div.b8 .a8k,
     :root .bAo > .ad {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .l0::before,
     :root div.b8 .a8k::before,
     :root .bAo > .ad::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .bs0 > .acM,
     :root .bti > .btg,
     :root .a8Y > .T-I-ax7 {
-      color: #c5c9c5;
+      color: #c8c8c8;
       /* Disabled */
     }
     :root .bs0 > .acM.acN,
     :root .bti > .btg.acN,
     :root .a8Y > .T-I-ax7.acN {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .bs0 > .acM:hover::before,
     :root .bti > .btg:hover::before,
     :root .a8Y > .T-I-ax7:hover::before {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .w-asV,
     :root .bkL,
     :root .bhZ.bym,
     :root .bhZ.bjB,
     :root .bhZ.bym.baA {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gb_Kc svg,
     :root .gb_Pc.gb_Uc svg,
@@ -151,20 +151,20 @@
     :root .gb_Lc .gb_rd .gb_Kc,
     :root .gb_Lc .gb_rd .gb_ud,
     :root .gb_Pc.gb_Uc .gb_sd {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gb_Kc .gb_hd {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .gb_Kc .gb_hd .gb_je,
     :root .gb_Kc .gb_hd .gb_qe,
     :root .gb_Kc .gb_hd .gsan_a,
     :root .gb_Kc .gb_hd .gsas_a,
     :root .gb_Kc .gb_hd svg {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gb_hd.gb_id {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gssb_c {
       /* Icons */
@@ -182,25 +182,25 @@
     :root .gssb_c .aRp,
     :root .gssb_c .gssb_e,
     :root .gssb_c .gssb_m {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gssb_c .gssb_i {
-      background-color: #262424;
+      background-color: #242424;
       /* X icon */
     }
     :root .gssb_c .gssb_i > .gssb_a {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root .gssb_c .gssb_i .gsaq_b {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .gssb_c .aSP,
     :root .gssb_c .gssb_e {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root .gssb_c .gssb_l {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .gssb_c .gsoi_0,
     :root .gssb_c .asor_o,
@@ -208,41 +208,41 @@
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .gssb_c .asor_e {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .H2 {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
-      fill: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
+      fill: #c8c8c8;
     }
     :root .H2:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .H2.bws {
-      background-color: #c5c9c5;
-      color: #181616;
-      fill: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
+      fill: #161616;
     }
     :root .H2.bws .HV {
       filter: brightness(0) saturate(100%) invert(84%) sepia(32%) saturate(502%) hue-rotate(192deg) brightness(111%) contrast(84%);
     }
     :root .H2.bws:hover .H1 {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root .aqc .H2 {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .aqc .H2.bws {
-      background-color: #393836;
-      color: #181616;
+      background-color: #383838;
+      color: #161616;
     }
     :root .ZF-z6,
     :root .ZF-zT,
     :root .ZF-Av .lJ,
     :root .ZF-Av .lN {
-      background-color: #181616;
+      background-color: #161616;
       /* Text inputs */
       /* Calendar input */
       /* Checkbox inputs */
@@ -268,7 +268,7 @@
     :root .ZF-zT .boo .ZE > .J-JN-M-I-Jm,
     :root .ZF-Av .lJ .boo .ZE > .J-JN-M-I-Jm,
     :root .ZF-Av .lN .boo .ZE > .J-JN-M-I-Jm {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .btl.acK,
     :root .ZF-zT .btl.acK,
@@ -284,14 +284,14 @@
     :root .ZF-zT .nr,
     :root .ZF-Av .lJ .nr,
     :root .ZF-Av .lN .nr {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .nr:focus,
     :root .ZF-zT .nr:focus,
     :root .ZF-Av .lJ .nr:focus,
     :root .ZF-Av .lN .nr:focus {
-      box-shadow: inset 0 -1px 0 0 #c5c9c5;
+      box-shadow: inset 0 -1px 0 0 #c8c8c8;
     }
     :root .ZF-z6 .bs5::after,
     :root .ZF-zT .bs5::after,
@@ -315,9 +315,9 @@
     :root .ZF-zT .J-JB-KA-LG,
     :root .ZF-Av .lJ .J-JB-KA-LG,
     :root .ZF-Av .lN .J-JB-KA-LG {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       /* Past days */
       /* Future days */
       /* Hovered day */
@@ -340,7 +340,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-Ku-Kk,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-Ku-Kk,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-Ku-Kk {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-a1R-JB.J-JB-KA-LH,
     :root .ZF-zT .J-JB-KA .J-JB-KA-a1R-JB.J-JB-KA-LH,
@@ -390,7 +390,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-zT .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
@@ -408,7 +408,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
@@ -426,7 +426,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before {
-      background-color: rgba(240, 240, 27, 0.7);
+      background-color: rgba(225, 225, 225, 0.7);
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-KO,
     :root .ZF-zT .J-JB-KA .J-JB-KA-KO,
@@ -444,7 +444,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-KO,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-KO,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-KO {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-KO::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-KO::before,
@@ -462,7 +462,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-KO::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-KO::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-KO::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-K8,
     :root .ZF-zT .J-JB-KA .J-JB-KA-K8,
@@ -480,7 +480,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-K8,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-K8,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-K8 {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-K8::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-K8::before,
@@ -498,7 +498,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-K8::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-K8::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-K8::before {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .ZF-z6 .bs1 + .bs3,
     :root .ZF-zT .bs1 + .bs3,
@@ -508,7 +508,7 @@
     :root .ZF-zT .btj + .aD,
     :root .ZF-Av .lJ .btj + .aD,
     :root .ZF-Av .lN .btj + .aD {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .bs1 + .bs3::before,
     :root .ZF-zT .bs1 + .bs3::before,
@@ -524,7 +524,7 @@
     :root .ZF-zT .J-JN-M-I,
     :root .ZF-Av .lJ .J-JN-M-I,
     :root .ZF-Av .lN .J-JN-M-I {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .TK .TO.nZ:active,
     :root .TK .TO.ol:active,
@@ -536,7 +536,7 @@
     :root .byl .TK .nZ.aS5,
     :root .byl .TK .nZ.aS6,
     :root .VDSZAf.H5o3mc {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .TO.NQ,
     :root .n6 .ah9:hover,
@@ -548,7 +548,7 @@
     :root .H5o3mc:not(.VDSZAf):hover,
     :root .CL.NQ,
     :root .H5o3mc:not(.VDSZAf).NQ {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .byl .TK .TO.nZ > .aHS-bnt .n0,
     :root .TK .nZ > .aHS-bnt .bsU,
@@ -573,7 +573,7 @@
     :root .n3 > .CL > .CK,
     :root .aAv,
     :root .bsU {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .nZ > .TN.aHS-bnt .qj,
     :root .TO:not(.nZ) > .TN > .qj:not([style*="background-color"]),
@@ -585,18 +585,18 @@
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .z0 > .L3 {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .z0 > .L3:focus {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .WR .z0 > .L3::before,
     :root .WR.anZ .z0 > .L3::before {
       filter: brightness(0) saturate(100%) invert(84%) sepia(32%) saturate(502%) hue-rotate(192deg) brightness(111%) contrast(84%);
     }
     :root .bkK > .nH {
-      background-color: #262424;
+      background-color: #242424;
       /* Icons */
     }
     :root .bkK > .nH .bzn,
@@ -605,25 +605,25 @@
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .aKx > .aKz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aAy > div {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .J-KU-KO::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .aRz.J-KU:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root div[aria-label="Show more messages"] .Dj {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div[aria-label="Show more messages"]::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .h0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .md.mj,
     :root .aeU .ma,
@@ -632,27 +632,27 @@
     :root .l9,
     :root .l8,
     :root .aiD {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aiC {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .aiC .aiA {
-      background-color: #625e5a;
+      background-color: #5f5f5f;
     }
     :root .aiz {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .yO {
-      background-color: #181616;
-      color: #c5c9c5;
-      box-shadow: inset 0 -1px 0 0 #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      box-shadow: inset 0 -1px 0 0 #242424;
     }
     :root .yO:hover {
-      box-shadow: inset 1px 0 0 #262424, inset -1px 0 0 #262424, 0 0 4px 0 #282727, 0 0 6px 2px #282727;
+      box-shadow: inset 1px 0 0 #242424, inset -1px 0 0 #242424, 0 0 4px 0 #272727, 0 0 6px 2px #272727;
     }
     :root .zE {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .xY > .T-Jo,
     :root td.apU > .T-KT.aXw::before,
@@ -668,21 +668,21 @@
       filter: brightness(0) saturate(100%) invert(49%) sepia(94%) saturate(2020%) hue-rotate(0deg) brightness(120%) contrast(75%);
     }
     :root .pG:hover > .a9q::before {
-      background-color: rgba(240, 240, 20, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .yO > .xW {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .y2 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .x7 {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
       /* Dates */
     }
     :root .x7 .xW {
-      color: #181616;
+      color: #161616;
     }
     :root .x7 .xY > .T-Jo,
     :root .x7 td.apU > .T-KT.aXw::before,
@@ -692,62 +692,62 @@
       filter: brightness(0) saturate(100%) invert(84%) sepia(32%) saturate(502%) hue-rotate(192deg) brightness(111%) contrast(84%);
     }
     :root .aOd.T-I {
-      color: #c5c9c5;
-      box-shadow: inset 0 0 0 1px #393836;
+      color: #c8c8c8;
+      box-shadow: inset 0 0 0 1px #383838;
     }
     :root .boq {
-      color: #a292a3;
+      color: #979797;
     }
     :root .TD,
     :root .Tm .ya {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .aRs {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root .aRs .aRv {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aRs .aRq {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR {
-      background-color: #181616;
+      background-color: #161616;
       /* Primary text */
       /* Subtext */
       /* Dismiss button */
       /* Add recovery info button */
     }
     :root .GR .GX {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GT {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GW {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GW::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .GR .GV {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GV::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .brc {
-      box-shadow: inset 0 0 0 1px #262424;
-      color: #c5c9c5;
+      box-shadow: inset 0 0 0 1px #242424;
+      color: #c8c8c8;
     }
     :root .brc:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .J-M,
     :root .OO.Pa {
-      background-color: #282727;
+      background-color: #272727;
       /* Menu section header */
       /* Menu item */
       /* Disabled */
@@ -759,7 +759,7 @@
     :root .OO.Pa .J-awr,
     :root .J-M .asc,
     :root .OO.Pa .asc {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .J-M .J-N,
     :root .OO.Pa .J-N,
@@ -775,13 +775,13 @@
     :root .OO.Pa .J-JK,
     :root .J-M .bmz,
     :root .OO.Pa .bmz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .J-M .J-N-JE .J-N-atj,
     :root .OO.Pa .J-N-JE .J-N-atj,
     :root .J-M .J-N-JE .J-N-Jz,
     :root .OO.Pa .J-N-JE .J-N-Jz {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .J-M .J-Ks-KO .J-N-Jo,
     :root .OO.Pa .J-Ks-KO .J-N-Jo,
@@ -801,7 +801,7 @@
     }
     :root .J-M .bmz.bjF::before,
     :root .OO.Pa .bmz.bjF::before {
-      border-color: #625e5a;
+      border-color: #5f5f5f;
     }
     :root .J-M .J-N-JT,
     :root .OO.Pa .J-N-JT,
@@ -817,28 +817,28 @@
     :root .OO.Pa .J-JK-JW,
     :root .J-M .bmz.bk5,
     :root .OO.Pa .bmz.bk5 {
-      background-color: #393836;
-      border-color: #282727;
+      background-color: #383838;
+      border-color: #272727;
     }
     :root .J-M .J-Kh,
     :root .OO.Pa .J-Kh {
-      border-top-color: #393836;
+      border-top-color: #383838;
     }
     :root .agd .J-M-JJ input {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .bqf {
-      box-shadow: inset 0 -2px 0 0 #393836;
+      box-shadow: inset 0 -2px 0 0 #383838;
     }
     :root .bqf:focus {
-      box-shadow: inset 0 -2px 0 0 #c5c9c5;
+      box-shadow: inset 0 -2px 0 0 #c8c8c8;
     }
     :root .A0 {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root div.Kj-JD {
-      background-color: #181616;
+      background-color: #161616;
       /* Edit label text */
       /* Close X icon */
       /* Input labels */
@@ -846,7 +846,7 @@
       /* Save button */
     }
     :root div.Kj-JD span.Kj-JD-K7-K0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD span.Kj-JD-K7-Jq::after {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
@@ -854,35 +854,35 @@
     :root div.Kj-JD input,
     :root div.Kj-JD select,
     :root div.Kj-JD button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
     }
     :root div.Kj-JD div.Kj-JD-Jz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD div.Kj-JD-Jl > button,
     :root div.Kj-JD .bBh .Kj-JD-Jl > .J-at1-auR {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD div.Kj-JD-Jl > button.J-at1-atl,
     :root div.Kj-JD div.Kj-JD-Jl > button.J-at1-auR {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .bAp.b8.UC .vh {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .b8 .bBe .bBf {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .Hy.Hy .m,
     :root .IG {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .Hy.Hy .m .Hp,
     :root .IG .Hp,
@@ -892,7 +892,7 @@
     :root .IG .H,
     :root .Hy.Hy .m .Iy .az9,
     :root .IG .Iy .az9 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .Hy.Hy .m .Hm img,
     :root .IG .Hm img,
@@ -920,8 +920,8 @@
     :root .agP,
     :root .aGb,
     :root .GQ {
-      color: #c5c9c5;
-      caret-color: #c5c9c5;
+      color: #c8c8c8;
+      caret-color: #c8c8c8;
     }
     :root .aaZ,
     :root .Ap,
@@ -943,12 +943,12 @@
     :root .agP::before,
     :root .aGb::before,
     :root .GQ::before {
-      background: #181616;
+      background: #161616;
     }
     :root .gQ,
     :root .gO,
     :root .oL {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .aaA,
     :root .btC .dv,
@@ -961,16 +961,16 @@
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .J-Z {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .J-Z .J-Z-I,
     :root .J-Z .J-Z-M-I {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gU .v7.T-I:not(.btz),
     :root .gU .hG:not(.v6) {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .hG > .G-asx,
     :root .SI .hG > .G-asx {
@@ -978,35 +978,35 @@
     }
     :root .afC,
     :root .bvx {
-      background: #181616;
+      background: #161616;
       /* Contact list item */
     }
     :root .afC .agJ .aL8,
     :root .bvx .agJ .aL8,
     :root .afC .agJ .aXS,
     :root .bvx .agJ .aXS {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .afC .agJ:hover,
     :root .bvx .agJ:hover {
-      background: #181616;
+      background: #161616;
     }
     :root .agh,
     :root .bbV {
-      background: #181616;
+      background: #161616;
     }
     :root .agh .afV,
     :root .bbV .afV {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .agh .afV:hover,
     :root .bbV .afV:hover {
-      background: #262424;
-      color: #c5c9c5;
+      background: #242424;
+      color: #c8c8c8;
     }
     :root .dt {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .v {
       /* Tabs */
@@ -1014,97 +1014,97 @@
     }
     :root .v .fY,
     :root .v .f1 {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .v .fY .f0,
     :root .v .f1 .f0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .v .fZ {
-      box-shadow: inset 0 -2px 0 0 #c5c9c5;
+      box-shadow: inset 0 -2px 0 0 #c8c8c8;
     }
     :root .r4 {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       /* Dividers */
       /* Links */
       /* Some buttons */
     }
     :root .r4 .r7 td,
     :root .r4 .Jb .J0:not(:last-child) {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .r4 .r7 .e,
     :root .r4 .sA,
     :root .r4 .r4 .e,
     :root .r4 .el {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .r4 input,
     :root .r4 select,
     :root .r4 button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
     }
     :root .r4 .qK,
     :root .r4 .qL {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .r4 .nr,
     :root .r4 .Ar {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424 !important;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424 !important;
     }
     :root .r4 .Uu {
-      box-shadow: inset 0 0 0 1px #262424;
-      color: #c5c9c5;
+      box-shadow: inset 0 0 0 1px #242424;
+      color: #c8c8c8;
     }
     :root .alO {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       /* Table items */
       /* Links */
       /* Dividers */
     }
     :root .alO .rb {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .alO .To.Ze {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .alO .alP {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .alO .rZ {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root div[aria-modal="true"] {
-      --gm3-dialog-refactored-container-color: #181616;
-      --gm3-dialog-refactored-supporting-text-color: #c5c9c5;
-      --gm3-dialog-refactored-headline-color: #c5c9c5;
+      --gm3-dialog-refactored-container-color: #161616;
+      --gm3-dialog-refactored-supporting-text-color: #c8c8c8;
+      --gm3-dialog-refactored-headline-color: #c8c8c8;
       /* Buttons */
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="ok"] {
-      background-color: #c5c9c5;
-      --gm3-button-text-label-text-color: #181616;
-      --gm3-button-text-hover-label-text-color: #181616;
-      --gm3-button-text-pressed-label-text-color: #181616;
+      background-color: #c8c8c8;
+      --gm3-button-text-label-text-color: #161616;
+      --gm3-button-text-hover-label-text-color: #161616;
+      --gm3-button-text-pressed-label-text-color: #161616;
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"] {
-      --gm3-button-text-label-text-color: #c5c9c5;
-      --gm3-button-text-hover-label-text-color: #c5c9c5;
-      --gm3-button-text-focus-label-text-color: #c5c9c5;
-      --gm3-button-text-pressed-label-text-color: #c5c9c5;
+      --gm3-button-text-label-text-color: #c8c8c8;
+      --gm3-button-text-hover-label-text-color: #c8c8c8;
+      --gm3-button-text-focus-label-text-color: #c8c8c8;
+      --gm3-button-text-pressed-label-text-color: #c8c8c8;
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:hover,
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:focus,
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:active {
-      background-color: #262424;
+      background-color: #242424;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -1159,10 +1159,10 @@
       /* Floating toolbar (expanded window) */
       /* Send button */
       /* Contact autofill */
-      --pkw-background: #181616;
-      --pkw-outline: #262424;
-      --pkw-outline-variant: #262424;
-      --pkw-on-surface-variant: #c5c9c5;
+      --pkw-background: #161616;
+      --pkw-outline: #242424;
+      --pkw-outline-variant: #242424;
+      --pkw-on-surface-variant: #c8c8c8;
       /* Contact chip */
       /* Settings */
       /* Navigation header */
@@ -1171,22 +1171,22 @@
       /* Confirm popup modal */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root input,
     :root textarea {
-      caret-color: #c5c9c5;
+      caret-color: #c8c8c8;
     }
     :root #input-styling input,
     :root #input-styling select,
     :root #input-styling button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
@@ -1202,45 +1202,45 @@
     }
     :root .T-ays-iP,
     :root .gb_Ac {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .T-I-atl {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .l0,
     :root div.b8 .a8k,
     :root .bAo > .ad {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .l0::before,
     :root div.b8 .a8k::before,
     :root .bAo > .ad::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .bs0 > .acM,
     :root .bti > .btg,
     :root .a8Y > .T-I-ax7 {
-      color: #c5c9c5;
+      color: #c8c8c8;
       /* Disabled */
     }
     :root .bs0 > .acM.acN,
     :root .bti > .btg.acN,
     :root .a8Y > .T-I-ax7.acN {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .bs0 > .acM:hover::before,
     :root .bti > .btg:hover::before,
     :root .a8Y > .T-I-ax7:hover::before {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .w-asV,
     :root .bkL,
     :root .bhZ.bym,
     :root .bhZ.bjB,
     :root .bhZ.bym.baA {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gb_Kc svg,
     :root .gb_Pc.gb_Uc svg,
@@ -1248,20 +1248,20 @@
     :root .gb_Lc .gb_rd .gb_Kc,
     :root .gb_Lc .gb_rd .gb_ud,
     :root .gb_Pc.gb_Uc .gb_sd {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gb_Kc .gb_hd {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .gb_Kc .gb_hd .gb_je,
     :root .gb_Kc .gb_hd .gb_qe,
     :root .gb_Kc .gb_hd .gsan_a,
     :root .gb_Kc .gb_hd .gsas_a,
     :root .gb_Kc .gb_hd svg {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gb_hd.gb_id {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gssb_c {
       /* Icons */
@@ -1279,25 +1279,25 @@
     :root .gssb_c .aRp,
     :root .gssb_c .gssb_e,
     :root .gssb_c .gssb_m {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gssb_c .gssb_i {
-      background-color: #262424;
+      background-color: #242424;
       /* X icon */
     }
     :root .gssb_c .gssb_i > .gssb_a {
-      border-left-color: #c5c9c5;
+      border-left-color: #c8c8c8;
     }
     :root .gssb_c .gssb_i .gsaq_b {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .gssb_c .aSP,
     :root .gssb_c .gssb_e {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root .gssb_c .gssb_l {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .gssb_c .gsoi_0,
     :root .gssb_c .asor_o,
@@ -1305,41 +1305,41 @@
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .gssb_c .asor_e {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .H2 {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
-      fill: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
+      fill: #c8c8c8;
     }
     :root .H2:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .H2.bws {
-      background-color: #c5c9c5;
-      color: #181616;
-      fill: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
+      fill: #161616;
     }
     :root .H2.bws .HV {
       filter: brightness(0) saturate(100%) invert(25%) sepia(44%) saturate(549%) hue-rotate(204deg) brightness(18%) contrast(96%);
     }
     :root .H2.bws:hover .H1 {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root .aqc .H2 {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
     }
     :root .aqc .H2.bws {
-      background-color: #393836;
-      color: #181616;
+      background-color: #383838;
+      color: #161616;
     }
     :root .ZF-z6,
     :root .ZF-zT,
     :root .ZF-Av .lJ,
     :root .ZF-Av .lN {
-      background-color: #181616;
+      background-color: #161616;
       /* Text inputs */
       /* Calendar input */
       /* Checkbox inputs */
@@ -1365,7 +1365,7 @@
     :root .ZF-zT .boo .ZE > .J-JN-M-I-Jm,
     :root .ZF-Av .lJ .boo .ZE > .J-JN-M-I-Jm,
     :root .ZF-Av .lN .boo .ZE > .J-JN-M-I-Jm {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .btl.acK,
     :root .ZF-zT .btl.acK,
@@ -1381,14 +1381,14 @@
     :root .ZF-zT .nr,
     :root .ZF-Av .lJ .nr,
     :root .ZF-Av .lN .nr {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .nr:focus,
     :root .ZF-zT .nr:focus,
     :root .ZF-Av .lJ .nr:focus,
     :root .ZF-Av .lN .nr:focus {
-      box-shadow: inset 0 -1px 0 0 #c5c9c5;
+      box-shadow: inset 0 -1px 0 0 #c8c8c8;
     }
     :root .ZF-z6 .bs5::after,
     :root .ZF-zT .bs5::after,
@@ -1412,9 +1412,9 @@
     :root .ZF-zT .J-JB-KA-LG,
     :root .ZF-Av .lJ .J-JB-KA-LG,
     :root .ZF-Av .lN .J-JB-KA-LG {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       /* Past days */
       /* Future days */
       /* Hovered day */
@@ -1437,7 +1437,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-Ku-Kk,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-Ku-Kk,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-Ku-Kk {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-a1R-JB.J-JB-KA-LH,
     :root .ZF-zT .J-JB-KA .J-JB-KA-a1R-JB.J-JB-KA-LH,
@@ -1487,7 +1487,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB.J-JB-KA-a1R-JB {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-zT .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
@@ -1505,7 +1505,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
@@ -1523,7 +1523,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-JB:not(.J-JB-KA-K8, .J-JB-KA-KO):hover::before {
-      background-color: rgba(240, 240, 27, 0.7);
+      background-color: rgba(225, 225, 225, 0.7);
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-KO,
     :root .ZF-zT .J-JB-KA .J-JB-KA-KO,
@@ -1541,7 +1541,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-KO,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-KO,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-KO {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-KO::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-KO::before,
@@ -1559,7 +1559,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-KO::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-KO::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-KO::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-K8,
     :root .ZF-zT .J-JB-KA .J-JB-KA-K8,
@@ -1577,7 +1577,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-K8,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-K8,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-K8 {
-      color: #181616;
+      color: #161616;
     }
     :root .ZF-z6 .J-JB-KA .J-JB-KA-K8::before,
     :root .ZF-zT .J-JB-KA .J-JB-KA-K8::before,
@@ -1595,7 +1595,7 @@
     :root .ZF-zT .J-JB-KA-LG .J-JB-KA-K8::before,
     :root .ZF-Av .lJ .J-JB-KA-LG .J-JB-KA-K8::before,
     :root .ZF-Av .lN .J-JB-KA-LG .J-JB-KA-K8::before {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .ZF-z6 .bs1 + .bs3,
     :root .ZF-zT .bs1 + .bs3,
@@ -1605,7 +1605,7 @@
     :root .ZF-zT .btj + .aD,
     :root .ZF-Av .lJ .btj + .aD,
     :root .ZF-Av .lN .btj + .aD {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ZF-z6 .bs1 + .bs3::before,
     :root .ZF-zT .bs1 + .bs3::before,
@@ -1621,7 +1621,7 @@
     :root .ZF-zT .J-JN-M-I,
     :root .ZF-Av .lJ .J-JN-M-I,
     :root .ZF-Av .lN .J-JN-M-I {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .TK .TO.nZ:active,
     :root .TK .TO.ol:active,
@@ -1633,7 +1633,7 @@
     :root .byl .TK .nZ.aS5,
     :root .byl .TK .nZ.aS6,
     :root .VDSZAf.H5o3mc {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .TO.NQ,
     :root .n6 .ah9:hover,
@@ -1645,7 +1645,7 @@
     :root .H5o3mc:not(.VDSZAf):hover,
     :root .CL.NQ,
     :root .H5o3mc:not(.VDSZAf).NQ {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .byl .TK .TO.nZ > .aHS-bnt .n0,
     :root .TK .nZ > .aHS-bnt .bsU,
@@ -1670,7 +1670,7 @@
     :root .n3 > .CL > .CK,
     :root .aAv,
     :root .bsU {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .nZ > .TN.aHS-bnt .qj,
     :root .TO:not(.nZ) > .TN > .qj:not([style*="background-color"]),
@@ -1682,18 +1682,18 @@
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .z0 > .L3 {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .z0 > .L3:focus {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .WR .z0 > .L3::before,
     :root .WR.anZ .z0 > .L3::before {
       filter: brightness(0) saturate(100%) invert(25%) sepia(44%) saturate(549%) hue-rotate(204deg) brightness(18%) contrast(96%);
     }
     :root .bkK > .nH {
-      background-color: #262424;
+      background-color: #242424;
       /* Icons */
     }
     :root .bkK > .nH .bzn,
@@ -1702,25 +1702,25 @@
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .aKx > .aKz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aAy > div {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .J-KU-KO::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .aRz.J-KU:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root div[aria-label="Show more messages"] .Dj {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div[aria-label="Show more messages"]::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .h0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .md.mj,
     :root .aeU .ma,
@@ -1729,27 +1729,27 @@
     :root .l9,
     :root .l8,
     :root .aiD {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aiC {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .aiC .aiA {
-      background-color: #625e5a;
+      background-color: #5f5f5f;
     }
     :root .aiz {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .yO {
-      background-color: #181616;
-      color: #c5c9c5;
-      box-shadow: inset 0 -1px 0 0 #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      box-shadow: inset 0 -1px 0 0 #242424;
     }
     :root .yO:hover {
-      box-shadow: inset 1px 0 0 #262424, inset -1px 0 0 #262424, 0 0 4px 0 #282727, 0 0 6px 2px #282727;
+      box-shadow: inset 1px 0 0 #242424, inset -1px 0 0 #242424, 0 0 4px 0 #272727, 0 0 6px 2px #272727;
     }
     :root .zE {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .xY > .T-Jo,
     :root td.apU > .T-KT.aXw::before,
@@ -1765,21 +1765,21 @@
       filter: brightness(0) saturate(100%) invert(85%) sepia(27%) saturate(512%) hue-rotate(336deg) brightness(108%) contrast(96%);
     }
     :root .pG:hover > .a9q::before {
-      background-color: rgba(240, 240, 20, 0.3);
+      background-color: rgba(224, 224, 224, 0.3);
     }
     :root .yO > .xW {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .y2 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .x7 {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
       /* Dates */
     }
     :root .x7 .xW {
-      color: #181616;
+      color: #161616;
     }
     :root .x7 .xY > .T-Jo,
     :root .x7 td.apU > .T-KT.aXw::before,
@@ -1789,62 +1789,62 @@
       filter: brightness(0) saturate(100%) invert(25%) sepia(44%) saturate(549%) hue-rotate(204deg) brightness(18%) contrast(96%);
     }
     :root .aOd.T-I {
-      color: #c5c9c5;
-      box-shadow: inset 0 0 0 1px #393836;
+      color: #c8c8c8;
+      box-shadow: inset 0 0 0 1px #383838;
     }
     :root .boq {
-      color: #a292a3;
+      color: #979797;
     }
     :root .TD,
     :root .Tm .ya {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .aRs {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root .aRs .aRv {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .aRs .aRq {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR {
-      background-color: #181616;
+      background-color: #161616;
       /* Primary text */
       /* Subtext */
       /* Dismiss button */
       /* Add recovery info button */
     }
     :root .GR .GX {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GT {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GW {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GW::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .GR .GV {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .GR .GV::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .brc {
-      box-shadow: inset 0 0 0 1px #262424;
-      color: #c5c9c5;
+      box-shadow: inset 0 0 0 1px #242424;
+      color: #c8c8c8;
     }
     :root .brc:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .J-M,
     :root .OO.Pa {
-      background-color: #282727;
+      background-color: #272727;
       /* Menu section header */
       /* Menu item */
       /* Disabled */
@@ -1856,7 +1856,7 @@
     :root .OO.Pa .J-awr,
     :root .J-M .asc,
     :root .OO.Pa .asc {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .J-M .J-N,
     :root .OO.Pa .J-N,
@@ -1872,13 +1872,13 @@
     :root .OO.Pa .J-JK,
     :root .J-M .bmz,
     :root .OO.Pa .bmz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .J-M .J-N-JE .J-N-atj,
     :root .OO.Pa .J-N-JE .J-N-atj,
     :root .J-M .J-N-JE .J-N-Jz,
     :root .OO.Pa .J-N-JE .J-N-Jz {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .J-M .J-Ks-KO .J-N-Jo,
     :root .OO.Pa .J-Ks-KO .J-N-Jo,
@@ -1898,7 +1898,7 @@
     }
     :root .J-M .bmz.bjF::before,
     :root .OO.Pa .bmz.bjF::before {
-      border-color: #625e5a;
+      border-color: #5f5f5f;
     }
     :root .J-M .J-N-JT,
     :root .OO.Pa .J-N-JT,
@@ -1914,28 +1914,28 @@
     :root .OO.Pa .J-JK-JW,
     :root .J-M .bmz.bk5,
     :root .OO.Pa .bmz.bk5 {
-      background-color: #393836;
-      border-color: #282727;
+      background-color: #383838;
+      border-color: #272727;
     }
     :root .J-M .J-Kh,
     :root .OO.Pa .J-Kh {
-      border-top-color: #393836;
+      border-top-color: #383838;
     }
     :root .agd .J-M-JJ input {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .bqf {
-      box-shadow: inset 0 -2px 0 0 #393836;
+      box-shadow: inset 0 -2px 0 0 #383838;
     }
     :root .bqf:focus {
-      box-shadow: inset 0 -2px 0 0 #c5c9c5;
+      box-shadow: inset 0 -2px 0 0 #c8c8c8;
     }
     :root .A0 {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root div.Kj-JD {
-      background-color: #181616;
+      background-color: #161616;
       /* Edit label text */
       /* Close X icon */
       /* Input labels */
@@ -1943,7 +1943,7 @@
       /* Save button */
     }
     :root div.Kj-JD span.Kj-JD-K7-K0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD span.Kj-JD-K7-Jq::after {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
@@ -1951,35 +1951,35 @@
     :root div.Kj-JD input,
     :root div.Kj-JD select,
     :root div.Kj-JD button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
     }
     :root div.Kj-JD div.Kj-JD-Jz {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD div.Kj-JD-Jl > button,
     :root div.Kj-JD .bBh .Kj-JD-Jl > .J-at1-auR {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div.Kj-JD div.Kj-JD-Jl > button.J-at1-atl,
     :root div.Kj-JD div.Kj-JD-Jl > button.J-at1-auR {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .bAp.b8.UC .vh {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .b8 .bBe .bBf {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .Hy.Hy .m,
     :root .IG {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .Hy.Hy .m .Hp,
     :root .IG .Hp,
@@ -1989,7 +1989,7 @@
     :root .IG .H,
     :root .Hy.Hy .m .Iy .az9,
     :root .IG .Iy .az9 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .Hy.Hy .m .Hm img,
     :root .IG .Hm img,
@@ -2017,8 +2017,8 @@
     :root .agP,
     :root .aGb,
     :root .GQ {
-      color: #c5c9c5;
-      caret-color: #c5c9c5;
+      color: #c8c8c8;
+      caret-color: #c8c8c8;
     }
     :root .aaZ,
     :root .Ap,
@@ -2040,12 +2040,12 @@
     :root .agP::before,
     :root .aGb::before,
     :root .GQ::before {
-      background: #181616;
+      background: #161616;
     }
     :root .gQ,
     :root .gO,
     :root .oL {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .aaA,
     :root .btC .dv,
@@ -2058,16 +2058,16 @@
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .J-Z {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .J-Z .J-Z-I,
     :root .J-Z .J-Z-M-I {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gU .v7.T-I:not(.btz),
     :root .gU .hG:not(.v6) {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .hG > .G-asx,
     :root .SI .hG > .G-asx {
@@ -2075,35 +2075,35 @@
     }
     :root .afC,
     :root .bvx {
-      background: #181616;
+      background: #161616;
       /* Contact list item */
     }
     :root .afC .agJ .aL8,
     :root .bvx .agJ .aL8,
     :root .afC .agJ .aXS,
     :root .bvx .agJ .aXS {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .afC .agJ:hover,
     :root .bvx .agJ:hover {
-      background: #181616;
+      background: #161616;
     }
     :root .agh,
     :root .bbV {
-      background: #181616;
+      background: #161616;
     }
     :root .agh .afV,
     :root .bbV .afV {
-      background: #181616;
-      color: #c5c9c5;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .agh .afV:hover,
     :root .bbV .afV:hover {
-      background: #262424;
-      color: #c5c9c5;
+      background: #242424;
+      color: #c8c8c8;
     }
     :root .dt {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .v {
       /* Tabs */
@@ -2111,97 +2111,97 @@
     }
     :root .v .fY,
     :root .v .f1 {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .v .fY .f0,
     :root .v .f1 .f0 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .v .fZ {
-      box-shadow: inset 0 -2px 0 0 #c5c9c5;
+      box-shadow: inset 0 -2px 0 0 #c8c8c8;
     }
     :root .r4 {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       /* Dividers */
       /* Links */
       /* Some buttons */
     }
     :root .r4 .r7 td,
     :root .r4 .Jb .J0:not(:last-child) {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .r4 .r7 .e,
     :root .r4 .sA,
     :root .r4 .r4 .e,
     :root .r4 .el {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .r4 input,
     :root .r4 select,
     :root .r4 button {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
       border-style: solid;
       border-width: 1px;
       box-shadow: none;
     }
     :root .r4 .qK,
     :root .r4 .qL {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .r4 .nr,
     :root .r4 .Ar {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424 !important;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424 !important;
     }
     :root .r4 .Uu {
-      box-shadow: inset 0 0 0 1px #262424;
-      color: #c5c9c5;
+      box-shadow: inset 0 0 0 1px #242424;
+      color: #c8c8c8;
     }
     :root .alO {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       /* Table items */
       /* Links */
       /* Dividers */
     }
     :root .alO .rb {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .alO .To.Ze {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .alO .alP {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .alO .rZ {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root div[aria-modal="true"] {
-      --gm3-dialog-refactored-container-color: #181616;
-      --gm3-dialog-refactored-supporting-text-color: #c5c9c5;
-      --gm3-dialog-refactored-headline-color: #c5c9c5;
+      --gm3-dialog-refactored-container-color: #161616;
+      --gm3-dialog-refactored-supporting-text-color: #c8c8c8;
+      --gm3-dialog-refactored-headline-color: #c8c8c8;
       /* Buttons */
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="ok"] {
-      background-color: #c5c9c5;
-      --gm3-button-text-label-text-color: #181616;
-      --gm3-button-text-hover-label-text-color: #181616;
-      --gm3-button-text-pressed-label-text-color: #181616;
+      background-color: #c8c8c8;
+      --gm3-button-text-label-text-color: #161616;
+      --gm3-button-text-hover-label-text-color: #161616;
+      --gm3-button-text-pressed-label-text-color: #161616;
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"] {
-      --gm3-button-text-label-text-color: #c5c9c5;
-      --gm3-button-text-hover-label-text-color: #c5c9c5;
-      --gm3-button-text-focus-label-text-color: #c5c9c5;
-      --gm3-button-text-pressed-label-text-color: #c5c9c5;
+      --gm3-button-text-label-text-color: #c8c8c8;
+      --gm3-button-text-hover-label-text-color: #c8c8c8;
+      --gm3-button-text-focus-label-text-color: #c8c8c8;
+      --gm3-button-text-pressed-label-text-color: #c8c8c8;
     }
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:hover,
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:focus,
     :root div[aria-modal="true"] [data-mdc-dialog-action="cancel"]:active {
-      background-color: #262424;
+      background-color: #242424;
     }
   }
 }

@@ -15,35 +15,35 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root :root,
     :root [data-theme]:root {
-      --accent-color-dim: #cbcb0d;
-      --accent-color: #c5c9c5;
-      --accent-color-bright: #f3f34b;
+      --accent-color-dim: #bdbdbd;
+      --accent-color: #c8c8c8;
+      --accent-color-bright: #e7e7e7;
       --accent-color-hover: var(--accent-color-bright);
-      --root-bg-color: #181616;
-      --background-color: #181616;
-      --background-color-light: #262424;
-      --background-color-secondary: #181616;
-      --text-color: #c5c9c5;
-      --text-color-secondary: #625e5a;
-      --subtext-color: #c5c9c5;
-      --subtext-color-bright: #625e5a;
-      --border-color: #282727;
-      --border-color-light: #393836;
-      --tab-color: #c5c9c5;
-      --tab-list-bg: #c5c9c5;
-      --btn-delete-image: #a292a3;
-      --status-good-color: #c8c093;
-      --status-good-color-glow: #f3f345;
-      --border-color-invalid: #a292a3;
-      --box-shadow-color-invalid: #f2f229;
+      --root-bg-color: #161616;
+      --background-color: #161616;
+      --background-color-light: #242424;
+      --background-color-secondary: #161616;
+      --text-color: #c8c8c8;
+      --text-color-secondary: #5f5f5f;
+      --subtext-color: #c8c8c8;
+      --subtext-color-bright: #5f5f5f;
+      --border-color: #272727;
+      --border-color-light: #383838;
+      --tab-color: #c8c8c8;
+      --tab-list-bg: #c8c8c8;
+      --btn-delete-image: #979797;
+      --status-good-color: #bebebe;
+      --status-good-color-glow: #e6e6e6;
+      --border-color-invalid: #979797;
+      --box-shadow-color-invalid: #e3e3e3;
       --tab-panel-bg: var(--background-color-light);
       --tab-hover-color: var(--background-color-secondary);
       --tab-list-text: white;
@@ -51,8 +51,8 @@
       --switch-bg-color: var(--background-color-secondary);
       --btn-base-color: var(--background-color-light);
       --btn-base-color-hover: var(--background-color-secondary);
-      --destructive-color: #a292a3;
-      --slider-color: #c5c9c5;
+      --destructive-color: #979797;
+      --slider-color: #c8c8c8;
       --slider-mark-color: var(--slider-color);
       --switch-bg-active-color: var(--accent-color);
       --console-icon-button-bg-color: var(--btn-base-color);
@@ -83,35 +83,35 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root :root,
     :root [data-theme]:root {
-      --accent-color-dim: #cbcb0d;
-      --accent-color: #c5c9c5;
-      --accent-color-bright: #f3f34b;
+      --accent-color-dim: #bdbdbd;
+      --accent-color: #c8c8c8;
+      --accent-color-bright: #e7e7e7;
       --accent-color-hover: var(--accent-color-bright);
-      --root-bg-color: #181616;
-      --background-color: #181616;
-      --background-color-light: #262424;
-      --background-color-secondary: #181616;
-      --text-color: #c5c9c5;
-      --text-color-secondary: #625e5a;
-      --subtext-color: #c5c9c5;
-      --subtext-color-bright: #625e5a;
-      --border-color: #282727;
-      --border-color-light: #393836;
-      --tab-color: #c5c9c5;
-      --tab-list-bg: #c5c9c5;
-      --btn-delete-image: #a292a3;
-      --status-good-color: #c8c093;
-      --status-good-color-glow: #f3f345;
-      --border-color-invalid: #a292a3;
-      --box-shadow-color-invalid: #f2f229;
+      --root-bg-color: #161616;
+      --background-color: #161616;
+      --background-color-light: #242424;
+      --background-color-secondary: #161616;
+      --text-color: #c8c8c8;
+      --text-color-secondary: #5f5f5f;
+      --subtext-color: #c8c8c8;
+      --subtext-color-bright: #5f5f5f;
+      --border-color: #272727;
+      --border-color-light: #383838;
+      --tab-color: #c8c8c8;
+      --tab-list-bg: #c8c8c8;
+      --btn-delete-image: #979797;
+      --status-good-color: #bebebe;
+      --status-good-color-glow: #e6e6e6;
+      --border-color-invalid: #979797;
+      --box-shadow-color-invalid: #e3e3e3;
       --tab-panel-bg: var(--background-color-light);
       --tab-hover-color: var(--background-color-secondary);
       --tab-list-text: white;
@@ -119,8 +119,8 @@
       --switch-bg-color: var(--background-color-secondary);
       --btn-base-color: var(--background-color-light);
       --btn-base-color-hover: var(--background-color-secondary);
-      --destructive-color: #a292a3;
-      --slider-color: #c5c9c5;
+      --destructive-color: #979797;
+      --slider-color: #c8c8c8;
       --slider-mark-color: var(--slider-color);
       --switch-bg-active-color: var(--accent-color);
       --console-icon-button-bg-color: var(--btn-base-color);

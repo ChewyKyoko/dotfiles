@@ -1,9 +1,8 @@
 import QtQuick
-import QtQuick.Layouts
 import qs.theme
 
-// Omarchy PanelSlider adapted: square track/fill/knob (sharp corners per
-// local style). Left-drag moves; right-click is a secondary action.
+// Material 3 slider: pill track with active fill and vertical handle bar / knob.
+// Strictly monochrome Theme tokens. Left-drag moves; right-click is secondary.
 Item {
   id: root
 
@@ -24,7 +23,7 @@ Item {
 
   readonly property real range: Math.max(0.0001, maximum - minimum)
   readonly property real progress: Math.max(0, Math.min(1, (liveValue - minimum) / range))
-  readonly property int knobSize: 16
+  readonly property int handleWidth: dragging ? 2 : 4
 
   onValueChanged: if (!dragging) liveValue = value
 
@@ -48,31 +47,49 @@ Item {
     anchors.verticalCenter: parent.verticalCenter
     anchors.left: parent.left
     anchors.right: parent.right
-    anchors.leftMargin: root.knobSize / 2
-    anchors.rightMargin: root.knobSize / 2
-    height: 6
-    radius: 3
-    color: Theme.surface_container_high
+    anchors.leftMargin: 4
+    anchors.rightMargin: 4
+    height: 12
+    radius: 6
+    color: Theme.surface_container_highest
 
+    // Active fill
     Rectangle {
-      width: parent.width * root.progress
-      height: parent.height
-      radius: 2
+      anchors.left: parent.left
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      width: Math.max(0, parent.width * root.progress - 4)
+      topLeftRadius: 6
+      bottomLeftRadius: 6
+      topRightRadius: 2
+      bottomRightRadius: 2
       color: Theme.primary
+    }
+
+    // End stop dot
+    Rectangle {
+      anchors.right: parent.right
+      anchors.rightMargin: 4
+      anchors.verticalCenter: parent.verticalCenter
+      width: 4
+      height: 4
+      radius: 2
+      color: Theme.on_surface_variant
+      visible: root.progress < 0.96
     }
   }
 
+  // M3 Expressive vertical handle
   Rectangle {
     anchors.verticalCenter: parent.verticalCenter
     x: track.x + track.width * root.progress - width / 2
-    implicitWidth: root.knobSize
-    implicitHeight: root.knobSize
-    width: root.knobSize
-    height: root.knobSize
-    radius: root.knobSize / 2
+    width: root.handleWidth
+    height: root.dragging ? 26 : 22
+    radius: width / 2
     color: Theme.primary
-    border.width: 2
-    border.color: Theme.surface_container
+
+    Behavior on width { NumberAnimation { duration: 100; easing.type: Easing.OutCubic } }
+    Behavior on height { NumberAnimation { duration: 100; easing.type: Easing.OutCubic } }
   }
 
   MouseArea {

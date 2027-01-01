@@ -42,11 +42,11 @@
     /* Scrollbar */
   }
   ._aa4d ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   ._aa4d input::placeholder,
   ._aa4d textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4d,
   ._aa4d .x1qjc9v5,
@@ -55,83 +55,83 @@
   ._aa4d .xdt5ytf,
   ._aa4d .x1iyjqo2,
   ._aa4d .xl56j7k {
-    --web-always-black: 240, 240, 3;
-    --ig-primary-icon: 240, 240, 4;
-    --web-always-white: 240, 240, 4;
-    --always-white: 240, 240, 4;
-    --overlay-alpha-80: rgba(240, 240, 3, 0.5);
-    --grey-9: 240, 240, 3;
-    --ig-primary-background: 240, 240, 1;
-    --ig-secondary-background: 173, 173, 173;
-    --ig-banner-background: 240, 240, 3;
-    --ig-highlight-background: 173, 173, 173;
-    --ig-elevated-background: 240, 240, 3;
-    --ig-elevated-highlight-background: 173, 173, 173;
+    --web-always-black: 223,223,223;
+    --ig-primary-icon: 223,223,223;
+    --web-always-white: 223,223,223;
+    --always-white: 223,223,223;
+    --overlay-alpha-80: rgba(223, 223, 223, 0.5);
+    --grey-9: 223,223,223;
+    --ig-primary-background: 223,223,223;
+    --ig-secondary-background: 173,173,173;
+    --ig-banner-background: 223,223,223;
+    --ig-highlight-background: 173,173,173;
+    --ig-elevated-background: 223,223,223;
+    --ig-elevated-highlight-background: 173,173,173;
     --ig-hover-overlay: 240, 240, 4, 0.1;
     --hover-overlay: rgba(173, 173, 173, 0.2);
-    --ig-text-on-color: 240, 240, 3;
-    --ig-badge: 240, 240, 27;
-    --ig-primary-button: 240, 240, 27;
-    --ig-primary-button-hover: rgba(240, 240, 27, 0.8);
-    --ig-secondary-button-background: 173, 173, 173;
-    --ig-secondary-button-hover: 140, 140, 140;
-    --ig-secondary-button: 240, 240, 4;
-    --ig-primary-text: 240, 240, 4;
-    --ig-secondary-text: 240, 240, 6;
-    --ig-tertiary-text: 240, 240, 6;
-    --wbloks-primary-text: #c5c9c5;
-    --ig-text-on-media: 240, 240, 4;
-    --ig-separator: 173, 173, 173;
-    --chat-admin-text-color: 240, 240, 6;
-    --ig-elevated-separator: 173, 173, 173;
-    --post-separator: 240, 240, 9;
-    --ig-stroke: 240, 240, 9;
-    --grey-2: 240, 240, 9;
-    --ig-link: 240, 240, 27;
-    --ig-error-or-destructive: 161, 161, 161;
-    --ig-success: 240, 240, 21;
-    --blue-2: 240, 240, 25;
-    --ig-close-friends-refreshed: 240, 240, 21;
-    --ig-text-input-border-hover-prism: 140, 140, 140;
-    --ig-toggle-outline-prism: 240, 240, 4;
-    --ig-toggle-background-on-prism: 240, 240, 4;
-    --ig-stroke-prism: 240, 240, 3;
-    --barcelona-logo: 240, 240, 4;
-    --ig-bubble-background: 140, 140, 140;
-    --ig-tertiary-icon: 240, 240, 27;
-    --always-dark-overlay: #c5c9c5;
-    --secondary-text: #625e5a;
-    --primary-text: #c5c9c5;
-    --primary-icon: #c5c9c5;
-    --primary-button-text: #181616 !important;
-    --primary-button: #c5c9c5 !important;
-    --mwp-primary-theme-color: #c9c90d;
-    --chat-composer-button-color: #c9c90d;
-    scrollbar-color: #c5c9c5 #181616;
+    --ig-text-on-color: 223,223,223;
+    --ig-badge: 225,225,225;
+    --ig-primary-button: 225,225,225;
+    --ig-primary-button-hover: rgba(225, 225, 225, 0.8);
+    --ig-secondary-button-background: 173,173,173;
+    --ig-secondary-button-hover: 140,140,140;
+    --ig-secondary-button: 223,223,223;
+    --ig-primary-text: 223,223,223;
+    --ig-secondary-text: 223,223,223;
+    --ig-tertiary-text: 223,223,223;
+    --wbloks-primary-text: #c8c8c8;
+    --ig-text-on-media: 223,223,223;
+    --ig-separator: 173,173,173;
+    --chat-admin-text-color: 223,223,223;
+    --ig-elevated-separator: 173,173,173;
+    --post-separator: 223,223,223;
+    --ig-stroke: 223,223,223;
+    --grey-2: 223,223,223;
+    --ig-link: 225,225,225;
+    --ig-error-or-destructive: 161,161,161;
+    --ig-success: 224,224,224;
+    --blue-2: 224,224,224;
+    --ig-close-friends-refreshed: 224,224,224;
+    --ig-text-input-border-hover-prism: 140,140,140;
+    --ig-toggle-outline-prism: 223,223,223;
+    --ig-toggle-background-on-prism: 223,223,223;
+    --ig-stroke-prism: 223,223,223;
+    --barcelona-logo: 223,223,223;
+    --ig-bubble-background: 140,140,140;
+    --ig-tertiary-icon: 225,225,225;
+    --always-dark-overlay: #c8c8c8;
+    --secondary-text: #5f5f5f;
+    --primary-text: #c8c8c8;
+    --primary-icon: #c8c8c8;
+    --primary-button-text: #161616 !important;
+    --primary-button: #c8c8c8 !important;
+    --mwp-primary-theme-color: #bbbbbb;
+    --chat-composer-button-color: #bbbbbb;
+    scrollbar-color: #c8c8c8 #161616;
   }
   ._aa4d #splash-screen {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d .x1xgvd2v {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d .x1xgvd2v[style="transform: translateX(0px);"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d .x1zvrr1 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d svg[aria-label="Loading..."] {
-    stroke: #c5c9c5;
+    stroke: #c8c8c8;
   }
   ._aa4d .x5qyhuo {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d ._ac3p {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d .x9bdzbf {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d button:has(canvas + span > img[alt$="'s profile picture"]) canvas {
     display: none;
@@ -141,84 +141,84 @@
     outline-offset: 0.15rem;
   }
   ._aa4d button:has(canvas + span > img[alt$="'s profile picture"])[aria-label^="Story by"][aria-label$="not seen"] span {
-    outline-color: #c5c9c5;
+    outline-color: #c8c8c8;
     outline-width: 0.2rem;
   }
   ._aa4d button:has(canvas + span > img[alt$="'s profile picture"])[aria-label^="Story by"]:not([aria-label$="not seen"]) span {
-    outline-color: #393836;
+    outline-color: #383838;
     outline-width: 0.075rem;
   }
   ._aa4d ._aggc {
-    background-color: #181616;
-    border-color: #262424 !important;
+    background-color: #161616;
+    border-color: #242424 !important;
     border-radius: var(--modal-border-radius);
-    box-shadow: 0 3px 5px -1px rgba(240, 240, 3, 0.8);
+    box-shadow: 0 3px 5px -1px rgba(223, 223, 223, 0.8);
     box-sizing: border-box;
   }
   ._aa4d ._aatc ._aasi,
   ._aa4d ._ae1i,
   ._aa4d ._aggc textarea.xvbhtw8 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d svg[aria-label="Unlike"],
   ._aa4d svg[aria-label="Verified"] {
-    fill: #c5c9c5 !important;
+    fill: #c8c8c8 !important;
   }
   ._aa4d svg[aria-label="Next"],
   ._aa4d svg[aria-label="Go back"],
   ._aa4d svg[aria-label="Close"] {
-    fill: #c5c9c5 !important;
+    fill: #c8c8c8 !important;
   }
   ._aa4d ._aa1q._aa1q {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d .x879a55,
   ._aa4d .x7ywyr2:not( [style*="background-color: rgb(var(--ig-highlight-background))"]) {
     background-color: var(--surface1) !important;
   }
   ._aa4d .xzloghq {
-    background-color: #262424;
-    color: #c5c9c5 !important;
+    background-color: #242424;
+    color: #c8c8c8 !important;
   }
   ._aa4d .xzloghq:hover {
-    color: #181616 !important;
-    background-color: #c5c9c5 !important;
+    color: #161616 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d .xk5f4mz {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d .xk5f4mz:hover {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   ._aa4d .x3nfvp2 {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d .x3nfvp2:hover {
-    color: #181616;
+    color: #161616;
   }
   ._aa4d .xq3z1fi {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d .x1r7x56h {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   ._aa4d .x100vrsf {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4d .x1psfjxj {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d span[data-bloks-name="bk.components.TextSpan"] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d .xs7f9wi {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d .x1d72o {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4d ._ab37 {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4d [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'],
   ._aa4d ._9zkj,
@@ -520,38 +520,38 @@
   }
   ._aa4d [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: 0px -97px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: 0 -97px;
   }
   ._aa4d [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: -49px -97px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: -49px -97px;
   }
   ._aa4d [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: -49px 0px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: -49px 0;
   }
   ._aa4d ._aaqh {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4d .xzloghq,
   ._aa4d ._acas:not(._acao),
   ._aa4d .xzloghq svg,
   ._aa4d ._acas:not(._acao) svg {
-    color: #181616;
-    fill: #181616;
+    color: #161616;
+    fill: #161616;
   }
   ._aa4d ._acas:not(._acao):hover {
-    background-color: #262424 !important;
-    color: #c5c9c5 !important;
+    background-color: #242424 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d .x1gjpkn9,
   ._aa4d ._acat,
@@ -565,30 +565,30 @@
   a._aa4d .x1gjpkn9:visited,
   a._aa4d ._acat:visited,
   a._aa4d ._acap:visited {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4d div:has(> .x1mu97ne) {
-    background-color: #181616;
-    border-color: #262424;
-    box-shadow: 0 10px 35px 2px rgba(240, 240, 3, 0.3);
+    background-color: #161616;
+    border-color: #242424;
+    box-shadow: 0 10px 35px 2px rgba(223, 223, 223, 0.3);
   }
   ._aa4d .x7r02ix[role="dialog"] {
-    box-shadow: 0 5px 10px 0 rgba(240, 240, 3, 0.5);
+    box-shadow: 0 5px 10px 0 rgba(223, 223, 223, 0.5);
   }
   ._aa4d ._ab81 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d ._ab85,
   ._aa4d ._ab6i,
   ._aa4d ._ab85 .xvbhtw8,
   ._aa4d ._aav4 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d ._abmp {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Collection"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d div[data-bloks-name="bk.components.Flexbox"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"] {
@@ -602,7 +602,7 @@
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(0\, 0\, 0)"],
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(255\, 255\, 255)"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"],
@@ -619,7 +619,7 @@
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 12px"][style*="background: rgb(0\, 149\, 246)"],
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(0\, 149\, 246)"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(0\, 149\, 246)"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"][style*="background: rgb(219\, 219\, 219)"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"][style*="background: rgb(219\, 219\, 219)"],
@@ -645,7 +645,7 @@
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 12px"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(255\, 255\, 255)"] {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   ._aa4d div[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(38\, 38\, 38)"],
   ._aa4d .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(38\, 38\, 38)"] {
@@ -659,26 +659,26 @@
   ._aa4d span[data-bloks-name="bk.components.Text"][style*="color: rgb(0\, 55\, 107)"],
   ._aa4d span[data-bloks-name="bk.components.TextSpan"][style*="color: rgb(38\, 38\, 38)"],
   ._aa4d span[data-bloks-name="bk.components.Text"][style*="color: rgb(38\, 38\, 38)"] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d span[data-bloks-name="bk.components.TextSpan"][style*="color: rgb(142\, 142\, 142)"],
   ._aa4d span[data-bloks-name="bk.components.Text"][style*="color: rgb(142\, 142\, 142)"] {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4d .leaflet-popup-content-wrapper,
   ._aa4d .leaflet-popup-tip {
-    background-color: #181616;
-    box-shadow: 0 5px 15px rgba(240, 240, 3, 0.6);
+    background-color: #161616;
+    box-shadow: 0 5px 15px rgba(223, 223, 223, 0.6);
   }
   ._aa4d .leaflet-popup-content-wrapper *,
   ._aa4d .leaflet-popup-tip * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4d ::-webkit-scrollbar {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d ::-webkit-scrollbar-thumb {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
     border-radius: 10px;
   }
   ._aa4c {
@@ -713,11 +713,11 @@
     /* Scrollbar */
   }
   ._aa4c ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   ._aa4c input::placeholder,
   ._aa4c textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4c,
   ._aa4c .x1qjc9v5,
@@ -726,83 +726,83 @@
   ._aa4c .xdt5ytf,
   ._aa4c .x1iyjqo2,
   ._aa4c .xl56j7k {
-    --web-always-black: 240, 240, 4;
-    --ig-primary-icon: 240, 240, 4;
-    --web-always-white: 240, 240, 3;
-    --always-white: 240, 240, 3;
-    --overlay-alpha-80: rgba(240, 240, 4, 0.5);
-    --grey-9: 240, 240, 3;
-    --ig-primary-background: 240, 240, 1;
-    --ig-secondary-background: 173, 173, 173;
-    --ig-banner-background: 240, 240, 3;
-    --ig-highlight-background: 173, 173, 173;
-    --ig-elevated-background: 240, 240, 3;
-    --ig-elevated-highlight-background: 173, 173, 173;
+    --web-always-black: 223,223,223;
+    --ig-primary-icon: 223,223,223;
+    --web-always-white: 223,223,223;
+    --always-white: 223,223,223;
+    --overlay-alpha-80: rgba(223, 223, 223, 0.5);
+    --grey-9: 223,223,223;
+    --ig-primary-background: 223,223,223;
+    --ig-secondary-background: 173,173,173;
+    --ig-banner-background: 223,223,223;
+    --ig-highlight-background: 173,173,173;
+    --ig-elevated-background: 223,223,223;
+    --ig-elevated-highlight-background: 173,173,173;
     --ig-hover-overlay: 240, 240, 4, 0.1;
     --hover-overlay: rgba(173, 173, 173, 0.2);
-    --ig-text-on-color: 240, 240, 3;
-    --ig-badge: 240, 240, 27;
-    --ig-primary-button: 240, 240, 27;
-    --ig-primary-button-hover: rgba(240, 240, 27, 0.8);
-    --ig-secondary-button-background: 173, 173, 173;
-    --ig-secondary-button-hover: 140, 140, 140;
-    --ig-secondary-button: 240, 240, 4;
-    --ig-primary-text: 240, 240, 4;
-    --ig-secondary-text: 240, 240, 6;
-    --ig-tertiary-text: 240, 240, 6;
-    --wbloks-primary-text: #c5c9c5;
-    --ig-text-on-media: 240, 240, 4;
-    --ig-separator: 173, 173, 173;
-    --chat-admin-text-color: 240, 240, 6;
-    --ig-elevated-separator: 173, 173, 173;
-    --post-separator: 240, 240, 9;
-    --ig-stroke: 240, 240, 9;
-    --grey-2: 240, 240, 9;
-    --ig-link: 240, 240, 27;
-    --ig-error-or-destructive: 161, 161, 161;
-    --ig-success: 240, 240, 21;
-    --blue-2: 240, 240, 25;
-    --ig-close-friends-refreshed: 240, 240, 21;
-    --ig-text-input-border-hover-prism: 140, 140, 140;
-    --ig-toggle-outline-prism: 240, 240, 4;
-    --ig-toggle-background-on-prism: 240, 240, 4;
-    --ig-stroke-prism: 240, 240, 3;
-    --barcelona-logo: 240, 240, 4;
-    --ig-bubble-background: 140, 140, 140;
-    --ig-tertiary-icon: 240, 240, 27;
-    --always-dark-overlay: #c5c9c5;
-    --secondary-text: #625e5a;
-    --primary-text: #c5c9c5;
-    --primary-icon: #c5c9c5;
-    --primary-button-text: #181616 !important;
-    --primary-button: #c5c9c5 !important;
-    --mwp-primary-theme-color: #c9c90d;
-    --chat-composer-button-color: #c9c90d;
-    scrollbar-color: #c5c9c5 #181616;
+    --ig-text-on-color: 223,223,223;
+    --ig-badge: 225,225,225;
+    --ig-primary-button: 225,225,225;
+    --ig-primary-button-hover: rgba(225, 225, 225, 0.8);
+    --ig-secondary-button-background: 173,173,173;
+    --ig-secondary-button-hover: 140,140,140;
+    --ig-secondary-button: 223,223,223;
+    --ig-primary-text: 223,223,223;
+    --ig-secondary-text: 223,223,223;
+    --ig-tertiary-text: 223,223,223;
+    --wbloks-primary-text: #c8c8c8;
+    --ig-text-on-media: 223,223,223;
+    --ig-separator: 173,173,173;
+    --chat-admin-text-color: 223,223,223;
+    --ig-elevated-separator: 173,173,173;
+    --post-separator: 223,223,223;
+    --ig-stroke: 223,223,223;
+    --grey-2: 223,223,223;
+    --ig-link: 225,225,225;
+    --ig-error-or-destructive: 161,161,161;
+    --ig-success: 224,224,224;
+    --blue-2: 224,224,224;
+    --ig-close-friends-refreshed: 224,224,224;
+    --ig-text-input-border-hover-prism: 140,140,140;
+    --ig-toggle-outline-prism: 223,223,223;
+    --ig-toggle-background-on-prism: 223,223,223;
+    --ig-stroke-prism: 223,223,223;
+    --barcelona-logo: 223,223,223;
+    --ig-bubble-background: 140,140,140;
+    --ig-tertiary-icon: 225,225,225;
+    --always-dark-overlay: #c8c8c8;
+    --secondary-text: #5f5f5f;
+    --primary-text: #c8c8c8;
+    --primary-icon: #c8c8c8;
+    --primary-button-text: #161616 !important;
+    --primary-button: #c8c8c8 !important;
+    --mwp-primary-theme-color: #bbbbbb;
+    --chat-composer-button-color: #bbbbbb;
+    scrollbar-color: #c8c8c8 #161616;
   }
   ._aa4c #splash-screen {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c .x1xgvd2v {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c .x1xgvd2v[style="transform: translateX(0px);"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c .x1zvrr1 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c svg[aria-label="Loading..."] {
-    stroke: #c5c9c5;
+    stroke: #c8c8c8;
   }
   ._aa4c .x5qyhuo {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c ._ac3p {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c .x9bdzbf {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c button:has(canvas + span > img[alt$="'s profile picture"]) canvas {
     display: none;
@@ -812,84 +812,84 @@
     outline-offset: 0.15rem;
   }
   ._aa4c button:has(canvas + span > img[alt$="'s profile picture"])[aria-label^="Story by"][aria-label$="not seen"] span {
-    outline-color: #c5c9c5;
+    outline-color: #c8c8c8;
     outline-width: 0.2rem;
   }
   ._aa4c button:has(canvas + span > img[alt$="'s profile picture"])[aria-label^="Story by"]:not([aria-label$="not seen"]) span {
-    outline-color: #393836;
+    outline-color: #383838;
     outline-width: 0.075rem;
   }
   ._aa4c ._aggc {
-    background-color: #181616;
-    border-color: #262424 !important;
+    background-color: #161616;
+    border-color: #242424 !important;
     border-radius: var(--modal-border-radius);
-    box-shadow: 0 3px 5px -1px rgba(240, 240, 4, 0.8);
+    box-shadow: 0 3px 5px -1px rgba(223, 223, 223, 0.8);
     box-sizing: border-box;
   }
   ._aa4c ._aatc ._aasi,
   ._aa4c ._ae1i,
   ._aa4c ._aggc textarea.xvbhtw8 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c svg[aria-label="Unlike"],
   ._aa4c svg[aria-label="Verified"] {
-    fill: #c5c9c5 !important;
+    fill: #c8c8c8 !important;
   }
   ._aa4c svg[aria-label="Next"],
   ._aa4c svg[aria-label="Go back"],
   ._aa4c svg[aria-label="Close"] {
-    fill: #c5c9c5 !important;
+    fill: #c8c8c8 !important;
   }
   ._aa4c ._aa1q._aa1q {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c .x879a55,
   ._aa4c .x7ywyr2:not( [style*="background-color: rgb(var(--ig-highlight-background))"]) {
     background-color: var(--surface1) !important;
   }
   ._aa4c .xzloghq {
-    background-color: #262424;
-    color: #c5c9c5 !important;
+    background-color: #242424;
+    color: #c8c8c8 !important;
   }
   ._aa4c .xzloghq:hover {
-    color: #181616 !important;
-    background-color: #c5c9c5 !important;
+    color: #161616 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c .xk5f4mz {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c .xk5f4mz:hover {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   ._aa4c .x3nfvp2 {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c .x3nfvp2:hover {
-    color: #181616;
+    color: #161616;
   }
   ._aa4c .xq3z1fi {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c .x1r7x56h {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
   }
   ._aa4c .x100vrsf {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4c .x1psfjxj {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c span[data-bloks-name="bk.components.TextSpan"] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c .xs7f9wi {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c .x1d72o {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4c ._ab37 {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4c [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'],
   ._aa4c ._9zkj,
@@ -1191,38 +1191,38 @@
   }
   ._aa4c [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: 0px -97px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: 0 -97px;
   }
   ._aa4c [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: -49px -97px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: -49px -97px;
   }
   ._aa4c [style*='background-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png")'][style*="background-position: -49px 0px"] {
     filter: none;
-    background: #c5c9c5 !important;
-    background: radial-gradient(circle at 30% 107%, #c8c093 0%, #c8c093 5%, #c8c093 45%, #c5c9c5 60%, #c5c9c5 90%) !important;
+    background: #c8c8c8 !important;
+    background: radial-gradient(circle at 30% 107%, #bebebe 0%, #bebebe 5%, #bebebe 45%, #c8c8c8 60%, #c8c8c8 90%) !important;
     mask-image: url("https://static.cdninstagram.com/rsrc.php/v3/y4/r/ewSyA8IItw_.png");
     mask-position: -49px 0;
   }
   ._aa4c ._aaqh {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4c .xzloghq,
   ._aa4c ._acas:not(._acao),
   ._aa4c .xzloghq svg,
   ._aa4c ._acas:not(._acao) svg {
-    color: #181616;
-    fill: #181616;
+    color: #161616;
+    fill: #161616;
   }
   ._aa4c ._acas:not(._acao):hover {
-    background-color: #262424 !important;
-    color: #c5c9c5 !important;
+    background-color: #242424 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c .x1gjpkn9,
   ._aa4c ._acat,
@@ -1236,30 +1236,30 @@
   a._aa4c .x1gjpkn9:visited,
   a._aa4c ._acat:visited,
   a._aa4c ._acap:visited {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4c div:has(> .x1mu97ne) {
-    background-color: #181616;
-    border-color: #262424;
-    box-shadow: 0 10px 35px 2px rgba(240, 240, 4, 0.3);
+    background-color: #161616;
+    border-color: #242424;
+    box-shadow: 0 10px 35px 2px rgba(223, 223, 223, 0.3);
   }
   ._aa4c .x7r02ix[role="dialog"] {
-    box-shadow: 0 5px 10px 0 rgba(240, 240, 4, 0.5);
+    box-shadow: 0 5px 10px 0 rgba(223, 223, 223, 0.5);
   }
   ._aa4c ._ab81 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c ._ab85,
   ._aa4c ._ab6i,
   ._aa4c ._ab85 .xvbhtw8,
   ._aa4c ._aav4 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c ._abmp {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Collection"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c div[data-bloks-name="bk.components.Flexbox"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"] {
@@ -1273,7 +1273,7 @@
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(0\, 0\, 0)"],
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(255\, 255\, 255)"] {
-    background-color: #181616 !important;
+    background-color: #161616 !important;
   }
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"],
@@ -1290,7 +1290,7 @@
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 12px"][style*="background: rgb(0\, 149\, 246)"],
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(0\, 149\, 246)"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(0\, 149\, 246)"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"][style*="background: rgb(219\, 219\, 219)"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 10.5px"][style*="background: rgb(219\, 219\, 219)"],
@@ -1316,7 +1316,7 @@
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 12px"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(255\, 255\, 255)"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="border-radius: 4px"][style*="background: rgb(255\, 255\, 255)"] {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   ._aa4c div[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(38\, 38\, 38)"],
   ._aa4c .wbloks_1[data-bloks-name="bk.components.Flexbox"][style*="background: rgb(38\, 38\, 38)"] {
@@ -1330,26 +1330,26 @@
   ._aa4c span[data-bloks-name="bk.components.Text"][style*="color: rgb(0\, 55\, 107)"],
   ._aa4c span[data-bloks-name="bk.components.TextSpan"][style*="color: rgb(38\, 38\, 38)"],
   ._aa4c span[data-bloks-name="bk.components.Text"][style*="color: rgb(38\, 38\, 38)"] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c span[data-bloks-name="bk.components.TextSpan"][style*="color: rgb(142\, 142\, 142)"],
   ._aa4c span[data-bloks-name="bk.components.Text"][style*="color: rgb(142\, 142\, 142)"] {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4c .leaflet-popup-content-wrapper,
   ._aa4c .leaflet-popup-tip {
-    background-color: #181616;
-    box-shadow: 0 5px 15px rgba(240, 240, 4, 0.6);
+    background-color: #161616;
+    box-shadow: 0 5px 15px rgba(223, 223, 223, 0.6);
   }
   ._aa4c .leaflet-popup-content-wrapper *,
   ._aa4c .leaflet-popup-tip * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   ._aa4c ::-webkit-scrollbar {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c ::-webkit-scrollbar-thumb {
-    background-color: #c5c9c5;
+    background-color: #c8c8c8;
     border-radius: 10px;
   }
 }
@@ -1366,56 +1366,56 @@
     /* explicit music icon in notes */
   }
   ._aa4d .x11jlvup {
-    --chat-outgoing-message-bubble-background-color: rgba(240, 240, 25, 0.8);
+    --chat-outgoing-message-bubble-background-color: rgba(224, 224, 224, 0.8);
   }
   ._aa4d .x1n2onr6 {
-    --chat-incoming-message-bubble-background-color: #262424;
+    --chat-incoming-message-bubble-background-color: #242424;
   }
   ._aa4d .xnz67gz {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d .xyk4ms5 {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   ._aa4d .xvbhtw8 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4d .x186z157,
   ._aa4d .xk50ysn,
   ._aa4d .xi81zsa {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4d .xk5f4mz {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4d .x1i10hfl:hover {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4d .x1bvjpef {
-    color: #181616;
+    color: #161616;
   }
   ._aa4d .x1bvjpef:hover {
-    color: #f2f233;
+    color: #e4e4e4;
   }
   ._aa4d .xsnw5ke,
   ._aa4d .x3zg9eu::after {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   ._aa4d .x103n6ev,
   ._aa4d .xzxgvzf {
-    background-image: linear-gradient(-90deg, rgba(173, 173, 173, 0.3), #262424);
+    background-image: linear-gradient(-90deg, rgba(173, 173, 173, 0.3), #242424);
   }
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"],
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Pause"],
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="timer"],
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="slider"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[style*="clip-path"] div.x5yr21d.xh8yej3.x1bhxuv2 {
-    background-color: #625e5a !important;
+    background-color: #5f5f5f !important;
   }
   ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"]:hover {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] {
     background-color: var(--mwp-primary-theme-color) !important;
@@ -1424,23 +1424,23 @@
   ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Pause"],
   ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="slider"],
   ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="timer"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"]:hover {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[role="slider"] {
     opacity: 1 !important;
-    background-color: #e6e60f !important;
+    background-color: #d6d6d6 !important;
   }
   ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Play"],
   ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Pause"],
   ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[role="timer"],
   ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Stop recording"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4d .x1cp0k07 {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4c {
     /* Chat background */
@@ -1454,56 +1454,56 @@
     /* explicit music icon in notes */
   }
   ._aa4c .x11jlvup {
-    --chat-outgoing-message-bubble-background-color: rgba(240, 240, 25, 0.8);
+    --chat-outgoing-message-bubble-background-color: rgba(224, 224, 224, 0.8);
   }
   ._aa4c .x1n2onr6 {
-    --chat-incoming-message-bubble-background-color: #262424;
+    --chat-incoming-message-bubble-background-color: #242424;
   }
   ._aa4c .xnz67gz {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c .xyk4ms5 {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   ._aa4c .xvbhtw8 {
-    background-color: #181616;
+    background-color: #161616;
   }
   ._aa4c .x186z157,
   ._aa4c .xk50ysn,
   ._aa4c .xi81zsa {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   ._aa4c .xk5f4mz {
-    background-color: #262424;
+    background-color: #242424;
   }
   ._aa4c .x1i10hfl:hover {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   ._aa4c .x1bvjpef {
-    color: #181616;
+    color: #161616;
   }
   ._aa4c .x1bvjpef:hover {
-    color: #f2f233;
+    color: #e4e4e4;
   }
   ._aa4c .xsnw5ke,
   ._aa4c .x3zg9eu::after {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   ._aa4c .x103n6ev,
   ._aa4c .xzxgvzf {
-    background-image: linear-gradient(-90deg, rgba(173, 173, 173, 0.3), #262424);
+    background-image: linear-gradient(-90deg, rgba(173, 173, 173, 0.3), #242424);
   }
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"],
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Pause"],
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="timer"],
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="slider"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[style*="clip-path"] div.x5yr21d.xh8yej3.x1bhxuv2 {
-    background-color: #625e5a !important;
+    background-color: #5f5f5f !important;
   }
   ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"]:hover {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] {
     background-color: var(--mwp-primary-theme-color) !important;
@@ -1512,22 +1512,22 @@
   ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Pause"],
   ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="slider"],
   ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="timer"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"]:hover {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[role="slider"] {
     opacity: 1 !important;
-    background-color: #e6e60f !important;
+    background-color: #d6d6d6 !important;
   }
   ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Play"],
   ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Pause"],
   ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[role="timer"],
   ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Stop recording"] {
-    background-color: #c5c9c5 !important;
+    background-color: #c8c8c8 !important;
   }
   ._aa4c .x1cp0k07 {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
 }

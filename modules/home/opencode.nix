@@ -24,6 +24,7 @@ in
 
 			# Behavioral rules
 			- Be concise and direct. No fluff or filler words.
+			- HARD RULE (forced, no exceptions): never output em dashes (U+2014) or en dashes (U+2013) in replies or in any text you write, in every session. Use commas, colons, parentheses, periods, or hyphens instead.
 			- Prefer editing existing code over rewriting from scratch.
 			- Always explain what you changed and why, briefly.
 			- If unsure, ask before making large changes.

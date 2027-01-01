@@ -1,4 +1,4 @@
-{ config, pkgs, lib, ... }:
+{ pkgs, lib, ... }:
 {
 	programs.uwsm = {
 		enable = true;
@@ -13,7 +13,7 @@
 	};
 
 	# Tell the upstream mango module not to create a plain desktop entry
-	# (UWSM generates "Mango (UWSM)" — we only want that one)
+	# (UWSM generates "Mango (UWSM)" - we only want that one)
 	programs.mango.enable = true;
 	programs.mango.addLoginEntry = false;
 	programs.mango.package = pkgs.mango.overrideAttrs (old: {
@@ -67,8 +67,8 @@
 				name = "Mononoki Nerd Font";
 			};
 			sansSerif = {
-				package = pkgs.inter;
-				name = "Inter";
+				package = pkgs.nerd-fonts.mononoki;
+				name = "Mononoki Nerd Font";
 			};
 			sizes = {
 				applications = 14;
@@ -104,13 +104,8 @@
 		source = "${pkgs.gpu-screen-recorder}/bin/.wrapped/gpu-screen-recorder";
 	};
 
-	# Quickshell needs qtmultimedia/qt5compat for rendering.
-	environment.systemPackages = [
-		pkgs.kdePackages.qtmultimedia
-		pkgs.kdePackages.qt5compat
-	];
-
 	fonts.packages = with pkgs; [
+		roboto
 		noto-fonts
 		noto-fonts-cjk-sans
 		noto-fonts-color-emoji

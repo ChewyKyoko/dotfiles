@@ -12,5 +12,7 @@
 
 	networking.hostName = "RoundBox";
 
+	services.power-profiles-daemon.enable = true;
+
 	zramSwap.memoryPercent = 25;
 }

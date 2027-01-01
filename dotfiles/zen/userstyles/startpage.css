@@ -16,96 +16,96 @@
       /* fonts */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root body {
-      --sx-accent: #c5c9c5;
-      --sx-background: #181616;
-      --sx-border: #262424;
-      --sx-tabLinkHover: #8ea4a2;
-      --sx-foreground: #c5c9c5;
-      --sx-foregroundAlt: #c5c9c5;
-      --sx-foregroundEmphasis: #fbfb2c;
-      --sx-popupBackground: #262424;
-      --sx-popupForeground: #c5c9c5;
-      --sx-popupForegroundEm: #c5c9c5;
-      --sx-popupUrl: #c5c9c5;
-      --sx-buttonHighlight: #c5c9c5;
-      --sx-loadingBars: #181616;
-      --sx-darkIcons: #181616;
-      --sx-arrowButtonBackground: #c5c9c5;
-      --sx-arrowButtonForeground: #c5c9c5;
+      --sx-accent: #c8c8c8;
+      --sx-background: #161616;
+      --sx-border: #242424;
+      --sx-tabLinkHover: #9f9f9f;
+      --sx-foreground: #c8c8c8;
+      --sx-foregroundAlt: #c8c8c8;
+      --sx-foregroundEmphasis: #ececec;
+      --sx-popupBackground: #242424;
+      --sx-popupForeground: #c8c8c8;
+      --sx-popupForegroundEm: #c8c8c8;
+      --sx-popupUrl: #c8c8c8;
+      --sx-buttonHighlight: #c8c8c8;
+      --sx-loadingBars: #161616;
+      --sx-darkIcons: #161616;
+      --sx-arrowButtonBackground: #c8c8c8;
+      --sx-arrowButtonForeground: #c8c8c8;
     }
     :root .css-nguon6 button {
-      color: #c5c9c5;
-      border-color: #c5c9c5;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root .css-fg9wif,
     :root .header,
     :root .wp-qi-sb__result,
     :root .linkHover,
     :root .footer__container {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root body {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root body,
     :root .layout-web,
     :root .layout-web__body,
     :root .ex-qi-kp:not(.ex-qi-kp--light, .ex-qi-kp--night, .ex-qi-kp--air) .sx-kp-infobox-wrap .sx-infobox tr:not(.sx-heading-row) > *,
     :root .w-gl {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .wp-qi-sb__result {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
     :root .wp-qi-sb__top-square-img {
-      border-bottom-color: #181616 !important;
+      border-bottom-color: #161616 !important;
     }
     :root .w-gl__result-title,
     :root .inline-nav-menu__link,
     :root .wp-qi-sb__title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .w-gl__result,
     :root .search-filter-time__dropdown,
     :root .search-filter-region__dropdown,
     :root .search-filter-family__field-label,
     :root .wp-qi-sb__extract {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .w-gl__result-url {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .wp-qi-sb__expand-text,
     :root .inline-nav-menu__link__active,
     :root .inline-nav-menu__link:hover {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .inline-nav-menu__link__active,
     :root .inline-nav-menu__link__post-link:hover {
-      border-bottom-color: #c8c093 !important;
+      border-bottom-color: #bebebe !important;
     }
     :root .pagination .num--active {
-      background: #a292a3 !important;
-      border-color: #a292a3 !important;
+      background: #979797 !important;
+      border-color: #979797 !important;
     }
     :root .pagination__num:hover,
     :root .pagination__next-prev-button:hover {
-      background: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
+      background: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
     }
     :root header {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .w-gl__result-title:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -114,96 +114,96 @@
       /* fonts */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root body {
-      --sx-accent: #c5c9c5;
-      --sx-background: #181616;
-      --sx-border: #262424;
-      --sx-tabLinkHover: #8ea4a2;
-      --sx-foreground: #c5c9c5;
-      --sx-foregroundAlt: #c5c9c5;
-      --sx-foregroundEmphasis: #fbfb2c;
-      --sx-popupBackground: #262424;
-      --sx-popupForeground: #c5c9c5;
-      --sx-popupForegroundEm: #c5c9c5;
-      --sx-popupUrl: #c5c9c5;
-      --sx-buttonHighlight: #c5c9c5;
-      --sx-loadingBars: #181616;
-      --sx-darkIcons: #181616;
-      --sx-arrowButtonBackground: #c5c9c5;
-      --sx-arrowButtonForeground: #c5c9c5;
+      --sx-accent: #c8c8c8;
+      --sx-background: #161616;
+      --sx-border: #242424;
+      --sx-tabLinkHover: #9f9f9f;
+      --sx-foreground: #c8c8c8;
+      --sx-foregroundAlt: #c8c8c8;
+      --sx-foregroundEmphasis: #ececec;
+      --sx-popupBackground: #242424;
+      --sx-popupForeground: #c8c8c8;
+      --sx-popupForegroundEm: #c8c8c8;
+      --sx-popupUrl: #c8c8c8;
+      --sx-buttonHighlight: #c8c8c8;
+      --sx-loadingBars: #161616;
+      --sx-darkIcons: #161616;
+      --sx-arrowButtonBackground: #c8c8c8;
+      --sx-arrowButtonForeground: #c8c8c8;
     }
     :root .css-nguon6 button {
-      color: #c5c9c5;
-      border-color: #c5c9c5;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root .css-fg9wif,
     :root .header,
     :root .wp-qi-sb__result,
     :root .linkHover,
     :root .footer__container {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root body {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root body,
     :root .layout-web,
     :root .layout-web__body,
     :root .ex-qi-kp:not(.ex-qi-kp--light, .ex-qi-kp--night, .ex-qi-kp--air) .sx-kp-infobox-wrap .sx-infobox tr:not(.sx-heading-row) > *,
     :root .w-gl {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .wp-qi-sb__result {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
     :root .wp-qi-sb__top-square-img {
-      border-bottom-color: #181616 !important;
+      border-bottom-color: #161616 !important;
     }
     :root .w-gl__result-title,
     :root .inline-nav-menu__link,
     :root .wp-qi-sb__title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .w-gl__result,
     :root .search-filter-time__dropdown,
     :root .search-filter-region__dropdown,
     :root .search-filter-family__field-label,
     :root .wp-qi-sb__extract {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .w-gl__result-url {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .wp-qi-sb__expand-text,
     :root .inline-nav-menu__link__active,
     :root .inline-nav-menu__link:hover {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .inline-nav-menu__link__active,
     :root .inline-nav-menu__link__post-link:hover {
-      border-bottom-color: #c8c093 !important;
+      border-bottom-color: #bebebe !important;
     }
     :root .pagination .num--active {
-      background: #a292a3 !important;
-      border-color: #a292a3 !important;
+      background: #979797 !important;
+      border-color: #979797 !important;
     }
     :root .pagination__num:hover,
     :root .pagination__next-prev-button:hover {
-      background: #c5c9c5 !important;
-      border-color: #c5c9c5 !important;
+      background: #c8c8c8 !important;
+      border-color: #c8c8c8 !important;
     }
     :root header {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .w-gl__result-title:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
   }
 }

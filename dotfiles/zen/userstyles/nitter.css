@@ -20,42 +20,42 @@
       /* twitter blue verification checkmark contrast */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      --bg_color: #181616;
-      --fg_color: #c5c9c5;
-      --fg_faded: #c5c9c5;
-      --fg_dark: #c5c9c5;
-      --fg_nav: #c5c9c5;
-      --bg_panel: #181616;
-      --bg_elements: #181616;
-      --bg_overlays: #181616;
-      --bg_hover: #181616;
-      --grey: #c5c9c5;
-      --dark_grey: #262424;
-      --darker_grey: #181616;
-      --darkest_grey: #181616;
-      --border_grey: #181616;
-      --accent: #c5c9c5;
-      --accent_light: #f3f34b;
-      --accent_dark: #cbcb0d;
-      --accent_border: #cbcb0d;
-      --play_button: #c5c9c5;
-      --play_button_hover: #c5c9c5;
-      --more_replies_dots: #cbcb0d;
-      --error_red: #a292a3;
-      --verified_blue: #c5c9c5;
-      --icon_text: #c5c9c5;
-      --tab: #c5c9c5;
-      --tab_selected: #c5c9c5;
-      --profile_stat: #c5c9c5;
-      --verified_government: #625e5a;
-      --verified_business: #c8c093;
+      --bg_color: #161616;
+      --fg_color: #c8c8c8;
+      --fg_faded: #c8c8c8;
+      --fg_dark: #c8c8c8;
+      --fg_nav: #c8c8c8;
+      --bg_panel: #161616;
+      --bg_elements: #161616;
+      --bg_overlays: #161616;
+      --bg_hover: #161616;
+      --grey: #c8c8c8;
+      --dark_grey: #242424;
+      --darker_grey: #161616;
+      --darkest_grey: #161616;
+      --border_grey: #161616;
+      --accent: #c8c8c8;
+      --accent_light: #e7e7e7;
+      --accent_dark: #bdbdbd;
+      --accent_border: #bdbdbd;
+      --play_button: #c8c8c8;
+      --play_button_hover: #c8c8c8;
+      --more_replies_dots: #bdbdbd;
+      --error_red: #979797;
+      --verified_blue: #c8c8c8;
+      --icon_text: #c8c8c8;
+      --tab: #c8c8c8;
+      --tab_selected: #c8c8c8;
+      --profile_stat: #c8c8c8;
+      --verified_government: #5f5f5f;
+      --verified_business: #bebebe;
       background-color: var(--bg_color);
       color: var(--fg_color);
       line-height: 1.3;
@@ -67,28 +67,28 @@
     :root .poll-meter.leader {
       color: var(--bg_color);
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
-      background: #181616 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
+      background: #161616 !important;
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
-      color: #c5c9c5 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
+      color: #c8c8c8 !important;
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #FF6C60;background-color:#262424;border-radius:3px 3px 3px 3px;padding:10px;"] {
-      background: #181616 !important;
-      border-color: #c5c9c5 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #8a8a8a;background-color:#242424;border-radius:3px 3px 3px 3px;padding:10px;"] {
+      background: #161616 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .error-panel {
-      color: #181616;
+      color: #161616;
     }
     :root .error-panel a {
-      color: #181616;
+      color: #161616;
       text-decoration: underline;
     }
     :root .verified-icon.blue {
-      color: #181616;
+      color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -101,42 +101,42 @@
       /* twitter blue verification checkmark contrast */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      --bg_color: #181616;
-      --fg_color: #c5c9c5;
-      --fg_faded: #c5c9c5;
-      --fg_dark: #c5c9c5;
-      --fg_nav: #c5c9c5;
-      --bg_panel: #181616;
-      --bg_elements: #181616;
-      --bg_overlays: #181616;
-      --bg_hover: #181616;
-      --grey: #c5c9c5;
-      --dark_grey: #262424;
-      --darker_grey: #181616;
-      --darkest_grey: #181616;
-      --border_grey: #181616;
-      --accent: #c5c9c5;
-      --accent_light: #f3f34b;
-      --accent_dark: #cbcb0d;
-      --accent_border: #cbcb0d;
-      --play_button: #c5c9c5;
-      --play_button_hover: #c5c9c5;
-      --more_replies_dots: #cbcb0d;
-      --error_red: #a292a3;
-      --verified_blue: #c5c9c5;
-      --icon_text: #c5c9c5;
-      --tab: #c5c9c5;
-      --tab_selected: #c5c9c5;
-      --profile_stat: #c5c9c5;
-      --verified_government: #625e5a;
-      --verified_business: #c8c093;
+      --bg_color: #161616;
+      --fg_color: #c8c8c8;
+      --fg_faded: #c8c8c8;
+      --fg_dark: #c8c8c8;
+      --fg_nav: #c8c8c8;
+      --bg_panel: #161616;
+      --bg_elements: #161616;
+      --bg_overlays: #161616;
+      --bg_hover: #161616;
+      --grey: #c8c8c8;
+      --dark_grey: #242424;
+      --darker_grey: #161616;
+      --darkest_grey: #161616;
+      --border_grey: #161616;
+      --accent: #c8c8c8;
+      --accent_light: #e7e7e7;
+      --accent_dark: #bdbdbd;
+      --accent_border: #bdbdbd;
+      --play_button: #c8c8c8;
+      --play_button_hover: #c8c8c8;
+      --more_replies_dots: #bdbdbd;
+      --error_red: #979797;
+      --verified_blue: #c8c8c8;
+      --icon_text: #c8c8c8;
+      --tab: #c8c8c8;
+      --tab_selected: #c8c8c8;
+      --profile_stat: #c8c8c8;
+      --verified_government: #5f5f5f;
+      --verified_business: #bebebe;
       background-color: var(--bg_color);
       color: var(--fg_color);
       line-height: 1.3;
@@ -148,28 +148,28 @@
     :root .poll-meter.leader {
       color: var(--bg_color);
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
-      background: #181616 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
+      background: #161616 !important;
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
-      color: #c5c9c5 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
+      color: #c8c8c8 !important;
     }
-    :root [style="background-color:#262424;color:#262424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #FF6C60;background-color:#262424;border-radius:3px 3px 3px 3px;padding:10px;"] {
-      background: #181616 !important;
-      border-color: #c5c9c5 !important;
+    :root [style="background-color:#242424;color:#242424;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #8a8a8a;background-color:#242424;border-radius:3px 3px 3px 3px;padding:10px;"] {
+      background: #161616 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .error-panel {
-      color: #181616;
+      color: #161616;
     }
     :root .error-panel a {
-      color: #181616;
+      color: #161616;
       text-decoration: underline;
     }
     :root .verified-icon.blue {
-      color: #181616;
+      color: #161616;
     }
   }
 }

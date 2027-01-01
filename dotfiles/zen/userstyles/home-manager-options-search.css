@@ -15,97 +15,97 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root header {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header nav.shortcuts li a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header nav.shortcuts li a:hover {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root #lastUpdateElement {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a,
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input,
     :root textarea,
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
-      caret-color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      caret-color: #c8c8c8;
+      border-color: #242424;
     }
     :root .progress-bar-striped {
-      background-image: linear-gradient(45deg, rgba(240, 240, 4, 0.4) 25%, transparent 25%, transparent 50%, rgba(240, 240, 4, 0.4) 50%, rgba(240, 240, 4, 0.4) 75%, transparent 75%, transparent);
-      background-color: #c5c9c5;
-      color: #181616;
+      background-image: linear-gradient(45deg, rgba(223, 223, 223, 0.4) 25%, transparent 25%, transparent 50%, rgba(223, 223, 223, 0.4) 50%, rgba(223, 223, 223, 0.4) 75%, transparent 75%, transparent);
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .form-control:focus {
-      border-color: #c5c9c5;
-      box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px #c5c9c5;
+      border-color: #c8c8c8;
+      box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px #c8c8c8;
     }
     :root .table-striped > tbody > tr:nth-of-type(2n+1) {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root table#indexedOptionsTable tr td,
     :root .table > thead > tr > th {
-      border-color: #393836 !important;
+      border-color: #383838 !important;
     }
     :root table tr.optrow:focus-visible,
     :root table tr.optrow:hover {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root .modal-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .modal-content .modal-header,
     :root .modal-content .modal-footer {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .modal-content .close {
-      color: #c5c9c5;
-      text-shadow: 0 1px 0 #c5c9c5;
+      color: #c8c8c8;
+      text-shadow: 0 1px 0 #c8c8c8;
     }
     :root .modal-content pre {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .btn-default {
-      background: #262424;
-      color: #c5c9c5;
+      background: #242424;
+      color: #c8c8c8;
       text-shadow: none;
       box-shadow: none;
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .btn-default:hover,
     :root .btn-default:focus,
     :root .btn-default:active,
     :root .btn-default .focus,
     :root .btn-default .active {
-      background-color: #282727;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #272727;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #393836;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #383838;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -113,97 +113,97 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root header {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header nav.shortcuts li a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header nav.shortcuts li a:hover {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root #lastUpdateElement {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a,
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input,
     :root textarea,
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
-      caret-color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      caret-color: #c8c8c8;
+      border-color: #242424;
     }
     :root .progress-bar-striped {
-      background-image: linear-gradient(45deg, rgba(240, 240, 4, 0.4) 25%, transparent 25%, transparent 50%, rgba(240, 240, 4, 0.4) 50%, rgba(240, 240, 4, 0.4) 75%, transparent 75%, transparent);
-      background-color: #c5c9c5;
-      color: #181616;
+      background-image: linear-gradient(45deg, rgba(223, 223, 223, 0.4) 25%, transparent 25%, transparent 50%, rgba(223, 223, 223, 0.4) 50%, rgba(223, 223, 223, 0.4) 75%, transparent 75%, transparent);
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .form-control:focus {
-      border-color: #c5c9c5;
-      box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px #c5c9c5;
+      border-color: #c8c8c8;
+      box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px #c8c8c8;
     }
     :root .table-striped > tbody > tr:nth-of-type(2n+1) {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root table#indexedOptionsTable tr td,
     :root .table > thead > tr > th {
-      border-color: #393836 !important;
+      border-color: #383838 !important;
     }
     :root table tr.optrow:focus-visible,
     :root table tr.optrow:hover {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root .modal-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .modal-content .modal-header,
     :root .modal-content .modal-footer {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .modal-content .close {
-      color: #c5c9c5;
-      text-shadow: 0 1px 0 #c5c9c5;
+      color: #c8c8c8;
+      text-shadow: 0 1px 0 #c8c8c8;
     }
     :root .modal-content pre {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .btn-default {
-      background: #262424;
-      color: #c5c9c5;
+      background: #242424;
+      color: #c8c8c8;
       text-shadow: none;
       box-shadow: none;
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .btn-default:hover,
     :root .btn-default:focus,
     :root .btn-default:active,
     :root .btn-default .focus,
     :root .btn-default .active {
-      background-color: #282727;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #272727;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #393836;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #383838;
     }
   }
 }

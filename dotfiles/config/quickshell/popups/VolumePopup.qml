@@ -18,7 +18,15 @@ Variants {
         implicitHeight: 136
 
         color: "transparent"
-        visible: showOsd
+        visible: showOsd || reveal > 0.01
+        property real reveal: showOsd ? 1.0 : 0.0
+
+        Behavior on reveal {
+            NumberAnimation {
+                duration: volumeOsdPopup.showOsd ? 140 : 120
+                easing.type: Easing.OutCubic
+            }
+        }
 
         anchors {
             bottom: true
@@ -92,6 +100,9 @@ Variants {
                 radius: height / 2
 
                 color: Theme.surface_container
+                opacity: volumeOsdPopup.reveal
+                scale: 0.94 + 0.06 * volumeOsdPopup.reveal
+                transform: Translate { y: (1 - volumeOsdPopup.reveal) * 16 }
 
                 Row {
                     anchors.fill: parent
@@ -140,7 +151,7 @@ Variants {
                                 color: Theme.on_surface
 
                                 font {
-                                    family: "Inter SemiBold"
+                                    family: "Mononoki Nerd Font"
                                     pixelSize: 16
                                 }
                             }
@@ -152,7 +163,7 @@ Variants {
                                 color: Theme.on_surface
 
                                 font {
-                                    family: "Inter SemiBold"
+                                    family: "Mononoki Nerd Font"
                                     pixelSize: 16
                                 }
 
@@ -179,10 +190,9 @@ Variants {
                                 color: volumeOsdPopup.isMuted ? Theme.outline : Theme.primary
 
                                 Behavior on width {
-                                    SpringAnimation {
-                                        spring: 11.0
-                                        damping: 0.3
-                                        mass: 1.0
+                                    NumberAnimation {
+                                        duration: 110
+                                        easing.type: Easing.OutCubic
                                     }
                                 }
                             }

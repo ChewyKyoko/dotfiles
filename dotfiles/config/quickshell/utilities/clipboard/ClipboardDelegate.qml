@@ -108,7 +108,7 @@ Item {
             verticalAlignment: Text.AlignVCenter
             elide: Text.ElideRight
             font {
-                family: "Inter SemiBold"
+                family: "Mononoki Nerd Font"
                 pixelSize: 16
             }
         }

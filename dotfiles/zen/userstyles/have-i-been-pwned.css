@@ -15,204 +15,204 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root hr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root a,
     :root a:hover,
     :root a:focus {
-      color: #c5c9c5;
-      border-bottom-color: #393836;
+      color: #c8c8c8;
+      border-bottom-color: #383838;
     }
     :root a:hover {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root img.pwnLogo.large.modalLogo {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .bodyGradient {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .modal-header {
-      background: #181616;
+      background: #161616;
     }
     :root .modal-header .close {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .fa-loader,
     :root .loaderText {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #postNotificationCallsToAction .btn {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #postNotificationCallsToAction a.socialLink,
     :root #postNotificationCallsToAction a.socialLink:link,
     :root #postNotificationCallsToAction a.socialLink:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .modal-content {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .main {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .main-logo .logo {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.3);
+      border-color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root .pwnedCompanyList a,
     :root .pwnedCompanyList a:hover {
-      color: #c5c9c5;
-      border-bottom-color: #393836;
+      color: #c8c8c8;
+      border-bottom-color: #383838;
     }
     :root .pwnedCompanyList td {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root footer a,
     :root footer p {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .unverified,
     :root .unverified a {
-      color: #020200 !important;
-      border-bottom-color: #020200 !important;
+      color: #020202 !important;
+      border-bottom-color: #020202 !important;
     }
     :root .navbar-inverse {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .navbar-inverse .navbar-toggle {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .navbar-inverse .navbar-toggle:hover,
     :root .navbar-inverse .navbar-toggle:focus {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .navbar-inverse .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .navbar-inverse .navbar-brand {
-      color: #c5c9c5;
-      border-color: #c5c9c5 !important;
+      color: #c8c8c8;
+      border-color: #c8c8c8 !important;
     }
     :root .navbar-inverse li.active > a,
     :root .navbar-inverse li.active > a:hover,
     :root .navbar-inverse li.active > a:focus {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .navbar-inverse li > a {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .navbar-inverse li > a:hover,
     :root .navbar-inverse li > a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root img.pwnLogo[src$="/List.png"],
     :root img.pwnLogo[src$="/Email.png"] {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .form-control {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424 !important;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424 !important;
     }
     :root .form-control:focus {
-      box-shadow: 0 0 8px rgba(240, 240, 27, 0.3);
+      box-shadow: 0 0 8px rgba(225, 225, 225, 0.3);
     }
     :root .btn-primary {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424 !important;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424 !important;
     }
     :root .btn-primary:hover {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root .btn-success {
-      background-color: #c8c093;
-      color: #181616;
-      border-color: #262424;
+      background-color: #bebebe;
+      color: #161616;
+      border-color: #242424;
     }
     :root .progress-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .form-group .termsOfUse {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .termsOfUse {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .termsOfUse,
     :root .termsOfUse a {
-      color: #625e5a;
-      border-bottom-color: #393836;
+      color: #5f5f5f;
+      border-bottom-color: #383838;
     }
     :root .secondaryHeader {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .sensitive {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .sensitive-fade {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .panel-primary {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .panel-primary > .panel-heading,
     :root .panel-primary > .panel-footer {
-      color: #c5c9c5;
-      border-color: #262424;
-      background-color: #181616;
+      color: #c8c8c8;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root #noPwnage {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root #noPwnage a.socialLink {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #invalidAccount {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root #pwnedWebsitesContainer hr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #pwnedWebsitesContainer > .pwnedRow {
-      background: #a292a3;
+      background: #979797;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite {
-      color: #181616;
+      color: #161616;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite a {
-      color: #181616;
-      border-bottom-color: #181616;
+      color: #161616;
+      border-bottom-color: #161616;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite a:hover {
       background-color: transparent !important;
     }
     :root #pwnedWebsitesContainer a.socialLink {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .pwnResultBanner {
-      color: #181616;
+      color: #161616;
     }
     :root .pwnResultBanner a {
-      color: #181616;
-      border-bottom-color: #181616 !important;
+      color: #161616;
+      border-bottom-color: #161616 !important;
     }
     :root .pwnResultBanner a:hover {
       background-color: transparent !important;
@@ -222,84 +222,84 @@
     }
     :root pre,
     :root code {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root thead tr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bitcoinAddress {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .bg-info {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .subscriptions .rpm10 {
-      border-color: #8ea4a2;
+      border-color: #9f9f9f;
     }
     :root .subscriptions .rpm10 h4,
     :root .subscriptions .rpm10 h5,
     :root .subscriptions .rpm10 .price {
-      background-color: #8ea4a2;
-      color: #181616;
+      background-color: #9f9f9f;
+      color: #161616;
     }
     :root .subscriptions .rpm50 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm50 h4,
     :root .subscriptions .rpm50 h5,
     :root .subscriptions .rpm50 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .rpm100 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm100 h4,
     :root .subscriptions .rpm100 h5,
     :root .subscriptions .rpm100 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .rpm500 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm500 h4,
     :root .subscriptions .rpm500 h5,
     :root .subscriptions .rpm500 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .description {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .finePrint {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .table-bordered,
     :root .table-bordered th,
     :root .table-bordered td {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .dropdown-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-menu > li > a:hover,
     :root .dropdown-menu > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: light) and (min-width: 768px) {
     :root ul.nav li.dropdown:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 480px) {
     :root #searchContainer {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -307,204 +307,204 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root hr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root a,
     :root a:hover,
     :root a:focus {
-      color: #c5c9c5;
-      border-bottom-color: #393836;
+      color: #c8c8c8;
+      border-bottom-color: #383838;
     }
     :root a:hover {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root img.pwnLogo.large.modalLogo {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .bodyGradient {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .modal-header {
-      background: #181616;
+      background: #161616;
     }
     :root .modal-header .close {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .fa-loader,
     :root .loaderText {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #postNotificationCallsToAction .btn {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #postNotificationCallsToAction a.socialLink,
     :root #postNotificationCallsToAction a.socialLink:link,
     :root #postNotificationCallsToAction a.socialLink:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .modal-content {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .main {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .main-logo .logo {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.3);
+      border-color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root .pwnedCompanyList a,
     :root .pwnedCompanyList a:hover {
-      color: #c5c9c5;
-      border-bottom-color: #393836;
+      color: #c8c8c8;
+      border-bottom-color: #383838;
     }
     :root .pwnedCompanyList td {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root footer a,
     :root footer p {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .unverified,
     :root .unverified a {
-      color: #020200 !important;
-      border-bottom-color: #020200 !important;
+      color: #020202 !important;
+      border-bottom-color: #020202 !important;
     }
     :root .navbar-inverse {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .navbar-inverse .navbar-toggle {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .navbar-inverse .navbar-toggle:hover,
     :root .navbar-inverse .navbar-toggle:focus {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .navbar-inverse .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .navbar-inverse .navbar-brand {
-      color: #c5c9c5;
-      border-color: #c5c9c5 !important;
+      color: #c8c8c8;
+      border-color: #c8c8c8 !important;
     }
     :root .navbar-inverse li.active > a,
     :root .navbar-inverse li.active > a:hover,
     :root .navbar-inverse li.active > a:focus {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .navbar-inverse li > a {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .navbar-inverse li > a:hover,
     :root .navbar-inverse li > a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root img.pwnLogo[src$="/List.png"],
     :root img.pwnLogo[src$="/Email.png"] {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .form-control {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424 !important;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424 !important;
     }
     :root .form-control:focus {
-      box-shadow: 0 0 8px rgba(240, 240, 27, 0.3);
+      box-shadow: 0 0 8px rgba(225, 225, 225, 0.3);
     }
     :root .btn-primary {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424 !important;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424 !important;
     }
     :root .btn-primary:hover {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root .btn-success {
-      background-color: #c8c093;
-      color: #181616;
-      border-color: #262424;
+      background-color: #bebebe;
+      color: #161616;
+      border-color: #242424;
     }
     :root .progress-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .form-group .termsOfUse {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .termsOfUse {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .termsOfUse,
     :root .termsOfUse a {
-      color: #625e5a;
-      border-bottom-color: #393836;
+      color: #5f5f5f;
+      border-bottom-color: #383838;
     }
     :root .secondaryHeader {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .sensitive {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .sensitive-fade {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .panel-primary {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .panel-primary > .panel-heading,
     :root .panel-primary > .panel-footer {
-      color: #c5c9c5;
-      border-color: #262424;
-      background-color: #181616;
+      color: #c8c8c8;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root #noPwnage {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root #noPwnage a.socialLink {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #invalidAccount {
-      background: #c8c093;
+      background: #bebebe;
     }
     :root #pwnedWebsitesContainer hr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #pwnedWebsitesContainer > .pwnedRow {
-      background: #a292a3;
+      background: #979797;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite {
-      color: #181616;
+      color: #161616;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite a {
-      color: #181616;
-      border-bottom-color: #181616;
+      color: #161616;
+      border-bottom-color: #161616;
     }
     :root #pwnedWebsitesContainer > .pwnedRow .pwnedWebsite a:hover {
       background-color: transparent !important;
     }
     :root #pwnedWebsitesContainer a.socialLink {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root .pwnResultBanner {
-      color: #181616;
+      color: #161616;
     }
     :root .pwnResultBanner a {
-      color: #181616;
-      border-bottom-color: #181616 !important;
+      color: #161616;
+      border-bottom-color: #161616 !important;
     }
     :root .pwnResultBanner a:hover {
       background-color: transparent !important;
@@ -514,84 +514,84 @@
     }
     :root pre,
     :root code {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root thead tr {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bitcoinAddress {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .bg-info {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .subscriptions .rpm10 {
-      border-color: #8ea4a2;
+      border-color: #9f9f9f;
     }
     :root .subscriptions .rpm10 h4,
     :root .subscriptions .rpm10 h5,
     :root .subscriptions .rpm10 .price {
-      background-color: #8ea4a2;
-      color: #181616;
+      background-color: #9f9f9f;
+      color: #161616;
     }
     :root .subscriptions .rpm50 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm50 h4,
     :root .subscriptions .rpm50 h5,
     :root .subscriptions .rpm50 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .rpm100 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm100 h4,
     :root .subscriptions .rpm100 h5,
     :root .subscriptions .rpm100 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .rpm500 {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root .subscriptions .rpm500 h4,
     :root .subscriptions .rpm500 h5,
     :root .subscriptions .rpm500 .price {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .subscriptions .description {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .finePrint {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .table-bordered,
     :root .table-bordered th,
     :root .table-bordered td {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .dropdown-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-menu > li > a:hover,
     :root .dropdown-menu > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) and (min-width: 768px) {
     :root ul.nav li.dropdown:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 480px) {
     :root #searchContainer {
-      background-color: #181616;
+      background-color: #161616;
     }
   }
 }

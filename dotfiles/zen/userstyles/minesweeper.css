@@ -13,75 +13,75 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --b0: #181616;
-      --b1: #181616;
+      --b0: #161616;
+      --b1: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-desktop {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .header {
       margin-top: 0;
     }
     :root .navbar-default {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-brand,
     :root .navbar-default .navbar-brand:hover,
     :root .navbar-default .navbar-brand:focus,
     :root .navbar-default .navbar-brand:focus:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .navbar-default .navbar-toggle {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-toggle:hover {
-      border-color: #282727;
-      background-color: #181616;
+      border-color: #272727;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .navbar-desktop,
     :root .main-content {
-      box-shadow: #262424 0 0 0 1px;
+      box-shadow: #242424 0 0 0 1px;
     }
     :root hr,
     :root .thumbnail,
     :root .table-bordered {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .main-column {
-      box-shadow: #262424 1px 0 0 0 inset;
+      box-shadow: #242424 1px 0 0 0 inset;
     }
     :root .main-content,
     :root .thumbnail,
     :root .table td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .homepage-level {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root a.homepage-level.active,
     :root a.homepage-level:focus,
     :root a.homepage-level:hover {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root a,
     :root a:hover,
     :root .text-primary {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .text-success,
     :root .level1-link,
@@ -89,43 +89,43 @@
     :root .time-icon,
     :root .end-icon,
     :root .equipment-rarity-0 {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn-success,
     :root .btn-success:hover,
     :root .btn-success:focus,
     :root .btn-success:focus:hover {
-      color: #181616;
-      background-color: #c8c093;
-      border-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
+      border-color: #bebebe;
     }
     :root .btn-danger,
     :root .btn-danger:hover,
     :root .btn-danger:focus,
     :root .btn-danger:focus:hover {
-      color: #181616;
-      background-color: #a292a3;
-      border-color: #a292a3;
+      color: #161616;
+      background-color: #979797;
+      border-color: #979797;
     }
     :root code {
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(3) > code:nth-child(1) {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(4) > code:nth-child(1) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(5) > code:nth-child(1) {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .equipment-item-rarity-0 {
-      border-color: #c8c093;
-      background-color: rgba(240, 240, 21, 0.125);
+      border-color: #bebebe;
+      background-color: rgba(224, 224, 224, 0.125);
     }
     :root .equipment-item-rarity-1 {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 25, 0.125);
+      border-color: #c8c8c8;
+      background-color: rgba(224, 224, 224, 0.125);
     }
     :root .level2-link,
     :root .level2-link:hover,
@@ -135,36 +135,36 @@
     :root .equipment-rarity-1:active,
     :root .equipment-rarity-1:hover,
     :root .equipment-rarity-1:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .equipment-rarity-2,
     :root .equipment-rarity-2:active,
     :root .equipment-rarity-2:hover,
     :root .equipment-rarity-2:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .equipment-item-rarity-2 {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root .equipment-rarity-3,
     :root .equipment-rarity-3:active,
     :root .equipment-rarity-3:hover,
     :root .equipment-rarity-3:visited {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .equipment-item-rarity-3 {
-      border-color: #c8c093;
+      border-color: #bebebe;
       background-color: rgba(199, 199, 199, 0.125);
     }
     :root .equipment-item-rarity-4,
     :root .equipment-item-rarity-5 {
-      border-color: #a292a3;
+      border-color: #979797;
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root .eff-icon,
     :root .quality-icon {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-danger,
     :root .level3-link,
@@ -187,7 +187,7 @@
     :root .equipment-rarity-5:active,
     :root .equipment-rarity-5:hover,
     :root .equipment-rarity-5:visited {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root body,
     :root .main-page h1,
@@ -204,21 +204,21 @@
     :root .black-link:hover,
     :root .black-link:visited,
     :root .events-title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn-primary,
     :root .btn-primary:hover,
     :root .btn-primary:active:hover,
     :root .btn-primary:active {
-      border-color: #c5c9c5;
-      background-color: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .premium-product-descr {
-      color: rgba(240, 240, 20, 0.6);
+      color: rgba(224, 224, 224, 0.6);
     }
     :root .shop-strike-danger {
-      background-image: linear-gradient(rgba(0, 0, 0, 0) 8px, #a292a3 8px, #a292a3 10px, rgba(0, 0, 0, 0) 10px);
+      background-image: linear-gradient(rgba(0, 0, 0, 0) 8px, #979797 8px, #979797 10px, rgba(0, 0, 0, 0) 10px);
     }
     :root .gray,
     :root .mediumgray,
@@ -228,53 +228,53 @@
     :root .score-icon.icon-silver,
     :root .gray:hover,
     :root .icon-mobile {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .dropdown-menu > li > a:focus,
     :root .dropdown-menu > li > a:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .nav-tabs > li.active > a,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-tabs > li.active > a:hover,
     :root .nav-tabs > li > a:hover {
-      border-color: #262424;
-      background-color: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .chat-messages {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .btn-default,
     :root .form-control {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .btn-default:hover,
     :root .form-control:hover {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #282727;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root .btn-info,
     :root .btn-info:hover,
     :root .btn-info:active:hover,
     :root .btn-info:active {
-      border-color: #c5c9c5;
-      background-color: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .ticket.icon-filter {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root td[class="text-nowrap"],
     :root .result-block,
     :root .dropdown-menu,
     :root td[class=""],
     :root .table-bordered > tbody > tr > td {
-      background-color: #181616;
-      border-color: #262424 !important;
+      background-color: #161616;
+      border-color: #242424 !important;
     }
     :root th[class="homepage-best-players-th"],
     :root th[colspan="1"],
@@ -284,56 +284,56 @@
     :root table.table:nth-child(3) > tbody:nth-child(1) > tr:nth-child(1) > th,
     :root table.table:nth-child(1) > tbody:nth-child(1) > tr:nth-child(1) > th,
     :root th[colspan="3"] {
-      border-color: #262424 !important;
-      background-color: #181616;
+      border-color: #242424 !important;
+      background-color: #161616;
     }
     :root .pagination > li > a,
     :root .pagination > li > span {
-      background-color: #181616;
-      border-color: #262424 !important;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424 !important;
+      color: #c8c8c8;
     }
     :root .pagination > .disabled > a {
-      background-color: #181616;
-      border-color: #262424 !important;
-      color: #625e5a;
+      background-color: #161616;
+      border-color: #242424 !important;
+      color: #5f5f5f;
     }
     :root .pagination > li > a:hover {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .pagination-sm > li:first-child > a,
     :root .pagination-sm > li:first-child > a:hover,
     :root .pagination > .disabled > a:hover {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root .pagination > .active > a,
     :root .pagination > .active > a:hover {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .open > .dropdown-toggle.btn-default,
     :root .open > .dropdown-toggle.btn-default:focus,
     :root .open > .dropdown-toggle.btn-default:hover,
     :root .btn-default:active:hover {
-      background-color: #262424;
-      border-color: #282727 !important;
-      color: #c5c9c5;
+      background-color: #242424;
+      border-color: #272727 !important;
+      color: #c8c8c8;
     }
     :root .footer-link,
     :root .season {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .score-icon {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .dotted-underline,
     :root .dotted-underline:hover {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root .ws-icon.ws11 {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .brand-logo {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20version%3D%221.1%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%20100%20100%22%20enable-background%3D%22new%200%200%20100%20100%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20fill%3D%22%23e8e8e8%22%20d%3D%22M12.903%2052.991V46.96H26.52a23.6%2023.6%200%200%201%201.622-6.122L9.398%2030.016a45.04%2045.04%200%200%200-4.64%2019.96%2045.04%2045.04%200%200%200%204.64%2019.959l18.744-10.822a23.6%2023.6%200%200%201-1.622-6.123zM50%2035.577c-7.936%200-14.397%206.46-14.397%2014.398S42.065%2064.372%2050%2064.372c7.938%200%2014.4-6.46%2014.4-14.397S57.938%2035.577%2050%2035.577m0%2022.272c-4.342%200-7.872-3.532-7.872-7.873s3.53-7.875%207.872-7.875%207.878%203.533%207.878%207.875c0%204.34-3.536%207.873-7.878%207.873M34.066%2083.612l-5.227-3.016%206.825-11.824a23.8%2023.8%200%200%201-4.479-4.45L12.413%2075.159c7.599%2011.314%2020.161%2018.998%2034.57%2019.946V73.459c-2.138-.274-4.175-.858-6.096-1.663zm34.753-19.29a24%2024%200%200%201-4.479%204.451l6.823%2011.823-5.223%203.016-6.823-11.814a23.5%2023.5%200%200%201-6.101%201.662v21.646c14.409-.949%2026.978-8.634%2034.569-19.946zm21.786-34.304-18.744%2010.82a23.4%2023.4%200%200%201%201.622%206.122H87.1v6.031H73.483a23.5%2023.5%200%200%201-1.622%206.123l18.744%2010.819a45.04%2045.04%200%200%200%204.636-19.957%2045.04%2045.04%200%200%200-4.636-19.958M65.94%2016.339l5.223%203.016-6.823%2011.822a24%2024%200%200%201%204.479%204.451l18.767-10.836C79.994%2013.48%2067.426%205.794%2053.017%204.845v21.646a23.4%2023.4%200%200%201%206.101%201.662zM35.665%2031.177%2028.84%2019.354l5.227-3.016%206.821%2011.815a23.4%2023.4%200%200%201%206.096-1.663V4.845c-14.409.949-26.972%208.634-34.57%2019.947l18.773%2010.836a23.8%2023.8%200%200%201%204.478-4.451%22/%3E%3C/svg%3E");
@@ -364,75 +364,75 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --b0: #181616;
-      --b1: #181616;
+      --b0: #161616;
+      --b1: #161616;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-desktop {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .header {
       margin-top: 0;
     }
     :root .navbar-default {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-brand,
     :root .navbar-default .navbar-brand:hover,
     :root .navbar-default .navbar-brand:focus,
     :root .navbar-default .navbar-brand:focus:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .navbar-default .navbar-toggle {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-toggle:hover {
-      border-color: #282727;
-      background-color: #181616;
+      border-color: #272727;
+      background-color: #161616;
     }
     :root .navbar-default .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .navbar-desktop,
     :root .main-content {
-      box-shadow: #262424 0 0 0 1px;
+      box-shadow: #242424 0 0 0 1px;
     }
     :root hr,
     :root .thumbnail,
     :root .table-bordered {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .main-column {
-      box-shadow: #262424 1px 0 0 0 inset;
+      box-shadow: #242424 1px 0 0 0 inset;
     }
     :root .main-content,
     :root .thumbnail,
     :root .table td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .homepage-level {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root a.homepage-level.active,
     :root a.homepage-level:focus,
     :root a.homepage-level:hover {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root a,
     :root a:hover,
     :root .text-primary {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .text-success,
     :root .level1-link,
@@ -440,43 +440,43 @@
     :root .time-icon,
     :root .end-icon,
     :root .equipment-rarity-0 {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .btn-success,
     :root .btn-success:hover,
     :root .btn-success:focus,
     :root .btn-success:focus:hover {
-      color: #181616;
-      background-color: #c8c093;
-      border-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
+      border-color: #bebebe;
     }
     :root .btn-danger,
     :root .btn-danger:hover,
     :root .btn-danger:focus,
     :root .btn-danger:focus:hover {
-      color: #181616;
-      background-color: #a292a3;
-      border-color: #a292a3;
+      color: #161616;
+      background-color: #979797;
+      border-color: #979797;
     }
     :root code {
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(3) > code:nth-child(1) {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(4) > code:nth-child(1) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #premium_content > div:nth-child(21) > p:nth-child(5) > code:nth-child(1) {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .equipment-item-rarity-0 {
-      border-color: #c8c093;
-      background-color: rgba(240, 240, 21, 0.125);
+      border-color: #bebebe;
+      background-color: rgba(224, 224, 224, 0.125);
     }
     :root .equipment-item-rarity-1 {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 25, 0.125);
+      border-color: #c8c8c8;
+      background-color: rgba(224, 224, 224, 0.125);
     }
     :root .level2-link,
     :root .level2-link:hover,
@@ -486,36 +486,36 @@
     :root .equipment-rarity-1:active,
     :root .equipment-rarity-1:hover,
     :root .equipment-rarity-1:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .equipment-rarity-2,
     :root .equipment-rarity-2:active,
     :root .equipment-rarity-2:hover,
     :root .equipment-rarity-2:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .equipment-item-rarity-2 {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root .equipment-rarity-3,
     :root .equipment-rarity-3:active,
     :root .equipment-rarity-3:hover,
     :root .equipment-rarity-3:visited {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root .equipment-item-rarity-3 {
-      border-color: #c8c093;
+      border-color: #bebebe;
       background-color: rgba(199, 199, 199, 0.125);
     }
     :root .equipment-item-rarity-4,
     :root .equipment-item-rarity-5 {
-      border-color: #a292a3;
+      border-color: #979797;
       background-color: rgba(161, 161, 161, 0.125);
     }
     :root .eff-icon,
     :root .quality-icon {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-danger,
     :root .level3-link,
@@ -538,7 +538,7 @@
     :root .equipment-rarity-5:active,
     :root .equipment-rarity-5:hover,
     :root .equipment-rarity-5:visited {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root body,
     :root .main-page h1,
@@ -555,21 +555,21 @@
     :root .black-link:hover,
     :root .black-link:visited,
     :root .events-title {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn-primary,
     :root .btn-primary:hover,
     :root .btn-primary:active:hover,
     :root .btn-primary:active {
-      border-color: #c5c9c5;
-      background-color: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .premium-product-descr {
-      color: rgba(240, 240, 20, 0.6);
+      color: rgba(224, 224, 224, 0.6);
     }
     :root .shop-strike-danger {
-      background-image: linear-gradient(rgba(0, 0, 0, 0) 8px, #a292a3 8px, #a292a3 10px, rgba(0, 0, 0, 0) 10px);
+      background-image: linear-gradient(rgba(0, 0, 0, 0) 8px, #979797 8px, #979797 10px, rgba(0, 0, 0, 0) 10px);
     }
     :root .gray,
     :root .mediumgray,
@@ -579,53 +579,53 @@
     :root .score-icon.icon-silver,
     :root .gray:hover,
     :root .icon-mobile {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .dropdown-menu > li > a:focus,
     :root .dropdown-menu > li > a:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .nav-tabs > li.active > a,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-tabs > li.active > a:hover,
     :root .nav-tabs > li > a:hover {
-      border-color: #262424;
-      background-color: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .chat-messages {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .btn-default,
     :root .form-control {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .btn-default:hover,
     :root .form-control:hover {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #282727;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root .btn-info,
     :root .btn-info:hover,
     :root .btn-info:active:hover,
     :root .btn-info:active {
-      border-color: #c5c9c5;
-      background-color: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .ticket.icon-filter {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root td[class="text-nowrap"],
     :root .result-block,
     :root .dropdown-menu,
     :root td[class=""],
     :root .table-bordered > tbody > tr > td {
-      background-color: #181616;
-      border-color: #262424 !important;
+      background-color: #161616;
+      border-color: #242424 !important;
     }
     :root th[class="homepage-best-players-th"],
     :root th[colspan="1"],
@@ -635,56 +635,56 @@
     :root table.table:nth-child(3) > tbody:nth-child(1) > tr:nth-child(1) > th,
     :root table.table:nth-child(1) > tbody:nth-child(1) > tr:nth-child(1) > th,
     :root th[colspan="3"] {
-      border-color: #262424 !important;
-      background-color: #181616;
+      border-color: #242424 !important;
+      background-color: #161616;
     }
     :root .pagination > li > a,
     :root .pagination > li > span {
-      background-color: #181616;
-      border-color: #262424 !important;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424 !important;
+      color: #c8c8c8;
     }
     :root .pagination > .disabled > a {
-      background-color: #181616;
-      border-color: #262424 !important;
-      color: #625e5a;
+      background-color: #161616;
+      border-color: #242424 !important;
+      color: #5f5f5f;
     }
     :root .pagination > li > a:hover {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .pagination-sm > li:first-child > a,
     :root .pagination-sm > li:first-child > a:hover,
     :root .pagination > .disabled > a:hover {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root .pagination > .active > a,
     :root .pagination > .active > a:hover {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .open > .dropdown-toggle.btn-default,
     :root .open > .dropdown-toggle.btn-default:focus,
     :root .open > .dropdown-toggle.btn-default:hover,
     :root .btn-default:active:hover {
-      background-color: #262424;
-      border-color: #282727 !important;
-      color: #c5c9c5;
+      background-color: #242424;
+      border-color: #272727 !important;
+      color: #c8c8c8;
     }
     :root .footer-link,
     :root .season {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .score-icon {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .dotted-underline,
     :root .dotted-underline:hover {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root .ws-icon.ws11 {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .brand-logo {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20version%3D%221.1%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%20100%20100%22%20enable-background%3D%22new%200%200%20100%20100%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20fill%3D%22%23e8e8e8%22%20d%3D%22M12.903%2052.991V46.96H26.52a23.6%2023.6%200%200%201%201.622-6.122L9.398%2030.016a45.04%2045.04%200%200%200-4.64%2019.96%2045.04%2045.04%200%200%200%204.64%2019.959l18.744-10.822a23.6%2023.6%200%200%201-1.622-6.123zM50%2035.577c-7.936%200-14.397%206.46-14.397%2014.398S42.065%2064.372%2050%2064.372c7.938%200%2014.4-6.46%2014.4-14.397S57.938%2035.577%2050%2035.577m0%2022.272c-4.342%200-7.872-3.532-7.872-7.873s3.53-7.875%207.872-7.875%207.878%203.533%207.878%207.875c0%204.34-3.536%207.873-7.878%207.873M34.066%2083.612l-5.227-3.016%206.825-11.824a23.8%2023.8%200%200%201-4.479-4.45L12.413%2075.159c7.599%2011.314%2020.161%2018.998%2034.57%2019.946V73.459c-2.138-.274-4.175-.858-6.096-1.663zm34.753-19.29a24%2024%200%200%201-4.479%204.451l6.823%2011.823-5.223%203.016-6.823-11.814a23.5%2023.5%200%200%201-6.101%201.662v21.646c14.409-.949%2026.978-8.634%2034.569-19.946zm21.786-34.304-18.744%2010.82a23.4%2023.4%200%200%201%201.622%206.122H87.1v6.031H73.483a23.5%2023.5%200%200%201-1.622%206.123l18.744%2010.819a45.04%2045.04%200%200%200%204.636-19.957%2045.04%2045.04%200%200%200-4.636-19.958M65.94%2016.339l5.223%203.016-6.823%2011.822a24%2024%200%200%201%204.479%204.451l18.767-10.836C79.994%2013.48%2067.426%205.794%2053.017%204.845v21.646a23.4%2023.4%200%200%201%206.101%201.662zM35.665%2031.177%2028.84%2019.354l5.227-3.016%206.821%2011.815a23.4%2023.4%200%200%201%206.096-1.663V4.845c-14.409.949-26.972%208.634-34.57%2019.947l18.773%2010.836a23.8%2023.8%200%200%201%204.478-4.451%22/%3E%3C/svg%3E");

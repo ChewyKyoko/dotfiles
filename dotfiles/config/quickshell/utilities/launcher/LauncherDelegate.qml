@@ -104,7 +104,7 @@ Item {
                 color: delegateRoot.isSelected ? Theme.on_secondary_container : Theme.on_surface
                 elide: Text.ElideRight
                 font {
-                    family: "Inter"
+                    family: "Mononoki Nerd Font"
                     pixelSize: 16
                     weight: Font.DemiBold
                 }
@@ -118,7 +118,7 @@ Item {
                 opacity: delegateRoot.isSelected ? 0.8 : 1.0
                 elide: Text.ElideRight
                 font {
-                    family: "Inter"
+                    family: "Mononoki Nerd Font"
                     pixelSize: 13
                 }
             }
@@ -159,7 +159,7 @@ Item {
                     text: "Launch"
                     color: Theme.on_primary
                     font {
-                        family: "Inter SemiBold"
+                        family: "Mononoki Nerd Font"
                         pixelSize: 13
                     }
                 }

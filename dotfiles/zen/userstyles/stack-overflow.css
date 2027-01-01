@@ -16,133 +16,133 @@
   body:not(.theme-highcontrast, .theme-dark).unified-theme,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed {
     color-scheme: light;
-    --ctp-rosewater: #c5c9c5;
-    --ctp-flamingo: #a292a3;
-    --ctp-pink: #a292a3;
-    --ctp-mauve: #c5c9c5;
-    --ctp-red: #a292a3;
-    --ctp-maroon: #a292a3;
-    --ctp-peach: #c8c093;
-    --ctp-yellow: #c8c093;
-    --ctp-green: #c8c093;
-    --ctp-teal: #8ea4a2;
-    --ctp-sky: #8ea4a2;
-    --ctp-sapphire: #c5c9c5;
-    --ctp-blue: #c5c9c5;
-    --ctp-lavender: #c5c9c5;
-    --ctp-text: #c5c9c5;
-    --ctp-subtext1: #c5c9c5;
-    --ctp-subtext0: #625e5a;
-    --ctp-overlay2: #393836;
-    --ctp-overlay1: #282727;
-    --ctp-overlay0: #262424;
-    --ctp-surface2: #393836;
-    --ctp-surface1: #282727;
-    --ctp-surface0: #262424;
-    --ctp-base: #181616;
-    --ctp-mantle: #181616;
-    --ctp-crust: #181616;
+    --ctp-rosewater: #c8c8c8;
+    --ctp-flamingo: #979797;
+    --ctp-pink: #979797;
+    --ctp-mauve: #c8c8c8;
+    --ctp-red: #979797;
+    --ctp-maroon: #979797;
+    --ctp-peach: #bebebe;
+    --ctp-yellow: #bebebe;
+    --ctp-green: #bebebe;
+    --ctp-teal: #9f9f9f;
+    --ctp-sky: #9f9f9f;
+    --ctp-sapphire: #c8c8c8;
+    --ctp-blue: #c8c8c8;
+    --ctp-lavender: #c8c8c8;
+    --ctp-text: #c8c8c8;
+    --ctp-subtext1: #c8c8c8;
+    --ctp-subtext0: #5f5f5f;
+    --ctp-overlay2: #383838;
+    --ctp-overlay1: #272727;
+    --ctp-overlay0: #242424;
+    --ctp-surface2: #383838;
+    --ctp-surface1: #272727;
+    --ctp-surface0: #242424;
+    --ctp-base: #161616;
+    --ctp-mantle: #161616;
+    --ctp-crust: #161616;
     /* Stack Exchange logo */
     /* Other Stack Exchange site logos */
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme ::selection,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme input::placeholder,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed input::placeholder,
   body:not(.theme-highcontrast, .theme-dark).unified-theme textarea::placeholder,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed,
   body:not(.theme-highcontrast, .theme-dark).unified-theme *,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed * {
-    --theme-background-color: #181616;
-    --theme-content-background-color: #181616;
-    --theme-content-border-color: #262424;
-    --theme-topbar-background-color: #181616;
-    --theme-topbar-search-background: #181616;
-    --theme-topbar-search-border: #393836;
-    --theme-topbar-search-placeholder: #625e5a;
-    --theme-topbar-item-color: #c5c9c5;
-    --theme-topbar-item-color-hover: #c5c9c5;
-    --theme-topbar-item-background-hover: #262424;
-    --theme-button-primary-background-color: #c5c9c5;
-    --theme-button-primary-hover-background-color: #e3e30f;
-    --theme-button-primary-active-background-color: #c5c9c5;
-    --theme-link-color: #c5c9c5;
-    --theme-link-color-hover: #8ea4a2;
-    --theme-link-color-visited: #c5c9c5;
-    --theme-footer-title-color: #c5c9c5;
-    --theme-footer-text-color: #625e5a;
-    --theme-footer-link-color: #625e5a;
-    --theme-footer-link-color-hover: #c5c9c5;
-    --theme-footer-background-color: #181616;
+    --theme-background-color: #161616;
+    --theme-content-background-color: #161616;
+    --theme-content-border-color: #242424;
+    --theme-topbar-background-color: #161616;
+    --theme-topbar-search-background: #161616;
+    --theme-topbar-search-border: #383838;
+    --theme-topbar-search-placeholder: #5f5f5f;
+    --theme-topbar-item-color: #c8c8c8;
+    --theme-topbar-item-color-hover: #c8c8c8;
+    --theme-topbar-item-background-hover: #242424;
+    --theme-button-primary-background-color: #c8c8c8;
+    --theme-button-primary-hover-background-color: #d4d4d4;
+    --theme-button-primary-active-background-color: #c8c8c8;
+    --theme-link-color: #c8c8c8;
+    --theme-link-color-hover: #9f9f9f;
+    --theme-link-color-visited: #c8c8c8;
+    --theme-footer-title-color: #c8c8c8;
+    --theme-footer-text-color: #5f5f5f;
+    --theme-footer-link-color: #5f5f5f;
+    --theme-footer-link-color-hover: #c8c8c8;
+    --theme-footer-background-color: #161616;
     --theme-header-background-color: transparent;
-    --theme-tag-background-color: #c5c9c5;
-    --theme-tag-border-color: #c5c9c5;
-    --theme-tag-color: #181616;
-    --theme-tag-hover-background-color: #e3e30f;
-    --theme-tag-hover-border-color: #e3e30f;
-    --theme-tag-hover-color: #181616;
-    --theme-post-title-color: #c5c9c5;
-    --theme-post-title-color-hover: #c5c9c5;
-    --theme-post-title-color-visited: #c5c9c5;
-    --highlight-bg: #181616;
-    --theme-primary: #c5c9c5;
-    --theme-primary-100: rgba(240, 240, 27, 0.2);
-    --theme-primary-200: rgba(240, 240, 27, 0.3);
-    --theme-primary-300: rgba(240, 240, 27, 0.4);
-    --theme-primary-400: #c5c9c5;
-    --theme-primary-500: rgba(240, 240, 27, 0.9);
-    --theme-primary-600: #c5c9c5;
-    --translucent-secondary: rgba(240, 240, 27, 0.1);
-    --theme-secondary-100: rgba(240, 240, 27, 0.2);
-    --theme-secondary-200: rgba(240, 240, 27, 0.3);
-    --theme-secondary-300: rgba(240, 240, 27, 0.4);
-    --theme-secondary-400: rgba(240, 240, 27, 0.5);
-    --theme-secondary-500: rgba(240, 240, 27, 0.6);
-    --theme-secondary-600: rgba(240, 240, 27, 0.7);
-    --white: #181616;
-    --black: #c5c9c5;
-    --black-100: #181616;
-    --black-150: #262424;
-    --black-200: #282727;
-    --black-225: #282727;
-    --black-250: #393836;
-    --black-300: #262424;
-    --black-350: #393836;
-    --black-400: #625e5a;
-    --black-500: #c5c9c5;
-    --black-600: #c5c9c5;
+    --theme-tag-background-color: #c8c8c8;
+    --theme-tag-border-color: #c8c8c8;
+    --theme-tag-color: #161616;
+    --theme-tag-hover-background-color: #d4d4d4;
+    --theme-tag-hover-border-color: #d4d4d4;
+    --theme-tag-hover-color: #161616;
+    --theme-post-title-color: #c8c8c8;
+    --theme-post-title-color-hover: #c8c8c8;
+    --theme-post-title-color-visited: #c8c8c8;
+    --highlight-bg: #161616;
+    --theme-primary: #c8c8c8;
+    --theme-primary-100: rgba(225, 225, 225, 0.2);
+    --theme-primary-200: rgba(225, 225, 225, 0.3);
+    --theme-primary-300: rgba(225, 225, 225, 0.4);
+    --theme-primary-400: #c8c8c8;
+    --theme-primary-500: rgba(225, 225, 225, 0.9);
+    --theme-primary-600: #c8c8c8;
+    --translucent-secondary: rgba(225, 225, 225, 0.1);
+    --theme-secondary-100: rgba(225, 225, 225, 0.2);
+    --theme-secondary-200: rgba(225, 225, 225, 0.3);
+    --theme-secondary-300: rgba(225, 225, 225, 0.4);
+    --theme-secondary-400: rgba(225, 225, 225, 0.5);
+    --theme-secondary-500: rgba(225, 225, 225, 0.6);
+    --theme-secondary-600: rgba(225, 225, 225, 0.7);
+    --white: #161616;
+    --black: #c8c8c8;
+    --black-100: #161616;
+    --black-150: #242424;
+    --black-200: #272727;
+    --black-225: #272727;
+    --black-250: #383838;
+    --black-300: #242424;
+    --black-350: #383838;
+    --black-400: #5f5f5f;
+    --black-500: #c8c8c8;
+    --black-600: #c8c8c8;
     --purple-100: rgba(161, 161, 161, 0.3);
     --purple-200: rgba(161, 161, 161, 0.4);
     --purple-400: rgba(161, 161, 161, 0.6);
-    --green-100: #c8c093;
-    --green-400: #c8c093;
-    --green-500: #c8c093;
-    --blue-200: rgba(240, 240, 25, 0.3);
-    --blue-300: rgba(240, 240, 25, 0.4);
-    --blue-400: #8ea4a2;
-    --blue-500: #c5c9c5;
+    --green-100: #bebebe;
+    --green-400: #bebebe;
+    --green-500: #bebebe;
+    --blue-200: rgba(224, 224, 224, 0.3);
+    --blue-300: rgba(224, 224, 224, 0.4);
+    --blue-400: #9f9f9f;
+    --blue-500: #c8c8c8;
     --orange-400: rgba(199, 199, 199, 0.8);
     --orange-500: rgba(199, 199, 199, 0.9);
-    --orange-600: #c8c093;
+    --orange-600: #bebebe;
     --bronze-100: rgba(153, 153, 153, 0.2);
     --bronze-200: rgba(153, 153, 153, 0.3);
     --bronze-300: rgba(153, 153, 153, 0.4);
     --bronze-400: rgba(153, 153, 153, 0.5);
-    --yellow-100: rgba(240, 240, 20, 0.2);
-    --yellow-200: rgba(240, 240, 20, 0.3);
-    --yellow-300: #c8c093;
-    --yellow-400: rgba(240, 240, 20, 0.7);
-    --yellow-500: rgba(240, 240, 20, 0.9);
+    --yellow-100: rgba(224, 224, 224, 0.2);
+    --yellow-200: rgba(224, 224, 224, 0.3);
+    --yellow-300: #bebebe;
+    --yellow-400: rgba(224, 224, 224, 0.7);
+    --yellow-500: rgba(224, 224, 224, 0.9);
     --red-200: rgba(161, 161, 161, 0.4);
     --red-400: rgba(161, 161, 161, 0.7);
     --red-500: rgba(161, 161, 161, 0.8);
-    --scrollbar: #282727;
+    --scrollbar: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .wmd-button > span,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .wmd-button > span {
@@ -202,13 +202,13 @@
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-avatar.subcommunity-topic-r-language {
     background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22150%22%20height%3D%22150%22%20viewBox%3D%220%200%20150%20150%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M150%200H0v150h150z%22%20fill%3D%22%23999999%22/%3E%3Cpath%20d%3D%22M55.41%2099V50.324h20.686q7.802%200%2011.322%201.328%203.552%201.295%205.678%204.649%202.124%203.353%202.125%207.67%200%205.478-3.221%209.064-3.22%203.553-9.629%204.483%203.188%201.859%205.246%204.084%202.092%202.224%205.611%207.902L99.173%2099H87.418l-7.106-10.592q-3.785-5.678-5.18-7.139-1.394-1.493-2.954-2.025-1.56-.564-4.947-.564h-1.993V99zm9.828-28.09h7.272q7.073%200%208.832-.597%201.76-.598%202.756-2.06.996-1.46.996-3.651%200-2.458-1.328-3.952-1.296-1.527-3.686-1.925-1.195-.166-7.172-.166h-7.67z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#BCBBBB"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#BCBBBB"] {
-    fill: #393836 !important;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#bbbbbb"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#bbbbbb"] {
+    fill: #383838 !important;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#F48024"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#F48024"] {
-    fill: #c8c093 !important;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#929292"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#929292"] {
+    fill: #bebebe !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-topbar .s-topbar--logo .-img,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-topbar .s-topbar--logo .-img {
@@ -216,13 +216,13 @@
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-sidebarwidget,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-sidebarwidget {
-    background-color: #181616;
-    border-color: #262424;
+    background-color: #161616;
+    border-color: #242424;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-sidebarwidget .s-sidebarwidget--header,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-sidebarwidget .s-sidebarwidget--header {
-    background-color: #262424;
-    border-color: #282727;
+    background-color: #242424;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-sidebarwidget::after,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-sidebarwidget::after,
@@ -230,34 +230,34 @@
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-sidebarwidget .s-sidebarwidget--content,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-sidebarwidget .s-sidebarwidget--header,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-sidebarwidget .s-sidebarwidget--header {
-    border-color: #282727;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-prose kbd,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-prose kbd {
     border-top-color: transparent;
-    box-shadow: 0 1px 1px #181616, inset 0 1px 0 0 #393836;
+    box-shadow: 0 1px 1px #161616, inset 0 1px 0 0 #383838;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-pagination .s-pagination--item,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-pagination .s-pagination--item {
-    border-color: #393836;
+    border-color: #383838;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-badge,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-badge {
-    color: #181616;
-    background-color: #c5c9c5;
+    color: #161616;
+    background-color: #c8c8c8;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-notice,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-notice,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .s-notice .s-notice--btn,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .s-notice .s-notice--btn {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .badge,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .badge,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .badge-tag,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .badge-tag {
-    background-color: #262424;
-    color: #c5c9c5;
+    background-color: #242424;
+    color: #c8c8c8;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk {
@@ -265,24 +265,24 @@
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk {
-    background-color: #181616;
+    background-color: #161616;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk:focus,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk:focus {
-    outline-color: #282727;
+    outline-color: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler {
-    background-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8;
+    color: #161616;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler {
-    background-color: #181616 !important;
-    border-color: #c5c9c5 !important;
-    color: #c5c9c5 !important;
+    background-color: #161616 !important;
+    border-color: #c8c8c8 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
@@ -306,11 +306,11 @@
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk .ot-optout-signal,
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-banner-sdk a,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-banner-sdk a {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk {
-    background-color: #181616;
+    background-color: #161616;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk h3,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk h3,
@@ -358,20 +358,20 @@
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk #clear-filters-handler,
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header {
-    background-color: #181616 !important;
-    border-bottom-color: #282727;
+    background-color: #161616 !important;
+    border-bottom-color: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-    border-color: #282727;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer {
-    border-top-color: #393836 !important;
+    border-top-color: #383838 !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk button:not(
           #clear-filters-handler,
@@ -393,40 +393,40 @@
         ),
   body:not(.theme-highcontrast, .theme-dark).unified-theme #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn {
-    background-color: #c5c9c5 !important;
-    border-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8 !important;
+    border-color: #c8c8c8;
+    color: #161616;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .sunset-background,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .sunset-background {
-    background-color: #181616 !important;
-    color: #c5c9c5 !important;
+    background-color: #161616 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme .disabled-link,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed .disabled-link {
-    color: #393836;
+    color: #383838;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#c5c9c5"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#c5c9c5"] {
-    fill: #c5c9c5 !important;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#c8c8c8"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#c8c8c8"] {
+    fill: #c8c8c8 !important;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#2F96E8"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#2F96E8"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#2D6DB5"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#2D6DB5"] {
-    fill: #c5c9c5 !important;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#868686"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#868686"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#656565"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#656565"] {
+    fill: #c8c8c8 !important;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#8FD8F7"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#8FD8F7"] {
-    fill: #f3f347;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#cbcbcb"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#cbcbcb"] {
+    fill: #e7e7e7;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#46A2D9"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#46A2D9"] {
-    fill: #f2f231;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#929292"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#929292"] {
+    fill: #e4e4e4;
   }
-  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#155397"],
-  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#155397"] {
-    fill: #c9c90d !important;
+  body:not(.theme-highcontrast, .theme-dark).unified-theme [fill="#4b4b4b"],
+  body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [fill="#4b4b4b"] {
+    fill: #bbbbbb !important;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme [alt="Server Fault"],
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [alt="Server Fault"] {
@@ -450,7 +450,7 @@
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme:has([alt="Ask Ubuntu"]) .site-header,
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed:has([alt="Ask Ubuntu"]) .site-header {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   body:not(.theme-highcontrast, .theme-dark).unified-theme [alt="Stack Apps"],
   body:not(.theme-highcontrast, .theme-dark).unified-theme .themed [alt="Stack Apps"] {
@@ -479,133 +479,133 @@
   body:not(.theme-highcontrast).unified-theme.theme-dark,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed {
     color-scheme: dark;
-    --ctp-rosewater: #c5c9c5;
-    --ctp-flamingo: #a292a3;
-    --ctp-pink: #a292a3;
-    --ctp-mauve: #c5c9c5;
-    --ctp-red: #a292a3;
-    --ctp-maroon: #a292a3;
-    --ctp-peach: #c8c093;
-    --ctp-yellow: #c8c093;
-    --ctp-green: #c8c093;
-    --ctp-teal: #8ea4a2;
-    --ctp-sky: #8ea4a2;
-    --ctp-sapphire: #c5c9c5;
-    --ctp-blue: #c5c9c5;
-    --ctp-lavender: #c5c9c5;
-    --ctp-text: #c5c9c5;
-    --ctp-subtext1: #c5c9c5;
-    --ctp-subtext0: #625e5a;
-    --ctp-overlay2: #393836;
-    --ctp-overlay1: #282727;
-    --ctp-overlay0: #262424;
-    --ctp-surface2: #393836;
-    --ctp-surface1: #282727;
-    --ctp-surface0: #262424;
-    --ctp-base: #181616;
-    --ctp-mantle: #181616;
-    --ctp-crust: #181616;
+    --ctp-rosewater: #c8c8c8;
+    --ctp-flamingo: #979797;
+    --ctp-pink: #979797;
+    --ctp-mauve: #c8c8c8;
+    --ctp-red: #979797;
+    --ctp-maroon: #979797;
+    --ctp-peach: #bebebe;
+    --ctp-yellow: #bebebe;
+    --ctp-green: #bebebe;
+    --ctp-teal: #9f9f9f;
+    --ctp-sky: #9f9f9f;
+    --ctp-sapphire: #c8c8c8;
+    --ctp-blue: #c8c8c8;
+    --ctp-lavender: #c8c8c8;
+    --ctp-text: #c8c8c8;
+    --ctp-subtext1: #c8c8c8;
+    --ctp-subtext0: #5f5f5f;
+    --ctp-overlay2: #383838;
+    --ctp-overlay1: #272727;
+    --ctp-overlay0: #242424;
+    --ctp-surface2: #383838;
+    --ctp-surface1: #272727;
+    --ctp-surface0: #242424;
+    --ctp-base: #161616;
+    --ctp-mantle: #161616;
+    --ctp-crust: #161616;
     /* Stack Exchange logo */
     /* Other Stack Exchange site logos */
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark ::selection,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark input::placeholder,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed input::placeholder,
   body:not(.theme-highcontrast).unified-theme.theme-dark textarea::placeholder,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed,
   body:not(.theme-highcontrast).unified-theme.theme-dark *,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed * {
-    --theme-background-color: #181616;
-    --theme-content-background-color: #181616;
-    --theme-content-border-color: #262424;
-    --theme-topbar-background-color: #181616;
-    --theme-topbar-search-background: #181616;
-    --theme-topbar-search-border: #393836;
-    --theme-topbar-search-placeholder: #625e5a;
-    --theme-topbar-item-color: #c5c9c5;
-    --theme-topbar-item-color-hover: #c5c9c5;
-    --theme-topbar-item-background-hover: #262424;
-    --theme-button-primary-background-color: #c5c9c5;
-    --theme-button-primary-hover-background-color: #e3e30f;
-    --theme-button-primary-active-background-color: #c5c9c5;
-    --theme-link-color: #c5c9c5;
-    --theme-link-color-hover: #8ea4a2;
-    --theme-link-color-visited: #c5c9c5;
-    --theme-footer-title-color: #c5c9c5;
-    --theme-footer-text-color: #625e5a;
-    --theme-footer-link-color: #625e5a;
-    --theme-footer-link-color-hover: #c5c9c5;
-    --theme-footer-background-color: #181616;
+    --theme-background-color: #161616;
+    --theme-content-background-color: #161616;
+    --theme-content-border-color: #242424;
+    --theme-topbar-background-color: #161616;
+    --theme-topbar-search-background: #161616;
+    --theme-topbar-search-border: #383838;
+    --theme-topbar-search-placeholder: #5f5f5f;
+    --theme-topbar-item-color: #c8c8c8;
+    --theme-topbar-item-color-hover: #c8c8c8;
+    --theme-topbar-item-background-hover: #242424;
+    --theme-button-primary-background-color: #c8c8c8;
+    --theme-button-primary-hover-background-color: #d4d4d4;
+    --theme-button-primary-active-background-color: #c8c8c8;
+    --theme-link-color: #c8c8c8;
+    --theme-link-color-hover: #9f9f9f;
+    --theme-link-color-visited: #c8c8c8;
+    --theme-footer-title-color: #c8c8c8;
+    --theme-footer-text-color: #5f5f5f;
+    --theme-footer-link-color: #5f5f5f;
+    --theme-footer-link-color-hover: #c8c8c8;
+    --theme-footer-background-color: #161616;
     --theme-header-background-color: transparent;
-    --theme-tag-background-color: #c5c9c5;
-    --theme-tag-border-color: #c5c9c5;
-    --theme-tag-color: #181616;
-    --theme-tag-hover-background-color: #e3e30f;
-    --theme-tag-hover-border-color: #e3e30f;
-    --theme-tag-hover-color: #181616;
-    --theme-post-title-color: #c5c9c5;
-    --theme-post-title-color-hover: #c5c9c5;
-    --theme-post-title-color-visited: #c5c9c5;
-    --highlight-bg: #181616;
-    --theme-primary: #c5c9c5;
-    --theme-primary-100: rgba(240, 240, 27, 0.2);
-    --theme-primary-200: rgba(240, 240, 27, 0.3);
-    --theme-primary-300: rgba(240, 240, 27, 0.4);
-    --theme-primary-400: #c5c9c5;
-    --theme-primary-500: rgba(240, 240, 27, 0.9);
-    --theme-primary-600: #c5c9c5;
-    --translucent-secondary: rgba(240, 240, 27, 0.1);
-    --theme-secondary-100: rgba(240, 240, 27, 0.2);
-    --theme-secondary-200: rgba(240, 240, 27, 0.3);
-    --theme-secondary-300: rgba(240, 240, 27, 0.4);
-    --theme-secondary-400: rgba(240, 240, 27, 0.5);
-    --theme-secondary-500: rgba(240, 240, 27, 0.6);
-    --theme-secondary-600: rgba(240, 240, 27, 0.7);
-    --white: #181616;
-    --black: #c5c9c5;
-    --black-100: #181616;
-    --black-150: #262424;
-    --black-200: #282727;
-    --black-225: #282727;
-    --black-250: #393836;
-    --black-300: #262424;
-    --black-350: #393836;
-    --black-400: #625e5a;
-    --black-500: #c5c9c5;
-    --black-600: #c5c9c5;
+    --theme-tag-background-color: #c8c8c8;
+    --theme-tag-border-color: #c8c8c8;
+    --theme-tag-color: #161616;
+    --theme-tag-hover-background-color: #d4d4d4;
+    --theme-tag-hover-border-color: #d4d4d4;
+    --theme-tag-hover-color: #161616;
+    --theme-post-title-color: #c8c8c8;
+    --theme-post-title-color-hover: #c8c8c8;
+    --theme-post-title-color-visited: #c8c8c8;
+    --highlight-bg: #161616;
+    --theme-primary: #c8c8c8;
+    --theme-primary-100: rgba(225, 225, 225, 0.2);
+    --theme-primary-200: rgba(225, 225, 225, 0.3);
+    --theme-primary-300: rgba(225, 225, 225, 0.4);
+    --theme-primary-400: #c8c8c8;
+    --theme-primary-500: rgba(225, 225, 225, 0.9);
+    --theme-primary-600: #c8c8c8;
+    --translucent-secondary: rgba(225, 225, 225, 0.1);
+    --theme-secondary-100: rgba(225, 225, 225, 0.2);
+    --theme-secondary-200: rgba(225, 225, 225, 0.3);
+    --theme-secondary-300: rgba(225, 225, 225, 0.4);
+    --theme-secondary-400: rgba(225, 225, 225, 0.5);
+    --theme-secondary-500: rgba(225, 225, 225, 0.6);
+    --theme-secondary-600: rgba(225, 225, 225, 0.7);
+    --white: #161616;
+    --black: #c8c8c8;
+    --black-100: #161616;
+    --black-150: #242424;
+    --black-200: #272727;
+    --black-225: #272727;
+    --black-250: #383838;
+    --black-300: #242424;
+    --black-350: #383838;
+    --black-400: #5f5f5f;
+    --black-500: #c8c8c8;
+    --black-600: #c8c8c8;
     --purple-100: rgba(161, 161, 161, 0.3);
     --purple-200: rgba(161, 161, 161, 0.4);
     --purple-400: rgba(161, 161, 161, 0.6);
-    --green-100: #c8c093;
-    --green-400: #c8c093;
-    --green-500: #c8c093;
-    --blue-200: rgba(240, 240, 25, 0.3);
-    --blue-300: rgba(240, 240, 25, 0.4);
-    --blue-400: #8ea4a2;
-    --blue-500: #c5c9c5;
+    --green-100: #bebebe;
+    --green-400: #bebebe;
+    --green-500: #bebebe;
+    --blue-200: rgba(224, 224, 224, 0.3);
+    --blue-300: rgba(224, 224, 224, 0.4);
+    --blue-400: #9f9f9f;
+    --blue-500: #c8c8c8;
     --orange-400: rgba(199, 199, 199, 0.8);
     --orange-500: rgba(199, 199, 199, 0.9);
-    --orange-600: #c8c093;
+    --orange-600: #bebebe;
     --bronze-100: rgba(153, 153, 153, 0.2);
     --bronze-200: rgba(153, 153, 153, 0.3);
     --bronze-300: rgba(153, 153, 153, 0.4);
     --bronze-400: rgba(153, 153, 153, 0.5);
-    --yellow-100: rgba(240, 240, 20, 0.2);
-    --yellow-200: rgba(240, 240, 20, 0.3);
-    --yellow-300: #c8c093;
-    --yellow-400: rgba(240, 240, 20, 0.7);
-    --yellow-500: rgba(240, 240, 20, 0.9);
+    --yellow-100: rgba(224, 224, 224, 0.2);
+    --yellow-200: rgba(224, 224, 224, 0.3);
+    --yellow-300: #bebebe;
+    --yellow-400: rgba(224, 224, 224, 0.7);
+    --yellow-500: rgba(224, 224, 224, 0.9);
     --red-200: rgba(161, 161, 161, 0.4);
     --red-400: rgba(161, 161, 161, 0.7);
     --red-500: rgba(161, 161, 161, 0.8);
-    --scrollbar: #282727;
+    --scrollbar: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .wmd-button > span,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .wmd-button > span {
@@ -665,13 +665,13 @@
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-avatar.subcommunity-topic-r-language {
     background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22150%22%20height%3D%22150%22%20viewBox%3D%220%200%20150%20150%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M150%200H0v150h150z%22%20fill%3D%22%23999999%22/%3E%3Cpath%20d%3D%22M55.41%2099V50.324h20.686q7.802%200%2011.322%201.328%203.552%201.295%205.678%204.649%202.124%203.353%202.125%207.67%200%205.478-3.221%209.064-3.22%203.553-9.629%204.483%203.188%201.859%205.246%204.084%202.092%202.224%205.611%207.902L99.173%2099H87.418l-7.106-10.592q-3.785-5.678-5.18-7.139-1.394-1.493-2.954-2.025-1.56-.564-4.947-.564h-1.993V99zm9.828-28.09h7.272q7.073%200%208.832-.597%201.76-.598%202.756-2.06.996-1.46.996-3.651%200-2.458-1.328-3.952-1.296-1.527-3.686-1.925-1.195-.166-7.172-.166h-7.67z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#BCBBBB"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#BCBBBB"] {
-    fill: #393836 !important;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#bbbbbb"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#bbbbbb"] {
+    fill: #383838 !important;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#F48024"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#F48024"] {
-    fill: #c8c093 !important;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#929292"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#929292"] {
+    fill: #bebebe !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-topbar .s-topbar--logo .-img,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-topbar .s-topbar--logo .-img {
@@ -679,13 +679,13 @@
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-sidebarwidget,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-sidebarwidget {
-    background-color: #181616;
-    border-color: #262424;
+    background-color: #161616;
+    border-color: #242424;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-sidebarwidget .s-sidebarwidget--header,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-sidebarwidget .s-sidebarwidget--header {
-    background-color: #262424;
-    border-color: #282727;
+    background-color: #242424;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-sidebarwidget::after,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-sidebarwidget::after,
@@ -693,34 +693,34 @@
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-sidebarwidget .s-sidebarwidget--content,
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-sidebarwidget .s-sidebarwidget--header,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-sidebarwidget .s-sidebarwidget--header {
-    border-color: #282727;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-prose kbd,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-prose kbd {
     border-top-color: transparent;
-    box-shadow: 0 1px 1px #181616, inset 0 1px 0 0 #393836;
+    box-shadow: 0 1px 1px #161616, inset 0 1px 0 0 #383838;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-pagination .s-pagination--item,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-pagination .s-pagination--item {
-    border-color: #393836;
+    border-color: #383838;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-badge,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-badge {
-    color: #181616;
-    background-color: #c5c9c5;
+    color: #161616;
+    background-color: #c8c8c8;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-notice,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-notice,
   body:not(.theme-highcontrast).unified-theme.theme-dark .s-notice .s-notice--btn,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .s-notice .s-notice--btn {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .badge,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .badge,
   body:not(.theme-highcontrast).unified-theme.theme-dark .badge-tag,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .badge-tag {
-    background-color: #262424;
-    color: #c5c9c5;
+    background-color: #242424;
+    color: #c8c8c8;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk {
@@ -728,24 +728,24 @@
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk {
-    background-color: #181616;
+    background-color: #161616;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk:focus,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk:focus {
-    outline-color: #282727;
+    outline-color: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler {
-    background-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8;
+    color: #161616;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler {
-    background-color: #181616 !important;
-    border-color: #c5c9c5 !important;
-    color: #c5c9c5 !important;
+    background-color: #161616 !important;
+    border-color: #c8c8c8 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
@@ -769,11 +769,11 @@
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk .ot-optout-signal,
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-banner-sdk a,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-banner-sdk a {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk {
-    background-color: #181616;
+    background-color: #161616;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk h3,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk h3,
@@ -821,20 +821,20 @@
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk #clear-filters-handler,
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header {
-    background-color: #181616 !important;
-    border-bottom-color: #282727;
+    background-color: #161616 !important;
+    border-bottom-color: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-    border-color: #282727;
+    border-color: #272727;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer {
-    border-top-color: #393836 !important;
+    border-top-color: #383838 !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk button:not(
           #clear-filters-handler,
@@ -856,40 +856,40 @@
         ),
   body:not(.theme-highcontrast).unified-theme.theme-dark #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn {
-    background-color: #c5c9c5 !important;
-    border-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8 !important;
+    border-color: #c8c8c8;
+    color: #161616;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .sunset-background,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .sunset-background {
-    background-color: #181616 !important;
-    color: #c5c9c5 !important;
+    background-color: #161616 !important;
+    color: #c8c8c8 !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark .disabled-link,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed .disabled-link {
-    color: #393836;
+    color: #383838;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#c5c9c5"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#c5c9c5"] {
-    fill: #c5c9c5 !important;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#c8c8c8"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#c8c8c8"] {
+    fill: #c8c8c8 !important;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#2F96E8"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#2F96E8"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#2D6DB5"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#2D6DB5"] {
-    fill: #c5c9c5 !important;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#868686"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#868686"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#656565"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#656565"] {
+    fill: #c8c8c8 !important;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#8FD8F7"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#8FD8F7"] {
-    fill: #f3f347;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#cbcbcb"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#cbcbcb"] {
+    fill: #e7e7e7;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#46A2D9"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#46A2D9"] {
-    fill: #f2f231;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#929292"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#929292"] {
+    fill: #e4e4e4;
   }
-  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#155397"],
-  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#155397"] {
-    fill: #c9c90d !important;
+  body:not(.theme-highcontrast).unified-theme.theme-dark [fill="#4b4b4b"],
+  body:not(.theme-highcontrast).unified-theme.theme-dark .themed [fill="#4b4b4b"] {
+    fill: #bbbbbb !important;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark [alt="Server Fault"],
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed [alt="Server Fault"] {
@@ -913,7 +913,7 @@
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark:has([alt="Ask Ubuntu"]) .site-header,
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed:has([alt="Ask Ubuntu"]) .site-header {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   body:not(.theme-highcontrast).unified-theme.theme-dark [alt="Stack Apps"],
   body:not(.theme-highcontrast).unified-theme.theme-dark .themed [alt="Stack Apps"] {
@@ -942,128 +942,128 @@
   @media (prefers-color-scheme: light) {
     body:not(.theme-highcontrast).unified-theme.theme-system {
       color-scheme: light;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
       /* Stack Exchange logo */
       /* Other Stack Exchange site logos */
     }
     body:not(.theme-highcontrast).unified-theme.theme-system ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     body:not(.theme-highcontrast).unified-theme.theme-system input::placeholder,
     body:not(.theme-highcontrast).unified-theme.theme-system textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system,
     body:not(.theme-highcontrast).unified-theme.theme-system * {
-      --theme-background-color: #181616;
-      --theme-content-background-color: #181616;
-      --theme-content-border-color: #262424;
-      --theme-topbar-background-color: #181616;
-      --theme-topbar-search-background: #181616;
-      --theme-topbar-search-border: #393836;
-      --theme-topbar-search-placeholder: #625e5a;
-      --theme-topbar-item-color: #c5c9c5;
-      --theme-topbar-item-color-hover: #c5c9c5;
-      --theme-topbar-item-background-hover: #262424;
-      --theme-button-primary-background-color: #c5c9c5;
-      --theme-button-primary-hover-background-color: #e3e30f;
-      --theme-button-primary-active-background-color: #c5c9c5;
-      --theme-link-color: #c5c9c5;
-      --theme-link-color-hover: #8ea4a2;
-      --theme-link-color-visited: #c5c9c5;
-      --theme-footer-title-color: #c5c9c5;
-      --theme-footer-text-color: #625e5a;
-      --theme-footer-link-color: #625e5a;
-      --theme-footer-link-color-hover: #c5c9c5;
-      --theme-footer-background-color: #181616;
+      --theme-background-color: #161616;
+      --theme-content-background-color: #161616;
+      --theme-content-border-color: #242424;
+      --theme-topbar-background-color: #161616;
+      --theme-topbar-search-background: #161616;
+      --theme-topbar-search-border: #383838;
+      --theme-topbar-search-placeholder: #5f5f5f;
+      --theme-topbar-item-color: #c8c8c8;
+      --theme-topbar-item-color-hover: #c8c8c8;
+      --theme-topbar-item-background-hover: #242424;
+      --theme-button-primary-background-color: #c8c8c8;
+      --theme-button-primary-hover-background-color: #d4d4d4;
+      --theme-button-primary-active-background-color: #c8c8c8;
+      --theme-link-color: #c8c8c8;
+      --theme-link-color-hover: #9f9f9f;
+      --theme-link-color-visited: #c8c8c8;
+      --theme-footer-title-color: #c8c8c8;
+      --theme-footer-text-color: #5f5f5f;
+      --theme-footer-link-color: #5f5f5f;
+      --theme-footer-link-color-hover: #c8c8c8;
+      --theme-footer-background-color: #161616;
       --theme-header-background-color: transparent;
-      --theme-tag-background-color: #c5c9c5;
-      --theme-tag-border-color: #c5c9c5;
-      --theme-tag-color: #181616;
-      --theme-tag-hover-background-color: #e3e30f;
-      --theme-tag-hover-border-color: #e3e30f;
-      --theme-tag-hover-color: #181616;
-      --theme-post-title-color: #c5c9c5;
-      --theme-post-title-color-hover: #c5c9c5;
-      --theme-post-title-color-visited: #c5c9c5;
-      --highlight-bg: #181616;
-      --theme-primary: #c5c9c5;
-      --theme-primary-100: rgba(240, 240, 27, 0.2);
-      --theme-primary-200: rgba(240, 240, 27, 0.3);
-      --theme-primary-300: rgba(240, 240, 27, 0.4);
-      --theme-primary-400: #c5c9c5;
-      --theme-primary-500: rgba(240, 240, 27, 0.9);
-      --theme-primary-600: #c5c9c5;
-      --translucent-secondary: rgba(240, 240, 27, 0.1);
-      --theme-secondary-100: rgba(240, 240, 27, 0.2);
-      --theme-secondary-200: rgba(240, 240, 27, 0.3);
-      --theme-secondary-300: rgba(240, 240, 27, 0.4);
-      --theme-secondary-400: rgba(240, 240, 27, 0.5);
-      --theme-secondary-500: rgba(240, 240, 27, 0.6);
-      --theme-secondary-600: rgba(240, 240, 27, 0.7);
-      --white: #181616;
-      --black: #c5c9c5;
-      --black-100: #181616;
-      --black-150: #262424;
-      --black-200: #282727;
-      --black-225: #282727;
-      --black-250: #393836;
-      --black-300: #262424;
-      --black-350: #393836;
-      --black-400: #625e5a;
-      --black-500: #c5c9c5;
-      --black-600: #c5c9c5;
+      --theme-tag-background-color: #c8c8c8;
+      --theme-tag-border-color: #c8c8c8;
+      --theme-tag-color: #161616;
+      --theme-tag-hover-background-color: #d4d4d4;
+      --theme-tag-hover-border-color: #d4d4d4;
+      --theme-tag-hover-color: #161616;
+      --theme-post-title-color: #c8c8c8;
+      --theme-post-title-color-hover: #c8c8c8;
+      --theme-post-title-color-visited: #c8c8c8;
+      --highlight-bg: #161616;
+      --theme-primary: #c8c8c8;
+      --theme-primary-100: rgba(225, 225, 225, 0.2);
+      --theme-primary-200: rgba(225, 225, 225, 0.3);
+      --theme-primary-300: rgba(225, 225, 225, 0.4);
+      --theme-primary-400: #c8c8c8;
+      --theme-primary-500: rgba(225, 225, 225, 0.9);
+      --theme-primary-600: #c8c8c8;
+      --translucent-secondary: rgba(225, 225, 225, 0.1);
+      --theme-secondary-100: rgba(225, 225, 225, 0.2);
+      --theme-secondary-200: rgba(225, 225, 225, 0.3);
+      --theme-secondary-300: rgba(225, 225, 225, 0.4);
+      --theme-secondary-400: rgba(225, 225, 225, 0.5);
+      --theme-secondary-500: rgba(225, 225, 225, 0.6);
+      --theme-secondary-600: rgba(225, 225, 225, 0.7);
+      --white: #161616;
+      --black: #c8c8c8;
+      --black-100: #161616;
+      --black-150: #242424;
+      --black-200: #272727;
+      --black-225: #272727;
+      --black-250: #383838;
+      --black-300: #242424;
+      --black-350: #383838;
+      --black-400: #5f5f5f;
+      --black-500: #c8c8c8;
+      --black-600: #c8c8c8;
       --purple-100: rgba(161, 161, 161, 0.3);
       --purple-200: rgba(161, 161, 161, 0.4);
       --purple-400: rgba(161, 161, 161, 0.6);
-      --green-100: #c8c093;
-      --green-400: #c8c093;
-      --green-500: #c8c093;
-      --blue-200: rgba(240, 240, 25, 0.3);
-      --blue-300: rgba(240, 240, 25, 0.4);
-      --blue-400: #8ea4a2;
-      --blue-500: #c5c9c5;
+      --green-100: #bebebe;
+      --green-400: #bebebe;
+      --green-500: #bebebe;
+      --blue-200: rgba(224, 224, 224, 0.3);
+      --blue-300: rgba(224, 224, 224, 0.4);
+      --blue-400: #9f9f9f;
+      --blue-500: #c8c8c8;
       --orange-400: rgba(199, 199, 199, 0.8);
       --orange-500: rgba(199, 199, 199, 0.9);
-      --orange-600: #c8c093;
+      --orange-600: #bebebe;
       --bronze-100: rgba(153, 153, 153, 0.2);
       --bronze-200: rgba(153, 153, 153, 0.3);
       --bronze-300: rgba(153, 153, 153, 0.4);
       --bronze-400: rgba(153, 153, 153, 0.5);
-      --yellow-100: rgba(240, 240, 20, 0.2);
-      --yellow-200: rgba(240, 240, 20, 0.3);
-      --yellow-300: #c8c093;
-      --yellow-400: rgba(240, 240, 20, 0.7);
-      --yellow-500: rgba(240, 240, 20, 0.9);
+      --yellow-100: rgba(224, 224, 224, 0.2);
+      --yellow-200: rgba(224, 224, 224, 0.3);
+      --yellow-300: #bebebe;
+      --yellow-400: rgba(224, 224, 224, 0.7);
+      --yellow-500: rgba(224, 224, 224, 0.9);
       --red-200: rgba(161, 161, 161, 0.4);
       --red-400: rgba(161, 161, 161, 0.7);
       --red-500: rgba(161, 161, 161, 0.8);
-      --scrollbar: #282727;
+      --scrollbar: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .wmd-button > span {
       background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22360%22%20height%3D%2260%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M14%208c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5M7.5%207H10a1.5%201.5%200%200%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%205v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40V5zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M53.6%208.2a6%206%200%200%200-1.6-.8L51.4%209a4.1%204.1%200%201%201-4%20.8L46%208.4a6%206%200%201%200%207.5-.2zM63%207c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2017h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%204h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M251%203a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%205c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4L268.3%207l-4%204%204%204%201.4-1.4-2.6-2.6zM230%203a8%208%200%200%201%205.6%202.3L238%203v7h-7l3.2-3.2A6%206%200%200%200%20230%205a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill%3D%22%234d4d4d%22%20d%3D%22M163%204h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%234d4d4d%22%20d%3D%22M163%2011h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%209.5V7.2c0-1%20.8-1.4%202-1.4V4c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200V7.2c0-1-.8-1.4-2-1.4V4c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%208h1V4h-2v1h1zm.8%202H123V9h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V15zm5-8V5h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M146.3%206a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200M157%207h-9V5h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.6%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%203a8%208%200%200%200-5.6%202.3L202%203v7h7l-3.2-3.2A6%206%200%200%201%20210%205a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M14%2028c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5m-6.5-1H10a1.5%201.5%200%201%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%2025v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40v-2zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M53.6%2028.2a6%206%200%200%200-1.6-.8l-.6%201.7a4.1%204.1%200%201%201-4%20.8L46%2028.4a6%206%200%201%200%207.5-.2zM63%2027c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2037h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%2024h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M251%2023a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%2025c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4-1.4-1.4-4%204%204%204%201.4-1.4-2.6-2.6zM230%2023a8%208%200%200%201%205.6%202.4L238%2023v7h-7l3.2-3.2A6%206%200%200%200%20230%2025a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill%3D%22%23bfbfbf%22%20d%3D%22M163%2024h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%23bfbfbf%22%20d%3D%22M163%2031h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%2029.5v-2.3c0-1%20.8-1.4%202-1.4V24c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200v-2.3c0-1-.8-1.4-2-1.4V24c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%2028h1v-4h-2v1h1zm.8%202H123v-1h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V35zm5-8v-2h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M146.3%2026a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m10.7%201h-9v-2h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.6%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%2023a8%208%200%200%200-5.6%202.4L202%2023v7h7l-3.2-3.2A6%206%200%200%201%20210%2025a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M14%2048c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5m-6.5-1H10a1.5%201.5%200%201%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%2045v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40v-2zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M53.6%2048.2a6%206%200%200%200-1.6-.8l-.6%201.7a4.1%204.1%200%201%201-4%20.8L46%2048.4a6%206%200%201%200%207.5-.2zM63%2047c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2057h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%2044h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M251%2043a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%2045c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4-1.4-1.4-4%204%204%204%201.4-1.4-2.6-2.6zM230%2043a8%208%200%200%201%205.6%202.4L238%2043v7h-7l3.2-3.2A6%206%200%200%200%20230%2045a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill%3D%22%23e8e8e8%22%20d%3D%22M163%2044h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%23e8e8e8%22%20d%3D%22M163%2051h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%2049.5v-2.3c0-1%20.8-1.4%202-1.4V44c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200v-2.3c0-1-.8-1.4-2-1.4V44c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%2048h1v-4h-2v1h1zm.8%202H123v-1h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V55zm5-8v-2h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M146.3%2046a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m10.7%201h-9v-2h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.5z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%2043a8%208%200%200%200-5.6%202.4L202%2043v7h7l-3.2-3.2A6%206%200%200%201%20210%2045a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M296.5%2018h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2018h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6L283.4%204h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M296.5%2038h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2038h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6l-3.3-4.6h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M296.5%2058h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2058h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6l-3.3-4.6h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%203a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V5a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%2043a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V45a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%2023a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V25a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%202h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V6a2%202%200%200%200-2-2h-4V2l-4%203zm0%203%204%203V6h4v5h-5V9h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2V9h-2v2h-2V6h2v2h2z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%2022h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V26a2%202%200%200%200-2-2h-4v-2l-4%203zm0%203%204%203v-2h4v5h-5v-2h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2v-6h-2v2h-2v-5h2v2h2z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%2042h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V46a2%202%200%200%200-2-2h-4v-2l-4%203zm0%203%204%203v-2h4v5h-5v-2h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2v-6h-2v2h-2v-5h2v2h2z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%205c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V5h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V13h1a4%204%200%201%200%200-8m0%205h-4V8h4z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%2025c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V25h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V33h1a4%204%200%201%200%200-8m0%205h-4v-2h4z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%2045c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V45h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V53h1a4%204%200%201%200%200-8m0%205h-4v-2h4z%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");
@@ -1098,66 +1098,66 @@
     body:not(.theme-highcontrast).unified-theme.theme-system .s-avatar.subcommunity-topic-r-language {
       background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22150%22%20height%3D%22150%22%20viewBox%3D%220%200%20150%20150%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M150%200H0v150h150z%22%20fill%3D%22%23999999%22/%3E%3Cpath%20d%3D%22M55.41%2099V50.324h20.686q7.802%200%2011.322%201.328%203.552%201.295%205.678%204.649%202.124%203.353%202.125%207.67%200%205.478-3.221%209.064-3.22%203.553-9.629%204.483%203.188%201.859%205.246%204.084%202.092%202.224%205.611%207.902L99.173%2099H87.418l-7.106-10.592q-3.785-5.678-5.18-7.139-1.394-1.493-2.954-2.025-1.56-.564-4.947-.564h-1.993V99zm9.828-28.09h7.272q7.073%200%208.832-.597%201.76-.598%202.756-2.06.996-1.46.996-3.651%200-2.458-1.328-3.952-1.296-1.527-3.686-1.925-1.195-.166-7.172-.166h-7.67z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#BCBBBB"] {
-      fill: #393836 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#bbbbbb"] {
+      fill: #383838 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#F48024"] {
-      fill: #c8c093 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#929292"] {
+      fill: #bebebe !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-topbar .s-topbar--logo .-img {
       filter: none;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--header {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget::after,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--content,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--header {
-      border-color: #282727;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-prose kbd {
       border-top-color: transparent;
-      box-shadow: 0 1px 1px #181616, inset 0 1px 0 0 #393836;
+      box-shadow: 0 1px 1px #161616, inset 0 1px 0 0 #383838;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-pagination .s-pagination--item {
-      border-color: #393836;
+      border-color: #383838;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-badge {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-notice,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-notice .s-notice--btn {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .badge,
     body:not(.theme-highcontrast).unified-theme.theme-system .badge-tag {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk {
       /* Manage cookies popup */
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk {
-      background-color: #181616;
+      background-color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk:focus {
-      outline-color: #282727;
+      outline-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler {
-      background-color: #181616 !important;
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-text,
@@ -1170,10 +1170,10 @@
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk .ot-cat-header,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk .ot-optout-signal,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk {
-      background-color: #181616;
+      background-color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk h3,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk h4,
@@ -1198,17 +1198,17 @@
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-chkbox label span,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk #clear-filters-handler,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header {
-      background-color: #181616 !important;
-      border-bottom-color: #282727;
+      background-color: #161616 !important;
+      border-bottom-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-      border-color: #282727;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer {
-      border-top-color: #393836 !important;
+      border-top-color: #383838 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk button:not(
           #clear-filters-handler,
@@ -1220,32 +1220,32 @@
           .ot-link-btn
         ),
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8;
+      color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .sunset-background {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .disabled-link {
-      color: #393836;
+      color: #383838;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#c5c9c5"] {
-      fill: #c5c9c5 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#c8c8c8"] {
+      fill: #c8c8c8 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#2F96E8"],
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#2D6DB5"] {
-      fill: #c5c9c5 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#868686"],
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#656565"] {
+      fill: #c8c8c8 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#8FD8F7"] {
-      fill: #f3f347;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#cbcbcb"] {
+      fill: #e7e7e7;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#46A2D9"] {
-      fill: #f2f231;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#929292"] {
+      fill: #e4e4e4;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#155397"] {
-      fill: #c9c90d !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#4b4b4b"] {
+      fill: #bbbbbb !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system [alt="Server Fault"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22203%22%20height%3D%2233%22%20viewBox%3D%220%200%20203%2033%22%20fill%3D%22none%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M64.532%2032c-2.684%200-4.785-.603-6.532-2.254l1.552-1.524c1.262%201.302%202.975%201.81%204.949%201.81%202.619%200%204.236-.92%204.236-2.762%200-1.366-.809-2.127-2.652-2.286l-2.62-.222c-3.104-.255-4.753-1.62-4.753-4.191%200-2.857%202.458-4.571%205.852-4.571%202.265%200%204.301.54%205.724%201.682l-1.52%201.492c-1.13-.857-2.587-1.237-4.236-1.237-2.328%200-3.557.984-3.557%202.571%200%201.333.777%202.127%202.78%202.285l2.556.223c2.78.254%204.689%201.301%204.689%204.222C71%2030.254%2068.38%2032%2064.532%2032M83.2%2020.286c-.61-1.429-2.026-2.35-3.7-2.35s-3.088.921-3.7%202.35c-.355.857-.418%201.334-.482%202.603h8.366c-.065-1.27-.13-1.746-.484-2.603m-7.882%204.317c0%203.429%201.64%205.398%204.665%205.398%201.833%200%202.896-.54%204.151-1.778l1.576%201.365C84.102%2031.175%2082.621%2032%2079.92%2032%2075.735%2032%2073%2029.524%2073%2024c0-5.047%202.478-8%206.5-8%204.087%200%206.5%202.92%206.5%207.556v1.047zm22.066-5.39c-.822-.868-1.432-1.157-2.591-1.157-2.195%200-3.597%201.831-3.597%204.242V32H89V16.192h2.196v1.928c.823-1.317%202.469-2.12%204.207-2.12%201.432%200%202.53.352%203.597%201.478zM108.037%2032h-2.108L100%2016h2.57l4.413%2012.846L111.43%2016H114zM125.2%2020.286c-.61-1.429-2.026-2.35-3.7-2.35s-3.09.921-3.7%202.35c-.355.857-.42%201.334-.482%202.603h8.365c-.064-1.27-.128-1.746-.483-2.603m-7.882%204.317c0%203.429%201.64%205.398%204.665%205.398%201.833%200%202.896-.54%204.151-1.778l1.576%201.365c-1.609%201.587-3.089%202.412-5.79%202.412-4.184%200-6.919-2.476-6.919-8%200-5.047%202.478-8%206.5-8%204.087%200%206.5%202.92%206.5%207.556v1.047zm22.066-5.39c-.823-.868-1.432-1.157-2.591-1.157-2.195%200-3.598%201.831-3.598%204.242V32H131V16.192h2.195v1.928c.823-1.317%202.47-2.12%204.208-2.12%201.433%200%202.53.352%203.597%201.478zm9.531-.215V32h-4.18V18.998H143v-3.162h1.735V13.76c0-2.365%201.479-4.76%204.886-4.76H152v3.513h-1.64c-.995%200-1.445.544-1.445%201.502v1.82H152v3.163zm13.863%205.812h-3.346c-1.527%200-2.372.704-2.372%201.886%200%201.15.78%201.917%202.437%201.917%201.17%200%201.917-.096%202.663-.798.455-.417.618-1.088.618-2.11zm.097%207.03v-1.438C161.738%2031.52%20160.667%2032%20158.717%2032c-1.916%200-3.313-.48-4.321-1.47-.91-.927-1.396-2.269-1.396-3.739%200-2.651%201.85-4.825%205.782-4.825h3.996v-.831c0-1.821-.91-2.62-3.151-2.62-1.624%200-2.372.383-3.249%201.374l-2.696-2.588c1.658-1.79%203.281-2.301%206.107-2.301%204.743%200%207.211%201.982%207.211%205.88v10.96zm17.019-.034v-1.549c-1.1%201.162-2.65%201.743-4.203%201.743-1.682%200-3.04-.549-3.977-1.484-1.36-1.355-1.714-2.935-1.714-4.775V15h4.203v10.16c0%202.291%201.456%203.066%202.781%203.066s2.813-.775%202.813-3.065V15H184v16.806zm20.579-.386c-3.467%200-4.938-2.457-4.938-4.882v-8.453h-1.799v-3.243h1.799V9.796h4.251v5.046h3.009v3.243h-3.009v8.191c0%20.983.458%201.54%201.471%201.54h1.538v3.603zm-9.765.58c-3.313%200-4.708-2.422-4.708-4.813V9h4.027v17.929c0%201%20.402%201.518%201.424%201.518H193V32z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2012h24V7H0z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2019h24v-5H0z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2026h24v-5H0z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%205h24V0H0z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2033h24v-5H0z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2012h10V7H27z%22%20fill%3D%22%23adadad%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2019h10v-5H27z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2026h10v-5H27z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%205h10V0H27z%22%20fill%3D%22%238c8c8c%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2033h10v-5H27z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2012h10V7H40z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2019h10v-5H40z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2026h10v-5H40z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%205h10V0H40z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2033h10v-5H40z%22%20fill%3D%22%234d4d4d%22/%3E%3C/svg%3E");
@@ -1263,7 +1263,7 @@
       background-image: none;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system:has([alt="Ask Ubuntu"]) .site-header {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system [alt="Stack Apps"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22204%22%20height%3D%2253%22%3E%3Cpath%20d%3D%22M69.56%2035.2c-2.97%200-5.3-.68-7.23-2.54l1.72-1.72a7.2%207.2%200%200%200%205.47%202.04c2.9%200%204.69-1.04%204.69-3.11%200-1.54-.9-2.4-2.93-2.58l-2.9-.25c-3.44-.28-5.26-1.82-5.26-4.72%200-3.22%202.72-5.15%206.47-5.15a9.95%209.95%200%200%201%206.33%201.9l-1.68%201.68a7.5%207.5%200%200%200-4.68-1.4c-2.58%200-3.94%201.11-3.94%202.9%200%201.5.86%202.4%203.08%202.58l2.82.25c3.08.29%205.2%201.47%205.2%204.76%200%203.4-2.9%205.36-7.16%205.36m15.14-.22c-3.01%200-4.52-2.1-4.52-4.72v-10.8h-2.21V17.5h2.21v-5.51h2.58v5.5h3.76v1.98h-3.76V30.2c0%201.61.75%202.58%202.4%202.58h1.36v2.21zm15.84%200V33.3a6.18%206.18%200%200%201-5.08%201.9c-2.43%200-3.86-.47-4.97-1.61a5.07%205.07%200%200%201-1.33-3.58c0-3.08%202.15-5.08%206.09-5.08h5.3v-1.68c0-2.58-1.3-3.86-4.51-3.86-2.26%200-3.4.53-4.44%202l-1.75-1.61c1.57-2.04%203.36-2.62%206.22-2.62%204.73%200%207.05%202.04%207.05%205.87v11.95zm0-8.12H95.6c-2.65%200-3.94%201.08-3.94%203.12s1.26%203%204.05%203a5.14%205.14%200%200%200%203.93-1.18%204.07%204.07%200%200%200%20.9-3.04zm12.99%208.34c-4.44%200-7.8-3-7.8-9.02s3.36-9.01%207.8-9.01a6.97%206.97%200%200%201%205.8%202.6l-1.76%201.66a4.83%204.83%200%200%200-4.04-1.97%204.77%204.77%200%200%200-4.08%202%207.55%207.55%200%200%200-1.14%204.72%207.55%207.55%200%200%200%201.14%204.72%204.77%204.77%200%200%200%204.08%202%204.87%204.87%200%200%200%204.04-2l1.76%201.68a6.97%206.97%200%200%201-5.8%202.62m20.36-.22-5.58-9.01-3.44%203.94v5.07h-2.58V9.52h2.58v17.03l7.94-9.16h3.22l-5.97%206.73L137.07%2035h-3.18zm12.2-17.81c-2.99%200-4.7.55-6.46%202.47l2.85%202.78a3.84%203.84%200%200%201%203.44-1.48c2.36%200%203.33.86%203.33%202.82v.9h-4.23c-4.15%200-6.1%202.33-6.1%205.18a5.73%205.73%200%200%200%201.47%204.01%206.1%206.1%200%200%200%204.56%201.58%205.44%205.44%200%200%200%204.4-1.71v1.54h4.36V23.5c0-4.19-2.61-6.32-7.62-6.32zm3.16%2011.5a2.94%202.94%200%200%201-.66%202.26%203.54%203.54%200%200%201-2.81.86c-1.75%200-2.58-.82-2.58-2.06%200-1.27.9-2.02%202.51-2.02h3.54zm19.96-9.89a6.23%206.23%200%200%200-4.36-1.61%205.44%205.44%200%200%200-4.46%201.88v-1.68h-4.33v24.45h4.46v-8.14a5.29%205.29%200%200%200%204.33%201.79%206.23%206.23%200%200%200%204.36-1.62c1.78-1.78%201.82-4.87%201.82-7.55s-.03-5.73-1.82-7.52m-5.67%2012.67c-2.67%200-3.02-2.23-3.02-5.15s.35-5.12%203.02-5.12%203.03%202.2%203.03%205.12-.35%205.15-3.03%205.15m22.65-12.67a6.23%206.23%200%200%200-4.37-1.61%205.44%205.44%200%200%200-4.46%201.88v-1.68h-4.33v24.45h4.47v-8.14a5.29%205.29%200%200%200%204.33%201.79%206.23%206.23%200%200%200%204.36-1.62c1.78-1.78%201.81-4.87%201.81-7.55s-.03-5.73-1.81-7.52m-5.67%2012.67c-2.68%200-3.02-2.23-3.02-5.15s.34-5.12%203.02-5.12%203.02%202.2%203.02%205.12-.34%205.15-3.02%205.15m15.55%204.02c-2.81%200-5.36-.31-7.62-2.58l2.92-2.92a6.5%206.5%200%200%200%204.77%201.69c1.54%200%203.16-.52%203.16-1.86%200-.89-.48-1.5-1.89-1.65l-2.82-.27c-3.22-.31-5.22-1.72-5.22-5.01%200-3.71%203.27-5.7%206.9-5.7%202.79%200%205.12.48%206.84%202.1l-2.75%202.77a6.22%206.22%200%200%200-4.15-1.2c-1.79%200-2.54.83-2.54%201.72%200%20.65.27%201.4%201.85%201.54l2.82.28c3.53.34%205.32%202.23%205.32%205.25%200%203.95-3.37%205.84-7.59%205.84%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M46.41%2020.87a20.6%2020.6%200%200%200-1.85-4.47l2.91-6.4-2.23-2.24L43%205.53l-6.42%202.92a20.6%2020.6%200%200%200-4.46-1.85L29.66%200h-6.32l-2.47%206.6a20.6%2020.6%200%200%200-4.46%201.85L10%205.53%207.76%207.76%205.53%2010l2.91%206.42a20.6%2020.6%200%200%200-1.85%204.46L0%2023.34v6.32l6.57%202.46a20.6%2020.6%200%200%200%201.86%204.5l-2.9%206.4%202.24%202.22%202.22%202.23%206.38-2.9a20.5%2020.5%200%200%200%204.51%201.87L23.34%2053h6.32l2.46-6.56a20.5%2020.5%200%200%200%204.5-1.87l6.39%202.9%202.23-2.23L47.47%2043l-2.9-6.4a20.6%2020.6%200%200%200%201.86-4.5L53%2029.67v-6.32zM26.9%2036.07a10.05%2010.05%200%201%201%2010.05-10.05A10.05%2010.05%200%200%201%2026.9%2036.07%22%20fill%3D%22%232d2d2d%22/%3E%3C/svg%3E");
@@ -1287,128 +1287,128 @@
   @media (prefers-color-scheme: dark) {
     body:not(.theme-highcontrast).unified-theme.theme-system {
       color-scheme: dark;
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
       /* Stack Exchange logo */
       /* Other Stack Exchange site logos */
     }
     body:not(.theme-highcontrast).unified-theme.theme-system ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     body:not(.theme-highcontrast).unified-theme.theme-system input::placeholder,
     body:not(.theme-highcontrast).unified-theme.theme-system textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system,
     body:not(.theme-highcontrast).unified-theme.theme-system * {
-      --theme-background-color: #181616;
-      --theme-content-background-color: #181616;
-      --theme-content-border-color: #262424;
-      --theme-topbar-background-color: #181616;
-      --theme-topbar-search-background: #181616;
-      --theme-topbar-search-border: #393836;
-      --theme-topbar-search-placeholder: #625e5a;
-      --theme-topbar-item-color: #c5c9c5;
-      --theme-topbar-item-color-hover: #c5c9c5;
-      --theme-topbar-item-background-hover: #262424;
-      --theme-button-primary-background-color: #c5c9c5;
-      --theme-button-primary-hover-background-color: #e3e30f;
-      --theme-button-primary-active-background-color: #c5c9c5;
-      --theme-link-color: #c5c9c5;
-      --theme-link-color-hover: #8ea4a2;
-      --theme-link-color-visited: #c5c9c5;
-      --theme-footer-title-color: #c5c9c5;
-      --theme-footer-text-color: #625e5a;
-      --theme-footer-link-color: #625e5a;
-      --theme-footer-link-color-hover: #c5c9c5;
-      --theme-footer-background-color: #181616;
+      --theme-background-color: #161616;
+      --theme-content-background-color: #161616;
+      --theme-content-border-color: #242424;
+      --theme-topbar-background-color: #161616;
+      --theme-topbar-search-background: #161616;
+      --theme-topbar-search-border: #383838;
+      --theme-topbar-search-placeholder: #5f5f5f;
+      --theme-topbar-item-color: #c8c8c8;
+      --theme-topbar-item-color-hover: #c8c8c8;
+      --theme-topbar-item-background-hover: #242424;
+      --theme-button-primary-background-color: #c8c8c8;
+      --theme-button-primary-hover-background-color: #d4d4d4;
+      --theme-button-primary-active-background-color: #c8c8c8;
+      --theme-link-color: #c8c8c8;
+      --theme-link-color-hover: #9f9f9f;
+      --theme-link-color-visited: #c8c8c8;
+      --theme-footer-title-color: #c8c8c8;
+      --theme-footer-text-color: #5f5f5f;
+      --theme-footer-link-color: #5f5f5f;
+      --theme-footer-link-color-hover: #c8c8c8;
+      --theme-footer-background-color: #161616;
       --theme-header-background-color: transparent;
-      --theme-tag-background-color: #c5c9c5;
-      --theme-tag-border-color: #c5c9c5;
-      --theme-tag-color: #181616;
-      --theme-tag-hover-background-color: #e3e30f;
-      --theme-tag-hover-border-color: #e3e30f;
-      --theme-tag-hover-color: #181616;
-      --theme-post-title-color: #c5c9c5;
-      --theme-post-title-color-hover: #c5c9c5;
-      --theme-post-title-color-visited: #c5c9c5;
-      --highlight-bg: #181616;
-      --theme-primary: #c5c9c5;
-      --theme-primary-100: rgba(240, 240, 27, 0.2);
-      --theme-primary-200: rgba(240, 240, 27, 0.3);
-      --theme-primary-300: rgba(240, 240, 27, 0.4);
-      --theme-primary-400: #c5c9c5;
-      --theme-primary-500: rgba(240, 240, 27, 0.9);
-      --theme-primary-600: #c5c9c5;
-      --translucent-secondary: rgba(240, 240, 27, 0.1);
-      --theme-secondary-100: rgba(240, 240, 27, 0.2);
-      --theme-secondary-200: rgba(240, 240, 27, 0.3);
-      --theme-secondary-300: rgba(240, 240, 27, 0.4);
-      --theme-secondary-400: rgba(240, 240, 27, 0.5);
-      --theme-secondary-500: rgba(240, 240, 27, 0.6);
-      --theme-secondary-600: rgba(240, 240, 27, 0.7);
-      --white: #181616;
-      --black: #c5c9c5;
-      --black-100: #181616;
-      --black-150: #262424;
-      --black-200: #282727;
-      --black-225: #282727;
-      --black-250: #393836;
-      --black-300: #262424;
-      --black-350: #393836;
-      --black-400: #625e5a;
-      --black-500: #c5c9c5;
-      --black-600: #c5c9c5;
+      --theme-tag-background-color: #c8c8c8;
+      --theme-tag-border-color: #c8c8c8;
+      --theme-tag-color: #161616;
+      --theme-tag-hover-background-color: #d4d4d4;
+      --theme-tag-hover-border-color: #d4d4d4;
+      --theme-tag-hover-color: #161616;
+      --theme-post-title-color: #c8c8c8;
+      --theme-post-title-color-hover: #c8c8c8;
+      --theme-post-title-color-visited: #c8c8c8;
+      --highlight-bg: #161616;
+      --theme-primary: #c8c8c8;
+      --theme-primary-100: rgba(225, 225, 225, 0.2);
+      --theme-primary-200: rgba(225, 225, 225, 0.3);
+      --theme-primary-300: rgba(225, 225, 225, 0.4);
+      --theme-primary-400: #c8c8c8;
+      --theme-primary-500: rgba(225, 225, 225, 0.9);
+      --theme-primary-600: #c8c8c8;
+      --translucent-secondary: rgba(225, 225, 225, 0.1);
+      --theme-secondary-100: rgba(225, 225, 225, 0.2);
+      --theme-secondary-200: rgba(225, 225, 225, 0.3);
+      --theme-secondary-300: rgba(225, 225, 225, 0.4);
+      --theme-secondary-400: rgba(225, 225, 225, 0.5);
+      --theme-secondary-500: rgba(225, 225, 225, 0.6);
+      --theme-secondary-600: rgba(225, 225, 225, 0.7);
+      --white: #161616;
+      --black: #c8c8c8;
+      --black-100: #161616;
+      --black-150: #242424;
+      --black-200: #272727;
+      --black-225: #272727;
+      --black-250: #383838;
+      --black-300: #242424;
+      --black-350: #383838;
+      --black-400: #5f5f5f;
+      --black-500: #c8c8c8;
+      --black-600: #c8c8c8;
       --purple-100: rgba(161, 161, 161, 0.3);
       --purple-200: rgba(161, 161, 161, 0.4);
       --purple-400: rgba(161, 161, 161, 0.6);
-      --green-100: #c8c093;
-      --green-400: #c8c093;
-      --green-500: #c8c093;
-      --blue-200: rgba(240, 240, 25, 0.3);
-      --blue-300: rgba(240, 240, 25, 0.4);
-      --blue-400: #8ea4a2;
-      --blue-500: #c5c9c5;
+      --green-100: #bebebe;
+      --green-400: #bebebe;
+      --green-500: #bebebe;
+      --blue-200: rgba(224, 224, 224, 0.3);
+      --blue-300: rgba(224, 224, 224, 0.4);
+      --blue-400: #9f9f9f;
+      --blue-500: #c8c8c8;
       --orange-400: rgba(199, 199, 199, 0.8);
       --orange-500: rgba(199, 199, 199, 0.9);
-      --orange-600: #c8c093;
+      --orange-600: #bebebe;
       --bronze-100: rgba(153, 153, 153, 0.2);
       --bronze-200: rgba(153, 153, 153, 0.3);
       --bronze-300: rgba(153, 153, 153, 0.4);
       --bronze-400: rgba(153, 153, 153, 0.5);
-      --yellow-100: rgba(240, 240, 20, 0.2);
-      --yellow-200: rgba(240, 240, 20, 0.3);
-      --yellow-300: #c8c093;
-      --yellow-400: rgba(240, 240, 20, 0.7);
-      --yellow-500: rgba(240, 240, 20, 0.9);
+      --yellow-100: rgba(224, 224, 224, 0.2);
+      --yellow-200: rgba(224, 224, 224, 0.3);
+      --yellow-300: #bebebe;
+      --yellow-400: rgba(224, 224, 224, 0.7);
+      --yellow-500: rgba(224, 224, 224, 0.9);
       --red-200: rgba(161, 161, 161, 0.4);
       --red-400: rgba(161, 161, 161, 0.7);
       --red-500: rgba(161, 161, 161, 0.8);
-      --scrollbar: #282727;
+      --scrollbar: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .wmd-button > span {
       background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22360%22%20height%3D%2260%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M14%208c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5M7.5%207H10a1.5%201.5%200%200%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%205v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40V5zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M53.6%208.2a6%206%200%200%200-1.6-.8L51.4%209a4.1%204.1%200%201%201-4%20.8L46%208.4a6%206%200%201%200%207.5-.2zM63%207c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2017h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%204h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M251%203a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%205c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4L268.3%207l-4%204%204%204%201.4-1.4-2.6-2.6zM230%203a8%208%200%200%201%205.6%202.3L238%203v7h-7l3.2-3.2A6%206%200%200%200%20230%205a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill%3D%22%234d4d4d%22%20d%3D%22M163%204h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%234d4d4d%22%20d%3D%22M163%2011h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%209.5V7.2c0-1%20.8-1.4%202-1.4V4c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200V7.2c0-1-.8-1.4-2-1.4V4c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%208h1V4h-2v1h1zm.8%202H123V9h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V15zm5-8V5h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M146.3%206a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200M157%207h-9V5h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.6%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%203a8%208%200%200%200-5.6%202.3L202%203v7h7l-3.2-3.2A6%206%200%200%201%20210%205a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M14%2028c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5m-6.5-1H10a1.5%201.5%200%201%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%2025v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40v-2zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M53.6%2028.2a6%206%200%200%200-1.6-.8l-.6%201.7a4.1%204.1%200%201%201-4%20.8L46%2028.4a6%206%200%201%200%207.5-.2zM63%2027c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2037h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%2024h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M251%2023a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%2025c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4-1.4-1.4-4%204%204%204%201.4-1.4-2.6-2.6zM230%2023a8%208%200%200%201%205.6%202.4L238%2023v7h-7l3.2-3.2A6%206%200%200%200%20230%2025a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill%3D%22%23bfbfbf%22%20d%3D%22M163%2024h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%23bfbfbf%22%20d%3D%22M163%2031h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%2029.5v-2.3c0-1%20.8-1.4%202-1.4V24c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200v-2.3c0-1-.8-1.4-2-1.4V24c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%2028h1v-4h-2v1h1zm.8%202H123v-1h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V35zm5-8v-2h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M146.3%2026a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m10.7%201h-9v-2h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.6%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%2023a8%208%200%200%200-5.6%202.4L202%2023v7h7l-3.2-3.2A6%206%200%200%201%20210%2025a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M14%2048c0-1.5-1.6-3-3.5-3H5v12h6.3c1.7%200%203.2-1.7%203.2-3.5%200-1.3-.9-2.5-2-3%20.8-.6%201.5-1%201.5-2.5m-6.5-1H10a1.5%201.5%200%201%201%200%203H7.5zm3%208h-3v-3h3a1.5%201.5%200%201%201%200%203M32%2045v2h2.6l-3.7%208H28v2h8v-2h-2.6l3.7-8H40v-2zm18.2%208.8c.5.4%201%20.7%201.6.9l.7-1.8a4.1%204.1%200%201%201%204-.8l1.2%201.4a6%206%200%201%200-7.5.3%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M53.6%2048.2a6%206%200%200%200-1.6-.8l-.6%201.7a4.1%204.1%200%201%201-4%20.8L46%2048.4a6%206%200%201%200%207.5-.2zM63%2047c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H66l1.8-3H65a2%202%200%200%201-2-2zm8%200c0-1.1.9-2%202-2h3a2%202%200%200%201%202%202v7l-1.8%203H74l1.8-3H73a2%202%200%200%201-2-2zm32-2c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm4.5%207.5L104%2057h14l-4.5-6-3.5%204.5zm0-4.5a1.5%201.5%200%201%200%200-3%201.5%201.5%200%200%200%200%203m76.5%202h14v2h-14z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20opacity%3D%22.4%22%20d%3D%22M184%2044h14v1h-14zm0%203h14v1h-14zm0%207h14v1h-14zm0%203h14v1h-14z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M251%2043a8%208%200%201%200%200%2016%208%208%200%200%200%200-16m.8%2012.1c0%20.7-.5%201.2-1.2%201.2s-1.2-.5-1.2-1.2c0-.8.6-1.2%201.2-1.2.7%200%201.2.5%201.2%201.2m2-5.1-1%201-.6.3-.5.7v.7s-.1.2-.3.2H250c-.2%200-.2-.1-.2-.2%200-.6.1-1.2.4-1.6.4-.5.9-1%201.4-1.3.2%200%20.3-.2.4-.3a1.3%201.3%200%200%200%200-1.8c-.2-.3-.5-.4-1-.4s-.8.3-1%20.6-.2.7-.2%201h-2q0-1.95%201.2-2.7c.5-.3%201.1-.5%201.9-.5%201%200%201.8.2%202.5.7.6.5%201%201.2%201%202.2%200%20.5-.3%201-.5%201.4z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M262%2045c0-1.1.9-2%202-2h10l4%204v10a2%202%200%200%201-2%202h-12a2%202%200%200%201-2-2zm9.7%202-1.4%201.4%202.6%202.6-2.6%202.6%201.4%201.4%204-4zm-2%201.4-1.4-1.4-4%204%204%204%201.4-1.4-2.6-2.6zM230%2043a8%208%200%200%201%205.6%202.4L238%2043v7h-7l3.2-3.2A6%206%200%200%200%20230%2045a6%206%200%200%200%200%2012v2a8%208%200%201%201%200-16%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill%3D%22%23e8e8e8%22%20d%3D%22M163%2044h14v2h-14zm2%203h10v2h-10z%22/%3E%3Cpath%20opacity%3D%22.4%22%20fill%3D%22%23e8e8e8%22%20d%3D%22M163%2051h14v1h-14zm2%203h10v1h-10zm-2%203h14v1h-14z%22/%3E%3Cpath%20d%3D%22M87%2049.5v-2.3c0-1%20.8-1.4%202-1.4V44c-2.5%200-4%201-4%203.1v2.1c0%20.4-.3.8-.8.8H83v2h1.2c.5%200%20.8.4.8.8v2c0%202.2%201.5%203.2%204%203.2v-1.8c-1.2%200-2-.4-2-1.4v-2.3c0-.9-.7-1.4-1.1-1.5.4-.1%201.1-.6%201.1-1.5m7%200v-2.3c0-1-.8-1.4-2-1.4V44c2.5%200%204%201%204%203.1v2.1c0%20.4.3.8.8.8H98v2h-1.2c-.5%200-.8.4-.8.8v2c0%202.2-1.5%203.2-4%203.2v-1.8c1.2%200%202-.4%202-1.4v-2.3c0-.9.7-1.4%201.1-1.5-.4-.1-1.1-.6-1.1-1.5%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M124%2048h1v-4h-2v1h1zm.8%202H123v-1h3v.9l-1.8%202.1h1.8v1h-3v-.9zm-1.8%205v-1h3v4h-3v-1h2v-.5h-1v-1h1V55zm5-8v-2h9v2zm0%2010h9v-2h-9zm9-5h-9v-2h9z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M146.3%2046a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m10.7%201h-9v-2h9zm0%2010h-9v-2h9zm-9-5h9v-2h-9zm-1.7%204a1.3%201.3%200%201%201-2.6%200%201.3%201.3%200%200%201%202.6%200m-1.3-3.7a1.3%201.3%200%201%200%200-2.6%201.3%201.3%200%200%200%200%202.5z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M210%2043a8%208%200%200%200-5.6%202.4L202%2043v7h7l-3.2-3.2A6%206%200%200%201%20210%2045a6%206%200%200%201%200%2012v2a8%208%200%201%200%200-16%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M296.5%2018h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2018h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6L283.4%204h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20d%3D%22M296.5%2038h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2038h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6l-3.3-4.6h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20d%3D%22M296.5%2058h-3.1l-5.4-7.6c-.8.5-1.3%201.4-1.4%202.8L286%2058h-2.6l.5-4.8c.3-2.3%201.2-3.8%202.8-4.6l-3.3-4.6h3.1l4.5%206.3.9-.8.5-1.2.6-4.3h2.6l-.3%202.9a8.2%208.2%200%200%201-1%203.1c-.3.8-1%201.5-2%202z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%203a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V5a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%2043a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V45a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M304%2023a2%202%200%200%200-2%202v12c0%201.1.9%202%202%202h12a2%202%200%200%200%202-2V25a2%202%200%200%200-2-2zm12%202h-12v3h12zm-12%205h3v7h-3zm12%200h-7v7h7z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%202h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V6a2%202%200%200%200-2-2h-4V2l-4%203zm0%203%204%203V6h4v5h-5V9h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2V9h-2v2h-2V6h2v2h2z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%2022h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V26a2%202%200%200%200-2-2h-4v-2l-4%203zm0%203%204%203v-2h4v5h-5v-2h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2v-6h-2v2h-2v-5h2v2h2z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M327%2042h-2v2h-2a2%202%200%200%200-2%202v10c0%201.1.9%202%202%202h4.2l2.4%201.8%202.9-2.9%201%201.1h1.5a2%202%200%200%200%202-2V46a2%202%200%200%200-2-2h-4v-2l-4%203zm0%203%204%203v-2h4v5h-5v-2h-2v6h2v-2h5v3h-.6l-1.9-2-3%203.2-1.7-1.2H323v-3h2v2h2v-6h-2v2h-2v-5h2v2h2z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%205c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V5h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V13h1a4%204%200%201%200%200-8m0%205h-4V8h4z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%2025c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V25h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V33h1a4%204%200%201%200%200-8m0%205h-4v-2h4z%22%20fill%3D%22%23bfbfbf%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M341%2045c0-1.1.9-2%202-2h12a2%202%200%200%201%202%202v8a2%202%200%200%201-2%202h-1v4l-4-4h-7a2%202%200%200%201-2-2zm3.9%204c0-1.2%201-2.1%202.1-2.1h1V45h-1a4%204%200%201%200%200%208h1v-1.9h-1c-1.2%200-2.1-1-2.1-2.1m6.1-4h-1v1.9h1a2.1%202.1%200%201%201%200%204.2h-1V53h1a4%204%200%201%200%200-8m0%205h-4v-2h4z%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");
@@ -1443,66 +1443,66 @@
     body:not(.theme-highcontrast).unified-theme.theme-system .s-avatar.subcommunity-topic-r-language {
       background-image: url("data:image/svg+xml,%3Csvg%20width%3D%22150%22%20height%3D%22150%22%20viewBox%3D%220%200%20150%20150%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M150%200H0v150h150z%22%20fill%3D%22%23999999%22/%3E%3Cpath%20d%3D%22M55.41%2099V50.324h20.686q7.802%200%2011.322%201.328%203.552%201.295%205.678%204.649%202.124%203.353%202.125%207.67%200%205.478-3.221%209.064-3.22%203.553-9.629%204.483%203.188%201.859%205.246%204.084%202.092%202.224%205.611%207.902L99.173%2099H87.418l-7.106-10.592q-3.785-5.678-5.18-7.139-1.394-1.493-2.954-2.025-1.56-.564-4.947-.564h-1.993V99zm9.828-28.09h7.272q7.073%200%208.832-.597%201.76-.598%202.756-2.06.996-1.46.996-3.651%200-2.458-1.328-3.952-1.296-1.527-3.686-1.925-1.195-.166-7.172-.166h-7.67z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#BCBBBB"] {
-      fill: #393836 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#bbbbbb"] {
+      fill: #383838 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#F48024"] {
-      fill: #c8c093 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#929292"] {
+      fill: #bebebe !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-topbar .s-topbar--logo .-img {
       filter: none;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--header {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget::after,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--content,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-sidebarwidget .s-sidebarwidget--header {
-      border-color: #282727;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-prose kbd {
       border-top-color: transparent;
-      box-shadow: 0 1px 1px #181616, inset 0 1px 0 0 #393836;
+      box-shadow: 0 1px 1px #161616, inset 0 1px 0 0 #383838;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-pagination .s-pagination--item {
-      border-color: #393836;
+      border-color: #383838;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-badge {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .s-notice,
     body:not(.theme-highcontrast).unified-theme.theme-system .s-notice .s-notice--btn {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .badge,
     body:not(.theme-highcontrast).unified-theme.theme-system .badge-tag {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk {
       /* Manage cookies popup */
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk {
-      background-color: #181616;
+      background-color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk:focus {
-      outline-color: #282727;
+      outline-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-accept-btn-handler,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-reject-all-handler {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-button-group button#onetrust-pc-btn-handler {
-      background-color: #181616 !important;
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-title,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk #onetrust-policy-text,
@@ -1515,10 +1515,10 @@
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk .ot-cat-header,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk .ot-optout-signal,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-banner-sdk a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk {
-      background-color: #181616;
+      background-color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk h3,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk h4,
@@ -1543,17 +1543,17 @@
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-chkbox label span,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk #clear-filters-handler,
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-optout-signal {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-header {
-      background-color: #181616 !important;
-      border-bottom-color: #282727;
+      background-color: #161616 !important;
+      border-bottom-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-accordion-layout.ot-cat-item {
-      border-color: #282727;
+      border-color: #272727;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-pc-footer {
-      border-top-color: #393836 !important;
+      border-top-color: #383838 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk button:not(
           #clear-filters-handler,
@@ -1565,32 +1565,32 @@
           .ot-link-btn
         ),
     body:not(.theme-highcontrast).unified-theme.theme-system #onetrust-consent-sdk #onetrust-pc-sdk .ot-leg-btn-container .ot-active-leg-btn {
-      background-color: #c5c9c5 !important;
-      border-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8 !important;
+      border-color: #c8c8c8;
+      color: #161616;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .sunset-background {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system .disabled-link {
-      color: #393836;
+      color: #383838;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#c5c9c5"] {
-      fill: #c5c9c5 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#c8c8c8"] {
+      fill: #c8c8c8 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#2F96E8"],
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#2D6DB5"] {
-      fill: #c5c9c5 !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#868686"],
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#656565"] {
+      fill: #c8c8c8 !important;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#8FD8F7"] {
-      fill: #f3f347;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#cbcbcb"] {
+      fill: #e7e7e7;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#46A2D9"] {
-      fill: #f2f231;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#929292"] {
+      fill: #e4e4e4;
     }
-    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#155397"] {
-      fill: #c9c90d !important;
+    body:not(.theme-highcontrast).unified-theme.theme-system [fill="#4b4b4b"] {
+      fill: #bbbbbb !important;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system [alt="Server Fault"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22203%22%20height%3D%2233%22%20viewBox%3D%220%200%20203%2033%22%20fill%3D%22none%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M64.532%2032c-2.684%200-4.785-.603-6.532-2.254l1.552-1.524c1.262%201.302%202.975%201.81%204.949%201.81%202.619%200%204.236-.92%204.236-2.762%200-1.366-.809-2.127-2.652-2.286l-2.62-.222c-3.104-.255-4.753-1.62-4.753-4.191%200-2.857%202.458-4.571%205.852-4.571%202.265%200%204.301.54%205.724%201.682l-1.52%201.492c-1.13-.857-2.587-1.237-4.236-1.237-2.328%200-3.557.984-3.557%202.571%200%201.333.777%202.127%202.78%202.285l2.556.223c2.78.254%204.689%201.301%204.689%204.222C71%2030.254%2068.38%2032%2064.532%2032M83.2%2020.286c-.61-1.429-2.026-2.35-3.7-2.35s-3.088.921-3.7%202.35c-.355.857-.418%201.334-.482%202.603h8.366c-.065-1.27-.13-1.746-.484-2.603m-7.882%204.317c0%203.429%201.64%205.398%204.665%205.398%201.833%200%202.896-.54%204.151-1.778l1.576%201.365C84.102%2031.175%2082.621%2032%2079.92%2032%2075.735%2032%2073%2029.524%2073%2024c0-5.047%202.478-8%206.5-8%204.087%200%206.5%202.92%206.5%207.556v1.047zm22.066-5.39c-.822-.868-1.432-1.157-2.591-1.157-2.195%200-3.597%201.831-3.597%204.242V32H89V16.192h2.196v1.928c.823-1.317%202.469-2.12%204.207-2.12%201.432%200%202.53.352%203.597%201.478zM108.037%2032h-2.108L100%2016h2.57l4.413%2012.846L111.43%2016H114zM125.2%2020.286c-.61-1.429-2.026-2.35-3.7-2.35s-3.09.921-3.7%202.35c-.355.857-.42%201.334-.482%202.603h8.365c-.064-1.27-.128-1.746-.483-2.603m-7.882%204.317c0%203.429%201.64%205.398%204.665%205.398%201.833%200%202.896-.54%204.151-1.778l1.576%201.365c-1.609%201.587-3.089%202.412-5.79%202.412-4.184%200-6.919-2.476-6.919-8%200-5.047%202.478-8%206.5-8%204.087%200%206.5%202.92%206.5%207.556v1.047zm22.066-5.39c-.823-.868-1.432-1.157-2.591-1.157-2.195%200-3.598%201.831-3.598%204.242V32H131V16.192h2.195v1.928c.823-1.317%202.47-2.12%204.208-2.12%201.433%200%202.53.352%203.597%201.478zm9.531-.215V32h-4.18V18.998H143v-3.162h1.735V13.76c0-2.365%201.479-4.76%204.886-4.76H152v3.513h-1.64c-.995%200-1.445.544-1.445%201.502v1.82H152v3.163zm13.863%205.812h-3.346c-1.527%200-2.372.704-2.372%201.886%200%201.15.78%201.917%202.437%201.917%201.17%200%201.917-.096%202.663-.798.455-.417.618-1.088.618-2.11zm.097%207.03v-1.438C161.738%2031.52%20160.667%2032%20158.717%2032c-1.916%200-3.313-.48-4.321-1.47-.91-.927-1.396-2.269-1.396-3.739%200-2.651%201.85-4.825%205.782-4.825h3.996v-.831c0-1.821-.91-2.62-3.151-2.62-1.624%200-2.372.383-3.249%201.374l-2.696-2.588c1.658-1.79%203.281-2.301%206.107-2.301%204.743%200%207.211%201.982%207.211%205.88v10.96zm17.019-.034v-1.549c-1.1%201.162-2.65%201.743-4.203%201.743-1.682%200-3.04-.549-3.977-1.484-1.36-1.355-1.714-2.935-1.714-4.775V15h4.203v10.16c0%202.291%201.456%203.066%202.781%203.066s2.813-.775%202.813-3.065V15H184v16.806zm20.579-.386c-3.467%200-4.938-2.457-4.938-4.882v-8.453h-1.799v-3.243h1.799V9.796h4.251v5.046h3.009v3.243h-3.009v8.191c0%20.983.458%201.54%201.471%201.54h1.538v3.603zm-9.765.58c-3.313%200-4.708-2.422-4.708-4.813V9h4.027v17.929c0%201%20.402%201.518%201.424%201.518H193V32z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2012h24V7H0z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2019h24v-5H0z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2026h24v-5H0z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%205h24V0H0z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M0%2033h24v-5H0z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2012h10V7H27z%22%20fill%3D%22%23adadad%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2019h10v-5H27z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2026h10v-5H27z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%205h10V0H27z%22%20fill%3D%22%238c8c8c%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M27%2033h10v-5H27z%22%20fill%3D%22%234d4d4d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2012h10V7H40z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2019h10v-5H40z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2026h10v-5H40z%22%20fill%3D%22%23363636%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%205h10V0H40z%22%20fill%3D%22%232d2d2d%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M40%2033h10v-5H40z%22%20fill%3D%22%234d4d4d%22/%3E%3C/svg%3E");
@@ -1608,7 +1608,7 @@
       background-image: none;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system:has([alt="Ask Ubuntu"]) .site-header {
-      background: #c5c9c5;
+      background: #c8c8c8;
     }
     body:not(.theme-highcontrast).unified-theme.theme-system [alt="Stack Apps"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22204%22%20height%3D%2253%22%3E%3Cpath%20d%3D%22M69.56%2035.2c-2.97%200-5.3-.68-7.23-2.54l1.72-1.72a7.2%207.2%200%200%200%205.47%202.04c2.9%200%204.69-1.04%204.69-3.11%200-1.54-.9-2.4-2.93-2.58l-2.9-.25c-3.44-.28-5.26-1.82-5.26-4.72%200-3.22%202.72-5.15%206.47-5.15a9.95%209.95%200%200%201%206.33%201.9l-1.68%201.68a7.5%207.5%200%200%200-4.68-1.4c-2.58%200-3.94%201.11-3.94%202.9%200%201.5.86%202.4%203.08%202.58l2.82.25c3.08.29%205.2%201.47%205.2%204.76%200%203.4-2.9%205.36-7.16%205.36m15.14-.22c-3.01%200-4.52-2.1-4.52-4.72v-10.8h-2.21V17.5h2.21v-5.51h2.58v5.5h3.76v1.98h-3.76V30.2c0%201.61.75%202.58%202.4%202.58h1.36v2.21zm15.84%200V33.3a6.18%206.18%200%200%201-5.08%201.9c-2.43%200-3.86-.47-4.97-1.61a5.07%205.07%200%200%201-1.33-3.58c0-3.08%202.15-5.08%206.09-5.08h5.3v-1.68c0-2.58-1.3-3.86-4.51-3.86-2.26%200-3.4.53-4.44%202l-1.75-1.61c1.57-2.04%203.36-2.62%206.22-2.62%204.73%200%207.05%202.04%207.05%205.87v11.95zm0-8.12H95.6c-2.65%200-3.94%201.08-3.94%203.12s1.26%203%204.05%203a5.14%205.14%200%200%200%203.93-1.18%204.07%204.07%200%200%200%20.9-3.04zm12.99%208.34c-4.44%200-7.8-3-7.8-9.02s3.36-9.01%207.8-9.01a6.97%206.97%200%200%201%205.8%202.6l-1.76%201.66a4.83%204.83%200%200%200-4.04-1.97%204.77%204.77%200%200%200-4.08%202%207.55%207.55%200%200%200-1.14%204.72%207.55%207.55%200%200%200%201.14%204.72%204.77%204.77%200%200%200%204.08%202%204.87%204.87%200%200%200%204.04-2l1.76%201.68a6.97%206.97%200%200%201-5.8%202.62m20.36-.22-5.58-9.01-3.44%203.94v5.07h-2.58V9.52h2.58v17.03l7.94-9.16h3.22l-5.97%206.73L137.07%2035h-3.18zm12.2-17.81c-2.99%200-4.7.55-6.46%202.47l2.85%202.78a3.84%203.84%200%200%201%203.44-1.48c2.36%200%203.33.86%203.33%202.82v.9h-4.23c-4.15%200-6.1%202.33-6.1%205.18a5.73%205.73%200%200%200%201.47%204.01%206.1%206.1%200%200%200%204.56%201.58%205.44%205.44%200%200%200%204.4-1.71v1.54h4.36V23.5c0-4.19-2.61-6.32-7.62-6.32zm3.16%2011.5a2.94%202.94%200%200%201-.66%202.26%203.54%203.54%200%200%201-2.81.86c-1.75%200-2.58-.82-2.58-2.06%200-1.27.9-2.02%202.51-2.02h3.54zm19.96-9.89a6.23%206.23%200%200%200-4.36-1.61%205.44%205.44%200%200%200-4.46%201.88v-1.68h-4.33v24.45h4.46v-8.14a5.29%205.29%200%200%200%204.33%201.79%206.23%206.23%200%200%200%204.36-1.62c1.78-1.78%201.82-4.87%201.82-7.55s-.03-5.73-1.82-7.52m-5.67%2012.67c-2.67%200-3.02-2.23-3.02-5.15s.35-5.12%203.02-5.12%203.03%202.2%203.03%205.12-.35%205.15-3.03%205.15m22.65-12.67a6.23%206.23%200%200%200-4.37-1.61%205.44%205.44%200%200%200-4.46%201.88v-1.68h-4.33v24.45h4.47v-8.14a5.29%205.29%200%200%200%204.33%201.79%206.23%206.23%200%200%200%204.36-1.62c1.78-1.78%201.81-4.87%201.81-7.55s-.03-5.73-1.81-7.52m-5.67%2012.67c-2.68%200-3.02-2.23-3.02-5.15s.34-5.12%203.02-5.12%203.02%202.2%203.02%205.12-.34%205.15-3.02%205.15m15.55%204.02c-2.81%200-5.36-.31-7.62-2.58l2.92-2.92a6.5%206.5%200%200%200%204.77%201.69c1.54%200%203.16-.52%203.16-1.86%200-.89-.48-1.5-1.89-1.65l-2.82-.27c-3.22-.31-5.22-1.72-5.22-5.01%200-3.71%203.27-5.7%206.9-5.7%202.79%200%205.12.48%206.84%202.1l-2.75%202.77a6.22%206.22%200%200%200-4.15-1.2c-1.79%200-2.54.83-2.54%201.72%200%20.65.27%201.4%201.85%201.54l2.82.28c3.53.34%205.32%202.23%205.32%205.25%200%203.95-3.37%205.84-7.59%205.84%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M46.41%2020.87a20.6%2020.6%200%200%200-1.85-4.47l2.91-6.4-2.23-2.24L43%205.53l-6.42%202.92a20.6%2020.6%200%200%200-4.46-1.85L29.66%200h-6.32l-2.47%206.6a20.6%2020.6%200%200%200-4.46%201.85L10%205.53%207.76%207.76%205.53%2010l2.91%206.42a20.6%2020.6%200%200%200-1.85%204.46L0%2023.34v6.32l6.57%202.46a20.6%2020.6%200%200%200%201.86%204.5l-2.9%206.4%202.24%202.22%202.22%202.23%206.38-2.9a20.5%2020.5%200%200%200%204.51%201.87L23.34%2053h6.32l2.46-6.56a20.5%2020.5%200%200%200%204.5-1.87l6.39%202.9%202.23-2.23L47.47%2043l-2.9-6.4a20.6%2020.6%200%200%200%201.86-4.5L53%2029.67v-6.32zM26.9%2036.07a10.05%2010.05%200%201%201%2010.05-10.05A10.05%2010.05%200%200%201%2026.9%2036.07%22%20fill%3D%22%232d2d2d%22/%3E%3C/svg%3E");

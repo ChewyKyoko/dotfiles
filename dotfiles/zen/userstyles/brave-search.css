@@ -12,99 +12,99 @@
 @-moz-document domain("search.brave.com") {
   :root.light {
     color-scheme: light;
-    color: #c5c9c5;
-    --color-text-primary: #c5c9c5;
-    --color-text-secondary: #c5c9c5;
-    --color-text-tertiary: #625e5a;
-    --color-text-disabled: #282727;
-    --color-icon-default: #393836;
-    --color-icon-secondary: #282727;
-    --color-icon-disabled: #393836;
-    --color-divider-subtle: #262424;
-    --color-divider-strong: #393836;
-    --color-button-disabled: #282727;
-    --color-search-background-page: #181616;
-    --color-search-background-search-bar: #262424;
-    --color-search-background-container: #262424;
-    --color-search-links-link: #c5c9c5;
-    --color-search-background-settings: #181616;
-    --color-search-background-highlight: #282727;
-    --color-search-background-interactive-normal: rgba(240, 240, 27, 0.2);
-    --color-search-divider-subtle: #282727;
-    --color-search-divider-subtle-container: #282727;
-    --color-search-divider-interactive: rgba(240, 240, 27, 0.3);
-    --color-search-background-enrichment-cards: #262424;
-    --color-search-background-suggest-highlight: #282727;
-    --color-search-background-user-message-bubble: #262424;
-    --color-primary-20: rgba(240, 240, 27, 0.3);
-    --color-neutral-20: #282727;
-    --color-neutral-5: #262424;
-    --color-white: #c5c9c5;
-    --color-schemes-primary: #c5c9c5;
-    --color-schemes-on-primary: #181616;
-    --color-link-visited: #c5c9c5;
-    --color-primitive-neutral-98: #c5c9c5;
-    --color-primitive-neutral-0: #262424;
+    color: #c8c8c8;
+    --color-text-primary: #c8c8c8;
+    --color-text-secondary: #c8c8c8;
+    --color-text-tertiary: #5f5f5f;
+    --color-text-disabled: #272727;
+    --color-icon-default: #383838;
+    --color-icon-secondary: #272727;
+    --color-icon-disabled: #383838;
+    --color-divider-subtle: #242424;
+    --color-divider-strong: #383838;
+    --color-button-disabled: #272727;
+    --color-search-background-page: #161616;
+    --color-search-background-search-bar: #242424;
+    --color-search-background-container: #242424;
+    --color-search-links-link: #c8c8c8;
+    --color-search-background-settings: #161616;
+    --color-search-background-highlight: #272727;
+    --color-search-background-interactive-normal: rgba(225, 225, 225, 0.2);
+    --color-search-divider-subtle: #272727;
+    --color-search-divider-subtle-container: #272727;
+    --color-search-divider-interactive: rgba(225, 225, 225, 0.3);
+    --color-search-background-enrichment-cards: #242424;
+    --color-search-background-suggest-highlight: #272727;
+    --color-search-background-user-message-bubble: #242424;
+    --color-primary-20: rgba(225, 225, 225, 0.3);
+    --color-neutral-20: #272727;
+    --color-neutral-5: #242424;
+    --color-white: #c8c8c8;
+    --color-schemes-primary: #c8c8c8;
+    --color-schemes-on-primary: #161616;
+    --color-link-visited: #c8c8c8;
+    --color-primitive-neutral-98: #c8c8c8;
+    --color-primitive-neutral-0: #242424;
     /* Search Results */
-    --color-serp-header-background: #181616;
+    --color-serp-header-background: #161616;
     /* Settings */
-    --color-page-background: #181616;
-    --color-container-background: #262424;
-    --color-primary-50: #c5c9c5;
+    --color-page-background: #161616;
+    --color-container-background: #242424;
+    --color-primary-50: #c8c8c8;
     /* Search Home */
-    --gradient-icons-active: linear-gradient(321.5013deg, #c8c093 3%, #a292a3 40%, #c5c9c5 99%);
+    --gradient-icons-active: linear-gradient(321.5013deg, #bebebe 3%, #979797 40%, #c8c8c8 99%);
   }
   :root.light ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.light input::placeholder,
   :root.light textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.light .related-query .icon {
-    color: #393836;
+    color: #383838;
   }
   :root.light .button.type--plain,
   :root.light .button.type--plain-outlined-subtle {
-    --dsbtn-hover-background: #282727 !important;
+    --dsbtn-hover-background: #272727 !important;
   }
   :root.light .form-switch {
-    --switch-off-background-color: #262424;
-    --switch-off-background-color-hover: #282727;
-    --switch-off-dot-color: #c5c9c5;
-    --switch-on-background-color: #c5c9c5;
-    --switch-on-background-color-hover: #f2f233;
-    --switch-on-dot-color: #181616;
+    --switch-off-background-color: #242424;
+    --switch-off-background-color-hover: #272727;
+    --switch-off-dot-color: #c8c8c8;
+    --switch-on-background-color: #c8c8c8;
+    --switch-on-background-color-hover: #e4e4e4;
+    --switch-on-dot-color: #161616;
   }
   :root.light .example-searches .card {
-    background: #262424;
+    background: #242424;
   }
   :root.light .example-searches .card:hover {
-    background: #282727;
+    background: #272727;
   }
   :root.light .download-cta-background::before {
-    background-image: linear-gradient(90deg, #262424 0%, #282727 100%) !important;
+    background-image: linear-gradient(90deg, #242424 0%, #272727 100%) !important;
     mask: none;
   }
   :root.light .suggestions {
-    border-top-color: #282727 !important;
+    border-top-color: #272727 !important;
   }
   :root.light #gradient-icons-active stop:nth-child(1) {
-    stop-color: #c8c093 !important;
+    stop-color: #bebebe !important;
   }
   :root.light #gradient-icons-active stop:nth-child(2) {
-    stop-color: #a292a3 !important;
+    stop-color: #979797 !important;
   }
   :root.light #gradient-icons-active stop:nth-child(3) {
-    stop-color: #c5c9c5 !important;
+    stop-color: #c8c8c8 !important;
   }
   :root.light .subutton:hover:not(:disabled, .unavailable),
   :root.light .subutton:focus-visible {
-    background: linear-gradient(314deg, #c8c093 8.49%, #a292a3 43.72%, #c5c9c5 99.51%);
+    background: linear-gradient(314deg, #bebebe 8.49%, #979797 43.72%, #c8c8c8 99.51%);
   }
   :root.light .subutton:hover:not(:disabled, .unavailable) .icon,
   :root.light .subutton:focus-visible .icon {
-    fill: #181616 !important;
+    fill: #161616 !important;
   }
   :root.light .suggestion.ask .ask-badge::before {
     background-image: linear-gradient(352deg, rgba(199, 199, 199, 0.15) 3%, rgba(179, 179, 179, 0.15) 40%, rgba(161, 161, 161, 0.15) 99%);
@@ -126,99 +126,99 @@
   }
   :root.dark {
     color-scheme: dark;
-    color: #c5c9c5;
-    --color-text-primary: #c5c9c5;
-    --color-text-secondary: #c5c9c5;
-    --color-text-tertiary: #625e5a;
-    --color-text-disabled: #282727;
-    --color-icon-default: #393836;
-    --color-icon-secondary: #282727;
-    --color-icon-disabled: #393836;
-    --color-divider-subtle: #262424;
-    --color-divider-strong: #393836;
-    --color-button-disabled: #282727;
-    --color-search-background-page: #181616;
-    --color-search-background-search-bar: #262424;
-    --color-search-background-container: #262424;
-    --color-search-links-link: #c5c9c5;
-    --color-search-background-settings: #181616;
-    --color-search-background-highlight: #282727;
-    --color-search-background-interactive-normal: rgba(240, 240, 27, 0.2);
-    --color-search-divider-subtle: #282727;
-    --color-search-divider-subtle-container: #282727;
-    --color-search-divider-interactive: rgba(240, 240, 27, 0.3);
-    --color-search-background-enrichment-cards: #262424;
-    --color-search-background-suggest-highlight: #282727;
-    --color-search-background-user-message-bubble: #262424;
-    --color-primary-20: rgba(240, 240, 27, 0.3);
-    --color-neutral-20: #282727;
-    --color-neutral-5: #262424;
-    --color-white: #c5c9c5;
-    --color-schemes-primary: #c5c9c5;
-    --color-schemes-on-primary: #181616;
-    --color-link-visited: #c5c9c5;
-    --color-primitive-neutral-98: #c5c9c5;
-    --color-primitive-neutral-0: #262424;
+    color: #c8c8c8;
+    --color-text-primary: #c8c8c8;
+    --color-text-secondary: #c8c8c8;
+    --color-text-tertiary: #5f5f5f;
+    --color-text-disabled: #272727;
+    --color-icon-default: #383838;
+    --color-icon-secondary: #272727;
+    --color-icon-disabled: #383838;
+    --color-divider-subtle: #242424;
+    --color-divider-strong: #383838;
+    --color-button-disabled: #272727;
+    --color-search-background-page: #161616;
+    --color-search-background-search-bar: #242424;
+    --color-search-background-container: #242424;
+    --color-search-links-link: #c8c8c8;
+    --color-search-background-settings: #161616;
+    --color-search-background-highlight: #272727;
+    --color-search-background-interactive-normal: rgba(225, 225, 225, 0.2);
+    --color-search-divider-subtle: #272727;
+    --color-search-divider-subtle-container: #272727;
+    --color-search-divider-interactive: rgba(225, 225, 225, 0.3);
+    --color-search-background-enrichment-cards: #242424;
+    --color-search-background-suggest-highlight: #272727;
+    --color-search-background-user-message-bubble: #242424;
+    --color-primary-20: rgba(225, 225, 225, 0.3);
+    --color-neutral-20: #272727;
+    --color-neutral-5: #242424;
+    --color-white: #c8c8c8;
+    --color-schemes-primary: #c8c8c8;
+    --color-schemes-on-primary: #161616;
+    --color-link-visited: #c8c8c8;
+    --color-primitive-neutral-98: #c8c8c8;
+    --color-primitive-neutral-0: #242424;
     /* Search Results */
-    --color-serp-header-background: #181616;
+    --color-serp-header-background: #161616;
     /* Settings */
-    --color-page-background: #181616;
-    --color-container-background: #262424;
-    --color-primary-50: #c5c9c5;
+    --color-page-background: #161616;
+    --color-container-background: #242424;
+    --color-primary-50: #c8c8c8;
     /* Search Home */
-    --gradient-icons-active: linear-gradient(321.5013deg, #c8c093 3%, #a292a3 40%, #c5c9c5 99%);
+    --gradient-icons-active: linear-gradient(321.5013deg, #bebebe 3%, #979797 40%, #c8c8c8 99%);
   }
   :root.dark ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root.dark input::placeholder,
   :root.dark textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root.dark .related-query .icon {
-    color: #393836;
+    color: #383838;
   }
   :root.dark .button.type--plain,
   :root.dark .button.type--plain-outlined-subtle {
-    --dsbtn-hover-background: #282727 !important;
+    --dsbtn-hover-background: #272727 !important;
   }
   :root.dark .form-switch {
-    --switch-off-background-color: #262424;
-    --switch-off-background-color-hover: #282727;
-    --switch-off-dot-color: #c5c9c5;
-    --switch-on-background-color: #c5c9c5;
-    --switch-on-background-color-hover: #f2f233;
-    --switch-on-dot-color: #181616;
+    --switch-off-background-color: #242424;
+    --switch-off-background-color-hover: #272727;
+    --switch-off-dot-color: #c8c8c8;
+    --switch-on-background-color: #c8c8c8;
+    --switch-on-background-color-hover: #e4e4e4;
+    --switch-on-dot-color: #161616;
   }
   :root.dark .example-searches .card {
-    background: #262424;
+    background: #242424;
   }
   :root.dark .example-searches .card:hover {
-    background: #282727;
+    background: #272727;
   }
   :root.dark .download-cta-background::before {
-    background-image: linear-gradient(90deg, #262424 0%, #282727 100%) !important;
+    background-image: linear-gradient(90deg, #242424 0%, #272727 100%) !important;
     mask: none;
   }
   :root.dark .suggestions {
-    border-top-color: #282727 !important;
+    border-top-color: #272727 !important;
   }
   :root.dark #gradient-icons-active stop:nth-child(1) {
-    stop-color: #c8c093 !important;
+    stop-color: #bebebe !important;
   }
   :root.dark #gradient-icons-active stop:nth-child(2) {
-    stop-color: #a292a3 !important;
+    stop-color: #979797 !important;
   }
   :root.dark #gradient-icons-active stop:nth-child(3) {
-    stop-color: #c5c9c5 !important;
+    stop-color: #c8c8c8 !important;
   }
   :root.dark .subutton:hover:not(:disabled, .unavailable),
   :root.dark .subutton:focus-visible {
-    background: linear-gradient(314deg, #c8c093 8.49%, #a292a3 43.72%, #c5c9c5 99.51%);
+    background: linear-gradient(314deg, #bebebe 8.49%, #979797 43.72%, #c8c8c8 99.51%);
   }
   :root.dark .subutton:hover:not(:disabled, .unavailable) .icon,
   :root.dark .subutton:focus-visible .icon {
-    fill: #181616 !important;
+    fill: #161616 !important;
   }
   :root.dark .suggestion.ask .ask-badge::before {
     background-image: linear-gradient(352deg, rgba(199, 199, 199, 0.15) 3%, rgba(179, 179, 179, 0.15) 40%, rgba(161, 161, 161, 0.15) 99%);
@@ -241,99 +241,99 @@
   @media (prefers-color-scheme: light) {
     :root:not(.light, .dark) {
       color-scheme: light;
-      color: #c5c9c5;
-      --color-text-primary: #c5c9c5;
-      --color-text-secondary: #c5c9c5;
-      --color-text-tertiary: #625e5a;
-      --color-text-disabled: #282727;
-      --color-icon-default: #393836;
-      --color-icon-secondary: #282727;
-      --color-icon-disabled: #393836;
-      --color-divider-subtle: #262424;
-      --color-divider-strong: #393836;
-      --color-button-disabled: #282727;
-      --color-search-background-page: #181616;
-      --color-search-background-search-bar: #262424;
-      --color-search-background-container: #262424;
-      --color-search-links-link: #c5c9c5;
-      --color-search-background-settings: #181616;
-      --color-search-background-highlight: #282727;
-      --color-search-background-interactive-normal: rgba(240, 240, 27, 0.2);
-      --color-search-divider-subtle: #282727;
-      --color-search-divider-subtle-container: #282727;
-      --color-search-divider-interactive: rgba(240, 240, 27, 0.3);
-      --color-search-background-enrichment-cards: #262424;
-      --color-search-background-suggest-highlight: #282727;
-      --color-search-background-user-message-bubble: #262424;
-      --color-primary-20: rgba(240, 240, 27, 0.3);
-      --color-neutral-20: #282727;
-      --color-neutral-5: #262424;
-      --color-white: #c5c9c5;
-      --color-schemes-primary: #c5c9c5;
-      --color-schemes-on-primary: #181616;
-      --color-link-visited: #c5c9c5;
-      --color-primitive-neutral-98: #c5c9c5;
-      --color-primitive-neutral-0: #262424;
+      color: #c8c8c8;
+      --color-text-primary: #c8c8c8;
+      --color-text-secondary: #c8c8c8;
+      --color-text-tertiary: #5f5f5f;
+      --color-text-disabled: #272727;
+      --color-icon-default: #383838;
+      --color-icon-secondary: #272727;
+      --color-icon-disabled: #383838;
+      --color-divider-subtle: #242424;
+      --color-divider-strong: #383838;
+      --color-button-disabled: #272727;
+      --color-search-background-page: #161616;
+      --color-search-background-search-bar: #242424;
+      --color-search-background-container: #242424;
+      --color-search-links-link: #c8c8c8;
+      --color-search-background-settings: #161616;
+      --color-search-background-highlight: #272727;
+      --color-search-background-interactive-normal: rgba(225, 225, 225, 0.2);
+      --color-search-divider-subtle: #272727;
+      --color-search-divider-subtle-container: #272727;
+      --color-search-divider-interactive: rgba(225, 225, 225, 0.3);
+      --color-search-background-enrichment-cards: #242424;
+      --color-search-background-suggest-highlight: #272727;
+      --color-search-background-user-message-bubble: #242424;
+      --color-primary-20: rgba(225, 225, 225, 0.3);
+      --color-neutral-20: #272727;
+      --color-neutral-5: #242424;
+      --color-white: #c8c8c8;
+      --color-schemes-primary: #c8c8c8;
+      --color-schemes-on-primary: #161616;
+      --color-link-visited: #c8c8c8;
+      --color-primitive-neutral-98: #c8c8c8;
+      --color-primitive-neutral-0: #242424;
       /* Search Results */
-      --color-serp-header-background: #181616;
+      --color-serp-header-background: #161616;
       /* Settings */
-      --color-page-background: #181616;
-      --color-container-background: #262424;
-      --color-primary-50: #c5c9c5;
+      --color-page-background: #161616;
+      --color-container-background: #242424;
+      --color-primary-50: #c8c8c8;
       /* Search Home */
-      --gradient-icons-active: linear-gradient(321.5013deg, #c8c093 3%, #a292a3 40%, #c5c9c5 99%);
+      --gradient-icons-active: linear-gradient(321.5013deg, #bebebe 3%, #979797 40%, #c8c8c8 99%);
     }
     :root:not(.light, .dark) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:not(.light, .dark) input::placeholder,
     :root:not(.light, .dark) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:not(.light, .dark) .related-query .icon {
-      color: #393836;
+      color: #383838;
     }
     :root:not(.light, .dark) .button.type--plain,
     :root:not(.light, .dark) .button.type--plain-outlined-subtle {
-      --dsbtn-hover-background: #282727 !important;
+      --dsbtn-hover-background: #272727 !important;
     }
     :root:not(.light, .dark) .form-switch {
-      --switch-off-background-color: #262424;
-      --switch-off-background-color-hover: #282727;
-      --switch-off-dot-color: #c5c9c5;
-      --switch-on-background-color: #c5c9c5;
-      --switch-on-background-color-hover: #f2f233;
-      --switch-on-dot-color: #181616;
+      --switch-off-background-color: #242424;
+      --switch-off-background-color-hover: #272727;
+      --switch-off-dot-color: #c8c8c8;
+      --switch-on-background-color: #c8c8c8;
+      --switch-on-background-color-hover: #e4e4e4;
+      --switch-on-dot-color: #161616;
     }
     :root:not(.light, .dark) .example-searches .card {
-      background: #262424;
+      background: #242424;
     }
     :root:not(.light, .dark) .example-searches .card:hover {
-      background: #282727;
+      background: #272727;
     }
     :root:not(.light, .dark) .download-cta-background::before {
-      background-image: linear-gradient(90deg, #262424 0%, #282727 100%) !important;
+      background-image: linear-gradient(90deg, #242424 0%, #272727 100%) !important;
       mask: none;
     }
     :root:not(.light, .dark) .suggestions {
-      border-top-color: #282727 !important;
+      border-top-color: #272727 !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(1) {
-      stop-color: #c8c093 !important;
+      stop-color: #bebebe !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(2) {
-      stop-color: #a292a3 !important;
+      stop-color: #979797 !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(3) {
-      stop-color: #c5c9c5 !important;
+      stop-color: #c8c8c8 !important;
     }
     :root:not(.light, .dark) .subutton:hover:not(:disabled, .unavailable),
     :root:not(.light, .dark) .subutton:focus-visible {
-      background: linear-gradient(314deg, #c8c093 8.49%, #a292a3 43.72%, #c5c9c5 99.51%);
+      background: linear-gradient(314deg, #bebebe 8.49%, #979797 43.72%, #c8c8c8 99.51%);
     }
     :root:not(.light, .dark) .subutton:hover:not(:disabled, .unavailable) .icon,
     :root:not(.light, .dark) .subutton:focus-visible .icon {
-      fill: #181616 !important;
+      fill: #161616 !important;
     }
     :root:not(.light, .dark) .suggestion.ask .ask-badge::before {
       background-image: linear-gradient(352deg, rgba(199, 199, 199, 0.15) 3%, rgba(179, 179, 179, 0.15) 40%, rgba(161, 161, 161, 0.15) 99%);
@@ -357,99 +357,99 @@
   @media (prefers-color-scheme: dark) {
     :root:not(.light, .dark) {
       color-scheme: dark;
-      color: #c5c9c5;
-      --color-text-primary: #c5c9c5;
-      --color-text-secondary: #c5c9c5;
-      --color-text-tertiary: #625e5a;
-      --color-text-disabled: #282727;
-      --color-icon-default: #393836;
-      --color-icon-secondary: #282727;
-      --color-icon-disabled: #393836;
-      --color-divider-subtle: #262424;
-      --color-divider-strong: #393836;
-      --color-button-disabled: #282727;
-      --color-search-background-page: #181616;
-      --color-search-background-search-bar: #262424;
-      --color-search-background-container: #262424;
-      --color-search-links-link: #c5c9c5;
-      --color-search-background-settings: #181616;
-      --color-search-background-highlight: #282727;
-      --color-search-background-interactive-normal: rgba(240, 240, 27, 0.2);
-      --color-search-divider-subtle: #282727;
-      --color-search-divider-subtle-container: #282727;
-      --color-search-divider-interactive: rgba(240, 240, 27, 0.3);
-      --color-search-background-enrichment-cards: #262424;
-      --color-search-background-suggest-highlight: #282727;
-      --color-search-background-user-message-bubble: #262424;
-      --color-primary-20: rgba(240, 240, 27, 0.3);
-      --color-neutral-20: #282727;
-      --color-neutral-5: #262424;
-      --color-white: #c5c9c5;
-      --color-schemes-primary: #c5c9c5;
-      --color-schemes-on-primary: #181616;
-      --color-link-visited: #c5c9c5;
-      --color-primitive-neutral-98: #c5c9c5;
-      --color-primitive-neutral-0: #262424;
+      color: #c8c8c8;
+      --color-text-primary: #c8c8c8;
+      --color-text-secondary: #c8c8c8;
+      --color-text-tertiary: #5f5f5f;
+      --color-text-disabled: #272727;
+      --color-icon-default: #383838;
+      --color-icon-secondary: #272727;
+      --color-icon-disabled: #383838;
+      --color-divider-subtle: #242424;
+      --color-divider-strong: #383838;
+      --color-button-disabled: #272727;
+      --color-search-background-page: #161616;
+      --color-search-background-search-bar: #242424;
+      --color-search-background-container: #242424;
+      --color-search-links-link: #c8c8c8;
+      --color-search-background-settings: #161616;
+      --color-search-background-highlight: #272727;
+      --color-search-background-interactive-normal: rgba(225, 225, 225, 0.2);
+      --color-search-divider-subtle: #272727;
+      --color-search-divider-subtle-container: #272727;
+      --color-search-divider-interactive: rgba(225, 225, 225, 0.3);
+      --color-search-background-enrichment-cards: #242424;
+      --color-search-background-suggest-highlight: #272727;
+      --color-search-background-user-message-bubble: #242424;
+      --color-primary-20: rgba(225, 225, 225, 0.3);
+      --color-neutral-20: #272727;
+      --color-neutral-5: #242424;
+      --color-white: #c8c8c8;
+      --color-schemes-primary: #c8c8c8;
+      --color-schemes-on-primary: #161616;
+      --color-link-visited: #c8c8c8;
+      --color-primitive-neutral-98: #c8c8c8;
+      --color-primitive-neutral-0: #242424;
       /* Search Results */
-      --color-serp-header-background: #181616;
+      --color-serp-header-background: #161616;
       /* Settings */
-      --color-page-background: #181616;
-      --color-container-background: #262424;
-      --color-primary-50: #c5c9c5;
+      --color-page-background: #161616;
+      --color-container-background: #242424;
+      --color-primary-50: #c8c8c8;
       /* Search Home */
-      --gradient-icons-active: linear-gradient(321.5013deg, #c8c093 3%, #a292a3 40%, #c5c9c5 99%);
+      --gradient-icons-active: linear-gradient(321.5013deg, #bebebe 3%, #979797 40%, #c8c8c8 99%);
     }
     :root:not(.light, .dark) ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root:not(.light, .dark) input::placeholder,
     :root:not(.light, .dark) textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root:not(.light, .dark) .related-query .icon {
-      color: #393836;
+      color: #383838;
     }
     :root:not(.light, .dark) .button.type--plain,
     :root:not(.light, .dark) .button.type--plain-outlined-subtle {
-      --dsbtn-hover-background: #282727 !important;
+      --dsbtn-hover-background: #272727 !important;
     }
     :root:not(.light, .dark) .form-switch {
-      --switch-off-background-color: #262424;
-      --switch-off-background-color-hover: #282727;
-      --switch-off-dot-color: #c5c9c5;
-      --switch-on-background-color: #c5c9c5;
-      --switch-on-background-color-hover: #f2f233;
-      --switch-on-dot-color: #181616;
+      --switch-off-background-color: #242424;
+      --switch-off-background-color-hover: #272727;
+      --switch-off-dot-color: #c8c8c8;
+      --switch-on-background-color: #c8c8c8;
+      --switch-on-background-color-hover: #e4e4e4;
+      --switch-on-dot-color: #161616;
     }
     :root:not(.light, .dark) .example-searches .card {
-      background: #262424;
+      background: #242424;
     }
     :root:not(.light, .dark) .example-searches .card:hover {
-      background: #282727;
+      background: #272727;
     }
     :root:not(.light, .dark) .download-cta-background::before {
-      background-image: linear-gradient(90deg, #262424 0%, #282727 100%) !important;
+      background-image: linear-gradient(90deg, #242424 0%, #272727 100%) !important;
       mask: none;
     }
     :root:not(.light, .dark) .suggestions {
-      border-top-color: #282727 !important;
+      border-top-color: #272727 !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(1) {
-      stop-color: #c8c093 !important;
+      stop-color: #bebebe !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(2) {
-      stop-color: #a292a3 !important;
+      stop-color: #979797 !important;
     }
     :root:not(.light, .dark) #gradient-icons-active stop:nth-child(3) {
-      stop-color: #c5c9c5 !important;
+      stop-color: #c8c8c8 !important;
     }
     :root:not(.light, .dark) .subutton:hover:not(:disabled, .unavailable),
     :root:not(.light, .dark) .subutton:focus-visible {
-      background: linear-gradient(314deg, #c8c093 8.49%, #a292a3 43.72%, #c5c9c5 99.51%);
+      background: linear-gradient(314deg, #bebebe 8.49%, #979797 43.72%, #c8c8c8 99.51%);
     }
     :root:not(.light, .dark) .subutton:hover:not(:disabled, .unavailable) .icon,
     :root:not(.light, .dark) .subutton:focus-visible .icon {
-      fill: #181616 !important;
+      fill: #161616 !important;
     }
     :root:not(.light, .dark) .suggestion.ask .ask-badge::before {
       background-image: linear-gradient(352deg, rgba(199, 199, 199, 0.15) 3%, rgba(179, 179, 179, 0.15) 40%, rgba(161, 161, 161, 0.15) 99%);

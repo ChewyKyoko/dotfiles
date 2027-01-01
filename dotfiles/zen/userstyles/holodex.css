@@ -12,98 +12,98 @@
 @-moz-document domain("holodex.net") {
   :root:has(.theme--dark) {
     color-scheme: dark;
-    --v-anchor-base: #c5c9c5;
-    --v-primary-base: #c5c9c5;
-    --v-primary-lighten1: #f1f12e;
-    --v-primary-lighten2: #f3f341;
-    --v-primary-lighten3: #f3f346;
-    --v-primary-lighten4: #f6f671;
-    --v-primary-lighten5: #f6f676;
-    --v-primary-darken1: #b8b80c;
-    --v-primary-darken2: #666607;
-    --v-primary-darken3: #535305;
-    --v-primary-darken4: #2d2d03;
-    --v-accent-base: #c5c9c5;
-    --v-accent-lighten1: #f1f12e;
-    --v-accent-lighten2: #f3f341;
-    --v-accent-lighten3: #f3f346;
-    --v-accent-lighten4: #f6f671;
-    --v-accent-lighten5: #f6f676;
-    --v-accent-darken1: #b8b80c;
-    --v-accent-darken2: #666607;
-    --v-accent-darken3: #535305;
-    --v-accent-darken4: #2d2d03;
-    --v-secondary-base: #c5c9c5;
-    --v-secondary-lighten1: #f1f12e;
-    --v-secondary-lighten2: #f3f341;
-    --v-secondary-lighten3: #f3f346;
-    --v-secondary-lighten4: #f6f671;
-    --v-secondary-lighten5: #f6f676;
-    --v-secondary-darken1: #b8b80c;
-    --v-secondary-darken2: #666607;
-    --v-secondary-darken3: #535305;
-    --v-secondary-darken4: #2d2d03;
-    --v-error-base: #a292a3;
-    --v-error-lighten1: #f1f124;
-    --v-error-lighten2: #f2f237;
-    --v-error-lighten3: #f3f33c;
-    --v-error-lighten4: #f5f567;
-    --v-error-lighten5: #f6f66c;
-    --v-error-darken1: #afaf0b;
-    --v-error-darken2: #5d5d06;
-    --v-error-darken3: #4a4a05;
-    --v-error-darken4: #232302;
-    --v-info-base: #c5c9c5;
-    --v-info-lighten1: #f1f12c;
-    --v-info-lighten2: #f2f23f;
-    --v-info-lighten3: #f3f344;
-    --v-info-lighten4: #f6f66f;
-    --v-info-lighten5: #f6f674;
-    --v-info-darken1: #b6b60c;
-    --v-info-darken2: #646407;
-    --v-info-darken3: #515105;
-    --v-info-darken4: #2b2b03;
-    --v-success-base: #c8c093;
-    --v-success-lighten1: #f1f128;
-    --v-success-lighten2: #f2f23b;
-    --v-success-lighten3: #f3f340;
-    --v-success-lighten4: #f6f66b;
-    --v-success-lighten5: #f6f670;
-    --v-success-darken1: #b2b20b;
-    --v-success-darken2: #616106;
-    --v-success-darken3: #4e4e05;
-    --v-success-darken4: #272703;
-    --v-warning-base: #c8c093;
-    --v-warning-lighten1: #f1f127;
-    --v-warning-lighten2: #f2f23a;
-    --v-warning-lighten3: #f3f33f;
-    --v-warning-lighten4: #f6f66a;
-    --v-warning-lighten5: #f6f66f;
-    --v-warning-darken1: #b1b10b;
-    --v-warning-darken2: #606006;
-    --v-warning-darken3: #4d4d05;
-    --v-warning-darken4: #262602;
-    --v-background-base: #181616;
-    --v-background-lighten1: #fefe07;
-    --v-background-lighten2: #fefe1c;
-    --v-background-lighten3: #fefe21;
-    --v-background-lighten4: #fefe4f;
-    --v-background-lighten5: #fefe54;
-    --v-background-darken1: #a9a901;
-    --v-background-darken2: #535300;
-    --v-background-darken3: #3e3e00;
-    --v-background-darken4: #161600;
+    --v-anchor-base: #c8c8c8;
+    --v-primary-base: #c8c8c8;
+    --v-primary-lighten1: #e3e3e3;
+    --v-primary-lighten2: #e6e6e6;
+    --v-primary-lighten3: #e7e7e7;
+    --v-primary-lighten4: #ececec;
+    --v-primary-lighten5: #ededed;
+    --v-primary-darken1: #acacac;
+    --v-primary-darken2: #5f5f5f;
+    --v-primary-darken3: #4d4d4d;
+    --v-primary-darken4: #2a2a2a;
+    --v-accent-base: #c8c8c8;
+    --v-accent-lighten1: #e3e3e3;
+    --v-accent-lighten2: #e6e6e6;
+    --v-accent-lighten3: #e7e7e7;
+    --v-accent-lighten4: #ececec;
+    --v-accent-lighten5: #ededed;
+    --v-accent-darken1: #acacac;
+    --v-accent-darken2: #5f5f5f;
+    --v-accent-darken3: #4d4d4d;
+    --v-accent-darken4: #2a2a2a;
+    --v-secondary-base: #c8c8c8;
+    --v-secondary-lighten1: #e3e3e3;
+    --v-secondary-lighten2: #e6e6e6;
+    --v-secondary-lighten3: #e7e7e7;
+    --v-secondary-lighten4: #ececec;
+    --v-secondary-lighten5: #ededed;
+    --v-secondary-darken1: #acacac;
+    --v-secondary-darken2: #5f5f5f;
+    --v-secondary-darken3: #4d4d4d;
+    --v-secondary-darken4: #2a2a2a;
+    --v-error-base: #979797;
+    --v-error-lighten1: #e2e2e2;
+    --v-error-lighten2: #e4e4e4;
+    --v-error-lighten3: #e6e6e6;
+    --v-error-lighten4: #ebebeb;
+    --v-error-lighten5: #ececec;
+    --v-error-darken1: #a3a3a3;
+    --v-error-darken2: #575757;
+    --v-error-darken3: #454545;
+    --v-error-darken4: #212121;
+    --v-info-base: #c8c8c8;
+    --v-info-lighten1: #e3e3e3;
+    --v-info-lighten2: #e5e5e5;
+    --v-info-lighten3: #e6e6e6;
+    --v-info-lighten4: #ececec;
+    --v-info-lighten5: #ededed;
+    --v-info-darken1: #aaaaaa;
+    --v-info-darken2: #5d5d5d;
+    --v-info-darken3: #4c4c4c;
+    --v-info-darken4: #282828;
+    --v-success-base: #bebebe;
+    --v-success-lighten1: #e2e2e2;
+    --v-success-lighten2: #e5e5e5;
+    --v-success-lighten3: #e6e6e6;
+    --v-success-lighten4: #ececec;
+    --v-success-lighten5: #ececec;
+    --v-success-darken1: #a6a6a6;
+    --v-success-darken2: #5a5a5a;
+    --v-success-darken3: #494949;
+    --v-success-darken4: #242424;
+    --v-warning-base: #bebebe;
+    --v-warning-lighten1: #e2e2e2;
+    --v-warning-lighten2: #e5e5e5;
+    --v-warning-lighten3: #e6e6e6;
+    --v-warning-lighten4: #ececec;
+    --v-warning-lighten5: #ececec;
+    --v-warning-darken1: #a5a5a5;
+    --v-warning-darken2: #5a5a5a;
+    --v-warning-darken3: #484848;
+    --v-warning-darken4: #232323;
+    --v-background-base: #161616;
+    --v-background-lighten1: #ececec;
+    --v-background-lighten2: #eeeeee;
+    --v-background-lighten3: #eeeeee;
+    --v-background-lighten4: #f1f1f1;
+    --v-background-lighten5: #f2f2f2;
+    --v-background-darken1: #9d9d9d;
+    --v-background-darken2: #4d4d4d;
+    --v-background-darken3: #3a3a3a;
+    --v-background-darken4: #141414;
   }
   :root:has(.theme--dark) ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root:has(.theme--dark) input::placeholder,
   :root:has(.theme--dark) textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(.theme--dark) div.v-application {
-    background: #181616 !important;
-    color: #c5c9c5;
+    background: #161616 !important;
+    color: #c8c8c8;
   }
   :root:has(.theme--dark) header#top-bar,
   :root:has(.theme--dark) header.v-toolbar,
@@ -116,14 +116,14 @@
   :root:has(.theme--dark) div.v-select__slot,
   :root:has(.theme--dark) div.v-input__slot,
   :root:has(.theme--dark) div.v-overlay__scrim {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(.theme--dark) div.v-sheet {
-    background: #181616;
-    border-color: #181616;
+    background: #161616;
+    border-color: #161616;
   }
   :root:has(.theme--dark) .v-btn.v-btn--has-bg:not(.nav-btn) {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   :root:has(.theme--dark) .v-list,
   :root:has(.theme--dark) .v-list-item,
@@ -133,7 +133,7 @@
   :root:has(.theme--dark) .v-label,
   :root:has(.theme--dark) .text--secondary,
   :root:has(.theme--dark) .v-input__slot input {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--dark) .v-list path:not([fill*="iid-1"]),
   :root:has(.theme--dark) .v-list-item path:not([fill*="iid-1"]),
@@ -143,152 +143,152 @@
   :root:has(.theme--dark) .v-label path:not([fill*="iid-1"]),
   :root:has(.theme--dark) .text--secondary path:not([fill*="iid-1"]),
   :root:has(.theme--dark) .v-input__slot input path:not([fill*="iid-1"]) {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   :root:has(.theme--dark) .v-messages,
   :root:has(.theme--dark) .v-list-item__subtitle,
   :root:has(.theme--dark) .v-tab:not(.v-tab--active) {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(.theme--dark) svg.logo path {
-    fill: #efef11 !important;
+    fill: #dfdfdf !important;
   }
   :root:has(.theme--dark) svg.logo path:last-child {
-    fill: #d2d20e !important;
+    fill: #c4c4c4 !important;
   }
   :root:has(.theme--dark) .v-chip {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(.theme--dark) .primary--text,
   :root:has(.theme--dark) .name-vtuber {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--dark) .text-live {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(.theme--dark) .stream-count-chip {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   :root:has(.theme--dark) .nav-btn.v-btn--active {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--dark) div.v-sheet.v-alert {
     background: none !important;
-    color: #c8c093 !important;
+    color: #bebebe !important;
   }
   :root:has(.theme--dark) div.v-sheet.v-alert .v-icon path {
-    fill: #c8c093 !important;
+    fill: #bebebe !important;
   }
   :root:has(.theme--dark) hr {
-    border-color: #181616;
+    border-color: #161616;
   }
   :root:has(.theme--dark) div.v-snack {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(.theme--dark) div.v-snack div.v-sheet {
-    background: #262424 !important;
+    background: #242424 !important;
   }
   :root:has(.theme--dark) div.v-snack button.v-btn--text {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--dark) div.v-snack button.v-btn--is-elevated.v-btn--has-bg {
-    background: #c5c9c5 !important;
-    color: #181616;
+    background: #c8c8c8 !important;
+    color: #161616;
   }
   :root:has(.theme--light) {
     color-scheme: light;
-    --v-anchor-base: #c5c9c5;
-    --v-primary-base: #c5c9c5;
-    --v-primary-lighten1: #f1f12e;
-    --v-primary-lighten2: #f3f341;
-    --v-primary-lighten3: #f3f346;
-    --v-primary-lighten4: #f6f671;
-    --v-primary-lighten5: #f6f676;
-    --v-primary-darken1: #b8b80c;
-    --v-primary-darken2: #666607;
-    --v-primary-darken3: #535305;
-    --v-primary-darken4: #2d2d03;
-    --v-accent-base: #c5c9c5;
-    --v-accent-lighten1: #f1f12e;
-    --v-accent-lighten2: #f3f341;
-    --v-accent-lighten3: #f3f346;
-    --v-accent-lighten4: #f6f671;
-    --v-accent-lighten5: #f6f676;
-    --v-accent-darken1: #b8b80c;
-    --v-accent-darken2: #666607;
-    --v-accent-darken3: #535305;
-    --v-accent-darken4: #2d2d03;
-    --v-secondary-base: #c5c9c5;
-    --v-secondary-lighten1: #f1f12e;
-    --v-secondary-lighten2: #f3f341;
-    --v-secondary-lighten3: #f3f346;
-    --v-secondary-lighten4: #f6f671;
-    --v-secondary-lighten5: #f6f676;
-    --v-secondary-darken1: #b8b80c;
-    --v-secondary-darken2: #666607;
-    --v-secondary-darken3: #535305;
-    --v-secondary-darken4: #2d2d03;
-    --v-error-base: #a292a3;
-    --v-error-lighten1: #f1f124;
-    --v-error-lighten2: #f2f237;
-    --v-error-lighten3: #f3f33c;
-    --v-error-lighten4: #f5f567;
-    --v-error-lighten5: #f6f66c;
-    --v-error-darken1: #afaf0b;
-    --v-error-darken2: #5d5d06;
-    --v-error-darken3: #4a4a05;
-    --v-error-darken4: #232302;
-    --v-info-base: #c5c9c5;
-    --v-info-lighten1: #f1f12c;
-    --v-info-lighten2: #f2f23f;
-    --v-info-lighten3: #f3f344;
-    --v-info-lighten4: #f6f66f;
-    --v-info-lighten5: #f6f674;
-    --v-info-darken1: #b6b60c;
-    --v-info-darken2: #646407;
-    --v-info-darken3: #515105;
-    --v-info-darken4: #2b2b03;
-    --v-success-base: #c8c093;
-    --v-success-lighten1: #f1f128;
-    --v-success-lighten2: #f2f23b;
-    --v-success-lighten3: #f3f340;
-    --v-success-lighten4: #f6f66b;
-    --v-success-lighten5: #f6f670;
-    --v-success-darken1: #b2b20b;
-    --v-success-darken2: #616106;
-    --v-success-darken3: #4e4e05;
-    --v-success-darken4: #272703;
-    --v-warning-base: #c8c093;
-    --v-warning-lighten1: #f1f127;
-    --v-warning-lighten2: #f2f23a;
-    --v-warning-lighten3: #f3f33f;
-    --v-warning-lighten4: #f6f66a;
-    --v-warning-lighten5: #f6f66f;
-    --v-warning-darken1: #b1b10b;
-    --v-warning-darken2: #606006;
-    --v-warning-darken3: #4d4d05;
-    --v-warning-darken4: #262602;
-    --v-background-base: #181616;
-    --v-background-lighten1: #fefe07;
-    --v-background-lighten2: #fefe1c;
-    --v-background-lighten3: #fefe21;
-    --v-background-lighten4: #fefe4f;
-    --v-background-lighten5: #fefe54;
-    --v-background-darken1: #a9a901;
-    --v-background-darken2: #535300;
-    --v-background-darken3: #3e3e00;
-    --v-background-darken4: #161600;
+    --v-anchor-base: #c8c8c8;
+    --v-primary-base: #c8c8c8;
+    --v-primary-lighten1: #e3e3e3;
+    --v-primary-lighten2: #e6e6e6;
+    --v-primary-lighten3: #e7e7e7;
+    --v-primary-lighten4: #ececec;
+    --v-primary-lighten5: #ededed;
+    --v-primary-darken1: #acacac;
+    --v-primary-darken2: #5f5f5f;
+    --v-primary-darken3: #4d4d4d;
+    --v-primary-darken4: #2a2a2a;
+    --v-accent-base: #c8c8c8;
+    --v-accent-lighten1: #e3e3e3;
+    --v-accent-lighten2: #e6e6e6;
+    --v-accent-lighten3: #e7e7e7;
+    --v-accent-lighten4: #ececec;
+    --v-accent-lighten5: #ededed;
+    --v-accent-darken1: #acacac;
+    --v-accent-darken2: #5f5f5f;
+    --v-accent-darken3: #4d4d4d;
+    --v-accent-darken4: #2a2a2a;
+    --v-secondary-base: #c8c8c8;
+    --v-secondary-lighten1: #e3e3e3;
+    --v-secondary-lighten2: #e6e6e6;
+    --v-secondary-lighten3: #e7e7e7;
+    --v-secondary-lighten4: #ececec;
+    --v-secondary-lighten5: #ededed;
+    --v-secondary-darken1: #acacac;
+    --v-secondary-darken2: #5f5f5f;
+    --v-secondary-darken3: #4d4d4d;
+    --v-secondary-darken4: #2a2a2a;
+    --v-error-base: #979797;
+    --v-error-lighten1: #e2e2e2;
+    --v-error-lighten2: #e4e4e4;
+    --v-error-lighten3: #e6e6e6;
+    --v-error-lighten4: #ebebeb;
+    --v-error-lighten5: #ececec;
+    --v-error-darken1: #a3a3a3;
+    --v-error-darken2: #575757;
+    --v-error-darken3: #454545;
+    --v-error-darken4: #212121;
+    --v-info-base: #c8c8c8;
+    --v-info-lighten1: #e3e3e3;
+    --v-info-lighten2: #e5e5e5;
+    --v-info-lighten3: #e6e6e6;
+    --v-info-lighten4: #ececec;
+    --v-info-lighten5: #ededed;
+    --v-info-darken1: #aaaaaa;
+    --v-info-darken2: #5d5d5d;
+    --v-info-darken3: #4c4c4c;
+    --v-info-darken4: #282828;
+    --v-success-base: #bebebe;
+    --v-success-lighten1: #e2e2e2;
+    --v-success-lighten2: #e5e5e5;
+    --v-success-lighten3: #e6e6e6;
+    --v-success-lighten4: #ececec;
+    --v-success-lighten5: #ececec;
+    --v-success-darken1: #a6a6a6;
+    --v-success-darken2: #5a5a5a;
+    --v-success-darken3: #494949;
+    --v-success-darken4: #242424;
+    --v-warning-base: #bebebe;
+    --v-warning-lighten1: #e2e2e2;
+    --v-warning-lighten2: #e5e5e5;
+    --v-warning-lighten3: #e6e6e6;
+    --v-warning-lighten4: #ececec;
+    --v-warning-lighten5: #ececec;
+    --v-warning-darken1: #a5a5a5;
+    --v-warning-darken2: #5a5a5a;
+    --v-warning-darken3: #484848;
+    --v-warning-darken4: #232323;
+    --v-background-base: #161616;
+    --v-background-lighten1: #ececec;
+    --v-background-lighten2: #eeeeee;
+    --v-background-lighten3: #eeeeee;
+    --v-background-lighten4: #f1f1f1;
+    --v-background-lighten5: #f2f2f2;
+    --v-background-darken1: #9d9d9d;
+    --v-background-darken2: #4d4d4d;
+    --v-background-darken3: #3a3a3a;
+    --v-background-darken4: #141414;
   }
   :root:has(.theme--light) ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   :root:has(.theme--light) input::placeholder,
   :root:has(.theme--light) textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(.theme--light) div.v-application {
-    background: #181616 !important;
-    color: #c5c9c5;
+    background: #161616 !important;
+    color: #c8c8c8;
   }
   :root:has(.theme--light) header#top-bar,
   :root:has(.theme--light) header.v-toolbar,
@@ -301,14 +301,14 @@
   :root:has(.theme--light) div.v-select__slot,
   :root:has(.theme--light) div.v-input__slot,
   :root:has(.theme--light) div.v-overlay__scrim {
-    background: #181616 !important;
+    background: #161616 !important;
   }
   :root:has(.theme--light) div.v-sheet {
-    background: #181616;
-    border-color: #181616;
+    background: #161616;
+    border-color: #161616;
   }
   :root:has(.theme--light) .v-btn.v-btn--has-bg:not(.nav-btn) {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
   }
   :root:has(.theme--light) .v-list,
   :root:has(.theme--light) .v-list-item,
@@ -318,7 +318,7 @@
   :root:has(.theme--light) .v-label,
   :root:has(.theme--light) .text--secondary,
   :root:has(.theme--light) .v-input__slot input {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--light) .v-list path:not([fill*="iid-1"]),
   :root:has(.theme--light) .v-list-item path:not([fill*="iid-1"]),
@@ -328,56 +328,56 @@
   :root:has(.theme--light) .v-label path:not([fill*="iid-1"]),
   :root:has(.theme--light) .text--secondary path:not([fill*="iid-1"]),
   :root:has(.theme--light) .v-input__slot input path:not([fill*="iid-1"]) {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   :root:has(.theme--light) .v-messages,
   :root:has(.theme--light) .v-list-item__subtitle,
   :root:has(.theme--light) .v-tab:not(.v-tab--active) {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   :root:has(.theme--light) svg.logo path {
-    fill: #efef11 !important;
+    fill: #dfdfdf !important;
   }
   :root:has(.theme--light) svg.logo path:last-child {
-    fill: #d2d20e !important;
+    fill: #c4c4c4 !important;
   }
   :root:has(.theme--light) .v-chip {
-    background: #c5c9c5;
+    background: #c8c8c8;
   }
   :root:has(.theme--light) .primary--text,
   :root:has(.theme--light) .name-vtuber {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--light) .text-live {
-    color: #a292a3;
+    color: #979797;
   }
   :root:has(.theme--light) .stream-count-chip {
-    color: #181616 !important;
+    color: #161616 !important;
   }
   :root:has(.theme--light) .nav-btn.v-btn--active {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--light) div.v-sheet.v-alert {
     background: none !important;
-    color: #c8c093 !important;
+    color: #bebebe !important;
   }
   :root:has(.theme--light) div.v-sheet.v-alert .v-icon path {
-    fill: #c8c093 !important;
+    fill: #bebebe !important;
   }
   :root:has(.theme--light) hr {
-    border-color: #181616;
+    border-color: #161616;
   }
   :root:has(.theme--light) div.v-snack {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   :root:has(.theme--light) div.v-snack div.v-sheet {
-    background: #262424 !important;
+    background: #242424 !important;
   }
   :root:has(.theme--light) div.v-snack button.v-btn--text {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   :root:has(.theme--light) div.v-snack button.v-btn--is-elevated.v-btn--has-bg {
-    background: #c5c9c5 !important;
-    color: #181616;
+    background: #c8c8c8 !important;
+    color: #161616;
   }
 }

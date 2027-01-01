@@ -35,10 +35,8 @@ in
 	# libvirt-guests stays wanted: its ExecStop is the graceful guest shutdown hook.
 	systemd.services.libvirtd.wantedBy = lib.mkForce [ ];
 
-	programs.virt-manager.enable = true;
-
-	# libvirtd drives virt-manager; qemu-libvirtd gets group access to the
-	# image by name, so kyoko must be in that group to set it.
+	# virsh/virt-install drive libvirtd; qemu-libvirtd gets group access to
+	# images by name, so kyoko must be in that group to set it.
 	users.users.kyoko.extraGroups = [ "libvirtd" "qemu-libvirtd" ];
 
 	# ntfs3 has no hibernation check. libntfs-3g's read-write probe rejects a

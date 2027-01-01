@@ -13,146 +13,146 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      --toastify-color-light: #262424;
-      --toastify-text-color-light: #c5c9c5;
-      --toastify-color-info: #c5c9c5;
-      --toastify-color-success: #c8c093;
-      --toastify-color-warning: #c8c093;
-      --toastify-color-error: #a292a3;
+      --toastify-color-light: #242424;
+      --toastify-text-color-light: #c8c8c8;
+      --toastify-color-info: #c8c8c8;
+      --toastify-color-success: #bebebe;
+      --toastify-color-warning: #bebebe;
+      --toastify-color-error: #979797;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root body nav[role="navigation"] .navbar-header .navbar-toggle {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root body nav[role="navigation"] .navbar-header .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root body nav[role="navigation"] .navbar-logo > img {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2027%2030%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M13%201%201%208v14l12%207z%22/%3E%3Cpath%20fill%3D%22%23999999%22%20d%3D%22m14%201%2012%207v14l-12%207z%22/%3E%3C/svg%3E");
     }
     :root body nav[role="navigation"] #side-nav {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root body nav[role="navigation"] #side-nav a,
     :root body nav[role="navigation"] #side-nav a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav a:hover,
     :root body nav[role="navigation"] #side-nav a:visited:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input:focus {
-      box-shadow: inset 1px 2px 4px #282727;
+      box-shadow: inset 1px 2px 4px #272727;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input:focus ~ button {
-      box-shadow: inset -3px 2px 4px #393836;
+      box-shadow: inset -3px 2px 4px #383838;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input ~ button {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav .mobile-nav-fix {
       background-color: transparent;
     }
     :root body nav[role="navigation"] #side-nav-overlay {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root a:visited:not(.btn) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited:not(.btn):hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root h2,
     :root h3,
     :root h4 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .text-muted,
     :root .help-block {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .text-success {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-danger {
-      color: #a292a3;
+      color: #979797;
     }
     :root a > svg.fa-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .form-control {
-      border-color: #181616;
-      background-color: #262424;
-      color: #c5c9c5;
+      border-color: #161616;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root .panel {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root .panel .panel-heading {
-      background-color: #282727;
-      outline-color: #393836;
+      background-color: #272727;
+      outline-color: #383838;
     }
     :root .well {
-      background-color: #262424;
-      border-color: #181616;
+      background-color: #242424;
+      border-color: #161616;
     }
     :root .toggle-switch {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .toggle-switch::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .toggle-checkbox:checked + .toggle-switch {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .toggle-checkbox:checked + .toggle-switch::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .table tr > td,
     :root .table tr > th {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .table.table-striped > tbody > tr:nth-of-type(2n+1) {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .music-service-selection .music-service-option label {
-      background-color: #282727;
-      border-color: rgba(240, 240, 21, 0.5);
+      background-color: #272727;
+      border-color: rgba(224, 224, 224, 0.5);
     }
     :root .music-service-selection .music-service-option input[type="radio"]:checked + label {
-      background-color: rgba(240, 240, 21, 0.5);
+      background-color: rgba(224, 224, 224, 0.5);
     }
     :root .music-service-selection .music-service-option input[type="radio"]:checked + label::after {
-      color: #c8c093;
-      border-color: #c8c093;
-      background-color: #282727;
+      color: #bebebe;
+      border-color: #bebebe;
+      background-color: #272727;
     }
     :root .pill.secondary {
-      color: #c5c9c5;
-      border-color: #625e5a;
+      color: #c8c8c8;
+      border-color: #5f5f5f;
     }
     :root .btn-primary,
     :root .btn-info,
@@ -160,8 +160,8 @@
     :root .musicbrainz-profile-button,
     :root .lb-follow-button.block,
     :root .pill.secondary.active {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
       border-color: transparent;
     }
     :root .btn-primary:hover,
@@ -170,78 +170,78 @@
     :root .musicbrainz-profile-button:hover,
     :root .lb-follow-button.block:hover,
     :root .pill.secondary.active:hover {
-      color: #181616;
-      background-color: #e3e30f;
+      color: #161616;
+      background-color: #d4d4d4;
     }
     :root .open > .dropdown-toggle.btn-info {
-      color: #181616;
-      background-color: #cbcb0d;
+      color: #161616;
+      background-color: #bdbdbd;
     }
     :root .secondary-nav > ol.breadcrumb {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav > ol.breadcrumb > li.active {
-      color: #c5c9c5;
+      color: #c8c8c8;
       border-color: transparent;
     }
     :root .secondary-nav .nav.nav-tabs {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav .nav.nav-tabs > li {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav .nav.nav-tabs > li > a {
       background-color: transparent;
-      border-color: #181616;
-      color: #c5c9c5;
+      border-color: #161616;
+      color: #c8c8c8;
     }
     :root .secondary-nav .nav.nav-tabs > li > a.active {
       border-bottom-color: transparent;
     }
     :root .secondary-nav .nav.nav-tabs > li:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .secondary-nav .nav.nav-tabs > li.active {
-      background-color: #181616;
+      background-color: #161616;
       border-bottom-color: transparent;
     }
     :root .listen-header h3 {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .listen-header h3::after {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .webSocket-box {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .webSocket-box .read-more {
-      background-image: linear-gradient(to bottom, transparent, #181616);
+      background-image: linear-gradient(to bottom, transparent, #161616);
     }
     :root .card {
-      background-color: #262424;
+      background-color: #242424;
       border-color: transparent;
       box-shadow: rgba(173, 173, 173, 0.1) 0 1px 1px, rgba(173, 173, 173, 0.15) 0 2px 2px, rgba(173, 173, 173, 0.2) 0 4px 4px;
     }
     :root .card#listen-count-card {
       margin-bottom: 5px;
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .card.listen-card .listen-thumbnail > div {
-      color: #c5c9c5;
-      background-color: #282727;
+      color: #c8c8c8;
+      background-color: #272727;
       border-top-left-radius: 7px;
       border-bottom-left-radius: 7px;
     }
     :root .card.listen-card .listen-time {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .card.listen-card .listen-controls .btn.dropdown-toggle,
     :root .card.listen-card .listen-controls .btn.play-button,
     :root .card.listen-card .listen-controls .btn-transparent[title="Reset"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .btn.dropdown-toggle:hover,
     :root .card.listen-card .listen-controls .btn.play-button:hover,
@@ -249,113 +249,113 @@
     :root .card.listen-card .listen-controls .btn.dropdown-toggle.playing,
     :root .card.listen-card .listen-controls .btn.play-button.playing,
     :root .card.listen-card .listen-controls .btn-transparent[title="Reset"].playing {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .love {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .love.loved {
-      color: #a292a3;
+      color: #979797;
       stroke: transparent;
     }
     :root .card.listen-card .listen-controls .love:hover {
       color: transparent;
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root .card.listen-card .listen-controls .hate {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .hate.hated {
-      color: #c5c9c5;
+      color: #c8c8c8;
       stroke: transparent;
     }
     :root .card.listen-card .listen-controls .hate:hover {
       color: transparent;
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card.playing-now,
     :root .card.listen-card.current-listen {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root .card.listen-card.playing-now .listen-thumbnail > div,
     :root .card.listen-card.current-listen .listen-thumbnail > div {
-      background-color: #393836;
+      background-color: #383838;
       height: 100%;
     }
     :root hr,
     :root #listen-count-card hr,
     :root .card-user-sn hr {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .follower-following-list,
     :root .similar-users-list {
-      box-shadow: inset 0 11px 8px -10px #181616;
+      box-shadow: inset 0 11px 8px -10px #161616;
     }
     :root .follower-following-list > :not(:first-child),
     :root .similar-users-list > :not(:first-child) {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .progress {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .progress .progress-bar.purple {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .progress .progress-bar.orange {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .progress .progress-bar.red {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .dropdown-menu {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .dropdown-menu button,
     :root .dropdown-menu a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-menu button:visited,
     :root .dropdown-menu a:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-menu button:hover,
     :root .dropdown-menu a:hover {
-      background-color: rgba(240, 240, 27, 0.3) !important;
+      background-color: rgba(225, 225, 225, 0.3) !important;
     }
     :root .pager li > a,
     :root .pager li > a:focus,
     :root .pager li > a:visited,
     :root .pager li a:active,
     :root .pager li > span {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .pager li > a:hover,
     :root .pager li > a:focus:hover,
     :root .pager li > a:visited:hover,
     :root .pager li a:active:hover,
     :root .pager li > span:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .pager li > a,
     :root .pager li > a:focus,
     :root .pager li > a:visited,
     :root .pager li > a:active {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pager li > a:hover,
     :root .pager li > a:focus:hover,
     :root .pager li > a:visited:hover,
     :root .pager li > a:active:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .pager li.disabled > a,
     :root .pager li.disabled > a:focus,
     :root .pager li.disabled > a:visited,
     :root .pager li.disabled > a:active,
     :root .pager li.disabled > span {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root .pager li.disabled > a:hover,
     :root .pager li.disabled > a:focus:hover,
@@ -365,19 +365,19 @@
       background-color: inherit;
     }
     :root .react-datetime-picker .react-datetime-picker__wrapper {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .react-datetime-picker .react-calendar {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:disabled,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:disabled {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:enabled:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:enabled:focus,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:enabled:focus {
@@ -385,377 +385,377 @@
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--now,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--now {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--now:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--now:enabled:hover {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--hasActive,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--hasActive,
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--active,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--active {
-      color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.4);
+      color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.4);
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--hasActive:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--hasActive:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--active:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--active:enabled:hover {
-      background-color: rgba(240, 240, 27, 0.5);
+      background-color: rgba(225, 225, 225, 0.5);
     }
     :root .react-datetime-picker .react-calendar .react-calendar__month-view__days__day--neighboringMonth {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__month-view__days__day--weekend {
-      color: #a292a3;
+      color: #979797;
     }
     :root .stats-full-width-graph line {
-      stroke: #625e5a !important;
+      stroke: #5f5f5f !important;
     }
     :root .stats-full-width-graph text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .stats-full-width-graph.user-artist-map > div + div > div,
     :root .stats-full-width-graph svg + div > div {
-      background-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
-    :root rect[fill="#353070"] {
-      fill: #c5c9c5;
+    :root rect[fill="#363636"] {
+      fill: #c8c8c8;
     }
-    :root rect[fill="#eb743b"] {
-      fill: #c8c093;
+    :root rect[fill="#898989"] {
+      fill: #bebebe;
     }
     :root .badge-info {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .modal-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .modal-content button.close {
-      color: #c5c9c5;
+      color: #c8c8c8;
       opacity: 1;
       text-shadow: none;
     }
     :root .modal-content .track-search #recording-mbid,
     :root .modal-content .track-search .track-search-dropdown {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .modal-content .modal-header,
     :root .modal-content .modal-footer {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .explore-card {
-      background-color: #262424;
-      filter: drop-shadow(0 4px 4px rgba(240, 240, 9, 0.25));
+      background-color: #242424;
+      filter: drop-shadow(0 4px 4px rgba(223, 223, 223, 0.25));
     }
     :root .explore-card .explore-card-img {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .explore-card .explore-card-text {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .sidebar {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .sidebar .sidebar-header {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .sidebar .sidenav-content-grid {
       background: transparent;
     }
     :root .rc-slider-rail {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .rc-slider-handle {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .rc-slider-handle.rc-slider-handle-dragging {
-      background-color: #c5c9c5;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root .rc-slider-mark-text {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .release-card-grid-title {
       background-color: transparent;
     }
     :root .release-card-grid-title::before,
     :root .release-card-grid-title::after {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #homepage-container .homepage-upper {
-      background: linear-gradient(288deg, #c8c093 16.96%, #c5c9c5 98.91%);
+      background: linear-gradient(288deg, #bebebe 16.96%, #c8c8c8 98.91%);
     }
     :root #homepage-container .homepage-upper h1 {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-upper .homepage-info h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-upper .homepage-info .homepage-info-links > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-upper .homepage-info .homepage-info-links > a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root #homepage-container .homepage-upper .homepage-upper-grey-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #homepage-container .homepage-lower {
-      background: linear-gradient(288deg, #c8c093 16.96%, #c5c9c5 98.91%);
+      background: linear-gradient(288deg, #bebebe 16.96%, #c8c8c8 98.91%);
     }
     :root #homepage-container .homepage-lower h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-lower .homepage-info {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-lower .homepage-info h1 {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-lower .homepage-info .homepage-info-links > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-lower .homepage-info .homepage-info-links > a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root #homepage-container .homepage-lower .homepage-lower-grey-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #homepage-container .homepage-info {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-info .create-account-button {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root #homepage-container .homepage-info .create-account-button:hover {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root #brainz-player {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root #brainz-player .progress {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root #brainz-player .progress > .progress-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root #brainz-player .no-album-art {
       background-color: transparent;
     }
     :root #brainz-player .controls > .btn-link,
     :root #brainz-player .actions > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #brainz-player .actions .love {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .love.loved {
-      color: #a292a3;
+      color: #979797;
       stroke: transparent;
     }
     :root #brainz-player .actions .love:hover {
       color: transparent;
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root #brainz-player .actions .hate {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .hate.hated {
-      color: #c5c9c5;
+      color: #c8c8c8;
       stroke: transparent;
     }
     :root #brainz-player .actions .hate:hover {
       color: transparent;
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .fa-ellipsis-vertical {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .dropup-content {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #brainz-player .dropup-content button,
     :root #brainz-player .dropup-content a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #brainz-player .dropup-content button:visited,
     :root #brainz-player .dropup-content a:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #brainz-player .dropup-content button:hover,
     :root #brainz-player .dropup-content a:hover {
-      background-color: rgba(240, 240, 27, 0.3) !important;
+      background-color: rgba(225, 225, 225, 0.3) !important;
     }
     :root .footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .footer .color-gray {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .footer .section-line {
-      border-color: #181616;
+      border-color: #161616;
     }
   }
   @media (prefers-color-scheme: light) and (max-width: 991px) {
     :root .secondary-nav::after {
-      background: linear-gradient(270deg, #181616, transparent);
+      background: linear-gradient(270deg, #161616, transparent);
     }
   }
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      --toastify-color-light: #262424;
-      --toastify-text-color-light: #c5c9c5;
-      --toastify-color-info: #c5c9c5;
-      --toastify-color-success: #c8c093;
-      --toastify-color-warning: #c8c093;
-      --toastify-color-error: #a292a3;
+      --toastify-color-light: #242424;
+      --toastify-text-color-light: #c8c8c8;
+      --toastify-color-info: #c8c8c8;
+      --toastify-color-success: #bebebe;
+      --toastify-color-warning: #bebebe;
+      --toastify-color-error: #979797;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root body nav[role="navigation"] .navbar-header .navbar-toggle {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root body nav[role="navigation"] .navbar-header .navbar-toggle .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root body nav[role="navigation"] .navbar-logo > img {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2027%2030%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M13%201%201%208v14l12%207z%22/%3E%3Cpath%20fill%3D%22%23999999%22%20d%3D%22m14%201%2012%207v14l-12%207z%22/%3E%3C/svg%3E");
     }
     :root body nav[role="navigation"] #side-nav {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root body nav[role="navigation"] #side-nav a,
     :root body nav[role="navigation"] #side-nav a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav a:hover,
     :root body nav[role="navigation"] #side-nav a:visited:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input {
-      background-color: #262424;
-      color: #c5c9c5;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input:focus {
-      box-shadow: inset 1px 2px 4px #282727;
+      box-shadow: inset 1px 2px 4px #272727;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input:focus ~ button {
-      box-shadow: inset -3px 2px 4px #393836;
+      box-shadow: inset -3px 2px 4px #383838;
     }
     :root body nav[role="navigation"] #side-nav .search-bar input ~ button {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root body nav[role="navigation"] #side-nav .mobile-nav-fix {
       background-color: transparent;
     }
     :root body nav[role="navigation"] #side-nav-overlay {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root a:visited:not(.btn) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited:not(.btn):hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root h2,
     :root h3,
     :root h4 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .text-muted,
     :root .help-block {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .text-success {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-danger {
-      color: #a292a3;
+      color: #979797;
     }
     :root a > svg.fa-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .form-control {
-      border-color: #181616;
-      background-color: #262424;
-      color: #c5c9c5;
+      border-color: #161616;
+      background-color: #242424;
+      color: #c8c8c8;
     }
     :root .panel {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root .panel .panel-heading {
-      background-color: #282727;
-      outline-color: #393836;
+      background-color: #272727;
+      outline-color: #383838;
     }
     :root .well {
-      background-color: #262424;
-      border-color: #181616;
+      background-color: #242424;
+      border-color: #161616;
     }
     :root .toggle-switch {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .toggle-switch::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .toggle-checkbox:checked + .toggle-switch {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .toggle-checkbox:checked + .toggle-switch::before {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .table tr > td,
     :root .table tr > th {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .table.table-striped > tbody > tr:nth-of-type(2n+1) {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .music-service-selection .music-service-option label {
-      background-color: #282727;
-      border-color: rgba(240, 240, 21, 0.5);
+      background-color: #272727;
+      border-color: rgba(224, 224, 224, 0.5);
     }
     :root .music-service-selection .music-service-option input[type="radio"]:checked + label {
-      background-color: rgba(240, 240, 21, 0.5);
+      background-color: rgba(224, 224, 224, 0.5);
     }
     :root .music-service-selection .music-service-option input[type="radio"]:checked + label::after {
-      color: #c8c093;
-      border-color: #c8c093;
-      background-color: #282727;
+      color: #bebebe;
+      border-color: #bebebe;
+      background-color: #272727;
     }
     :root .pill.secondary {
-      color: #c5c9c5;
-      border-color: #625e5a;
+      color: #c8c8c8;
+      border-color: #5f5f5f;
     }
     :root .btn-primary,
     :root .btn-info,
@@ -763,8 +763,8 @@
     :root .musicbrainz-profile-button,
     :root .lb-follow-button.block,
     :root .pill.secondary.active {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
       border-color: transparent;
     }
     :root .btn-primary:hover,
@@ -773,78 +773,78 @@
     :root .musicbrainz-profile-button:hover,
     :root .lb-follow-button.block:hover,
     :root .pill.secondary.active:hover {
-      color: #181616;
-      background-color: #e3e30f;
+      color: #161616;
+      background-color: #d4d4d4;
     }
     :root .open > .dropdown-toggle.btn-info {
-      color: #181616;
-      background-color: #cbcb0d;
+      color: #161616;
+      background-color: #bdbdbd;
     }
     :root .secondary-nav > ol.breadcrumb {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav > ol.breadcrumb > li.active {
-      color: #c5c9c5;
+      color: #c8c8c8;
       border-color: transparent;
     }
     :root .secondary-nav .nav.nav-tabs {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav .nav.nav-tabs > li {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root .secondary-nav .nav.nav-tabs > li > a {
       background-color: transparent;
-      border-color: #181616;
-      color: #c5c9c5;
+      border-color: #161616;
+      color: #c8c8c8;
     }
     :root .secondary-nav .nav.nav-tabs > li > a.active {
       border-bottom-color: transparent;
     }
     :root .secondary-nav .nav.nav-tabs > li:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .secondary-nav .nav.nav-tabs > li.active {
-      background-color: #181616;
+      background-color: #161616;
       border-bottom-color: transparent;
     }
     :root .listen-header h3 {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .listen-header h3::after {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .webSocket-box {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .webSocket-box .read-more {
-      background-image: linear-gradient(to bottom, transparent, #181616);
+      background-image: linear-gradient(to bottom, transparent, #161616);
     }
     :root .card {
-      background-color: #262424;
+      background-color: #242424;
       border-color: transparent;
       box-shadow: rgba(173, 173, 173, 0.1) 0 1px 1px, rgba(173, 173, 173, 0.15) 0 2px 2px, rgba(173, 173, 173, 0.2) 0 4px 4px;
     }
     :root .card#listen-count-card {
       margin-bottom: 5px;
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .card.listen-card .listen-thumbnail > div {
-      color: #c5c9c5;
-      background-color: #282727;
+      color: #c8c8c8;
+      background-color: #272727;
       border-top-left-radius: 7px;
       border-bottom-left-radius: 7px;
     }
     :root .card.listen-card .listen-time {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .card.listen-card .listen-controls .btn.dropdown-toggle,
     :root .card.listen-card .listen-controls .btn.play-button,
     :root .card.listen-card .listen-controls .btn-transparent[title="Reset"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .btn.dropdown-toggle:hover,
     :root .card.listen-card .listen-controls .btn.play-button:hover,
@@ -852,113 +852,113 @@
     :root .card.listen-card .listen-controls .btn.dropdown-toggle.playing,
     :root .card.listen-card .listen-controls .btn.play-button.playing,
     :root .card.listen-card .listen-controls .btn-transparent[title="Reset"].playing {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .love {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .love.loved {
-      color: #a292a3;
+      color: #979797;
       stroke: transparent;
     }
     :root .card.listen-card .listen-controls .love:hover {
       color: transparent;
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root .card.listen-card .listen-controls .hate {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card .listen-controls .hate.hated {
-      color: #c5c9c5;
+      color: #c8c8c8;
       stroke: transparent;
     }
     :root .card.listen-card .listen-controls .hate:hover {
       color: transparent;
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root .card.listen-card.playing-now,
     :root .card.listen-card.current-listen {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root .card.listen-card.playing-now .listen-thumbnail > div,
     :root .card.listen-card.current-listen .listen-thumbnail > div {
-      background-color: #393836;
+      background-color: #383838;
       height: 100%;
     }
     :root hr,
     :root #listen-count-card hr,
     :root .card-user-sn hr {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .follower-following-list,
     :root .similar-users-list {
-      box-shadow: inset 0 11px 8px -10px #181616;
+      box-shadow: inset 0 11px 8px -10px #161616;
     }
     :root .follower-following-list > :not(:first-child),
     :root .similar-users-list > :not(:first-child) {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .progress {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .progress .progress-bar.purple {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .progress .progress-bar.orange {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .progress .progress-bar.red {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .dropdown-menu {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .dropdown-menu button,
     :root .dropdown-menu a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-menu button:visited,
     :root .dropdown-menu a:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-menu button:hover,
     :root .dropdown-menu a:hover {
-      background-color: rgba(240, 240, 27, 0.3) !important;
+      background-color: rgba(225, 225, 225, 0.3) !important;
     }
     :root .pager li > a,
     :root .pager li > a:focus,
     :root .pager li > a:visited,
     :root .pager li a:active,
     :root .pager li > span {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .pager li > a:hover,
     :root .pager li > a:focus:hover,
     :root .pager li > a:visited:hover,
     :root .pager li a:active:hover,
     :root .pager li > span:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .pager li > a,
     :root .pager li > a:focus,
     :root .pager li > a:visited,
     :root .pager li > a:active {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pager li > a:hover,
     :root .pager li > a:focus:hover,
     :root .pager li > a:visited:hover,
     :root .pager li > a:active:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .pager li.disabled > a,
     :root .pager li.disabled > a:focus,
     :root .pager li.disabled > a:visited,
     :root .pager li.disabled > a:active,
     :root .pager li.disabled > span {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root .pager li.disabled > a:hover,
     :root .pager li.disabled > a:focus:hover,
@@ -968,19 +968,19 @@
       background-color: inherit;
     }
     :root .react-datetime-picker .react-datetime-picker__wrapper {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .react-datetime-picker .react-calendar {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:disabled,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:disabled {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:enabled:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation button:enabled:focus,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer button:enabled:focus {
@@ -988,232 +988,232 @@
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--now,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--now {
-      background-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      color: #161616;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--now:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--now:enabled:hover {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--hasActive,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--hasActive,
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--active,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--active {
-      color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.4);
+      color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.4);
     }
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--hasActive:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--hasActive:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__navigation .react-calendar__tile--active:enabled:hover,
     :root .react-datetime-picker .react-calendar .react-calendar__viewContainer .react-calendar__tile--active:enabled:hover {
-      background-color: rgba(240, 240, 27, 0.5);
+      background-color: rgba(225, 225, 225, 0.5);
     }
     :root .react-datetime-picker .react-calendar .react-calendar__month-view__days__day--neighboringMonth {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .react-datetime-picker .react-calendar .react-calendar__month-view__days__day--weekend {
-      color: #a292a3;
+      color: #979797;
     }
     :root .stats-full-width-graph line {
-      stroke: #625e5a !important;
+      stroke: #5f5f5f !important;
     }
     :root .stats-full-width-graph text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .stats-full-width-graph.user-artist-map > div + div > div,
     :root .stats-full-width-graph svg + div > div {
-      background-color: #262424 !important;
-      color: #c5c9c5 !important;
+      background-color: #242424 !important;
+      color: #c8c8c8 !important;
     }
-    :root rect[fill="#353070"] {
-      fill: #c5c9c5;
+    :root rect[fill="#363636"] {
+      fill: #c8c8c8;
     }
-    :root rect[fill="#eb743b"] {
-      fill: #c8c093;
+    :root rect[fill="#898989"] {
+      fill: #bebebe;
     }
     :root .badge-info {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .modal-content {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .modal-content button.close {
-      color: #c5c9c5;
+      color: #c8c8c8;
       opacity: 1;
       text-shadow: none;
     }
     :root .modal-content .track-search #recording-mbid,
     :root .modal-content .track-search .track-search-dropdown {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .modal-content .modal-header,
     :root .modal-content .modal-footer {
-      border-color: #181616;
+      border-color: #161616;
     }
     :root .explore-card {
-      background-color: #262424;
-      filter: drop-shadow(0 4px 4px rgba(240, 240, 9, 0.25));
+      background-color: #242424;
+      filter: drop-shadow(0 4px 4px rgba(223, 223, 223, 0.25));
     }
     :root .explore-card .explore-card-img {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .explore-card .explore-card-text {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .sidebar {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .sidebar .sidebar-header {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .sidebar .sidenav-content-grid {
       background: transparent;
     }
     :root .rc-slider-rail {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .rc-slider-handle {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .rc-slider-handle.rc-slider-handle-dragging {
-      background-color: #c5c9c5;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root .rc-slider-mark-text {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .release-card-grid-title {
       background-color: transparent;
     }
     :root .release-card-grid-title::before,
     :root .release-card-grid-title::after {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #homepage-container .homepage-upper {
-      background: linear-gradient(288deg, #c8c093 16.96%, #c5c9c5 98.91%);
+      background: linear-gradient(288deg, #bebebe 16.96%, #c8c8c8 98.91%);
     }
     :root #homepage-container .homepage-upper h1 {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-upper .homepage-info h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-upper .homepage-info .homepage-info-links > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-upper .homepage-info .homepage-info-links > a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root #homepage-container .homepage-upper .homepage-upper-grey-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #homepage-container .homepage-lower {
-      background: linear-gradient(288deg, #c8c093 16.96%, #c5c9c5 98.91%);
+      background: linear-gradient(288deg, #bebebe 16.96%, #c8c8c8 98.91%);
     }
     :root #homepage-container .homepage-lower h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-lower .homepage-info {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-lower .homepage-info h1 {
-      color: #181616;
+      color: #161616;
     }
     :root #homepage-container .homepage-lower .homepage-info .homepage-info-links > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-lower .homepage-info .homepage-info-links > a:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root #homepage-container .homepage-lower .homepage-lower-grey-box {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #homepage-container .homepage-info {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #homepage-container .homepage-info .create-account-button {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root #homepage-container .homepage-info .create-account-button:hover {
-      background-color: #e3e30f;
+      background-color: #d4d4d4;
     }
     :root #brainz-player {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root #brainz-player .progress {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root #brainz-player .progress > .progress-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root #brainz-player .no-album-art {
       background-color: transparent;
     }
     :root #brainz-player .controls > .btn-link,
     :root #brainz-player .actions > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #brainz-player .actions .love {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .love.loved {
-      color: #a292a3;
+      color: #979797;
       stroke: transparent;
     }
     :root #brainz-player .actions .love:hover {
       color: transparent;
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root #brainz-player .actions .hate {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .hate.hated {
-      color: #c5c9c5;
+      color: #c8c8c8;
       stroke: transparent;
     }
     :root #brainz-player .actions .hate:hover {
       color: transparent;
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .actions .fa-ellipsis-vertical {
-      stroke: #c5c9c5;
+      stroke: #c8c8c8;
     }
     :root #brainz-player .dropup-content {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #brainz-player .dropup-content button,
     :root #brainz-player .dropup-content a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #brainz-player .dropup-content button:visited,
     :root #brainz-player .dropup-content a:visited {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #brainz-player .dropup-content button:hover,
     :root #brainz-player .dropup-content a:hover {
-      background-color: rgba(240, 240, 27, 0.3) !important;
+      background-color: rgba(225, 225, 225, 0.3) !important;
     }
     :root .footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .footer .color-gray {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .footer .section-line {
-      border-color: #181616;
+      border-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) and (max-width: 991px) {
     :root .secondary-nav::after {
-      background: linear-gradient(270deg, #181616, transparent);
+      background: linear-gradient(270deg, #161616, transparent);
     }
   }
 }

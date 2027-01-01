@@ -109,29 +109,29 @@ EOF
 	# back to its blue-grey defaults. Map our monochrome base16 onto the
 	# Omarchy roles so Flea matches the rest of the desktop.
 	xdg.stateFile."omarchy/current/theme/colors.toml".text = ''
-		accent = "#8ba4b0"
-		cursor = "#c5c9c5"
-		foreground = "#c5c9c5"
-		background = "#181616"
-		selection_foreground = "#181616"
-		selection_background = "#8ba4b0"
+		accent = "#cccccc"
+		cursor = "#c5c5c5"
+		foreground = "#c5c5c5"
+		background = "#181818"
+		selection_foreground = "#181818"
+		selection_background = "#cccccc"
 
-		color0 = "#282727"
-		color1 = "#c4746e"
-		color2 = "#87a987"
-		color3 = "#c4b28a"
-		color4 = "#8ba4b0"
-		color5 = "#a292a3"
-		color6 = "#8ea4a2"
-		color7 = "#625e5a"
-		color8 = "#393836"
-		color9 = "#c4746e"
-		color10 = "#87a987"
-		color11 = "#b6927b"
-		color12 = "#8ba4b0"
-		color13 = "#a292a3"
-		color14 = "#8ea4a2"
-		color15 = "#c5c9c5"
+		color0 = "#2c2c2c"
+		color1 = "#888888"
+		color2 = "#777777"
+		color3 = "#aaaaaa"
+		color4 = "#cccccc"
+		color5 = "#a2a2a2"
+		color6 = "#bbbbbb"
+		color7 = "#5f5f5f"
+		color8 = "#393939"
+		color9 = "#888888"
+		color10 = "#777777"
+		color11 = "#999999"
+		color12 = "#cccccc"
+		color13 = "#a2a2a2"
+		color14 = "#bbbbbb"
+		color15 = "#c5c5c5"
 	'';
 
 	gtk = {
@@ -149,39 +149,25 @@ EOF
 		btop
 		swaybg
 		equibop
-		grim
-		slurp
-		satty
 		brightnessctl
 		wl-clipboard
 		ffmpeg
-		nodejs
 		python3
 		gh
 		uv
-		devenv
 		herdr-app
 		herdr-core
 		google-antigravity-cli
 		codex
-		(t3code.override {
-			enableAntigravity = true;
-			enableOpenCode = true;
-		})
 		(t3code-desktop.override {
 			enableAntigravity = true;
 			enableOpenCode = true;
 		})
 		msnap
-		jq               # JSON parsing (msnap dep)
-		libnotify        # notify-send (msnap dep)
-		wayfreeze        # screen freeze before capture (msnap dep)
+		jq               # JSON parsing (msnap dep, called via PATH)
+		libnotify        # notify-send for winrdp.sh/generate-thumbs.sh (PATH)
 		mate-polkit       # polkit auth agent (gparted, etc.)
-		gpu-screen-recorder  # screencast recording (msnap dep)
 		transmission_4-gtk
-		faugus-launcher
-		game-performance
-
 		freerdp
 		(writeScriptBin "winrdp" (builtins.readFile ../../dotfiles/config/quickshell/scripts/winrdp.sh))
 	];

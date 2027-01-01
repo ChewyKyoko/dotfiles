@@ -15,59 +15,59 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      color: #c5c9c5 !important;
-      background-color: #181616 !important;
+      color: #c8c8c8 !important;
+      background-color: #161616 !important;
     }
     :root a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root header {
-      background-color: #181616 !important;
-      border-bottom-color: #262424 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #242424 !important;
     }
     :root header nav > a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root em {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root strong,
     :root strong > a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #pick-version select {
-      color: #c5c9c5 !important;
-      background-color: #262424;
-      border-color: #262424;
+      color: #c8c8c8 !important;
+      background-color: #242424;
+      border-color: #242424;
     }
     :root h1 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root a:not([name]) {
       text-shadow: none !important;
     }
     :root code {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root video {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root img:not(img#logo-img) {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root img#logo-img {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
     :root kbd {
-      background-color: #282727 !important;
-      border-color: #262424 !important;
+      background-color: #272727 !important;
+      border-color: #242424 !important;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -75,59 +75,59 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      color: #c5c9c5 !important;
-      background-color: #181616 !important;
+      color: #c8c8c8 !important;
+      background-color: #161616 !important;
     }
     :root a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root header {
-      background-color: #181616 !important;
-      border-bottom-color: #262424 !important;
+      background-color: #161616 !important;
+      border-bottom-color: #242424 !important;
     }
     :root header nav > a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root em {
-      color: #c8c093 !important;
+      color: #bebebe !important;
     }
     :root strong,
     :root strong > a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #pick-version select {
-      color: #c5c9c5 !important;
-      background-color: #262424;
-      border-color: #262424;
+      color: #c8c8c8 !important;
+      background-color: #242424;
+      border-color: #242424;
     }
     :root h1 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root a:not([name]) {
       text-shadow: none !important;
     }
     :root code {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root video {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root img:not(img#logo-img) {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root img#logo-img {
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
     :root kbd {
-      background-color: #282727 !important;
-      border-color: #262424 !important;
+      background-color: #272727 !important;
+      border-color: #242424 !important;
     }
   }
 }

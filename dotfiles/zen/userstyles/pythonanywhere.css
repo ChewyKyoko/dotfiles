@@ -12,32 +12,32 @@
 @-moz-document domain("www.pythonanywhere.com"), domain("eu.pythonanywhere.com"), domain("blog.pythonanywhere.com") {
   @media (prefers-color-scheme: light) {
     :root {
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
       color-scheme: light;
       /* Ace file editor */
       /* Console */
@@ -46,157 +46,157 @@
       /* blog */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ace_editor {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_gutter,
     :root .ace_editor .ace_gutter-cell {
-      background: #181616;
-      color: #282727;
+      background: #161616;
+      color: #272727;
     }
     :root .ace_editor .ace_print-margin {
-      background: #181616;
+      background: #161616;
     }
     :root .ace_editor .ace_marker-layer .ace_active-line {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .ace_editor .ace_marker-layer .highlight-line-error {
       background-color: rgba(161, 161, 161, 0.2);
     }
     :root .ace_editor .ace_marker-layer .ace_bracket {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .ace_editor .ace_doctype {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_cursor,
     :root .ace_editor .ace_xml.ace_text {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_heading.ace_1,
     :root .ace_editor .ace_heading.ace_1 + .ace_heading {
-      color: #a292a3;
+      color: #979797;
     }
     :root .ace_editor .ace_heading.ace_2,
     :root .ace_editor .ace_heading.ace_2 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_3,
     :root .ace_editor .ace_heading.ace_3 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_4,
     :root .ace_editor .ace_heading.ace_4 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_5,
     :root .ace_editor .ace_heading.ace_5 + .ace_heading {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_heading.ace_6,
     :root .ace_editor .ace_heading.ace_6 + .ace_heading {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_list {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_list.ace_markup {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .ace_editor .ace_marker-layer .ace_selection {
-      background: rgba(240, 240, 27, 0.3);
+      background: rgba(225, 225, 225, 0.3);
     }
     :root .ace_editor .ace_fold {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .ace_editor .ace_constant.ace_language,
     :root .ace_editor .ace_keyword,
     :root .ace_editor .ace_meta {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_xml,
     :root .ace_editor .ace_support.ace_class,
     :root .ace_editor .ace_support.ace_type {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_line .ace_identifier:not(:first-of-type),
     :root .ace_editor .ace_entity.ace_name.ace_function,
     :root .ace_editor .ace_constant {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_paren,
     :root .ace_editor .ace_variable.ace_language {
-      color: #a292a3;
+      color: #979797;
     }
     :root .ace_editor .ace_constant.ace_numeric {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_entity.ace_other.ace_attribute-name,
     :root .ace_editor .ace_support.ace_constant,
     :root .ace_editor .ace_support.ace_function {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .ace_editor .ace_entity.ace_name.ace_tag,
     :root .ace_editor .ace_variable {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_storage {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_string {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_comment {
-      color: #393836;
+      color: #383838;
     }
     :root .ace_editor .ace_indent-guide {
       background-image: url("data:image/svg+xml;utf8,%3Csvg%20width%3D%221%22%20height%3D%222%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20stroke%3D%22%23232323%22%20d%3D%22M0%200v2%22/%3E%3C/svg%3E");
     }
     :root .ace_tooltip {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
-    :root #ace_settingsmenu {
-      background-color: #181616;
+    :root #c7c7c7_settingsmenu {
+      background-color: #161616;
       box-shadow: none;
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #kbshortcutmenu {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
     }
     :root #kbshortcutmenu .ace_optionsMenuEntry:hover,
     :root #kbshortcutmenu .ace_optionsMenuEntry:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #kbshortcutmenu,
     :root #kbshortcutmenu .ace_optionsMenuCommand {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #kbshortcutmenu .ace_optionsMenuKey {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root x-screen {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .cursor-node {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .cursor-node[focus="true"] {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
-    :root [style*="color: rgb(0, 186, 19);"] {
-      color: #c8c093 !important;
+    :root [style*="color: rgb(134, 134, 134);"] {
+      color: #bebebe !important;
     }
     :root x-row span {
       /* Black & Bright Black */
@@ -217,288 +217,288 @@
       /* Dim White */
     }
     :root x-row span[style^="color: rgb(0, 0, 0);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root x-row span[style*="background-color: rgb(0, 0, 0);"] {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
-    :root x-row span[style^="color: rgb(85, 87, 83);"] {
-      color: #c5c9c5 !important;
+    :root x-row span[style^="color: rgb(86, 86, 86);"] {
+      color: #c8c8c8 !important;
     }
-    :root x-row span[style*="background-color: rgb(85, 87, 83);"] {
-      background-color: #c5c9c5 !important;
+    :root x-row span[style*="background-color: rgb(86, 86, 86);"] {
+      background-color: #c8c8c8 !important;
     }
-    :root x-row span[style^="color: rgb(204, 0, 0);"],
-    :root x-row span[style^="color: rgb(239, 41, 41);"] {
-      color: #a292a3 !important;
+    :root x-row span[style^="color: rgb(43, 43, 43);"],
+    :root x-row span[style^="color: rgb(83, 83, 83);"] {
+      color: #979797 !important;
     }
-    :root x-row span[style*="background-color: rgb(204, 0, 0);"],
-    :root x-row span[style*="background-color: rgb(239, 41, 41);"] {
-      background-color: #a292a3 !important;
+    :root x-row span[style*="background-color: rgb(43, 43, 43);"],
+    :root x-row span[style*="background-color: rgb(83, 83, 83);"] {
+      background-color: #979797 !important;
     }
-    :root x-row span[style^="color: rgb(136, 0, 0);"] {
+    :root x-row span[style^="color: rgb(29, 29, 29);"] {
       color: rgba(161, 161, 161, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(78, 154, 6);"],
-    :root x-row span[style^="color: rgb(0, 186, 19);"] {
-      color: #c8c093 !important;
+    :root x-row span[style^="color: rgb(127, 127, 127);"],
+    :root x-row span[style^="color: rgb(134, 134, 134);"] {
+      color: #bebebe !important;
     }
-    :root x-row span[style*="background-color: rgb(78, 154, 6);"],
-    :root x-row span[style*="background-color: rgb(0, 186, 19);"] {
-      background-color: #c8c093 !important;
+    :root x-row span[style*="background-color: rgb(127, 127, 127);"],
+    :root x-row span[style*="background-color: rgb(134, 134, 134);"] {
+      background-color: #bebebe !important;
     }
-    :root x-row span[style^="color: rgb(52, 103, 4);"] {
-      color: rgba(240, 240, 21, 0.8) !important;
+    :root x-row span[style^="color: rgb(85, 85, 85);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(196, 160, 0);"],
-    :root x-row span[style^="color: rgb(252, 233, 79);"] {
-      color: #c8c093 !important;
+    :root x-row span[style^="color: rgb(156, 156, 156);"],
+    :root x-row span[style^="color: rgb(226, 226, 226);"] {
+      color: #bebebe !important;
     }
-    :root x-row span[style*="background-color: rgb(196, 160, 0);"],
-    :root x-row span[style*="background-color: rgb(252, 233, 79);"] {
-      background-color: #c8c093 !important;
+    :root x-row span[style*="background-color: rgb(156, 156, 156);"],
+    :root x-row span[style*="background-color: rgb(226, 226, 226);"] {
+      background-color: #bebebe !important;
     }
-    :root x-row span[style^="color: rgb(131, 107, 0);"] {
-      color: rgba(240, 240, 20, 0.8) !important;
+    :root x-row span[style^="color: rgb(104, 104, 104);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(52, 101, 164);"],
-    :root x-row span[style^="color: rgb(114, 159, 207);"] {
-      color: #c5c9c5 !important;
+    :root x-row span[style^="color: rgb(95, 95, 95);"],
+    :root x-row span[style^="color: rgb(153, 153, 153);"] {
+      color: #c8c8c8 !important;
     }
-    :root x-row span[style*="background-color: rgb(52, 101, 164);"],
-    :root x-row span[style*="background-color: rgb(114, 159, 207);"] {
-      background-color: #c5c9c5 !important;
+    :root x-row span[style*="background-color: rgb(95, 95, 95);"],
+    :root x-row span[style*="background-color: rgb(153, 153, 153);"] {
+      background-color: #c8c8c8 !important;
     }
-    :root x-row span[style^="color: rgb(35, 67, 109);"] {
-      color: rgba(240, 240, 25, 0.8) !important;
+    :root x-row span[style^="color: rgb(63, 63, 63);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(117, 80, 123);"],
-    :root x-row span[style^="color: rgb(242, 0, 203);"] {
-      color: #a292a3 !important;
+    :root x-row span[style^="color: rgb(91, 91, 91);"],
+    :root x-row span[style^="color: rgb(66, 66, 66);"] {
+      color: #979797 !important;
     }
-    :root x-row span[style*="background-color: rgb(117, 80, 123);"],
-    :root x-row span[style*="background-color: rgb(242, 0, 203);"] {
-      background-color: #a292a3 !important;
+    :root x-row span[style*="background-color: rgb(91, 91, 91);"],
+    :root x-row span[style*="background-color: rgb(66, 66, 66);"] {
+      background-color: #979797 !important;
     }
-    :root x-row span[style^="color: rgb(78, 53, 82);"] {
+    :root x-row span[style^="color: rgb(60, 60, 60);"] {
       color: rgba(179, 179, 179, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(6, 152, 154);"],
-    :root x-row span[style^="color: rgb(0, 181, 189);"] {
-      color: #8ea4a2 !important;
+    :root x-row span[style^="color: rgb(121, 121, 121);"],
+    :root x-row span[style^="color: rgb(143, 143, 143);"] {
+      color: #9f9f9f !important;
     }
-    :root x-row span[style*="background-color: rgb(6, 152, 154);"],
-    :root x-row span[style*="background-color: rgb(0, 181, 189);"] {
-      background-color: #8ea4a2 !important;
+    :root x-row span[style*="background-color: rgb(121, 121, 121);"],
+    :root x-row span[style*="background-color: rgb(143, 143, 143);"] {
+      background-color: #9f9f9f !important;
     }
-    :root x-row span[style^="color: rgb(4, 101, 103);"] {
-      color: rgba(240, 240, 22, 0.8) !important;
+    :root x-row span[style^="color: rgb(81, 81, 81);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(211, 215, 207);"] {
-      color: #393836 !important;
+    :root x-row span[style^="color: rgb(214, 214, 214);"] {
+      color: #383838 !important;
     }
-    :root x-row span[style*="background-color: rgb(211, 215, 207);"] {
-      background-color: #393836 !important;
+    :root x-row span[style*="background-color: rgb(214, 214, 214);"] {
+      background-color: #383838 !important;
     }
-    :root x-row span[style^="color: rgb(238, 238, 236);"] {
-      color: #282727 !important;
+    :root x-row span[style^="color: rgb(238, 238, 238);"] {
+      color: #272727 !important;
     }
-    :root x-row span[style*="background-color: rgb(238, 238, 236);"] {
-      background-color: #282727 !important;
+    :root x-row span[style*="background-color: rgb(238, 238, 238);"] {
+      background-color: #272727 !important;
     }
-    :root x-row span[style^="color: rgb(141, 143, 138);"] {
+    :root x-row span[style^="color: rgb(142, 142, 142);"] {
       color: rgba(199, 199, 199, 0.8) !important;
     }
     :root #terminal div[style*="color: rgb(16, 16, 16);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #terminal div[style*="background-color: rgb(240, 240, 240);"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root body,
     :root .dark {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root a,
     :root a:hover,
     :root a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root hr,
     :root pre {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root small,
     :root .small {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root input,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]) {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root input:hover,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]):hover,
     :root input:focus,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]):focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input i.glyphicon,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]) i.glyphicon {
       pointer-events: none;
     }
     :root blockquote {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root blockquote footer,
     :root blockquote small,
     :root blockquote .small {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .footer p {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gsc-modal-background-image {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-results-wrapper-overlay {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root input.gsc-input,
     :root .gsc-input-box,
     :root .gsc-input-box-hover,
     :root .gsc-input-box-focus {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .gsc-completion-container {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .gsc-completion-selected {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input.gsc-input {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-input-box,
     :root .gsc-results {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-option-menu-item-highlighted {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gsc-selected-option-container {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root .gsc-webResult.gsc-result {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .gsc-search-button-v2,
     :root .gsc-search-button-v2:hover,
     :root .gsc-search-button-v2:focus {
-      border-color: #262424;
-      background-color: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gsc-search-button-v2 svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .gsc-result-info,
     :root .gsc-orderby-label,
     :root .gsc-option-menu-item {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .gcsc-find-more-on-google {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gcsc-find-more-on-google-magnifier {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .gsc-results .gsc-cursor-box .gsc-cursor-page {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background-color: unset;
     }
     :root .gsc-control-cse .gsc-option-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gs-webResult div.gs-visibleUrl {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .gs-webResult.gs-result a.gs-title,
     :root .gs-webResult.gs-result a.gs-title:hover,
     :root .gs-webResult.gs-result a.gs-title:focus,
     :root .gs-webResult.gs-result a.gs-title b {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gs-webResult .gs-snippet {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .badge {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .badge:hover,
     :root .badge:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dashboard-panel__headline a {
-      text-decoration-color: #c5c9c5;
+      text-decoration-color: #c8c8c8;
     }
     :root .dashboard-columns {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .dashboard-columns::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .dashboard-columns .row > div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .pagination > li > span,
     :root .pagination > li > a {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .pagination > li > span:hover,
     :root .pagination > li > a:hover,
     :root .pagination > li > span:focus,
     :root .pagination > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root textarea {
-      background-color: #181616;
-      outline-color: #262424;
+      background-color: #161616;
+      outline-color: #242424;
       border-color: none;
       outline-style: solid;
     }
     :root textarea:focus {
-      outline-color: #c5c9c5;
+      outline-color: #c8c8c8;
     }
     :root .jumbotron {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .jumbotron > hr {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .top-nav {
-      background: #181616;
+      background: #161616;
     }
     :root .top-nav li a,
     :root .top-nav li button.btn-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .top-nav button:focus,
     :root .top-nav a:focus,
     :root .top-nav li a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .err {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root .btn-success,
     :root .open > .dropdown-toggle.btn-success,
@@ -512,27 +512,27 @@
     :root .open > .dropdown-toggle.btn-success.active,
     :root .btn-success:hover,
     :root .open > .dropdown-toggle.btn-success:hover {
-      color: #181616;
-      background-color: #c8c093;
-      border-color: #262424;
+      color: #161616;
+      background-color: #bebebe;
+      border-color: #242424;
     }
     :root .btn-success .badge {
-      color: #c8c093;
-      background-color: #181616;
+      color: #bebebe;
+      background-color: #161616;
     }
     :root tr.hoverable:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root td.file_size,
     :root td.file_timestamp {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root span[style="color: blue;"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
-    :root [style="color: #888"],
-    :root [style="color: #444"] {
-      color: #c5c9c5 !important;
+    :root [style="color: #888888"],
+    :root [style="color: #444444"] {
+      color: #c8c8c8 !important;
     }
     :root .btn-info,
     :root .btn-primary,
@@ -558,55 +558,55 @@
     :root .btn-primary:hover,
     :root .open > .dropdown-toggle.btn-info:hover,
     :root .open > .dropdown-toggle.btn-primary:hover {
-      color: #181616;
-      background-color: #c5c9c5;
-      border-color: #262424;
+      color: #161616;
+      background-color: #c8c8c8;
+      border-color: #242424;
     }
     :root .label-primary {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .label-info {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .label-danger {
-      background-color: #a292a3;
-      color: #181616;
+      background-color: #979797;
+      color: #161616;
     }
     :root .btn-danger {
-      background-color: #a292a3;
-      border-color: #a292a3;
-      color: #181616;
+      background-color: #979797;
+      border-color: #979797;
+      color: #161616;
     }
     :root .btn-danger:hover,
     :root .btn-danger:focus {
-      background-color: #dada0e;
-      color: #181616;
+      background-color: #cbcbcb;
+      color: #161616;
     }
     :root .btn-warning {
-      background-color: #c8c093;
-      border-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      border-color: #bebebe;
+      color: #161616;
     }
     :root .btn-warning:hover,
     :root .btn-warning:focus {
-      background-color: #dcdc0e;
-      color: #181616;
+      background-color: #cdcdcd;
+      color: #161616;
     }
     :root .edit_value {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn-info .badge,
     :root .btn-primary .badge {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .alert-success,
     :root .alert-info,
     :root .alert-warning,
     :root .alert-danger {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .alert-success,
     :root .alert-info,
@@ -616,7 +616,7 @@
     :root .alert-info small,
     :root .alert-warning small,
     :root .alert-danger small {
-      color: #181616;
+      color: #161616;
     }
     :root .alert-success button,
     :root .alert-info button,
@@ -628,13 +628,13 @@
     :root .alert-info hr,
     :root .alert-warning hr,
     :root .alert-danger hr {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .alert-success a,
     :root .alert-info a,
     :root .alert-warning a,
     :root .alert-danger a {
-      color: #181616;
+      color: #161616;
       text-decoration: underline;
     }
     :root .alert-success .close,
@@ -649,19 +649,19 @@
     :root .alert-info .close:focus,
     :root .alert-warning .close:focus,
     :root .alert-danger .close:focus {
-      color: #181616;
+      color: #161616;
     }
     :root .alert-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .alert-info {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .alert-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .alert-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .close {
       opacity: 100%;
@@ -670,72 +670,72 @@
     :root .close,
     :root .close:hover,
     :root .close:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background: none;
     }
     :root .form-control {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: inset 0 1px 1px #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: inset 0 1px 1px #242424;
     }
     :root .form-control:focus {
-      border-color: #262424;
-      box-shadow: inset 0 1px 1px #262424;
+      border-color: #242424;
+      box-shadow: inset 0 1px 1px #242424;
     }
     :root .form-control[disabled],
     :root .form-control[readonly] {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .help-block {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pricing_table ul {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .pricing_table ul li {
-      background: #181616;
+      background: #161616;
     }
     :root .pricing_table ul li:first-child,
     :root .account_type_header {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .sub_and_dark_blue,
     :root .scheduled_task:not(.enabled) {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #id_initializing_mysql_spinner {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .directory_listing_table i.pale {
-      color: #625e5a;
+      color: #5f5f5f;
       opacity: 100%;
     }
     :root .pricing_table ul.Free li {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .col-md-12 div[style*="background-color"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .col-md-12 h1[style*="color"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .table {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table th,
     :root .table td {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .table > thead th {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .table .success,
     :root .table .info,
     :root .table .warning,
     :root .table .danger {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table .success,
     :root .table .info,
@@ -761,113 +761,113 @@
     :root .table .info th:hover,
     :root .table .warning th:hover,
     :root .table .danger th:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table td.active,
     :root .table th.active,
     :root .table.active td,
     :root .table.active th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table-bordered {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .table-bordered th,
     :root .table-bordered td {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .table-striped > tbody > tr:nth-of-type(odd),
     :root .table-hover > tbody > tr:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .highlighted_feature_text {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-muted {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .modal-header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .modal-content {
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: 0 3px 9px #181616;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: 0 3px 9px #161616;
     }
     :root .modal-backdrop {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .directories_listing_group h4,
     :root .page-header,
     :root .gsc-above-wrapper-area,
     :root .nav-tabs,
     :root .property_group_header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .nav-tabs a:hover,
     :root .nav-tabs a:focus {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .popover {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .popover.top > .arrow,
     :root .popover.top > .arrow::after {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .popover.right > .arrow,
     :root .popover.right > .arrow::after {
-      border-right-color: #181616;
+      border-right-color: #161616;
     }
     :root .popover.left > .arrow,
     :root .popover.left > .arrow::after {
-      border-left-color: #181616;
+      border-left-color: #161616;
     }
     :root .popover.bottom > .arrow,
     :root .popover.bottom > .arrow::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .popover-title {
-      background-color: #181616;
-      border-bottom-color: #262424;
+      background-color: #161616;
+      border-bottom-color: #242424;
     }
     :root .modal-footer {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .unsorted {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .sorted-up,
     :root .sorted-down {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ui-widget-content {
-      border-color: #262424;
-      background: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .ui-state-default {
-      border-color: #262424;
-      background: #282727;
-      color: #c5c9c5;
+      border-color: #242424;
+      background: #272727;
+      color: #c8c8c8;
     }
     :root .bootstrap-switch {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bootstrap-switch.bootstrap-switch-focused {
-      border-color: #262424;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .bootstrap-switch .bootstrap-switch-label {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off,
     :root .bootstrap-switch .bootstrap-switch-handle-on {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-success,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-success,
@@ -877,43 +877,43 @@
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-danger,
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-primary,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-primary {
-      color: #181616;
+      color: #161616;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-success,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-warning,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-danger,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-primary,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-primary {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .tooltip-inner {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .tooltip.right .tooltip-arrow {
-      border-right-color: #181616;
+      border-right-color: #161616;
     }
     :root .tooltip.left .tooltip-arrow {
-      border-left-color: #181616;
+      border-left-color: #161616;
     }
     :root .tooltip.top .tooltip-arrow,
     :root .tooltip.top-left .tooltip-arrow,
     :root .tooltip.top-right .tooltip-arrow {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .tooltip.bottom .tooltip-arrow,
     :root .tooltip.bottom-left .tooltip-arrow,
     :root .tooltip.bottom-right .tooltip-arrow {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .has-error .help-block,
     :root .has-error .control-label,
@@ -922,70 +922,70 @@
     :root .has-error .radio-inline,
     :root .has-error .checkbox-inline,
     :root .has-error label {
-      color: #a292a3;
+      color: #979797;
     }
     :root .success-stories-container {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .success-stories-container h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gsc-control-cse {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .post_metadata {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ui-widget-header {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .fullscreen-main-navbar {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-menu {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .dropdown-menu > li > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .dropdown-menu > li > a:hover,
     :root .dropdown-menu > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .fullscreen-main-navbar button.btn-link:hover,
     :root .fullscreen-main-navbar button.btn-link:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-default .btn-link,
     :root .navbar-default .btn-link:hover,
     :root .navbar-default .btn-link:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn.btn-default {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
-      background-color: #181616;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .btn.btn-default:hover,
     :root .btn.btn-default:focus {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .well {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .nav-tabs > li > a,
     :root .nav-pills > li > a {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .nav-tabs > li > a,
     :root .nav-pills > li > a,
@@ -993,57 +993,57 @@
     :root .nav-pills > li > a:hover,
     :root .nav-tabs > li > a:focus,
     :root .nav-pills > li > a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .nav-tabs > li.active > a,
     :root .nav-pills > li.active > a,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-pills > li.active > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .nav-tabs > li.active > a:hover,
     :root .nav-pills > li.active > a:hover,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-pills > li.active > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .nav-tabs > li:not(.active) > a:hover,
     :root .nav-pills > li:not(.active) > a:hover,
     :root .nav-tabs > li:not(.active) > a:focus,
     :root .nav-pills > li:not(.active) > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .ui-state-highlight {
-      border-color: #c5c9c5;
-      background: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background: #c8c8c8;
+      color: #161616;
     }
     :root .primary-navbar a,
     :root .primary-navbar form,
     :root .primary-navbar .active {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .primary-navbar form .btn-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .primary-navbar .active a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .post,
     :root .topic {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .editable-click,
     :root .editable-click:hover,
     :root .editable-click:focus {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root [style*="background: whitesmoke;"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #id_main_screenshot {
-      box-shadow: 12px 12px 29px #282727;
+      box-shadow: 12px 12px 29px #272727;
     }
     :root #id_hosting_details,
     :root #id_education_details,
@@ -1053,65 +1053,65 @@
     :root #id_education_details h2,
     :root #id_hosting_details h3,
     :root #id_education_details h3 {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #id_hosting_details .btn,
     :root #id_education_details .btn {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #id_hosting_details a,
     :root #id_education_details a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #id_develop_anywhere_details {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_support_details {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_support_details a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #id_company_info_strip {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .console_table .info_tooltip {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #id_console_name {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .beginner_pane,
     :root .pricing_pane {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_error_message,
     :root #id_login_error {
-      color: #a292a3;
+      color: #979797;
     }
     :root .post_preview {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .post_preview h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .teacher-navbar {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .nav > li > a:focus {
       background: none;
     }
     :root .site-header {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root h1,
     :root h2,
     :root h3,
     :root h4,
     :root code {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root button code {
       background: none !important;
@@ -1123,32 +1123,32 @@
     :root #tipue_search_error,
     :root #tipue_search_results_count,
     :root .post-meta {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .navbar-default .navbar-toggle:hover,
     :root .navbar-default .navbar-toggle:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root button:not(.btn-link, .btn, [data-toggle="dropdown"]),
     :root .pagination a,
     :root #tipue_search_foot_boxes li.current,
     :root #tipue_search_foot_boxes li a {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root button:disabled,
     :root .pagination .disabled {
-      background-color: #e3e30f;
-      border-color: #e3e30f;
+      background-color: #d4d4d4;
+      border-color: #d4d4d4;
     }
     :root #tipue_search_input,
     :root form.navbar-search {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root svg {
-      fill: #625e5a;
+      fill: #5f5f5f;
     }
     :root .fa-at,
     :root .fa-twitter,
@@ -1156,20 +1156,20 @@
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root .hide_search_icon path {
-      stroke: #625e5a;
+      stroke: #5f5f5f;
     }
     :root footer,
     :root footer .wrap {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .pagination a,
     :root #tipue_search_foot_boxes li.current,
     :root #tipue_search_foot_boxes li a {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root img[src*="ssl.gstatic.com/ui/v1/disclosure/small-grey-disclosure-arrow-down.png"],
     :root img[src*="/static/anywhere/images/staff.png"],
@@ -1195,42 +1195,42 @@
   }
   @media (prefers-color-scheme: light) and (min-width: 768px) {
     :root .modal-content {
-      box-shadow: 0 5px 15px #181616;
+      box-shadow: 0 5px 15px #161616;
     }
   }
   @media (prefers-color-scheme: light) and screen and (max-width: 767px) {
     :root .table-responsive {
-      border-color: #262424;
+      border-color: #242424;
     }
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --ctp-rosewater: #c5c9c5;
-      --ctp-flamingo: #a292a3;
-      --ctp-pink: #a292a3;
-      --ctp-mauve: #c5c9c5;
-      --ctp-red: #a292a3;
-      --ctp-maroon: #a292a3;
-      --ctp-peach: #c8c093;
-      --ctp-yellow: #c8c093;
-      --ctp-green: #c8c093;
-      --ctp-teal: #8ea4a2;
-      --ctp-sky: #8ea4a2;
-      --ctp-sapphire: #c5c9c5;
-      --ctp-blue: #c5c9c5;
-      --ctp-lavender: #c5c9c5;
-      --ctp-text: #c5c9c5;
-      --ctp-subtext1: #c5c9c5;
-      --ctp-subtext0: #625e5a;
-      --ctp-overlay2: #393836;
-      --ctp-overlay1: #282727;
-      --ctp-overlay0: #262424;
-      --ctp-surface2: #393836;
-      --ctp-surface1: #282727;
-      --ctp-surface0: #262424;
-      --ctp-base: #181616;
-      --ctp-mantle: #181616;
-      --ctp-crust: #181616;
+      --ctp-rosewater: #c8c8c8;
+      --ctp-flamingo: #979797;
+      --ctp-pink: #979797;
+      --ctp-mauve: #c8c8c8;
+      --ctp-red: #979797;
+      --ctp-maroon: #979797;
+      --ctp-peach: #bebebe;
+      --ctp-yellow: #bebebe;
+      --ctp-green: #bebebe;
+      --ctp-teal: #9f9f9f;
+      --ctp-sky: #9f9f9f;
+      --ctp-sapphire: #c8c8c8;
+      --ctp-blue: #c8c8c8;
+      --ctp-lavender: #c8c8c8;
+      --ctp-text: #c8c8c8;
+      --ctp-subtext1: #c8c8c8;
+      --ctp-subtext0: #5f5f5f;
+      --ctp-overlay2: #383838;
+      --ctp-overlay1: #272727;
+      --ctp-overlay0: #242424;
+      --ctp-surface2: #383838;
+      --ctp-surface1: #272727;
+      --ctp-surface0: #242424;
+      --ctp-base: #161616;
+      --ctp-mantle: #161616;
+      --ctp-crust: #161616;
       color-scheme: dark;
       /* Ace file editor */
       /* Console */
@@ -1239,157 +1239,157 @@
       /* blog */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ace_editor {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_gutter,
     :root .ace_editor .ace_gutter-cell {
-      background: #181616;
-      color: #282727;
+      background: #161616;
+      color: #272727;
     }
     :root .ace_editor .ace_print-margin {
-      background: #181616;
+      background: #161616;
     }
     :root .ace_editor .ace_marker-layer .ace_active-line {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root .ace_editor .ace_marker-layer .highlight-line-error {
       background-color: rgba(161, 161, 161, 0.2);
     }
     :root .ace_editor .ace_marker-layer .ace_bracket {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .ace_editor .ace_doctype {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_cursor,
     :root .ace_editor .ace_xml.ace_text {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_heading.ace_1,
     :root .ace_editor .ace_heading.ace_1 + .ace_heading {
-      color: #a292a3;
+      color: #979797;
     }
     :root .ace_editor .ace_heading.ace_2,
     :root .ace_editor .ace_heading.ace_2 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_3,
     :root .ace_editor .ace_heading.ace_3 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_4,
     :root .ace_editor .ace_heading.ace_4 + .ace_heading {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_heading.ace_5,
     :root .ace_editor .ace_heading.ace_5 + .ace_heading {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_heading.ace_6,
     :root .ace_editor .ace_heading.ace_6 + .ace_heading {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_list {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_list.ace_markup {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .ace_editor .ace_marker-layer .ace_selection {
-      background: rgba(240, 240, 27, 0.3);
+      background: rgba(225, 225, 225, 0.3);
     }
     :root .ace_editor .ace_fold {
-      background-color: #262424;
-      border-color: #282727;
+      background-color: #242424;
+      border-color: #272727;
     }
     :root .ace_editor .ace_constant.ace_language,
     :root .ace_editor .ace_keyword,
     :root .ace_editor .ace_meta {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_xml,
     :root .ace_editor .ace_support.ace_class,
     :root .ace_editor .ace_support.ace_type {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_line .ace_identifier:not(:first-of-type),
     :root .ace_editor .ace_entity.ace_name.ace_function,
     :root .ace_editor .ace_constant {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_paren,
     :root .ace_editor .ace_variable.ace_language {
-      color: #a292a3;
+      color: #979797;
     }
     :root .ace_editor .ace_constant.ace_numeric {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_entity.ace_other.ace_attribute-name,
     :root .ace_editor .ace_support.ace_constant,
     :root .ace_editor .ace_support.ace_function {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .ace_editor .ace_entity.ace_name.ace_tag,
     :root .ace_editor .ace_variable {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ace_editor .ace_storage {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_string {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .ace_editor .ace_comment {
-      color: #393836;
+      color: #383838;
     }
     :root .ace_editor .ace_indent-guide {
       background-image: url("data:image/svg+xml;utf8,%3Csvg%20width%3D%221%22%20height%3D%222%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20stroke%3D%22%23232323%22%20d%3D%22M0%200v2%22/%3E%3C/svg%3E");
     }
     :root .ace_tooltip {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
-    :root #ace_settingsmenu {
-      background-color: #181616;
+    :root #c7c7c7_settingsmenu {
+      background-color: #161616;
       box-shadow: none;
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #kbshortcutmenu {
-      background-color: #181616;
+      background-color: #161616;
       box-shadow: none;
     }
     :root #kbshortcutmenu .ace_optionsMenuEntry:hover,
     :root #kbshortcutmenu .ace_optionsMenuEntry:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #kbshortcutmenu,
     :root #kbshortcutmenu .ace_optionsMenuCommand {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #kbshortcutmenu .ace_optionsMenuKey {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root x-screen {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .cursor-node {
-      border-color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
     }
     :root .cursor-node[focus="true"] {
-      background-color: #c5c9c5 !important;
+      background-color: #c8c8c8 !important;
     }
-    :root [style*="color: rgb(0, 186, 19);"] {
-      color: #c8c093 !important;
+    :root [style*="color: rgb(134, 134, 134);"] {
+      color: #bebebe !important;
     }
     :root x-row span {
       /* Black & Bright Black */
@@ -1410,288 +1410,288 @@
       /* Dim White */
     }
     :root x-row span[style^="color: rgb(0, 0, 0);"] {
-      color: #282727 !important;
+      color: #272727 !important;
     }
     :root x-row span[style*="background-color: rgb(0, 0, 0);"] {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
-    :root x-row span[style^="color: rgb(85, 87, 83);"] {
-      color: #393836 !important;
+    :root x-row span[style^="color: rgb(86, 86, 86);"] {
+      color: #383838 !important;
     }
-    :root x-row span[style*="background-color: rgb(85, 87, 83);"] {
-      background-color: #393836 !important;
+    :root x-row span[style*="background-color: rgb(86, 86, 86);"] {
+      background-color: #383838 !important;
     }
-    :root x-row span[style^="color: rgb(204, 0, 0);"],
-    :root x-row span[style^="color: rgb(239, 41, 41);"] {
-      color: #a292a3 !important;
+    :root x-row span[style^="color: rgb(43, 43, 43);"],
+    :root x-row span[style^="color: rgb(83, 83, 83);"] {
+      color: #979797 !important;
     }
-    :root x-row span[style*="background-color: rgb(204, 0, 0);"],
-    :root x-row span[style*="background-color: rgb(239, 41, 41);"] {
-      background-color: #a292a3 !important;
+    :root x-row span[style*="background-color: rgb(43, 43, 43);"],
+    :root x-row span[style*="background-color: rgb(83, 83, 83);"] {
+      background-color: #979797 !important;
     }
-    :root x-row span[style^="color: rgb(136, 0, 0);"] {
+    :root x-row span[style^="color: rgb(29, 29, 29);"] {
       color: rgba(161, 161, 161, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(78, 154, 6);"],
-    :root x-row span[style^="color: rgb(0, 186, 19);"] {
-      color: #c8c093 !important;
+    :root x-row span[style^="color: rgb(127, 127, 127);"],
+    :root x-row span[style^="color: rgb(134, 134, 134);"] {
+      color: #bebebe !important;
     }
-    :root x-row span[style*="background-color: rgb(78, 154, 6);"],
-    :root x-row span[style*="background-color: rgb(0, 186, 19);"] {
-      background-color: #c8c093 !important;
+    :root x-row span[style*="background-color: rgb(127, 127, 127);"],
+    :root x-row span[style*="background-color: rgb(134, 134, 134);"] {
+      background-color: #bebebe !important;
     }
-    :root x-row span[style^="color: rgb(52, 103, 4);"] {
-      color: rgba(240, 240, 21, 0.8) !important;
+    :root x-row span[style^="color: rgb(85, 85, 85);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(196, 160, 0);"],
-    :root x-row span[style^="color: rgb(252, 233, 79);"] {
-      color: #c8c093 !important;
+    :root x-row span[style^="color: rgb(156, 156, 156);"],
+    :root x-row span[style^="color: rgb(226, 226, 226);"] {
+      color: #bebebe !important;
     }
-    :root x-row span[style*="background-color: rgb(196, 160, 0);"],
-    :root x-row span[style*="background-color: rgb(252, 233, 79);"] {
-      background-color: #c8c093 !important;
+    :root x-row span[style*="background-color: rgb(156, 156, 156);"],
+    :root x-row span[style*="background-color: rgb(226, 226, 226);"] {
+      background-color: #bebebe !important;
     }
-    :root x-row span[style^="color: rgb(131, 107, 0);"] {
-      color: rgba(240, 240, 20, 0.8) !important;
+    :root x-row span[style^="color: rgb(104, 104, 104);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(52, 101, 164);"],
-    :root x-row span[style^="color: rgb(114, 159, 207);"] {
-      color: #c5c9c5 !important;
+    :root x-row span[style^="color: rgb(95, 95, 95);"],
+    :root x-row span[style^="color: rgb(153, 153, 153);"] {
+      color: #c8c8c8 !important;
     }
-    :root x-row span[style*="background-color: rgb(52, 101, 164);"],
-    :root x-row span[style*="background-color: rgb(114, 159, 207);"] {
-      background-color: #c5c9c5 !important;
+    :root x-row span[style*="background-color: rgb(95, 95, 95);"],
+    :root x-row span[style*="background-color: rgb(153, 153, 153);"] {
+      background-color: #c8c8c8 !important;
     }
-    :root x-row span[style^="color: rgb(35, 67, 109);"] {
-      color: rgba(240, 240, 25, 0.8) !important;
+    :root x-row span[style^="color: rgb(63, 63, 63);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(117, 80, 123);"],
-    :root x-row span[style^="color: rgb(242, 0, 203);"] {
-      color: #a292a3 !important;
+    :root x-row span[style^="color: rgb(91, 91, 91);"],
+    :root x-row span[style^="color: rgb(66, 66, 66);"] {
+      color: #979797 !important;
     }
-    :root x-row span[style*="background-color: rgb(117, 80, 123);"],
-    :root x-row span[style*="background-color: rgb(242, 0, 203);"] {
-      background-color: #a292a3 !important;
+    :root x-row span[style*="background-color: rgb(91, 91, 91);"],
+    :root x-row span[style*="background-color: rgb(66, 66, 66);"] {
+      background-color: #979797 !important;
     }
-    :root x-row span[style^="color: rgb(78, 53, 82);"] {
+    :root x-row span[style^="color: rgb(60, 60, 60);"] {
       color: rgba(179, 179, 179, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(6, 152, 154);"],
-    :root x-row span[style^="color: rgb(0, 181, 189);"] {
-      color: #8ea4a2 !important;
+    :root x-row span[style^="color: rgb(121, 121, 121);"],
+    :root x-row span[style^="color: rgb(143, 143, 143);"] {
+      color: #9f9f9f !important;
     }
-    :root x-row span[style*="background-color: rgb(6, 152, 154);"],
-    :root x-row span[style*="background-color: rgb(0, 181, 189);"] {
-      background-color: #8ea4a2 !important;
+    :root x-row span[style*="background-color: rgb(121, 121, 121);"],
+    :root x-row span[style*="background-color: rgb(143, 143, 143);"] {
+      background-color: #9f9f9f !important;
     }
-    :root x-row span[style^="color: rgb(4, 101, 103);"] {
-      color: rgba(240, 240, 22, 0.8) !important;
+    :root x-row span[style^="color: rgb(81, 81, 81);"] {
+      color: rgba(224, 224, 224, 0.8) !important;
     }
-    :root x-row span[style^="color: rgb(211, 215, 207);"] {
-      color: #c5c9c5 !important;
+    :root x-row span[style^="color: rgb(214, 214, 214);"] {
+      color: #c8c8c8 !important;
     }
-    :root x-row span[style*="background-color: rgb(211, 215, 207);"] {
-      background-color: #c5c9c5 !important;
+    :root x-row span[style*="background-color: rgb(214, 214, 214);"] {
+      background-color: #c8c8c8 !important;
     }
-    :root x-row span[style^="color: rgb(238, 238, 236);"] {
-      color: #625e5a !important;
+    :root x-row span[style^="color: rgb(238, 238, 238);"] {
+      color: #5f5f5f !important;
     }
-    :root x-row span[style*="background-color: rgb(238, 238, 236);"] {
-      background-color: #625e5a !important;
+    :root x-row span[style*="background-color: rgb(238, 238, 238);"] {
+      background-color: #5f5f5f !important;
     }
-    :root x-row span[style^="color: rgb(141, 143, 138);"] {
-      color: rgba(240, 240, 5, 0.8) !important;
+    :root x-row span[style^="color: rgb(142, 142, 142);"] {
+      color: rgba(223, 223, 223, 0.8) !important;
     }
     :root #terminal div[style*="color: rgb(16, 16, 16);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #terminal div[style*="background-color: rgb(240, 240, 240);"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root body,
     :root .dark {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root a,
     :root a:hover,
     :root a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root hr,
     :root pre {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root small,
     :root .small {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root input,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]) {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root input:hover,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]):hover,
     :root input:focus,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]):focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input i.glyphicon,
     :root button:not(.close, [class*="btn"], [data-toggle="dropdown"]) i.glyphicon {
       pointer-events: none;
     }
     :root blockquote {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root blockquote footer,
     :root blockquote small,
     :root blockquote .small {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .footer p {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gsc-modal-background-image {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-results-wrapper-overlay {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root input.gsc-input,
     :root .gsc-input-box,
     :root .gsc-input-box-hover,
     :root .gsc-input-box-focus {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .gsc-completion-container {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .gsc-completion-selected {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input.gsc-input {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-input-box,
     :root .gsc-results {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gsc-option-menu-item-highlighted {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gsc-selected-option-container {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root .gsc-webResult.gsc-result {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .gsc-search-button-v2,
     :root .gsc-search-button-v2:hover,
     :root .gsc-search-button-v2:focus {
-      border-color: #262424;
-      background-color: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .gsc-search-button-v2 svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .gsc-result-info,
     :root .gsc-orderby-label,
     :root .gsc-option-menu-item {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .gcsc-find-more-on-google {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gcsc-find-more-on-google-magnifier {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .gsc-results .gsc-cursor-box .gsc-cursor-page {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background-color: unset;
     }
     :root .gsc-control-cse .gsc-option-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .gs-webResult div.gs-visibleUrl {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .gs-webResult.gs-result a.gs-title,
     :root .gs-webResult.gs-result a.gs-title:hover,
     :root .gs-webResult.gs-result a.gs-title:focus,
     :root .gs-webResult.gs-result a.gs-title b {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gs-webResult .gs-snippet {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .badge {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .badge:hover,
     :root .badge:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dashboard-panel__headline a {
-      text-decoration-color: #c5c9c5;
+      text-decoration-color: #c8c8c8;
     }
     :root .dashboard-columns {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .dashboard-columns::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .dashboard-columns .row > div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .pagination > li > span,
     :root .pagination > li > a {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .pagination > li > span:hover,
     :root .pagination > li > a:hover,
     :root .pagination > li > span:focus,
     :root .pagination > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root textarea {
-      background-color: #181616;
-      outline-color: #262424;
+      background-color: #161616;
+      outline-color: #242424;
       border-color: none;
       outline-style: solid;
     }
     :root textarea:focus {
-      outline-color: #c5c9c5;
+      outline-color: #c8c8c8;
     }
     :root .jumbotron {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .jumbotron > hr {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .top-nav {
-      background: #181616;
+      background: #161616;
     }
     :root .top-nav li a,
     :root .top-nav li button.btn-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .top-nav button:focus,
     :root .top-nav a:focus,
     :root .top-nav li a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .err {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root .btn-success,
     :root .open > .dropdown-toggle.btn-success,
@@ -1705,27 +1705,27 @@
     :root .open > .dropdown-toggle.btn-success.active,
     :root .btn-success:hover,
     :root .open > .dropdown-toggle.btn-success:hover {
-      color: #181616;
-      background-color: #c8c093;
-      border-color: #262424;
+      color: #161616;
+      background-color: #bebebe;
+      border-color: #242424;
     }
     :root .btn-success .badge {
-      color: #c8c093;
-      background-color: #181616;
+      color: #bebebe;
+      background-color: #161616;
     }
     :root tr.hoverable:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root td.file_size,
     :root td.file_timestamp {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root span[style="color: blue;"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
-    :root [style="color: #888"],
-    :root [style="color: #444"] {
-      color: #c5c9c5 !important;
+    :root [style="color: #888888"],
+    :root [style="color: #444444"] {
+      color: #c8c8c8 !important;
     }
     :root .btn-info,
     :root .btn-primary,
@@ -1751,55 +1751,55 @@
     :root .btn-primary:hover,
     :root .open > .dropdown-toggle.btn-info:hover,
     :root .open > .dropdown-toggle.btn-primary:hover {
-      color: #181616;
-      background-color: #c5c9c5;
-      border-color: #262424;
+      color: #161616;
+      background-color: #c8c8c8;
+      border-color: #242424;
     }
     :root .label-primary {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .label-info {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .label-danger {
-      background-color: #a292a3;
-      color: #181616;
+      background-color: #979797;
+      color: #161616;
     }
     :root .btn-danger {
-      background-color: #a292a3;
-      border-color: #a292a3;
-      color: #181616;
+      background-color: #979797;
+      border-color: #979797;
+      color: #161616;
     }
     :root .btn-danger:hover,
     :root .btn-danger:focus {
-      background-color: #dada0e;
-      color: #181616;
+      background-color: #cbcbcb;
+      color: #161616;
     }
     :root .btn-warning {
-      background-color: #c8c093;
-      border-color: #c8c093;
-      color: #181616;
+      background-color: #bebebe;
+      border-color: #bebebe;
+      color: #161616;
     }
     :root .btn-warning:hover,
     :root .btn-warning:focus {
-      background-color: #dcdc0e;
-      color: #181616;
+      background-color: #cdcdcd;
+      color: #161616;
     }
     :root .edit_value {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn-info .badge,
     :root .btn-primary .badge {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .alert-success,
     :root .alert-info,
     :root .alert-warning,
     :root .alert-danger {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .alert-success,
     :root .alert-info,
@@ -1809,7 +1809,7 @@
     :root .alert-info small,
     :root .alert-warning small,
     :root .alert-danger small {
-      color: #181616;
+      color: #161616;
     }
     :root .alert-success button,
     :root .alert-info button,
@@ -1821,13 +1821,13 @@
     :root .alert-info hr,
     :root .alert-warning hr,
     :root .alert-danger hr {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .alert-success a,
     :root .alert-info a,
     :root .alert-warning a,
     :root .alert-danger a {
-      color: #181616;
+      color: #161616;
       text-decoration: underline;
     }
     :root .alert-success .close,
@@ -1842,19 +1842,19 @@
     :root .alert-info .close:focus,
     :root .alert-warning .close:focus,
     :root .alert-danger .close:focus {
-      color: #181616;
+      color: #161616;
     }
     :root .alert-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .alert-info {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .alert-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .alert-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .close {
       opacity: 100%;
@@ -1863,72 +1863,72 @@
     :root .close,
     :root .close:hover,
     :root .close:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
       background: none;
     }
     :root .form-control {
-      color: #c5c9c5;
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: inset 0 1px 1px #262424;
+      color: #c8c8c8;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: inset 0 1px 1px #242424;
     }
     :root .form-control:focus {
-      border-color: #262424;
-      box-shadow: inset 0 1px 1px #262424;
+      border-color: #242424;
+      box-shadow: inset 0 1px 1px #242424;
     }
     :root .form-control[disabled],
     :root .form-control[readonly] {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .help-block {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pricing_table ul {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .pricing_table ul li {
-      background: #181616;
+      background: #161616;
     }
     :root .pricing_table ul li:first-child,
     :root .account_type_header {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .sub_and_dark_blue,
     :root .scheduled_task:not(.enabled) {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #id_initializing_mysql_spinner {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .directory_listing_table i.pale {
-      color: #625e5a;
+      color: #5f5f5f;
       opacity: 100%;
     }
     :root .pricing_table ul.Free li {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .col-md-12 div[style*="background-color"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .col-md-12 h1[style*="color"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .table {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table th,
     :root .table td {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .table > thead th {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .table .success,
     :root .table .info,
     :root .table .warning,
     :root .table .danger {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table .success,
     :root .table .info,
@@ -1954,113 +1954,113 @@
     :root .table .info th:hover,
     :root .table .warning th:hover,
     :root .table .danger th:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table td.active,
     :root .table th.active,
     :root .table.active td,
     :root .table.active th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .table-bordered {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .table-bordered th,
     :root .table-bordered td {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .table-striped > tbody > tr:nth-of-type(odd),
     :root .table-hover > tbody > tr:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .highlighted_feature_text {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .text-muted {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .modal-header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .modal-content {
-      background-color: #181616;
-      border-color: #262424;
-      box-shadow: 0 3px 9px #181616;
+      background-color: #161616;
+      border-color: #242424;
+      box-shadow: 0 3px 9px #161616;
     }
     :root .modal-backdrop {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .directories_listing_group h4,
     :root .page-header,
     :root .gsc-above-wrapper-area,
     :root .nav-tabs,
     :root .property_group_header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .nav-tabs a:hover,
     :root .nav-tabs a:focus {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .popover {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .popover.top > .arrow,
     :root .popover.top > .arrow::after {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .popover.right > .arrow,
     :root .popover.right > .arrow::after {
-      border-right-color: #181616;
+      border-right-color: #161616;
     }
     :root .popover.left > .arrow,
     :root .popover.left > .arrow::after {
-      border-left-color: #181616;
+      border-left-color: #161616;
     }
     :root .popover.bottom > .arrow,
     :root .popover.bottom > .arrow::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .popover-title {
-      background-color: #181616;
-      border-bottom-color: #262424;
+      background-color: #161616;
+      border-bottom-color: #242424;
     }
     :root .modal-footer {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .unsorted {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .sorted-up,
     :root .sorted-down {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .ui-widget-content {
-      border-color: #262424;
-      background: #181616;
-      color: #c5c9c5;
+      border-color: #242424;
+      background: #161616;
+      color: #c8c8c8;
     }
     :root .ui-state-default {
-      border-color: #262424;
-      background: #282727;
-      color: #c5c9c5;
+      border-color: #242424;
+      background: #272727;
+      color: #c8c8c8;
     }
     :root .bootstrap-switch {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bootstrap-switch.bootstrap-switch-focused {
-      border-color: #262424;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .bootstrap-switch .bootstrap-switch-label {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off,
     :root .bootstrap-switch .bootstrap-switch-handle-on {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-success,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-success,
@@ -2070,43 +2070,43 @@
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-danger,
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-primary,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-primary {
-      color: #181616;
+      color: #161616;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-success,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-success {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-warning,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-warning {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-danger,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-danger {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-primary,
     :root .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-primary {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .tooltip-inner {
-      color: #c5c9c5;
-      background-color: #181616;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .tooltip.right .tooltip-arrow {
-      border-right-color: #181616;
+      border-right-color: #161616;
     }
     :root .tooltip.left .tooltip-arrow {
-      border-left-color: #181616;
+      border-left-color: #161616;
     }
     :root .tooltip.top .tooltip-arrow,
     :root .tooltip.top-left .tooltip-arrow,
     :root .tooltip.top-right .tooltip-arrow {
-      border-top-color: #181616;
+      border-top-color: #161616;
     }
     :root .tooltip.bottom .tooltip-arrow,
     :root .tooltip.bottom-left .tooltip-arrow,
     :root .tooltip.bottom-right .tooltip-arrow {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root .has-error .help-block,
     :root .has-error .control-label,
@@ -2115,70 +2115,70 @@
     :root .has-error .radio-inline,
     :root .has-error .checkbox-inline,
     :root .has-error label {
-      color: #a292a3;
+      color: #979797;
     }
     :root .success-stories-container {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .success-stories-container h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .gsc-control-cse {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root .post_metadata {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .ui-widget-header {
-      background-color: #181616;
-      border-color: #262424;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root .fullscreen-main-navbar {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .dropdown-menu {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
       box-shadow: none;
     }
     :root .dropdown-menu > li > a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .dropdown-menu > li > a:hover,
     :root .dropdown-menu > li > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .fullscreen-main-navbar button.btn-link:hover,
     :root .fullscreen-main-navbar button.btn-link:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .navbar-default .btn-link,
     :root .navbar-default .btn-link:hover,
     :root .navbar-default .btn-link:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .btn.btn-default {
-      border-color: #c5c9c5;
-      color: #c5c9c5;
-      background-color: #181616;
+      border-color: #c8c8c8;
+      color: #c8c8c8;
+      background-color: #161616;
     }
     :root .btn.btn-default:hover,
     :root .btn.btn-default:focus {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .well {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .icon-bar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .nav-tabs > li > a,
     :root .nav-pills > li > a {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .nav-tabs > li > a,
     :root .nav-pills > li > a,
@@ -2186,57 +2186,57 @@
     :root .nav-pills > li > a:hover,
     :root .nav-tabs > li > a:focus,
     :root .nav-pills > li > a:focus {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .nav-tabs > li.active > a,
     :root .nav-pills > li.active > a,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-pills > li.active > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .nav-tabs > li.active > a:hover,
     :root .nav-pills > li.active > a:hover,
     :root .nav-tabs > li.active > a:focus,
     :root .nav-pills > li.active > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .nav-tabs > li:not(.active) > a:hover,
     :root .nav-pills > li:not(.active) > a:hover,
     :root .nav-tabs > li:not(.active) > a:focus,
     :root .nav-pills > li:not(.active) > a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .ui-state-highlight {
-      border-color: #c5c9c5;
-      background: #c5c9c5;
-      color: #181616;
+      border-color: #c8c8c8;
+      background: #c8c8c8;
+      color: #161616;
     }
     :root .primary-navbar a,
     :root .primary-navbar form,
     :root .primary-navbar .active {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .primary-navbar form .btn-link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .primary-navbar .active a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .post,
     :root .topic {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root .editable-click,
     :root .editable-click:hover,
     :root .editable-click:focus {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root [style*="background: whitesmoke;"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root #id_main_screenshot {
-      box-shadow: 12px 12px 29px #282727;
+      box-shadow: 12px 12px 29px #272727;
     }
     :root #id_hosting_details,
     :root #id_education_details,
@@ -2246,65 +2246,65 @@
     :root #id_education_details h2,
     :root #id_hosting_details h3,
     :root #id_education_details h3 {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #id_hosting_details .btn,
     :root #id_education_details .btn {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #id_hosting_details a,
     :root #id_education_details a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #id_develop_anywhere_details {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_support_details {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_support_details a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #id_company_info_strip {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .console_table .info_tooltip {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #id_console_name {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .beginner_pane,
     :root .pricing_pane {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #id_error_message,
     :root #id_login_error {
-      color: #a292a3;
+      color: #979797;
     }
     :root .post_preview {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .post_preview h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .teacher-navbar {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .nav > li > a:focus {
       background: none;
     }
     :root .site-header {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root h1,
     :root h2,
     :root h3,
     :root h4,
     :root code {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root button code {
       background: none !important;
@@ -2316,32 +2316,32 @@
     :root #tipue_search_error,
     :root #tipue_search_results_count,
     :root .post-meta {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .navbar-default .navbar-toggle:hover,
     :root .navbar-default .navbar-toggle:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root button:not(.btn-link, .btn, [data-toggle="dropdown"]),
     :root .pagination a,
     :root #tipue_search_foot_boxes li.current,
     :root #tipue_search_foot_boxes li a {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root button:disabled,
     :root .pagination .disabled {
-      background-color: #e3e30f;
-      border-color: #e3e30f;
+      background-color: #d4d4d4;
+      border-color: #d4d4d4;
     }
     :root #tipue_search_input,
     :root form.navbar-search {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root svg {
-      fill: #625e5a;
+      fill: #5f5f5f;
     }
     :root .fa-at,
     :root .fa-twitter,
@@ -2349,20 +2349,20 @@
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root .hide_search_icon path {
-      stroke: #625e5a;
+      stroke: #5f5f5f;
     }
     :root footer,
     :root footer .wrap {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .pagination a,
     :root #tipue_search_foot_boxes li.current,
     :root #tipue_search_foot_boxes li a {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root img[src*="ssl.gstatic.com/ui/v1/disclosure/small-grey-disclosure-arrow-down.png"],
     :root img[src*="/static/anywhere/images/staff.png"],
@@ -2388,12 +2388,12 @@
   }
   @media (prefers-color-scheme: dark) and (min-width: 768px) {
     :root .modal-content {
-      box-shadow: 0 5px 15px #181616;
+      box-shadow: 0 5px 15px #161616;
     }
   }
   @media (prefers-color-scheme: dark) and screen and (max-width: 767px) {
     :root .table-responsive {
-      border-color: #262424;
+      border-color: #242424;
     }
   }
 }

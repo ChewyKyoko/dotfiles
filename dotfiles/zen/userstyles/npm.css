@@ -13,24 +13,24 @@
   @media (prefers-color-scheme: light) {
     :root {
       color-scheme: light;
-      accent-color: #c5c9c5;
-      --color-fg-default: #c5c9c5;
-      --color-fg-muted: #c5c9c5;
-      --color-fg-subtle: #625e5a;
-      --color-fg-on-emphasis: #181616;
-      --color-fg-brand: #c5c9c5;
-      --color-fg-accent: #c5c9c5;
-      --color-fg-success: #c8c093;
-      --color-fg-attention: #c8c093;
-      --color-fg-danger: #a292a3;
-      --color-border-strong: #262424;
-      --header-color: #c5c9c5;
+      accent-color: #c8c8c8;
+      --color-fg-default: #c8c8c8;
+      --color-fg-muted: #c8c8c8;
+      --color-fg-subtle: #5f5f5f;
+      --color-fg-on-emphasis: #161616;
+      --color-fg-brand: #c8c8c8;
+      --color-fg-accent: #c8c8c8;
+      --color-fg-success: #bebebe;
+      --color-fg-attention: #bebebe;
+      --color-fg-danger: #979797;
+      --color-border-strong: #242424;
+      --header-color: #c8c8c8;
       /* Used on deprecation confirmation page */
-      --wombat-red: #a292a3;
-      --wombat-red-hover: #a292a3;
-      --search-fg-muted: #c5c9c5;
-      --search-border: #262424;
-      --search-bg-subtle: #262424;
+      --wombat-red: #979797;
+      --wombat-red-hover: #979797;
+      --search-fg-muted: #c8c8c8;
+      --search-border: #242424;
+      --search-bg-subtle: #242424;
       /* Primary background */
       /* Background layer background */
       /* Primary text */
@@ -90,36 +90,36 @@
       /* --- SEARCH RESULTS --- */
       /* Username links */
       /* --- FOOTER --- */
-      --color-prettylights-syntax-comment: #393836;
-      --color-prettylights-syntax-constant: #8ea4a2;
-      --color-prettylights-syntax-entity: #c5c9c5;
-      --color-prettylights-syntax-storage-modifier-import: #c8c093;
-      --color-prettylights-syntax-entity-tag: #8ea4a2;
-      --color-prettylights-syntax-keyword: #c5c9c5;
-      --color-prettylights-syntax-string: #c8c093;
-      --color-prettylights-syntax-variable: #c8c093;
-      --color-prettylights-syntax-invalid-illegal-text: #a292a3;
+      --color-prettylights-syntax-comment: #383838;
+      --color-prettylights-syntax-constant: #9f9f9f;
+      --color-prettylights-syntax-entity: #c8c8c8;
+      --color-prettylights-syntax-storage-modifier-import: #bebebe;
+      --color-prettylights-syntax-entity-tag: #9f9f9f;
+      --color-prettylights-syntax-keyword: #c8c8c8;
+      --color-prettylights-syntax-string: #bebebe;
+      --color-prettylights-syntax-variable: #bebebe;
+      --color-prettylights-syntax-invalid-illegal-text: #979797;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(161, 161, 161, 0.15);
-      --color-prettylights-syntax-markup-heading: #8ea4a2;
-      --color-prettylights-syntax-markup-italic: #c8c093;
-      --color-prettylights-syntax-markup-bold: #c8c093;
-      --color-prettylights-syntax-markup-deleted-text: #c5c9c5;
+      --color-prettylights-syntax-markup-heading: #9f9f9f;
+      --color-prettylights-syntax-markup-italic: #bebebe;
+      --color-prettylights-syntax-markup-bold: #bebebe;
+      --color-prettylights-syntax-markup-deleted-text: #c8c8c8;
       --color-prettylights-syntax-markup-deleted-bg: rgba(161, 161, 161, 0.4);
-      --color-prettylights-syntax-markup-inserted-text: #c5c9c5;
-      --color-prettylights-syntax-markup-inserted-bg: rgba(240, 240, 21, 0.4);
-      --color-prettylights-syntax-markup-changed-text: #c5c9c5;
-      --color-prettylights-syntax-markup-changed-bg: rgba(240, 240, 20, 0.4);
-      --color-prettylights-syntax-markup-ignored-text: #c5c9c5;
+      --color-prettylights-syntax-markup-inserted-text: #c8c8c8;
+      --color-prettylights-syntax-markup-inserted-bg: rgba(224, 224, 224, 0.4);
+      --color-prettylights-syntax-markup-changed-text: #c8c8c8;
+      --color-prettylights-syntax-markup-changed-bg: rgba(224, 224, 224, 0.4);
+      --color-prettylights-syntax-markup-ignored-text: #c8c8c8;
       /* stylelint-disable declaration-block-single-line-max-declarations */
       /* deno-fmt-ignore */
       /* stylelint-enable declaration-block-single-line-max-declarations */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root input,
     :root textarea {
@@ -127,64 +127,64 @@
     }
     :root input:focus,
     :root textarea:focus {
-      box-shadow: 0 0 0 2px #c5c9c5;
+      box-shadow: 0 0 0 2px #c8c8c8;
     }
     :root,
     :root main {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .bg-white,
     :root ._4ea0e50d {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .bg-black-05,
     :root ._7eb68a55,
     :root .e9998f88 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .black,
     :root .black-90,
     :root .black-80,
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .black-70,
     :root .black-60,
     :root .dim:focus,
     :root .dim:hover {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .white {
-      color: #181616;
+      color: #161616;
     }
     :root .b--black-10,
     :root .b--black-20 {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root div.fixed.top-0.left-0.z-999 {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
-    :root svg g[stroke="#625e5a"] {
-      stroke: #625e5a;
+    :root svg g[stroke="#5f5f5f"] {
+      stroke: #5f5f5f;
     }
     :root .a17280e0 {
-      color: #c8c093;
-      border-color: #c8c093;
+      color: #bebebe;
+      border-color: #bebebe;
     }
-    :root [fill="#107010"] {
-      fill: #c8c093;
+    :root [fill="#555555"] {
+      fill: #bebebe;
     }
     :root [data-test-id="notification-banner"] {
-      background-color: #f7f7a7;
-      border-color: #c8c093;
+      background-color: #f1f1f1;
+      border-color: #bebebe;
     }
     :root [data-test-id="notification-banner"] #notification,
     :root [data-test-id="notification-banner"] button[aria-label="Close notification"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
       /* Top bar gradient */
       /* Heart icon */
       /* Logo */
@@ -192,34 +192,34 @@
       /* Profile picture navigation */
     }
     :root header .e7070742 {
-      border-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3) 3;
+      border-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797) 3;
     }
     :root header ._0edb515f {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header a[href="/"] > svg > path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root header form#search {
       /* Search button */
       /* Search input wrapper */
     }
     :root header form#search button[type="submit"] {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root header form#search > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Search input */
       /* Search results  (floating box) */
     }
     :root header form#search > div:focus-within {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root header form#search > div div:has(input[type="search"]) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header form#search > div div:has(input[type="search"]) input[type="search"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header form#search > div div:has(input[type="search"]) input[type="search"]:focus {
       box-shadow: none;
@@ -228,13 +228,13 @@
       display: none;
     }
     :root header form#search > div div.list {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header form#search > div div.list ul[aria-label="Search results"] li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root header form#search > div div.list ul[aria-label="Search results"] li:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) {
       /* Popup */
@@ -243,111 +243,111 @@
       /* Dropdown arrow */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > button img[alt="avatar"] {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > button img[alt="avatar"] + div > svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Popup triangle */
       /* Username */
       /* Navigation options */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div::before {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div h2 {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div h2 span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a {
       /* Red "Add Organization" button */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a:hover,
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a[href="/org/create"] {
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a[href="/org/create"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root ._8c1ee087 {
       background-image: linear-gradient(270deg, rgba(161, 161, 161, 0.16) 0%, rgba(161, 161, 161, 0.56) 18.45%, rgba(161, 161, 161, 0.8) 49.67%, rgba(161, 161, 161, 0.56) 82.52%, rgba(161, 161, 161, 0.19) 99.7%, rgba(161, 161, 161, 0) 99.71%, rgba(161, 161, 161, 0) 99.72%, rgba(161, 161, 161, 0.16) 99.73%), url("https://static-production.npmjs.com/abf53a31b2da4657a1a004ee9358551c.png");
     }
     :root ._8c1ee087 a[href="/signup"] {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root ._8c1ee087 a[href="/products/pro"] {
-      background-color: #a292a3;
-      border-color: #c5c9c5;
+      background-color: #979797;
+      border-color: #c8c8c8;
     }
     :root article > section:nth-of-type(2) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #popular-libraries-header + hr {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-labelledby="popular-libraries-header"] li a {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #discover-packages-header + hr {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li a {
-      color: #c5c9c5;
-      border-color: #262424;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+1):hover a {
-      color: #c5c9c5;
-      border-bottom-color: #c5c9c5;
+      color: #c8c8c8;
+      border-bottom-color: #c8c8c8;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+2):hover a {
-      color: #c8c093;
-      border-bottom-color: #c8c093;
+      color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+3):hover a {
-      color: #8ea4a2;
-      border-bottom-color: #8ea4a2;
+      color: #9f9f9f;
+      border-bottom-color: #9f9f9f;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+4):hover a {
-      color: #a292a3;
-      border-bottom-color: #a292a3;
+      color: #979797;
+      border-bottom-color: #979797;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+5):hover a {
-      color: #c8c093;
-      border-bottom-color: #c8c093;
+      color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+6):hover a {
-      color: #a292a3;
-      border-bottom-color: #a292a3;
+      color: #979797;
+      border-bottom-color: #979797;
     }
     :root ._8f26e3fd {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root #recently-updated-packages-header + hr {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .bg-washed-red {
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .bg-washed-red code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .red {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root ._813b53b2 {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root img[alt="TypeScript icon, indicating that this package has built-in type declarations"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20256%20256%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M0%200h256v256H0z%22/%3E%3Cpath%20d%3D%22M150.5%20200.5v27.6c4.5%202.3%209.8%204%2015.9%205.2s12.6%201.7%2019.4%201.7c6.6%200%2012.9-.6%2018.9-1.9s11.2-3.4%2015.7-6.3%208-6.7%2010.7-11.4q3.9-7.05%203.9-17.4c0-5-.7-9.4-2.2-13.2s-3.7-7.1-6.5-10.1c-2.8-2.9-6.2-5.6-10.1-7.9s-8.4-4.5-13.3-6.6c-3.6-1.5-6.9-2.9-9.8-4.4-2.9-1.4-5.3-2.8-7.3-4.3s-3.6-3-4.7-4.7-1.6-3.5-1.6-5.6q0-2.85%201.5-5.1c1.5-2.25%202.4-2.8%204.1-3.9%201.8-1.1%204-1.9%206.6-2.5s5.5-.9%208.6-.9c2.3%200%204.7.2%207.3.5s5.1.9%207.7%201.6%205.1%201.6%207.6%202.7c2.4%201.1%204.7%202.4%206.8%203.8v-25.8q-6.3-2.4-13.8-3.6c-7.5-1.2-10.7-1.2-17.1-1.2-6.6%200-12.8.7-18.7%202.1s-11%203.6-15.5%206.6-8%206.8-10.6%2011.4-3.9%2010.2-3.9%2016.6c0%208.2%202.4%2015.2%207.1%2021.1%204.8%205.8%2012%2010.7%2021.6%2014.8%203.8%201.6%207.3%203.1%2010.6%204.6s6.1%203%208.5%204.7%204.3%203.4%205.7%205.3%202.1%204.1%202.1%206.5c0%201.8-.4%203.4-1.3%205-.9%201.5-2.2%202.8-3.9%204s-3.9%202-6.6%202.6-5.7.9-9.2.9c-6%200-11.9-1.1-17.8-3.2-5.9-2-11.4-5.1-16.4-9.3m-46-68.8H140V109H41v22.7h35.3V233h28.1V131.7z%22%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%23101010%22/%3E%3C/svg%3E");
@@ -357,22 +357,22 @@
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members) {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme):has(> a[aria-selected="true"]),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members) a {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-packages) {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin):has(> a[aria-selected="false"]):hover,
@@ -385,11 +385,11 @@
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-packages) a {
-      color: #a292a3;
+      color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing) {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing):has(> a[aria-selected="false"]):hover,
@@ -399,109 +399,109 @@
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies) {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies):has(> a[aria-selected="true"]) {
       background-color: rgba(179, 179, 179, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies) a {
-      color: #a292a3;
+      color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions) {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 24, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams) {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs):has(> a[aria-selected="true"]),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 21, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams) a {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root svg:has(+ p > [aria-label="Copy install command line"]),
     :root button[aria-label="Copy install command line"] svg path,
     :root [aria-labelledby="repository repository-link"] svg g,
     :root [aria-labelledby="homePage homePage-link"] svg path,
     :root [aria-label="Showing weekly downloads"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root p:has(button[aria-label="Copy install command line"]) {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root div:has(> svg > [class^="sparkline--"]) {
-      border-bottom-color: rgba(240, 240, 27, 0.2);
+      border-bottom-color: rgba(225, 225, 225, 0.2);
     }
     :root div:has(> svg > [class^="sparkline--"]) svg {
-      stroke: #c5c9c5;
-      fill: rgba(240, 240, 27, 0.2);
+      stroke: #c8c8c8;
+      fill: rgba(225, 225, 225, 0.2);
     }
     :root button[aria-label="View more provenance details"] + div > div > div {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root button[aria-label="View more provenance details"] + div > div > div::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root button[aria-label="View more provenance details"] + div > div > div::before {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root button[aria-label="View more provenance details"] + div > div > div > div div:nth-of-type(2) {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root ._1e07caeb {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ._9666fddd,
     :root ._861fb12a,
     :root ._2160593e {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .f97c6116 {
-      fill: #c8c093;
+      fill: #bebebe;
     }
     :root #provenance-details-header + div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .c84e15be {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root [id^="tabpanel-"] h2 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-explore > div > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Back button inside file */
       /* File paths/link */
     }
     :root #tabpanel-explore > div > div > div:has(h2),
     :root #tabpanel-explore > div > div div:has(+ pre) {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-explore > div > div ._450b46e9 {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20125%22%20fill%3D%22%23e8e8e8%22%3E%3Cpath%20d%3D%22M50.4%2074.7%2023.7%2050l26.7-24.7-5.4-5.9L11.9%2050%2045%2080.6z%22/%3E%3Cpath%20d%3D%22M82.6%2019.4%2049.6%2050l33%2030.6%205.5-5.9L61.4%2050l26.7-24.7z%22/%3E%3C/svg%3E");
     }
     :root #tabpanel-explore > div > div ul li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-explore > div > div ul li:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #tabpanel-explore > div > div ul li img._1528cda6 {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2098%20122.5%22%20fill%3D%22%234d4d4d%22%3E%3Cpath%20d%3D%22M37.9%2018.4H13v61.2h72V25H49zM79%2073.6H19V44h60zM79%2038H19V24.4h17.2L47.3%2031H79z%22/%3E%3C/svg%3E");
@@ -511,63 +511,63 @@
     }
     :root #tabpanel-explore > div > div button,
     :root #tabpanel-explore > div > div svg:has(> circle) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div div:has(+ pre) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #tabpanel-explore > div > div pre {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div pre .react-syntax-highlighter-line-number {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div pre [style="color: rgb(102, 102, 102);"] {
       color: var(--color-prettylights-syntax-comment) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(150, 152, 150);"] {
-      color: #262424 !important;
+    :root #tabpanel-explore > div > div pre [style="color: rgb(151, 151, 151);"] {
+      color: #242424 !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(0, 92, 197);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(80, 80, 80);"] {
       color: var(--color-prettylights-syntax-constant) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(215, 58, 73);"],
-    :root #tabpanel-explore > div > div pre [style="color: rgb(0, 134, 179);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(92, 92, 92);"],
+    :root #tabpanel-explore > div > div pre [style="color: rgb(109, 109, 109);"] {
       color: var(--color-prettylights-syntax-keyword) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(3, 47, 98);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(41, 41, 41);"] {
       color: var(--color-prettylights-syntax-string) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(111, 66, 193);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(85, 85, 85);"] {
       color: var(--color-prettylights-syntax-entity) !important;
     }
-    :root #tabpanel-explore > div > div pre [style*="color: rgb(223, 80, 0);"] {
-      color: #c8c093 !important;
+    :root #tabpanel-explore > div > div pre [style*="color: rgb(105, 105, 105);"] {
+      color: #bebebe !important;
     }
-    :root #tabpanel-explore > div > div pre [style*="color: rgb(99, 163, 92);"] {
-      color: #c8c093 !important;
+    :root #tabpanel-explore > div > div pre [style*="color: rgb(144, 144, 144);"] {
+      color: #bebebe !important;
     }
     :root #tabpanel-explore > div > div pre .hljs-subst,
     :root #tabpanel-explore > div > div pre .hljs-built_in {
       color: var(--color-prettylights-syntax-storage-modifier-import) !important;
     }
     :root #tabpanel-versions ul li[class] div {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-dependencies ul a,
     :root #tabpanel-dependents ul a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-dependencies ul a:hover,
     :root #tabpanel-dependents ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme h1,
     :root #tabpanel-readme #readme h2,
@@ -575,7 +575,7 @@
     :root #tabpanel-readme #readme h4,
     :root #tabpanel-readme #readme h5,
     :root #tabpanel-readme #readme h6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme h1 a,
     :root #tabpanel-readme #readme h2 a,
@@ -589,20 +589,20 @@
     :root #tabpanel-readme #readme h4 svg,
     :root #tabpanel-readme #readme h5 svg,
     :root #tabpanel-readme #readme h6 svg {
-      color: #c5c9c5;
-      fill: #c5c9c5;
+      color: #c8c8c8;
+      fill: #c8c8c8;
     }
     :root #tabpanel-readme #readme p,
     :root #tabpanel-readme #readme li {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #tabpanel-readme #readme strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre,
     :root #tabpanel-readme #readme code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .keyword,
     :root #tabpanel-readme #readme pre.editor.editor-colors .storage.type {
@@ -626,77 +626,77 @@
       color: var(--color-prettylights-syntax-keyword);
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .punctuation.definition:not(.string) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .constant {
       color: var(--color-prettylights-syntax-constant);
     }
     :root #tabpanel-readme #readme h1,
     :root #tabpanel-readme #readme h2 {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root #tabpanel-readme #readme h4 {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-readme #readme blockquote {
-      background-color: #f3f313;
-      border-left-color: #393836;
+      background-color: #e3e3e3;
+      border-left-color: #383838;
     }
     :root #tabpanel-readme #readme table {
-      color: #c5c9c5;
+      color: #c8c8c8;
       border-bottom-style: none;
     }
     :root #tabpanel-readme #readme table td,
     :root #tabpanel-readme #readme table th {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root #user-content-keywords {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-keywords + ul a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-keywords + ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-provenance a[href=" https://github.com/npm/feedback"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div[role="listitem"],
     :root div[role="radiogroup"] {
-      background: #181616;
+      background: #161616;
     }
     :root .eaac77a6 {
-      color: #393836;
+      color: #383838;
     }
     :root ._34da67ba {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014.48%2016.27%22%3E%3Cpath%20fill%3D%22%23363636%22%20d%3D%22M5.16%2016.27v-2.4c-.31%200-.6.08-.89.1a2.61%202.61%200%200%201-2.77-1.66%202.65%202.65%200%200%200-1.14-1.42%201.2%201.2%200%200%201-.3-.26c-.06-.13-.06-.24.09-.28a1.5%201.5%200%200%201%20.42%200%202%202%200%200%201%201.51%201%202.21%202.21%200%200%200%203%20.93c.06%200%20.15-.09.16-.14a2.5%202.5%200%200%201%20.63-1.32c-.51-.11-1-.19-1.48-.32a4.13%204.13%200%200%201-2.83-2.15A6%206%200%200%201%201%206.08a4.27%204.27%200%200%201%201-3.16.37.37%200%200%200%200-.25A3.83%203.83%200%200%201%202%20.52c.15-.55.2-.58.76-.47A6.7%206.7%200%200%201%204.92%201a.45.45%200%200%200%20.34.07%209.7%209.7%200%200%201%205%200%20.52.52%200%200%200%20.33-.07c.49-.24%201-.54%201.46-.74A4.4%204.4%200%200%201%2013.13%200a.27.27%200%200%201%20.2.13%203.87%203.87%200%200%201%20.15%202.4.44.44%200%200%200%20.11.46%203.8%203.8%200%200%201%20.75%201.5%206%206%200%200%201%200%202.38%204%204%200%200%201-2.19%203.2%206.7%206.7%200%200%201-1.23.46c-.41.11-.85.17-1.29.26a2.74%202.74%200%200%201%20.67%202v3.41Z%22/%3E%3C/svg%3E");
     }
     :root ._69ab2ca0 {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root ._7fb5e603 h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root aside.e9998f88 {
       box-shadow: none;
       /* Create organization button */
     }
     :root aside.e9998f88 ul.c63ae7fc li:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root aside.e9998f88 #organizationsHeader + a[href="/org/create"] {
-      color: #c8c093;
-      border-color: #c8c093;
+      color: #bebebe;
+      border-color: #bebebe;
     }
     :root aside.e9998f88 #organizationsHeader + a[href="/org/create"]:hover {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .b49405c7 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root p:has(
       + div
@@ -704,72 +704,72 @@
         + a[href^="/settings/"][href$="/password"]
     ),
     :root p:has(+ a[href^="/settings/"][href$="/delete-account"]) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td span:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td code {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root form#tokens table + div {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ._305a9f55 ._038c0473 {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.2);
+      border-color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.2);
     }
     ._305a9f55 ._038c0473 :root button[aria-label^="Delete token ending in"] {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root button[aria-label^="Delete token ending in"].b55db0e2:hover {
-      border-color: #a292a3;
-      background-color: #a292a3;
-      color: #181616;
+      border-color: #979797;
+      background-color: #979797;
+      color: #161616;
     }
     :root ._75ce47e7 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ._75ce47e7 ._71252860,
     :root ._75ce47e7 .d7eb966d {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root ._75ce47e7 [fill="#65C6C9"],
+    :root ._75ce47e7 [fill="#b2b2b2"],
     :root ._75ce47e7 [fill="url(#paint1_linear_449_428)"],
     :root ._75ce47e7 [fill="url(#paint0_linear_110_3043)"] {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root ._75ce47e7 [fill="url(#paint2_linear_449_428)"],
     :root ._75ce47e7 [fill="url(#paint1_linear_110_3043)"] {
-      fill: #181616;
+      fill: #161616;
     }
     :root ._75ce47e7::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root ._320f7a67 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ._320f7a67::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root ._320f7a67 section {
       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
     }
     :root ._320f7a67 div[role="radiogroup"] {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root ._320f7a67 #gat-banner span {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .acb78000::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .e99f3f5d {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root img[src="https://static-production.npmjs.com/28dd82ec6e5fe3cfbb4d2c4ec492076b.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2038.36%2038.36%22%3E%3Ccircle%20cx%3D%2219.18%22%20cy%3D%2219.18%22%20r%3D%2218.53%22%20fill%3D%22none%22%20stroke%3D%22%23b3b3b3%22%20stroke-miterlimit%3D%2210%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M25.63%2026.84h-4.46a.37.37%200%200%201-.37-.36v-6h-3v6a.36.36%200%200%201-.36.36h-4.51a.94.94%200%200%201-.93-.94V19a1.6%201.6%200%200%201-.38%200%20.89.89%200%200%201-.74-.31A1.31%201.31%200%200%201%2011%2016.9l7.42-6.42a1.28%201.28%200%200%201%201.58-.05.2.2%200%200%201%20.09.05l7.42%206.42a1.31%201.31%200%200%201%20.14%201.82.86.86%200%200%201-.74.31%201.5%201.5%200%200%201-.37%200v6.87a.94.94%200%200%201-.91.94%22%20fill%3D%22%23b3b3b3%22/%3E%3C/svg%3E");
@@ -778,37 +778,37 @@
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2038.36%2038.36%22%3E%3Ccircle%20cx%3D%2219.18%22%20cy%3D%2219.18%22%20r%3D%2218.53%22%20fill%3D%22none%22%20stroke%3D%22%23363636%22%20stroke-miterlimit%3D%2210%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M25.67%2020.87a4.95%204.95%200%201%200%204.94%204.94%205%205%200%200%200-4.94-4.94m0%209a4%204%200%201%201%204-4.05%204.06%204.06%200%200%201-4%204.04Z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M28.2%2025.41h-2v-2a.45.45%200%200%200-.9%200v2h-2a.45.45%200%200%200%200%20.9h2v2a.45.45%200%200%200%20.9%200v-2h2a.45.45%200%200%200%200-.9m-7.12-8.58A5%205%200%200%201%2019.9%2019a.48.48%200%200%200-.13.32v.86a.7.7%200%200%200%200%20.14c.17.54.37.66%201.28%201.14a.45.45%200%200%200%20.61-.19.44.44%200%200%200-.19-.6c-.69-.37-.77-.41-.82-.56v-.61a5.9%205.9%200%200%200%201.23-2.26%201.82%201.82%200%200%200%20.33-2.44V13c0-2.41-1.5-3.8-4.11-3.8S14%2010.62%2014%2013v1.78a1.8%201.8%200%200%200-.3%201.29%201.84%201.84%200%200%200%20.63%201.15%205.9%205.9%200%200%200%201.23%202.26v.59c-.14.24-1%201-5.8%202.87a1.07%201.07%200%200%200-.68%201v2.15a1.07%201.07%200%200%200%201.06%201.07h9.23a.45.45%200%200%200%200-.9h-9.23a.17.17%200%200%201-.16-.17v-2.16a.15.15%200%200%201%20.1-.15c5.28-2%206.18-2.9%206.36-3.49a.3.3%200%200%200%200-.13v-.86a.44.44%200%200%200-.13-.32%205.1%205.1%200%200%201-1.18-2.15.44.44%200%200%200-.17-.25.93.93%200%200%201-.18-1.36.5.5%200%200%200%20.1-.29V13c0-1.87%201.14-2.9%203.22-2.9s3.21%201%203.21%202.9v1.93a.46.46%200%200%200%20.11.29%201%201%200%200%201%20.21.73.94.94%200%200%201-.39.63.45.45%200%200%200-.16.25%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");
     }
     :root div:has(> form[action="/org/create"]) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div:has(> form[action="/org/create"]),
     :root div:has(> form[action="/org/create"]) + div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bg-washed-green {
-      background-color: rgba(243, 243, 70, 0.5);
+      background-color: rgba(231, 231, 231, 0.5);
     }
     :root .b--light-green {
-      border-color: #8ea4a2;
+      border-color: #9f9f9f;
     }
     :root .dark-gray {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .light-silver {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .npm-red {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .a11y-light-gray,
     :root .bg-gray {
-      background-color: #625e5a !important;
+      background-color: #5f5f5f !important;
     }
     :root .bg-dark-gray {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .bg-light-gray,
     :root .bg-near-white {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .npm-bg-hero,
     :root .npm-bg-teams {
@@ -816,120 +816,120 @@
     }
     :root .npm-bg-hero > .white,
     :root .npm-bg-teams > .white {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .npm-bg-gradient {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .npm-rainbow-circle {
-      background-image: linear-gradient(#181616, #181616), linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(#161616, #161616), linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .npm-btn-red {
-      background-color: #a292a3;
-      border-bottom-color: #c8c093;
+      background-color: #979797;
+      border-bottom-color: #bebebe;
     }
     :root a[href="/products/teams"].npm-title {
-      background-color: #a292a3;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #979797;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root ul.featureComparisonList img[alt="feature included"] {
       filter: brightness(0) saturate(100%) invert(28%) sepia(41%) saturate(3765%) hue-rotate(329deg) brightness(79%) contrast(110%);
     }
     :root ._24a1e9c7 {
       background-image: none;
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #272727;
       /* Danger */
       /* Success */
     }
     :root ._24a1e9c7:not([disabled]):hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root ._24a1e9c7[disabled] {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root ._24a1e9c7._4a3f8f21 {
-      background-color: #f9f9a1;
+      background-color: #f3f3f3;
     }
     :root ._24a1e9c7._4a3f8f21:hover {
-      background-color: #f8f889;
+      background-color: #f0f0f0;
     }
     :root ._24a1e9c7.c37751f6 {
-      background-color: #f9f9a5;
+      background-color: #f3f3f3;
     }
     :root ._24a1e9c7.c37751f6:hover {
-      background-color: #f8f88d;
+      background-color: #f0f0f0;
     }
     :root #signup {
       /* Logged out signup button in header */
     }
     :root #signup[href="/signup"] {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #signup #signup_email_error_message,
     :root #signup #signup_password_error_message {
-      color: #a292a3;
+      color: #979797;
     }
     :root #signup fieldset {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[name="show-hide-password"] {
       background-color: transparent;
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[name="show-hide-password"]:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root button[name="show-hide-password"]::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root details ul[class*="Dropdown__DropdownMenu"] {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root details ul[class*="Dropdown__DropdownMenu"] li a:hover {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root select {
-      background-color: #262424;
-      border-color: #393836;
-      color: #c5c9c5;
+      background-color: #242424;
+      border-color: #383838;
+      color: #c8c8c8;
     }
     :root nav[aria-label="Pagination Navigation"] div > a {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root nav[aria-label="Pagination Navigation"] div > a:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #pkg-list-exact-match {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     :root a[aria-label^="publisher"]:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer a[href="https://github.com/npm"] svg > polygon {
-      fill: #181616;
+      fill: #161616;
     }
     :root footer a[href="https://github.com/npm"] svg > rect {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root footer a[href="https://github.com"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root footer::after {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root div.highlight pre .pl-mb,
     :root div.highlight pre .pl-mdr,
@@ -1028,24 +1028,24 @@
   @media (prefers-color-scheme: dark) {
     :root {
       color-scheme: dark;
-      accent-color: #c5c9c5;
-      --color-fg-default: #c5c9c5;
-      --color-fg-muted: #c5c9c5;
-      --color-fg-subtle: #625e5a;
-      --color-fg-on-emphasis: #181616;
-      --color-fg-brand: #c5c9c5;
-      --color-fg-accent: #c5c9c5;
-      --color-fg-success: #c8c093;
-      --color-fg-attention: #c8c093;
-      --color-fg-danger: #a292a3;
-      --color-border-strong: #262424;
-      --header-color: #c5c9c5;
+      accent-color: #c8c8c8;
+      --color-fg-default: #c8c8c8;
+      --color-fg-muted: #c8c8c8;
+      --color-fg-subtle: #5f5f5f;
+      --color-fg-on-emphasis: #161616;
+      --color-fg-brand: #c8c8c8;
+      --color-fg-accent: #c8c8c8;
+      --color-fg-success: #bebebe;
+      --color-fg-attention: #bebebe;
+      --color-fg-danger: #979797;
+      --color-border-strong: #242424;
+      --header-color: #c8c8c8;
       /* Used on deprecation confirmation page */
-      --wombat-red: #a292a3;
-      --wombat-red-hover: #a292a3;
-      --search-fg-muted: #c5c9c5;
-      --search-border: #262424;
-      --search-bg-subtle: #262424;
+      --wombat-red: #979797;
+      --wombat-red-hover: #979797;
+      --search-fg-muted: #c8c8c8;
+      --search-border: #242424;
+      --search-bg-subtle: #242424;
       /* Primary background */
       /* Background layer background */
       /* Primary text */
@@ -1105,36 +1105,36 @@
       /* --- SEARCH RESULTS --- */
       /* Username links */
       /* --- FOOTER --- */
-      --color-prettylights-syntax-comment: #393836;
-      --color-prettylights-syntax-constant: #8ea4a2;
-      --color-prettylights-syntax-entity: #c5c9c5;
-      --color-prettylights-syntax-storage-modifier-import: #c8c093;
-      --color-prettylights-syntax-entity-tag: #8ea4a2;
-      --color-prettylights-syntax-keyword: #c5c9c5;
-      --color-prettylights-syntax-string: #c8c093;
-      --color-prettylights-syntax-variable: #c8c093;
-      --color-prettylights-syntax-invalid-illegal-text: #a292a3;
+      --color-prettylights-syntax-comment: #383838;
+      --color-prettylights-syntax-constant: #9f9f9f;
+      --color-prettylights-syntax-entity: #c8c8c8;
+      --color-prettylights-syntax-storage-modifier-import: #bebebe;
+      --color-prettylights-syntax-entity-tag: #9f9f9f;
+      --color-prettylights-syntax-keyword: #c8c8c8;
+      --color-prettylights-syntax-string: #bebebe;
+      --color-prettylights-syntax-variable: #bebebe;
+      --color-prettylights-syntax-invalid-illegal-text: #979797;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(161, 161, 161, 0.15);
-      --color-prettylights-syntax-markup-heading: #8ea4a2;
-      --color-prettylights-syntax-markup-italic: #c8c093;
-      --color-prettylights-syntax-markup-bold: #c8c093;
-      --color-prettylights-syntax-markup-deleted-text: #c5c9c5;
+      --color-prettylights-syntax-markup-heading: #9f9f9f;
+      --color-prettylights-syntax-markup-italic: #bebebe;
+      --color-prettylights-syntax-markup-bold: #bebebe;
+      --color-prettylights-syntax-markup-deleted-text: #c8c8c8;
       --color-prettylights-syntax-markup-deleted-bg: rgba(161, 161, 161, 0.4);
-      --color-prettylights-syntax-markup-inserted-text: #c5c9c5;
-      --color-prettylights-syntax-markup-inserted-bg: rgba(240, 240, 21, 0.4);
-      --color-prettylights-syntax-markup-changed-text: #c5c9c5;
-      --color-prettylights-syntax-markup-changed-bg: rgba(240, 240, 20, 0.4);
-      --color-prettylights-syntax-markup-ignored-text: #c5c9c5;
+      --color-prettylights-syntax-markup-inserted-text: #c8c8c8;
+      --color-prettylights-syntax-markup-inserted-bg: rgba(224, 224, 224, 0.4);
+      --color-prettylights-syntax-markup-changed-text: #c8c8c8;
+      --color-prettylights-syntax-markup-changed-bg: rgba(224, 224, 224, 0.4);
+      --color-prettylights-syntax-markup-ignored-text: #c8c8c8;
       /* stylelint-disable declaration-block-single-line-max-declarations */
       /* deno-fmt-ignore */
       /* stylelint-enable declaration-block-single-line-max-declarations */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root input,
     :root textarea {
@@ -1142,64 +1142,64 @@
     }
     :root input:focus,
     :root textarea:focus {
-      box-shadow: 0 0 0 2px #c5c9c5;
+      box-shadow: 0 0 0 2px #c8c8c8;
     }
     :root,
     :root main {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .bg-white,
     :root ._4ea0e50d {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .bg-black-05,
     :root ._7eb68a55,
     :root .e9998f88 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .black,
     :root .black-90,
     :root .black-80,
     :root a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .black-70,
     :root .black-60,
     :root .dim:focus,
     :root .dim:hover {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .white {
-      color: #181616;
+      color: #161616;
     }
     :root .b--black-10,
     :root .b--black-20 {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root div.fixed.top-0.left-0.z-999 {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
-    :root svg g[stroke="#625e5a"] {
-      stroke: #625e5a;
+    :root svg g[stroke="#5f5f5f"] {
+      stroke: #5f5f5f;
     }
     :root .a17280e0 {
-      color: #c8c093;
-      border-color: #c8c093;
+      color: #bebebe;
+      border-color: #bebebe;
     }
-    :root [fill="#107010"] {
-      fill: #c8c093;
+    :root [fill="#555555"] {
+      fill: #bebebe;
     }
     :root [data-test-id="notification-banner"] {
-      background-color: #d7d714;
-      border-color: #c8c093;
+      background-color: #c9c9c9;
+      border-color: #bebebe;
     }
     :root [data-test-id="notification-banner"] #notification,
     :root [data-test-id="notification-banner"] button[aria-label="Close notification"] {
-      color: #181616;
+      color: #161616;
     }
     :root header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
       /* Top bar gradient */
       /* Heart icon */
       /* Logo */
@@ -1207,34 +1207,34 @@
       /* Profile picture navigation */
     }
     :root header .e7070742 {
-      border-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3) 3;
+      border-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797) 3;
     }
     :root header ._0edb515f {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header a[href="/"] > svg > path {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root header form#search {
       /* Search button */
       /* Search input wrapper */
     }
     :root header form#search button[type="submit"] {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root header form#search > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Search input */
       /* Search results  (floating box) */
     }
     :root header form#search > div:focus-within {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root header form#search > div div:has(input[type="search"]) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header form#search > div div:has(input[type="search"]) input[type="search"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header form#search > div div:has(input[type="search"]) input[type="search"]:focus {
       box-shadow: none;
@@ -1243,13 +1243,13 @@
       display: none;
     }
     :root header form#search > div div.list {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header form#search > div div.list ul[aria-label="Search results"] li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root header form#search > div div.list ul[aria-label="Search results"] li:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) {
       /* Popup */
@@ -1258,111 +1258,111 @@
       /* Dropdown arrow */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > button img[alt="avatar"] {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > button img[alt="avatar"] + div > svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Popup triangle */
       /* Username */
       /* Navigation options */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div::before {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div h2 {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div h2 span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a {
       /* Red "Add Organization" button */
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a:hover,
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a:focus {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a[href="/org/create"] {
-      border-color: #262424;
-      color: #c5c9c5;
+      border-color: #242424;
+      color: #c8c8c8;
     }
     :root header nav:has(> button[aria-label="Profile menu"]) > div > div ul li a[href="/org/create"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root ._8c1ee087 {
       background-image: linear-gradient(270deg, rgba(161, 161, 161, 0.16) 0%, rgba(161, 161, 161, 0.56) 18.45%, rgba(161, 161, 161, 0.8) 49.67%, rgba(161, 161, 161, 0.56) 82.52%, rgba(161, 161, 161, 0.19) 99.7%, rgba(161, 161, 161, 0) 99.71%, rgba(161, 161, 161, 0) 99.72%, rgba(161, 161, 161, 0.16) 99.73%), url("https://static-production.npmjs.com/abf53a31b2da4657a1a004ee9358551c.png");
     }
     :root ._8c1ee087 a[href="/signup"] {
-      background-color: #c8c093;
+      background-color: #bebebe;
     }
     :root ._8c1ee087 a[href="/products/pro"] {
-      background-color: #a292a3;
-      border-color: #c5c9c5;
+      background-color: #979797;
+      border-color: #c8c8c8;
     }
     :root article > section:nth-of-type(2) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #popular-libraries-header + hr {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-labelledby="popular-libraries-header"] li a {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #discover-packages-header + hr {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li a {
-      color: #c5c9c5;
-      border-color: #262424;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+1):hover a {
-      color: #c5c9c5;
-      border-bottom-color: #c5c9c5;
+      color: #c8c8c8;
+      border-bottom-color: #c8c8c8;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+2):hover a {
-      color: #c8c093;
-      border-bottom-color: #c8c093;
+      color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+3):hover a {
-      color: #8ea4a2;
-      border-bottom-color: #8ea4a2;
+      color: #9f9f9f;
+      border-bottom-color: #9f9f9f;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+4):hover a {
-      color: #a292a3;
-      border-bottom-color: #a292a3;
+      color: #979797;
+      border-bottom-color: #979797;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+5):hover a {
-      color: #c8c093;
-      border-bottom-color: #c8c093;
+      color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root ul[aria-labelledby="discover-packages-header"] li:nth-of-type(6n+6):hover a {
-      color: #a292a3;
-      border-bottom-color: #a292a3;
+      color: #979797;
+      border-bottom-color: #979797;
     }
     :root ._8f26e3fd {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root #recently-updated-packages-header + hr {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root .bg-washed-red {
       background-color: rgba(161, 161, 161, 0.3);
     }
     :root .bg-washed-red code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .red {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root ._813b53b2 {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root img[alt="TypeScript icon, indicating that this package has built-in type declarations"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20256%20256%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20fill%3D%22%23c7c7c7%22%20d%3D%22M0%200h256v256H0z%22/%3E%3Cpath%20d%3D%22M150.5%20200.5v27.6c4.5%202.3%209.8%204%2015.9%205.2s12.6%201.7%2019.4%201.7c6.6%200%2012.9-.6%2018.9-1.9s11.2-3.4%2015.7-6.3%208-6.7%2010.7-11.4q3.9-7.05%203.9-17.4c0-5-.7-9.4-2.2-13.2s-3.7-7.1-6.5-10.1c-2.8-2.9-6.2-5.6-10.1-7.9s-8.4-4.5-13.3-6.6c-3.6-1.5-6.9-2.9-9.8-4.4-2.9-1.4-5.3-2.8-7.3-4.3s-3.6-3-4.7-4.7-1.6-3.5-1.6-5.6q0-2.85%201.5-5.1c1.5-2.25%202.4-2.8%204.1-3.9%201.8-1.1%204-1.9%206.6-2.5s5.5-.9%208.6-.9c2.3%200%204.7.2%207.3.5s5.1.9%207.7%201.6%205.1%201.6%207.6%202.7c2.4%201.1%204.7%202.4%206.8%203.8v-25.8q-6.3-2.4-13.8-3.6c-7.5-1.2-10.7-1.2-17.1-1.2-6.6%200-12.8.7-18.7%202.1s-11%203.6-15.5%206.6-8%206.8-10.6%2011.4-3.9%2010.2-3.9%2016.6c0%208.2%202.4%2015.2%207.1%2021.1%204.8%205.8%2012%2010.7%2021.6%2014.8%203.8%201.6%207.3%203.1%2010.6%204.6s6.1%203%208.5%204.7%204.3%203.4%205.7%205.3%202.1%204.1%202.1%206.5c0%201.8-.4%203.4-1.3%205-.9%201.5-2.2%202.8-3.9%204s-3.9%202-6.6%202.6-5.7.9-9.2.9c-6%200-11.9-1.1-17.8-3.2-5.9-2-11.4-5.1-16.4-9.3m-46-68.8H140V109H41v22.7h35.3V233h28.1V131.7z%22%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%23101010%22/%3E%3C/svg%3E");
@@ -1372,22 +1372,22 @@
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members) {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme):has(> a[aria-selected="true"]),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 20, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-readme) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-members) a {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-packages) {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin):has(> a[aria-selected="false"]):hover,
@@ -1400,11 +1400,11 @@
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-code) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-admin) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-packages) a {
-      color: #a292a3;
+      color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing) {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing):has(> a[aria-selected="false"]):hover,
@@ -1414,109 +1414,109 @@
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependents) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-billing) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies) {
-      border-color: #a292a3;
+      border-color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies):has(> a[aria-selected="true"]) {
       background-color: rgba(179, 179, 179, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-dependencies) a {
-      color: #a292a3;
+      color: #979797;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions) {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 24, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-versions) a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams) {
-      border-color: #c8c093;
+      border-color: #bebebe;
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams):has(> a[aria-selected="false"]):hover,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs):has(> a[aria-selected="true"]),
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams):has(> a[aria-selected="true"]) {
-      background-color: rgba(240, 240, 21, 0.2);
+      background-color: rgba(224, 224, 224, 0.2);
     }
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-orgs) a,
     :root ul[aria-owns*="package-tab-"] li:has(#package-tab-teams) a {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root svg:has(+ p > [aria-label="Copy install command line"]),
     :root button[aria-label="Copy install command line"] svg path,
     :root [aria-labelledby="repository repository-link"] svg g,
     :root [aria-labelledby="homePage homePage-link"] svg path,
     :root [aria-label="Showing weekly downloads"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root p:has(button[aria-label="Copy install command line"]) {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root div:has(> svg > [class^="sparkline--"]) {
-      border-bottom-color: rgba(240, 240, 27, 0.2);
+      border-bottom-color: rgba(225, 225, 225, 0.2);
     }
     :root div:has(> svg > [class^="sparkline--"]) svg {
-      stroke: #c5c9c5;
-      fill: rgba(240, 240, 27, 0.2);
+      stroke: #c8c8c8;
+      fill: rgba(225, 225, 225, 0.2);
     }
     :root button[aria-label="View more provenance details"] + div > div > div {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root button[aria-label="View more provenance details"] + div > div > div::after {
-      border-bottom-color: #181616;
+      border-bottom-color: #161616;
     }
     :root button[aria-label="View more provenance details"] + div > div > div::before {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root button[aria-label="View more provenance details"] + div > div > div > div div:nth-of-type(2) {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root ._1e07caeb {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ._9666fddd,
     :root ._861fb12a,
     :root ._2160593e {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .f97c6116 {
-      fill: #c8c093;
+      fill: #bebebe;
     }
     :root #provenance-details-header + div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .c84e15be {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root [id^="tabpanel-"] h2 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-explore > div > div {
-      border-color: #262424;
+      border-color: #242424;
       /* Back button inside file */
       /* File paths/link */
     }
     :root #tabpanel-explore > div > div > div:has(h2),
     :root #tabpanel-explore > div > div div:has(+ pre) {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-explore > div > div ._450b46e9 {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20125%22%20fill%3D%22%23e8e8e8%22%3E%3Cpath%20d%3D%22M50.4%2074.7%2023.7%2050l26.7-24.7-5.4-5.9L11.9%2050%2045%2080.6z%22/%3E%3Cpath%20d%3D%22M82.6%2019.4%2049.6%2050l33%2030.6%205.5-5.9L61.4%2050l26.7-24.7z%22/%3E%3C/svg%3E");
     }
     :root #tabpanel-explore > div > div ul li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-explore > div > div ul li:hover {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #tabpanel-explore > div > div ul li img._1528cda6 {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2098%20122.5%22%20fill%3D%22%234d4d4d%22%3E%3Cpath%20d%3D%22M37.9%2018.4H13v61.2h72V25H49zM79%2073.6H19V44h60zM79%2038H19V24.4h17.2L47.3%2031H79z%22/%3E%3C/svg%3E");
@@ -1526,63 +1526,63 @@
     }
     :root #tabpanel-explore > div > div button,
     :root #tabpanel-explore > div > div svg:has(> circle) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div div:has(+ pre) {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #tabpanel-explore > div > div pre {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div pre .react-syntax-highlighter-line-number {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #tabpanel-explore > div > div pre [style="color: rgb(102, 102, 102);"] {
       color: var(--color-prettylights-syntax-comment) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(150, 152, 150);"] {
-      color: #262424 !important;
+    :root #tabpanel-explore > div > div pre [style="color: rgb(151, 151, 151);"] {
+      color: #242424 !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(0, 92, 197);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(80, 80, 80);"] {
       color: var(--color-prettylights-syntax-constant) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(215, 58, 73);"],
-    :root #tabpanel-explore > div > div pre [style="color: rgb(0, 134, 179);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(92, 92, 92);"],
+    :root #tabpanel-explore > div > div pre [style="color: rgb(109, 109, 109);"] {
       color: var(--color-prettylights-syntax-keyword) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(3, 47, 98);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(41, 41, 41);"] {
       color: var(--color-prettylights-syntax-string) !important;
     }
-    :root #tabpanel-explore > div > div pre [style="color: rgb(111, 66, 193);"] {
+    :root #tabpanel-explore > div > div pre [style="color: rgb(85, 85, 85);"] {
       color: var(--color-prettylights-syntax-entity) !important;
     }
-    :root #tabpanel-explore > div > div pre [style*="color: rgb(223, 80, 0);"] {
-      color: #c8c093 !important;
+    :root #tabpanel-explore > div > div pre [style*="color: rgb(105, 105, 105);"] {
+      color: #bebebe !important;
     }
-    :root #tabpanel-explore > div > div pre [style*="color: rgb(99, 163, 92);"] {
-      color: #c8c093 !important;
+    :root #tabpanel-explore > div > div pre [style*="color: rgb(144, 144, 144);"] {
+      color: #bebebe !important;
     }
     :root #tabpanel-explore > div > div pre .hljs-subst,
     :root #tabpanel-explore > div > div pre .hljs-built_in {
       color: var(--color-prettylights-syntax-storage-modifier-import) !important;
     }
     :root #tabpanel-versions ul li[class] div {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-dependencies ul a,
     :root #tabpanel-dependents ul a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-dependencies ul a:hover,
     :root #tabpanel-dependents ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme h1,
     :root #tabpanel-readme #readme h2,
@@ -1590,7 +1590,7 @@
     :root #tabpanel-readme #readme h4,
     :root #tabpanel-readme #readme h5,
     :root #tabpanel-readme #readme h6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme h1 a,
     :root #tabpanel-readme #readme h2 a,
@@ -1604,20 +1604,20 @@
     :root #tabpanel-readme #readme h4 svg,
     :root #tabpanel-readme #readme h5 svg,
     :root #tabpanel-readme #readme h6 svg {
-      color: #c5c9c5;
-      fill: #c5c9c5;
+      color: #c8c8c8;
+      fill: #c8c8c8;
     }
     :root #tabpanel-readme #readme p,
     :root #tabpanel-readme #readme li {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root #tabpanel-readme #readme strong {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre,
     :root #tabpanel-readme #readme code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .keyword,
     :root #tabpanel-readme #readme pre.editor.editor-colors .storage.type {
@@ -1641,77 +1641,77 @@
       color: var(--color-prettylights-syntax-keyword);
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .punctuation.definition:not(.string) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #tabpanel-readme #readme pre.editor.editor-colors .constant {
       color: var(--color-prettylights-syntax-constant);
     }
     :root #tabpanel-readme #readme h1,
     :root #tabpanel-readme #readme h2 {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root #tabpanel-readme #readme h4 {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root #tabpanel-readme #readme blockquote {
-      background-color: #f3f313;
-      border-left-color: #393836;
+      background-color: #e3e3e3;
+      border-left-color: #383838;
     }
     :root #tabpanel-readme #readme table {
-      color: #c5c9c5;
+      color: #c8c8c8;
       border-bottom-style: none;
     }
     :root #tabpanel-readme #readme table td,
     :root #tabpanel-readme #readme table th {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root #user-content-keywords {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-keywords + ul a {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-keywords + ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root #user-content-provenance a[href=" https://github.com/npm/feedback"] {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div[role="listitem"],
     :root div[role="radiogroup"] {
-      background: #181616;
+      background: #161616;
     }
     :root .eaac77a6 {
-      color: #393836;
+      color: #383838;
     }
     :root ._34da67ba {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014.48%2016.27%22%3E%3Cpath%20fill%3D%22%23363636%22%20d%3D%22M5.16%2016.27v-2.4c-.31%200-.6.08-.89.1a2.61%202.61%200%200%201-2.77-1.66%202.65%202.65%200%200%200-1.14-1.42%201.2%201.2%200%200%201-.3-.26c-.06-.13-.06-.24.09-.28a1.5%201.5%200%200%201%20.42%200%202%202%200%200%201%201.51%201%202.21%202.21%200%200%200%203%20.93c.06%200%20.15-.09.16-.14a2.5%202.5%200%200%201%20.63-1.32c-.51-.11-1-.19-1.48-.32a4.13%204.13%200%200%201-2.83-2.15A6%206%200%200%201%201%206.08a4.27%204.27%200%200%201%201-3.16.37.37%200%200%200%200-.25A3.83%203.83%200%200%201%202%20.52c.15-.55.2-.58.76-.47A6.7%206.7%200%200%201%204.92%201a.45.45%200%200%200%20.34.07%209.7%209.7%200%200%201%205%200%20.52.52%200%200%200%20.33-.07c.49-.24%201-.54%201.46-.74A4.4%204.4%200%200%201%2013.13%200a.27.27%200%200%201%20.2.13%203.87%203.87%200%200%201%20.15%202.4.44.44%200%200%200%20.11.46%203.8%203.8%200%200%201%20.75%201.5%206%206%200%200%201%200%202.38%204%204%200%200%201-2.19%203.2%206.7%206.7%200%200%201-1.23.46c-.41.11-.85.17-1.29.26a2.74%202.74%200%200%201%20.67%202v3.41Z%22/%3E%3C/svg%3E");
     }
     :root ._69ab2ca0 {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
     :root ._7fb5e603 h1 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root aside.e9998f88 {
       box-shadow: none;
       /* Create organization button */
     }
     :root aside.e9998f88 ul.c63ae7fc li:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root aside.e9998f88 #organizationsHeader + a[href="/org/create"] {
-      color: #c8c093;
-      border-color: #c8c093;
+      color: #bebebe;
+      border-color: #bebebe;
     }
     :root aside.e9998f88 #organizationsHeader + a[href="/org/create"]:hover {
-      color: #181616;
-      background-color: #c8c093;
+      color: #161616;
+      background-color: #bebebe;
     }
     :root .b49405c7 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root p:has(
       + div
@@ -1719,72 +1719,72 @@
         + a[href^="/settings/"][href$="/password"]
     ),
     :root p:has(+ a[href^="/settings/"][href$="/delete-account"]) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td span:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root form#tokens table td code {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root form#tokens table + div {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root ._305a9f55 ._038c0473 {
-      border-color: #c5c9c5;
-      background-color: rgba(240, 240, 27, 0.2);
+      border-color: #c8c8c8;
+      background-color: rgba(225, 225, 225, 0.2);
     }
     ._305a9f55 ._038c0473 :root button[aria-label^="Delete token ending in"] {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root button[aria-label^="Delete token ending in"].b55db0e2:hover {
-      border-color: #a292a3;
-      background-color: #a292a3;
-      color: #181616;
+      border-color: #979797;
+      background-color: #979797;
+      color: #161616;
     }
     :root ._75ce47e7 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ._75ce47e7 ._71252860,
     :root ._75ce47e7 .d7eb966d {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root ._75ce47e7 [fill="#65C6C9"],
+    :root ._75ce47e7 [fill="#b2b2b2"],
     :root ._75ce47e7 [fill="url(#paint1_linear_449_428)"],
     :root ._75ce47e7 [fill="url(#paint0_linear_110_3043)"] {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root ._75ce47e7 [fill="url(#paint2_linear_449_428)"],
     :root ._75ce47e7 [fill="url(#paint1_linear_110_3043)"] {
-      fill: #181616;
+      fill: #161616;
     }
     :root ._75ce47e7::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root ._320f7a67 {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root ._320f7a67::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root ._320f7a67 section {
       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
     }
     :root ._320f7a67 div[role="radiogroup"] {
-      color: #c5c9c5;
-      background-color: #262424;
+      color: #c8c8c8;
+      background-color: #242424;
     }
     :root ._320f7a67 #gat-banner span {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .acb78000::before {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .e99f3f5d {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root img[src="https://static-production.npmjs.com/28dd82ec6e5fe3cfbb4d2c4ec492076b.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2038.36%2038.36%22%3E%3Ccircle%20cx%3D%2219.18%22%20cy%3D%2219.18%22%20r%3D%2218.53%22%20fill%3D%22none%22%20stroke%3D%22%23b3b3b3%22%20stroke-miterlimit%3D%2210%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M25.63%2026.84h-4.46a.37.37%200%200%201-.37-.36v-6h-3v6a.36.36%200%200%201-.36.36h-4.51a.94.94%200%200%201-.93-.94V19a1.6%201.6%200%200%201-.38%200%20.89.89%200%200%201-.74-.31A1.31%201.31%200%200%201%2011%2016.9l7.42-6.42a1.28%201.28%200%200%201%201.58-.05.2.2%200%200%201%20.09.05l7.42%206.42a1.31%201.31%200%200%201%20.14%201.82.86.86%200%200%201-.74.31%201.5%201.5%200%200%201-.37%200v6.87a.94.94%200%200%201-.91.94%22%20fill%3D%22%23b3b3b3%22/%3E%3C/svg%3E");
@@ -1793,37 +1793,37 @@
       content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2038.36%2038.36%22%3E%3Ccircle%20cx%3D%2219.18%22%20cy%3D%2219.18%22%20r%3D%2218.53%22%20fill%3D%22none%22%20stroke%3D%22%23363636%22%20stroke-miterlimit%3D%2210%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M25.67%2020.87a4.95%204.95%200%201%200%204.94%204.94%205%205%200%200%200-4.94-4.94m0%209a4%204%200%201%201%204-4.05%204.06%204.06%200%200%201-4%204.04Z%22%20fill%3D%22%23e8e8e8%22/%3E%3Cpath%20d%3D%22M28.2%2025.41h-2v-2a.45.45%200%200%200-.9%200v2h-2a.45.45%200%200%200%200%20.9h2v2a.45.45%200%200%200%20.9%200v-2h2a.45.45%200%200%200%200-.9m-7.12-8.58A5%205%200%200%201%2019.9%2019a.48.48%200%200%200-.13.32v.86a.7.7%200%200%200%200%20.14c.17.54.37.66%201.28%201.14a.45.45%200%200%200%20.61-.19.44.44%200%200%200-.19-.6c-.69-.37-.77-.41-.82-.56v-.61a5.9%205.9%200%200%200%201.23-2.26%201.82%201.82%200%200%200%20.33-2.44V13c0-2.41-1.5-3.8-4.11-3.8S14%2010.62%2014%2013v1.78a1.8%201.8%200%200%200-.3%201.29%201.84%201.84%200%200%200%20.63%201.15%205.9%205.9%200%200%200%201.23%202.26v.59c-.14.24-1%201-5.8%202.87a1.07%201.07%200%200%200-.68%201v2.15a1.07%201.07%200%200%200%201.06%201.07h9.23a.45.45%200%200%200%200-.9h-9.23a.17.17%200%200%201-.16-.17v-2.16a.15.15%200%200%201%20.1-.15c5.28-2%206.18-2.9%206.36-3.49a.3.3%200%200%200%200-.13v-.86a.44.44%200%200%200-.13-.32%205.1%205.1%200%200%201-1.18-2.15.44.44%200%200%200-.17-.25.93.93%200%200%201-.18-1.36.5.5%200%200%200%20.1-.29V13c0-1.87%201.14-2.9%203.22-2.9s3.21%201%203.21%202.9v1.93a.46.46%200%200%200%20.11.29%201%201%200%200%201%20.21.73.94.94%200%200%201-.39.63.45.45%200%200%200-.16.25%22%20fill%3D%22%23e8e8e8%22/%3E%3C/svg%3E");
     }
     :root div:has(> form[action="/org/create"]) {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div:has(> form[action="/org/create"]),
     :root div:has(> form[action="/org/create"]) + div {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .bg-washed-green {
-      background-color: #f3f346;
+      background-color: #e7e7e7;
     }
     :root .b--light-green {
-      border-color: #8ea4a2;
+      border-color: #9f9f9f;
     }
     :root .dark-gray {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .light-silver {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .npm-red {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .a11y-light-gray,
     :root .bg-gray {
-      background-color: #625e5a !important;
+      background-color: #5f5f5f !important;
     }
     :root .bg-dark-gray {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .bg-light-gray,
     :root .bg-near-white {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .npm-bg-hero,
     :root .npm-bg-teams {
@@ -1831,122 +1831,122 @@
     }
     :root .npm-bg-hero > .white,
     :root .npm-bg-teams > .white {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .npm-bg-gradient {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .npm-rainbow-circle {
-      background-image: linear-gradient(#181616, #181616), linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(#161616, #161616), linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root .npm-btn-red {
-      background-color: #a292a3;
-      border-bottom-color: #c8c093;
+      background-color: #979797;
+      border-bottom-color: #bebebe;
     }
     :root a[href="/products/teams"].npm-title {
-      background-color: #a292a3;
-      color: #181616;
-      border-color: #c5c9c5;
+      background-color: #979797;
+      color: #161616;
+      border-color: #c8c8c8;
     }
     :root ul.featureComparisonList img[alt="feature included"] {
       filter: brightness(0) saturate(100%) invert(61%) sepia(33%) saturate(540%) hue-rotate(293deg) brightness(101%) contrast(90%);
     }
     :root ._24a1e9c7 {
       background-image: none;
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #272727;
       /* Danger */
       /* Success */
     }
     :root ._24a1e9c7:not([disabled]):hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root ._24a1e9c7[disabled] {
-      background-color: #181616;
-      color: #625e5a;
+      background-color: #161616;
+      color: #5f5f5f;
     }
     :root ._24a1e9c7._4a3f8f21 {
-      background-color: #a292a3;
-      color: #282727;
+      background-color: #979797;
+      color: #272727;
     }
     :root ._24a1e9c7._4a3f8f21:hover {
-      background-color: #f2f229;
+      background-color: #e3e3e3;
     }
     :root ._24a1e9c7.c37751f6 {
-      background-color: #c8c093;
-      color: #282727;
+      background-color: #bebebe;
+      color: #272727;
     }
     :root ._24a1e9c7.c37751f6:hover {
-      background-color: #f2f22d;
+      background-color: #e4e4e4;
     }
     :root #signup {
       /* Logged out signup button in header */
     }
     :root #signup[href="/signup"] {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #signup #signup_email_error_message,
     :root #signup #signup_password_error_message {
-      color: #a292a3;
+      color: #979797;
     }
     :root #signup fieldset {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[name="show-hide-password"] {
       background-color: transparent;
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root button[name="show-hide-password"]:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root button[name="show-hide-password"]::before {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root details ul[class*="Dropdown__DropdownMenu"] {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root details ul[class*="Dropdown__DropdownMenu"] li a:hover {
-      background-color: #181616 !important;
-      color: #c5c9c5 !important;
+      background-color: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root select {
-      background-color: #262424;
-      border-color: #393836;
-      color: #c5c9c5;
+      background-color: #242424;
+      border-color: #383838;
+      color: #c8c8c8;
     }
     :root nav[aria-label="Pagination Navigation"] div > a {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root nav[aria-label="Pagination Navigation"] div > a:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #pkg-list-exact-match {
-      color: #181616;
-      background-color: #c5c9c5;
+      color: #161616;
+      background-color: #c8c8c8;
     }
     :root a[aria-label^="publisher"]:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer h3 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer ul a:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root footer a[href="https://github.com/npm"] svg > polygon {
-      fill: #181616;
+      fill: #161616;
     }
     :root footer a[href="https://github.com/npm"] svg > rect {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root footer a[href="https://github.com"] svg {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root footer::after {
-      background-image: linear-gradient(139deg, #c8c093, #a292a3, #a292a3, #a292a3);
+      background-image: linear-gradient(139deg, #bebebe, #979797, #979797, #979797);
     }
     :root div.highlight pre .pl-mb,
     :root div.highlight pre .pl-mdr,

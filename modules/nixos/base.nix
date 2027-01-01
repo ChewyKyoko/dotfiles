@@ -11,6 +11,7 @@
 			"vm.max_map_count" = 2147483642;
 			"vm.swappiness" = 100;
 		};
+		loader.timeout = 0;
 		loader.systemd-boot.enable = true;
 		loader.systemd-boot.configurationLimit = 10;
 		loader.efi.canTouchEfiVariables = true;
@@ -61,7 +62,6 @@
 
 	systemd.slices."user-1000".sliceConfig = {
 		MemoryMin = "1G";
-		MemorySwapMax = "0";
 	};
 	systemd.services."user@".serviceConfig.MemoryMin = "1G";
 
@@ -101,10 +101,8 @@
 		hicolor-icon-theme
 		tree
 		gparted
-		file-roller
 		blueman
 		networkmanagerapplet
-		pwvucontrol
 		alsa-utils
 	];
 
@@ -120,10 +118,9 @@
 		memoryPercent = lib.mkDefault 30;
 	};
 
-	environment.etc."systemd/zram-generator.conf.d/99-sakura.conf".text = "[zram0]\noptions = discard=pages\n";
+	environment.etc."systemd/zram-generator.conf.d/99-zram.conf".text = "[zram0]\noptions = discard=pages\n";
 
-	# tmpfs keeps temp files in RAM and out of the disk.
-	# 25% avoids /tmp eating all RAM; raise if large builds fail.
+	# Keep temporary build files in RAM, capped at 15% of memory.
 	boot.tmp.useTmpfs = true;
 	boot.tmp.tmpfsSize = "15%";
 	fileSystems."/var/tmp" = {
@@ -135,8 +132,7 @@
 
 	system.stateVersion = "26.05";
 
-	# Journal to tmpfs - fewer disk writes, logs survive until reboot.
-	# Capped so a log flood cannot exhaust RAM.
+	# Keep persistent and runtime journals within fixed size limits.
 	services.journald.storage = "persistent";
 	services.journald.extraConfig = ''
 		SystemMaxUse=512M

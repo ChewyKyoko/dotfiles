@@ -16,126 +16,126 @@
       /* logo */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body,
     :root drawer-menu,
     :root .list-bg {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .list-row {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .odd-row {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .header-nav {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .elevated-bg,
     :root .folder-column,
     :root div[aria-modal] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .icon[style*="fill: rgb(78, 78, 78);"] {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .icon[style*="fill: rgb(174, 174, 174);"] {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
-    :root .icon[style*="fill: rgb(255, 83, 83);"] {
-      fill: #c5c9c5 !important;
+    :root .icon[style*="fill: rgb(120, 120, 120);"] {
+      fill: #c8c8c8 !important;
     }
     :root .h2 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .bottom-nav {
-      background: #181616 !important;
-      color: #c5c9c5 !important;
+      background: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-button,
     :root .dropdown-button div {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-button:hover {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
-    :root path[style*="fill: #00d2a7;"] {
-      fill: #c5c9c5 !important;
+    :root path[style*="fill: #a2a2a2;"] {
+      fill: #c8c8c8 !important;
     }
-    :root path[style*="fill: #c5c7c7;"] {
-      fill: #c5c9c5 !important;
+    :root path[style*="fill: #c7c7c7;"] {
+      fill: #c8c8c8 !important;
     }
     :root .row-selected {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .row-selected > .nav-button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .row-selected > .nav-button > .icon {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .secondary {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .nav-button,
     :root .sidebar-section.mb {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .bubble {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root :where(.mouse-nav) .state-bg:hover,
     :root :where(.keyboard-nav) .state-bg:hover,
     :root [style*="background: rgba(139, 139, 139, 0.22)"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .nav-bg,
     :root .content-bg,
     :root [style*="background-color: rgb(35, 35, 35)"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root [style*="background-color: rgb(17, 17, 17);"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root [style*="background-color: rgba(139, 139, 139, 0.22);"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root [style*="background-color: rgba(139, 139, 139, 0.38);"] {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root [style*="color: rgb(221, 221, 221);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root [style*="color: rgb(174, 174, 174);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .teamLabel {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
-    :root [style*="border: 2px solid rgb(255, 83, 83);"] {
-      border-color: #c5c9c5 !important;
+    :root [style*="border: 2px solid rgb(120, 120, 120);"] {
+      border-color: #c8c8c8 !important;
     }
-    :root [style*="color: rgb(255, 83, 83);"],
+    :root [style*="color: rgb(120, 120, 120);"],
     :root .content-accent-fg {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root button.expander {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .logo-height > svg:nth-child(1) > path:nth-child(2) {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root ::-webkit-scrollbar-thumb {
-      background-color: #282727;
+      background-color: #272727;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -144,126 +144,126 @@
       /* logo */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body,
     :root drawer-menu,
     :root .list-bg {
-      background-color: #181616 !important;
-      color: #c5c9c5;
+      background-color: #161616 !important;
+      color: #c8c8c8;
     }
     :root .list-row {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .odd-row {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .header-nav {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .elevated-bg,
     :root .folder-column,
     :root div[aria-modal] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .icon[style*="fill: rgb(78, 78, 78);"] {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .icon[style*="fill: rgb(174, 174, 174);"] {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
-    :root .icon[style*="fill: rgb(255, 83, 83);"] {
-      fill: #c5c9c5 !important;
+    :root .icon[style*="fill: rgb(120, 120, 120);"] {
+      fill: #c8c8c8 !important;
     }
     :root .h2 {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .bottom-nav {
-      background: #181616 !important;
-      color: #c5c9c5 !important;
+      background: #161616 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-button,
     :root .dropdown-button div {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .dropdown-button:hover {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
-    :root path[style*="fill: #00d2a7;"] {
-      fill: #c5c9c5 !important;
+    :root path[style*="fill: #a2a2a2;"] {
+      fill: #c8c8c8 !important;
     }
-    :root path[style*="fill: #c5c7c7;"] {
-      fill: #c5c9c5 !important;
+    :root path[style*="fill: #c7c7c7;"] {
+      fill: #c8c8c8 !important;
     }
     :root .row-selected {
-      border-color: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      border-color: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .row-selected > .nav-button {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .row-selected > .nav-button > .icon {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .secondary {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .nav-button,
     :root .sidebar-section.mb {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .bubble {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root :where(.mouse-nav) .state-bg:hover,
     :root :where(.keyboard-nav) .state-bg:hover,
     :root [style*="background: rgba(139, 139, 139, 0.22)"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .nav-bg,
     :root .content-bg,
     :root [style*="background-color: rgb(35, 35, 35)"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root [style*="background-color: rgb(17, 17, 17);"] {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root [style*="background-color: rgba(139, 139, 139, 0.22);"] {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root [style*="background-color: rgba(139, 139, 139, 0.38);"] {
-      background-color: #282727 !important;
+      background-color: #272727 !important;
     }
     :root [style*="color: rgb(221, 221, 221);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root [style*="color: rgb(174, 174, 174);"] {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .teamLabel {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
-    :root [style*="border: 2px solid rgb(255, 83, 83);"] {
-      border-color: #c5c9c5 !important;
+    :root [style*="border: 2px solid rgb(120, 120, 120);"] {
+      border-color: #c8c8c8 !important;
     }
-    :root [style*="color: rgb(255, 83, 83);"],
+    :root [style*="color: rgb(120, 120, 120);"],
     :root .content-accent-fg {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root button.expander {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .logo-height > svg:nth-child(1) > path:nth-child(2) {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root ::-webkit-scrollbar-thumb {
-      background-color: #282727;
+      background-color: #272727;
     }
   }
 }

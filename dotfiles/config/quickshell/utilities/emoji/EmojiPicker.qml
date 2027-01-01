@@ -148,7 +148,7 @@ PanelWindow {
                             text: "Emojis"
                             color: Theme.on_surface
                             font {
-                                family: "Inter"
+                                family: "Mononoki Nerd Font"
                                 pixelSize: 26
                                 weight: Font.Medium
                             }
@@ -206,7 +206,7 @@ PanelWindow {
                         leftPadding: 52
                         rightPadding: text !== "" ? 48 : 16
                         font {
-                            family: "Inter"
+                            family: "Mononoki Nerd Font"
                             pixelSize: 17
                         }
                         color: Theme.on_surface
@@ -366,7 +366,7 @@ PanelWindow {
                                     text: modelData
                                     color: isSelected ? Theme.on_primary : Theme.on_surface_variant
                                     font {
-                                        family: "Inter"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 14
                                         weight: isSelected ? Font.DemiBold : Font.Medium
                                     }
@@ -497,7 +497,7 @@ PanelWindow {
                                     color: Theme.on_surface_variant
                                     anchors.verticalCenter: parent.verticalCenter
                                     font {
-                                        family: "Inter SemiBold"
+                                        family: "Mononoki Nerd Font"
                                         pixelSize: 15
                                     }
                                 }
@@ -509,7 +509,7 @@ PanelWindow {
                                 color: Theme.on_surface_variant
                                 opacity: 0.6
                                 font {
-                                    family: "Inter"
+                                    family: "Mononoki Nerd Font"
                                     pixelSize: 11
                                     weight: Font.Medium
                                 }
@@ -524,7 +524,7 @@ PanelWindow {
                         visible: ctrl.filteredItems.length === 0
                         color: Theme.on_surface_variant
                         font {
-                            family: "Inter SemiBold"
+                            family: "Mononoki Nerd Font"
                             pixelSize: 18
                         }
                     }

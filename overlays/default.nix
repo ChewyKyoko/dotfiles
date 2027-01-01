@@ -1,11 +1,7 @@
 { }:
 final: prev:
 {
-	intel-lpmd = final.callPackage ../pkgs/intel-lpmd.nix { };
-
 	swaywardlock = final.callPackage ../pkgs/swaywardlock.nix { };
-
-	game-performance = final.callPackage ../pkgs/game-performance.nix { };
 
 	gpu-screen-recorder = prev.gpu-screen-recorder.overrideAttrs (old: {
 		postFixup = (old.postFixup or "") + ''

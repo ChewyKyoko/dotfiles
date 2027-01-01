@@ -81,89 +81,89 @@
       /* color 10 */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body,
     :root .collection-header,
     :root .collection-item,
     :root .grey.lighten-4,
     :root .page-footer .footer-copyright {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .teal.darken-3,
     :root .teal.darken-2,
     :root .dropdown-content,
     :root .side-nav {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .teal {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .subheader,
     :root .left {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .collection {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .collection.with-header .collection-header,
     :root .collection .collection-item {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .collapsible {
-      border-top-color: #282727;
-      border-right-color: #282727;
-      border-left-color: #282727;
+      border-top-color: #272727;
+      border-right-color: #272727;
+      border-left-color: #272727;
     }
     :root .collapsible-body {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root .collapsible-header {
-      background-color: #262424 !important;
-      border-bottom-color: #282727;
+      background-color: #242424 !important;
+      border-bottom-color: #272727;
     }
     :root blockquote {
-      border-left-color: #a292a3;
+      border-left-color: #979797;
     }
     :root .prettyprint,
     :root .withBox,
     :root .prettyprinted {
-      background-color: #181616 !important;
-      outline-color: #181616;
-      color: #393836;
+      background-color: #161616 !important;
+      outline-color: #161616;
+      color: #383838;
     }
     :root .tag,
     :root .boolean {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pln {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .com {
-      color: #262424;
+      color: #242424;
     }
     :root .key {
-      color: #a292a3;
+      color: #979797;
     }
     :root .clo,
     :root .opn,
     :root .pun {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .str,
     :root .string,
     :root .atv {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .atn {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .number {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root p,
     :root h5,
@@ -180,13 +180,13 @@
     :root .card-content,
     :root .container,
     :root .center {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root html,
     :root div.material-table table tr td,
     :root .grey-text.text-lighten-4,
     :root .page-footer .footer-copyright {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .grey-text,
     :root .grey-text.text-darken-2,
@@ -194,28 +194,28 @@
     :root div.material-table .table-footer label,
     :root div.material-table .table-footer,
     :root label {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .blue-text {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .red-text {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .red {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root img[src="/images/discord.svg"] {
       filter: saturate(210%) hue-rotate(-20deg) brightness(82%);
     }
     :root [type="checkbox"] + label::before,
     :root [type="checkbox"]:not(.filled-in) + label::after {
-      border-color: #625e5a;
+      border-color: #5f5f5f;
     }
     :root [type="checkbox"]:checked + label::before {
       border-color: rgba(0, 0, 0, 0);
-      border-right-color: #c8c093;
-      border-bottom-color: #c8c093;
+      border-right-color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root div.material-table table tbody tr:hover {
       background-color: rgba(199, 199, 199, 0.4);
@@ -229,7 +229,7 @@
       background-color: rgba(199, 199, 199, 0.05);
     }
     :root .input-field label {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root input:not([type]),
     :root input[type="text"],
@@ -244,8 +244,8 @@
     :root input[type="number"],
     :root input[type="search"],
     :root textarea.materialize-textarea {
-      border-bottom-color: #625e5a;
-      box-shadow: 1 1px 0 0 #625e5a;
+      border-bottom-color: #5f5f5f;
+      box-shadow: 1 1px 0 0 #5f5f5f;
     }
     :root input:not([type]):focus:not([readonly]),
     :root input[type="text"]:focus:not([readonly]),
@@ -260,8 +260,8 @@
     :root input[type="number"]:focus:not([readonly]),
     :root input[type="search"]:focus:not([readonly]),
     :root textarea.materialize-textarea:focus:not([readonly]) {
-      border-bottom-color: #c5c9c5;
-      box-shadow: 0 1px 0 0 #c5c9c5;
+      border-bottom-color: #c8c8c8;
+      box-shadow: 0 1px 0 0 #c8c8c8;
     }
     :root input:not([type]).valid,
     :root input:not([type]):focus.valid,
@@ -289,18 +289,18 @@
     :root input[type="search"]:focus.valid,
     :root textarea.materialize-textarea.valid,
     :root textarea.materialize-textarea:focus.valid {
-      border-bottom-color: #c8c093;
-      box-shadow: 0 1px 0 0 #c8c093;
+      border-bottom-color: #bebebe;
+      box-shadow: 0 1px 0 0 #bebebe;
     }
     :root .teal-text,
     :root .teal-text.text-darken-2,
     :root .teal-text.text-lighten-3,
     :root a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn,
     :root .btn-large {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn.disabled,
     :root .disabled.btn-large,
@@ -318,368 +318,368 @@
     :root .btn-flat[disabled],
     :root .btn-large.red[disabled],
     :root .btn-large.red.disabled[id="delete_button"] {
-      background-color: #181616 !important;
-      color: #625e5a !important;
+      background-color: #161616 !important;
+      color: #5f5f5f !important;
     }
     :root .btn-large.red[id="delete_button"] {
-      color: #181616 !important;
-      background-color: #a292a3 !important;
+      color: #161616 !important;
+      background-color: #979797 !important;
     }
     :root .card {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root thead,
     :root div.material-table table tr td,
     :root div.material-table .table-header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .modal .modal-content,
     :root .modal .modal-footer {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .select-wrapper input.select-dropdown {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root .select-dropdown li.optgroup {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .select-dropdown li.disabled,
     :root .select-dropdown li.disabled > span,
     :root .select-dropdown li.optgroup {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .select-dropdown li.optgroup > span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .dropdown-content li > a,
     :root .dropdown-content li > span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .divider {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .caret {
-      color: #282727 !important;
+      color: #272727 !important;
     }
     :root .switch label .lever {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch label .lever::after {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .switch label input[type="checkbox"]:checked + .lever {
-      background-color: #60602b;
-      background-color: #d9d970;
+      background-color: #5c5c5c;
+      background-color: #d1d1d1;
     }
     :root .switch label input[type="checkbox"]:checked + .lever::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .chip {
-      color: #c5c9c5;
-      background-color: #282727;
+      color: #c8c8c8;
+      background-color: #272727;
     }
     :root .chips .chip.selected {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .chips.focus {
-      border-bottom-color: #c5c9c5;
-      box-shadow: 0 1px 0 0 #c5c9c5;
+      border-bottom-color: #c8c8c8;
+      box-shadow: 0 1px 0 0 #c8c8c8;
     }
     :root .chips .input {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input[placeholder="Add an other value"] {
-      border-bottom-color: #393836;
+      border-bottom-color: #383838;
     }
     :root .highcharts-graph {
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root .highcharts-area {
       fill: rgba(161, 161, 161, 0.05) !important;
     }
     :root .highcharts-container {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .highcharts-map-series .highcharts-point {
-      stroke: #181616 !important;
-      stroke: #262424 !important;
+      stroke: #161616 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-grid.highcharts-yaxis-grid .highcharts-grid-line {
-      stroke: #262424;
+      stroke: #242424;
     }
     :root .highcharts-tick,
     :root .highcharts-xaxis .highcharts-axis-line {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-axis-labels.highcharts-xaxis-labels text,
     :root .highcharts-axis-labels.highcharts-yaxis-labels text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-crosshair,
     :root .highcharts-crosshair-thin {
-      stroke: #393836;
+      stroke: #383838;
     }
     :root .highcharts-markers .highcharts-halo.highcharts-color-0 {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
       stroke: none !important;
     }
     :root .highcharts-markers path {
-      fill: #a292a3 !important;
-      stroke: #181616 !important;
+      fill: #979797 !important;
+      stroke: #161616 !important;
     }
     :root .highcharts-navigator,
     :root .highcharts-navigator-mask-inside {
       fill: rgba(140, 140, 140, 0.33);
     }
     :root .highcharts-navigator .highcharts-navigator-outline {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-navigator .highcharts-navigator-handle {
-      fill: #262424;
-      stroke: #282727;
+      fill: #242424;
+      stroke: #272727;
     }
     :root .highcharts-grid.highcharts-xaxis-grid.highcharts-navigator-xaxis .highcharts-grid-line {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-xaxis-labels.highcharts-navigator-xaxis tspan {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-scrollbar,
     :root .highcharts-scrollbar-track {
-      fill: #262424;
-      stroke: #282727;
+      fill: #242424;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar,
     :root .highcharts-scrollbar-thumb {
-      fill: #282727;
-      stroke: #282727;
+      fill: #272727;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar .highcharts-scrollbar-rifles {
-      stroke: #181616;
+      stroke: #161616;
     }
     :root .highcharts-scrollbar-button {
-      fill: #282727;
-      stroke: #282727;
+      fill: #272727;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar-arrow {
-      fill: #181616;
+      fill: #161616;
     }
     :root .highcharts-button text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button-box {
-      fill: #262424 !important;
-      stroke: #262424 !important;
+      fill: #242424 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-button-symbol {
-      fill: #625e5a !important;
-      stroke: #625e5a !important;
+      fill: #5f5f5f !important;
+      stroke: #5f5f5f !important;
     }
     :root .highcharts-button.highcharts-button-normal text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-normal .highcharts-button-box {
-      fill: #262424 !important;
-      stroke: #262424 !important;
+      fill: #242424 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-button.highcharts-button-hover text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-hover .highcharts-button-box {
-      fill: #393836 !important;
-      stroke: #393836 !important;
+      fill: #383838 !important;
+      stroke: #383838 !important;
     }
     :root .highcharts-button.highcharts-button-pressed text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-pressed .highcharts-button-box {
-      fill: #393836 !important;
-      stroke: #393836 !important;
+      fill: #383838 !important;
+      stroke: #383838 !important;
     }
     :root .highcharts-button.highcharts-button-disabled text {
-      fill: #262424 !important;
+      fill: #242424 !important;
     }
     :root .highcharts-button.highcharts-button-disabled .highcharts-button-box {
-      fill: #181616 !important;
-      stroke: #262424 !important;
+      fill: #161616 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-menu {
-      background: #262424 !important;
-      border-color: #282727 !important;
-      box-shadow: #181616 3px 3px 10px !important;
+      background: #242424 !important;
+      border-color: #272727 !important;
+      box-shadow: #161616 3px 3px 10px !important;
     }
     :root .highcharts-menu-item {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-menu-item:hover {
-      color: #181616 !important;
-      background: #c5c9c5 !important;
+      color: #161616 !important;
+      background: #c8c8c8 !important;
     }
     :root .highcharts-text-outline {
-      stroke: #181616;
+      stroke: #161616;
       stroke-width: 2px;
     }
     :root .highcharts-label.highcharts-data-label tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label text {
-      fill: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-subtitle tspan {
-      fill: #625e5a;
+      fill: #5f5f5f;
     }
     :root .highcharts-label.highcharts-tooltip text {
-      fill: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-label.highcharts-tooltip-box tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
-    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#F44336"] {
-      fill: #a292a3 !important;
+    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#686868"] {
+      fill: #979797 !important;
     }
     :root .highcharts-label.highcharts-tooltip span:not(div.highcharts-label > span:nth-child(1) > span:nth-child(1)) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-label.highcharts-no-data tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-axis-title tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label-box,
     :root .highcharts-tooltip-box {
-      fill: #262424;
+      fill: #242424;
     }
     :root .highcharts-label.highcharts-legend-title text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-axis-labels,
     :root .highcharts-coloraxis-labels text {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-legend-item .highcharts-grid.highcharts-coloraxis-grid .highcharts-grid-line {
-      stroke: #181616;
+      stroke: #161616;
     }
-    :root .highcharts-legend .highcharts-legend-box[fill="#c5c9c5"][stroke="#c8c093"] {
-      fill: #262424 !important;
-      stroke: #282727 !important;
+    :root .highcharts-legend .highcharts-legend-box[fill="#c8c8c8"][stroke="#bebebe"] {
+      fill: #242424 !important;
+      stroke: #272727 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan:hover {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan {
-      fill: #393836 !important;
+      fill: #383838 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan:hover {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-point {
-      stroke: #181616 !important;
+      stroke: #161616 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series rect {
       stroke: none !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden rect {
-      fill: #262424 !important;
+      fill: #242424 !important;
       stroke: none !important;
     }
     :root .highcharts-point.highcharts-color-0,
     :root .highcharts-halo.highcharts-color-0,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-0 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-0 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-1,
     :root .highcharts-halo.highcharts-color-1,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-1 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-1 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-2,
     :root .highcharts-halo.highcharts-color-2,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-2 rect {
-      fill: #8ea4a2 !important;
+      fill: #9f9f9f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-2 {
-      stroke: #8ea4a2 !important;
+      stroke: #9f9f9f !important;
     }
     :root .highcharts-point.highcharts-color-3,
     :root .highcharts-halo.highcharts-color-3,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-3 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-3 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-4,
     :root .highcharts-halo.highcharts-color-4,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-4 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-4 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-5,
     :root .highcharts-halo.highcharts-color-5,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-5 rect {
-      fill: #8ea4a2 !important;
+      fill: #9f9f9f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-5 {
-      stroke: #8ea4a2 !important;
+      stroke: #9f9f9f !important;
     }
     :root .highcharts-point.highcharts-color-6,
     :root .highcharts-halo.highcharts-color-6,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-6 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-6 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-7,
     :root .highcharts-halo.highcharts-color-7,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-7 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-7 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-8,
     :root .highcharts-halo.highcharts-color-8,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-8 rect {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-8 {
-      stroke: #625e5a !important;
+      stroke: #5f5f5f !important;
     }
     :root .highcharts-point.highcharts-color-9,
     :root .highcharts-halo.highcharts-color-9,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-9 rect {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-9 {
-      stroke: #c5c9c5 !important;
+      stroke: #c8c8c8 !important;
     }
     :root .highcharts-point.highcharts-color-10,
     :root .highcharts-halo.highcharts-color-10,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-10 rect {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-10 {
-      stroke: #c5c9c5 !important;
+      stroke: #c8c8c8 !important;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -753,89 +753,89 @@
       /* color 10 */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body,
     :root .collection-header,
     :root .collection-item,
     :root .grey.lighten-4,
     :root .page-footer .footer-copyright {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .teal.darken-3,
     :root .teal.darken-2,
     :root .dropdown-content,
     :root .side-nav {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .teal {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root .subheader,
     :root .left {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .collection {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .collection.with-header .collection-header,
     :root .collection .collection-item {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .collapsible {
-      border-top-color: #282727;
-      border-right-color: #282727;
-      border-left-color: #282727;
+      border-top-color: #272727;
+      border-right-color: #272727;
+      border-left-color: #272727;
     }
     :root .collapsible-body {
-      border-bottom-color: #282727;
+      border-bottom-color: #272727;
     }
     :root .collapsible-header {
-      background-color: #262424 !important;
-      border-bottom-color: #282727;
+      background-color: #242424 !important;
+      border-bottom-color: #272727;
     }
     :root blockquote {
-      border-left-color: #a292a3;
+      border-left-color: #979797;
     }
     :root .prettyprint,
     :root .withBox,
     :root .prettyprinted {
-      background-color: #181616 !important;
-      outline-color: #181616;
-      color: #393836;
+      background-color: #161616 !important;
+      outline-color: #161616;
+      color: #383838;
     }
     :root .tag,
     :root .boolean {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pln {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .com {
-      color: #262424;
+      color: #242424;
     }
     :root .key {
-      color: #a292a3;
+      color: #979797;
     }
     :root .clo,
     :root .opn,
     :root .pun {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .str,
     :root .string,
     :root .atv {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .atn {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .number {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root p,
     :root h5,
@@ -852,13 +852,13 @@
     :root .card-content,
     :root .container,
     :root .center {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root html,
     :root div.material-table table tr td,
     :root .grey-text.text-lighten-4,
     :root .page-footer .footer-copyright {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .grey-text,
     :root .grey-text.text-darken-2,
@@ -866,28 +866,28 @@
     :root div.material-table .table-footer label,
     :root div.material-table .table-footer,
     :root label {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root .blue-text {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .red-text {
-      color: #a292a3 !important;
+      color: #979797 !important;
     }
     :root .red {
-      background-color: #a292a3;
+      background-color: #979797;
     }
     :root img[src="/images/discord.svg"] {
       filter: saturate(38%) hue-rotate(-25deg) brightness(153%) sepia(6%);
     }
     :root [type="checkbox"] + label::before,
     :root [type="checkbox"]:not(.filled-in) + label::after {
-      border-color: #625e5a;
+      border-color: #5f5f5f;
     }
     :root [type="checkbox"]:checked + label::before {
       border-color: rgba(0, 0, 0, 0);
-      border-right-color: #c8c093;
-      border-bottom-color: #c8c093;
+      border-right-color: #bebebe;
+      border-bottom-color: #bebebe;
     }
     :root div.material-table table tbody tr:hover {
       background-color: rgba(199, 199, 199, 0.4);
@@ -901,7 +901,7 @@
       background-color: rgba(199, 199, 199, 0.05);
     }
     :root .input-field label {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root input:not([type]),
     :root input[type="text"],
@@ -916,8 +916,8 @@
     :root input[type="number"],
     :root input[type="search"],
     :root textarea.materialize-textarea {
-      border-bottom-color: #625e5a;
-      box-shadow: 1 1px 0 0 #625e5a;
+      border-bottom-color: #5f5f5f;
+      box-shadow: 1 1px 0 0 #5f5f5f;
     }
     :root input:not([type]):focus:not([readonly]),
     :root input[type="text"]:focus:not([readonly]),
@@ -932,8 +932,8 @@
     :root input[type="number"]:focus:not([readonly]),
     :root input[type="search"]:focus:not([readonly]),
     :root textarea.materialize-textarea:focus:not([readonly]) {
-      border-bottom-color: #c5c9c5;
-      box-shadow: 0 1px 0 0 #c5c9c5;
+      border-bottom-color: #c8c8c8;
+      box-shadow: 0 1px 0 0 #c8c8c8;
     }
     :root input:not([type]).valid,
     :root input:not([type]):focus.valid,
@@ -961,18 +961,18 @@
     :root input[type="search"]:focus.valid,
     :root textarea.materialize-textarea.valid,
     :root textarea.materialize-textarea:focus.valid {
-      border-bottom-color: #c8c093;
-      box-shadow: 0 1px 0 0 #c8c093;
+      border-bottom-color: #bebebe;
+      box-shadow: 0 1px 0 0 #bebebe;
     }
     :root .teal-text,
     :root .teal-text.text-darken-2,
     :root .teal-text.text-lighten-3,
     :root a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn,
     :root .btn-large {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .btn.disabled,
     :root .disabled.btn-large,
@@ -990,366 +990,366 @@
     :root .btn-flat[disabled],
     :root .btn-large.red[disabled],
     :root .btn-large.red.disabled[id="delete_button"] {
-      background-color: #181616 !important;
-      color: #625e5a !important;
+      background-color: #161616 !important;
+      color: #5f5f5f !important;
     }
     :root .btn-large.red[id="delete_button"] {
-      color: #181616 !important;
-      background-color: #a292a3 !important;
+      color: #161616 !important;
+      background-color: #979797 !important;
     }
     :root .card {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root thead,
     :root div.material-table table tr td,
     :root div.material-table .table-header {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .modal .modal-content,
     :root .modal .modal-footer {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .select-wrapper input.select-dropdown {
-      border-bottom-color: #625e5a;
+      border-bottom-color: #5f5f5f;
     }
     :root .select-dropdown li.optgroup {
-      border-top-color: #282727;
+      border-top-color: #272727;
     }
     :root .select-dropdown li.disabled,
     :root .select-dropdown li.disabled > span,
     :root .select-dropdown li.optgroup {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .select-dropdown li.optgroup > span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .dropdown-content li > a,
     :root .dropdown-content li > span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .divider {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root .caret {
-      color: #282727 !important;
+      color: #272727 !important;
     }
     :root .switch label .lever {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .switch label .lever::after {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .switch label input[type="checkbox"]:checked + .lever {
-      background-color: #60602b;
+      background-color: #5c5c5c;
     }
     :root .switch label input[type="checkbox"]:checked + .lever::after {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .chip {
-      color: #c5c9c5;
-      background-color: #282727;
+      color: #c8c8c8;
+      background-color: #272727;
     }
     :root .chips .chip.selected {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root .chips.focus {
-      border-bottom-color: #c5c9c5;
-      box-shadow: 0 1px 0 0 #c5c9c5;
+      border-bottom-color: #c8c8c8;
+      box-shadow: 0 1px 0 0 #c8c8c8;
     }
     :root .chips .input {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input[placeholder="Add an other value"] {
-      border-bottom-color: #393836;
+      border-bottom-color: #383838;
     }
     :root .highcharts-graph {
-      stroke: #a292a3;
+      stroke: #979797;
     }
     :root .highcharts-area {
       fill: rgba(161, 161, 161, 0.05) !important;
     }
     :root .highcharts-container {
-      background: #181616 !important;
+      background: #161616 !important;
     }
     :root .highcharts-map-series .highcharts-point {
-      stroke: #181616 !important;
+      stroke: #161616 !important;
     }
     :root .highcharts-grid.highcharts-yaxis-grid .highcharts-grid-line {
-      stroke: #262424;
+      stroke: #242424;
     }
     :root .highcharts-tick,
     :root .highcharts-xaxis .highcharts-axis-line {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-axis-labels.highcharts-xaxis-labels text,
     :root .highcharts-axis-labels.highcharts-yaxis-labels text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-crosshair,
     :root .highcharts-crosshair-thin {
-      stroke: #393836;
+      stroke: #383838;
     }
     :root .highcharts-markers .highcharts-halo.highcharts-color-0 {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
       stroke: none !important;
     }
     :root .highcharts-markers path {
-      fill: #a292a3 !important;
-      stroke: #181616 !important;
+      fill: #979797 !important;
+      stroke: #161616 !important;
     }
     :root .highcharts-navigator,
     :root .highcharts-navigator-mask-inside {
       fill: rgba(140, 140, 140, 0.33);
     }
     :root .highcharts-navigator .highcharts-navigator-outline {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-navigator .highcharts-navigator-handle {
-      fill: #262424;
-      stroke: #282727;
+      fill: #242424;
+      stroke: #272727;
     }
     :root .highcharts-grid.highcharts-xaxis-grid.highcharts-navigator-xaxis .highcharts-grid-line {
-      stroke: #282727;
+      stroke: #272727;
     }
     :root .highcharts-xaxis-labels.highcharts-navigator-xaxis tspan {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-scrollbar,
     :root .highcharts-scrollbar-track {
-      fill: #262424;
-      stroke: #282727;
+      fill: #242424;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar,
     :root .highcharts-scrollbar-thumb {
-      fill: #282727;
-      stroke: #282727;
+      fill: #272727;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar .highcharts-scrollbar-rifles {
-      stroke: #181616;
+      stroke: #161616;
     }
     :root .highcharts-scrollbar-button {
-      fill: #282727;
-      stroke: #282727;
+      fill: #272727;
+      stroke: #272727;
     }
     :root .highcharts-scrollbar-arrow {
-      fill: #181616;
+      fill: #161616;
     }
     :root .highcharts-button text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button-box {
-      fill: #262424 !important;
-      stroke: #262424 !important;
+      fill: #242424 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-button-symbol {
-      fill: #625e5a !important;
-      stroke: #625e5a !important;
+      fill: #5f5f5f !important;
+      stroke: #5f5f5f !important;
     }
     :root .highcharts-button.highcharts-button-normal text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-normal .highcharts-button-box {
-      fill: #262424 !important;
-      stroke: #262424 !important;
+      fill: #242424 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-button.highcharts-button-hover text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-hover .highcharts-button-box {
-      fill: #393836 !important;
-      stroke: #393836 !important;
+      fill: #383838 !important;
+      stroke: #383838 !important;
     }
     :root .highcharts-button.highcharts-button-pressed text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-button.highcharts-button-pressed .highcharts-button-box {
-      fill: #393836 !important;
-      stroke: #393836 !important;
+      fill: #383838 !important;
+      stroke: #383838 !important;
     }
     :root .highcharts-button.highcharts-button-disabled text {
-      fill: #262424 !important;
+      fill: #242424 !important;
     }
     :root .highcharts-button.highcharts-button-disabled .highcharts-button-box {
-      fill: #181616 !important;
-      stroke: #262424 !important;
+      fill: #161616 !important;
+      stroke: #242424 !important;
     }
     :root .highcharts-menu {
-      background: #262424 !important;
-      border-color: #282727 !important;
-      box-shadow: #181616 3px 3px 10px !important;
+      background: #242424 !important;
+      border-color: #272727 !important;
+      box-shadow: #161616 3px 3px 10px !important;
     }
     :root .highcharts-menu-item {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-menu-item:hover {
-      color: #181616 !important;
-      background: #c5c9c5 !important;
+      color: #161616 !important;
+      background: #c8c8c8 !important;
     }
     :root .highcharts-text-outline {
-      stroke: #181616;
+      stroke: #161616;
       stroke-width: 2px;
     }
     :root .highcharts-label.highcharts-data-label tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label text {
-      fill: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-subtitle tspan {
-      fill: #625e5a;
+      fill: #5f5f5f;
     }
     :root .highcharts-label.highcharts-tooltip text {
-      fill: #c5c9c5 !important;
-      color: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-label.highcharts-tooltip-box tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
-    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#F44336"] {
-      fill: #a292a3 !important;
+    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#686868"] {
+      fill: #979797 !important;
     }
     :root .highcharts-label.highcharts-tooltip span:not(div.highcharts-label > span:nth-child(1) > span:nth-child(1)) {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root .highcharts-label.highcharts-no-data tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-axis-title tspan {
-      fill: #c5c9c5;
+      fill: #c8c8c8;
     }
     :root .highcharts-label-box,
     :root .highcharts-tooltip-box {
-      fill: #262424;
+      fill: #242424;
     }
     :root .highcharts-label.highcharts-legend-title text {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-axis-labels,
     :root .highcharts-coloraxis-labels text {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-legend-item .highcharts-grid.highcharts-coloraxis-grid .highcharts-grid-line {
-      stroke: #181616;
+      stroke: #161616;
     }
-    :root .highcharts-legend .highcharts-legend-box[fill="#c5c9c5"][stroke="#c8c093"] {
-      fill: #262424 !important;
-      stroke: #282727 !important;
+    :root .highcharts-legend .highcharts-legend-box[fill="#c8c8c8"][stroke="#bebebe"] {
+      fill: #242424 !important;
+      stroke: #272727 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan:hover {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan {
-      fill: #393836 !important;
+      fill: #383838 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan:hover {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-point {
-      stroke: #181616 !important;
+      stroke: #161616 !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series rect {
       stroke: none !important;
     }
     :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden rect {
-      fill: #262424 !important;
+      fill: #242424 !important;
       stroke: none !important;
     }
     :root .highcharts-point.highcharts-color-0,
     :root .highcharts-halo.highcharts-color-0,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-0 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-0 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-1,
     :root .highcharts-halo.highcharts-color-1,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-1 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-1 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-2,
     :root .highcharts-halo.highcharts-color-2,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-2 rect {
-      fill: #8ea4a2 !important;
+      fill: #9f9f9f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-2 {
-      stroke: #8ea4a2 !important;
+      stroke: #9f9f9f !important;
     }
     :root .highcharts-point.highcharts-color-3,
     :root .highcharts-halo.highcharts-color-3,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-3 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-3 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-4,
     :root .highcharts-halo.highcharts-color-4,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-4 rect {
-      fill: #c8c093 !important;
+      fill: #bebebe !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-4 {
-      stroke: #c8c093 !important;
+      stroke: #bebebe !important;
     }
     :root .highcharts-point.highcharts-color-5,
     :root .highcharts-halo.highcharts-color-5,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-5 rect {
-      fill: #8ea4a2 !important;
+      fill: #9f9f9f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-5 {
-      stroke: #8ea4a2 !important;
+      stroke: #9f9f9f !important;
     }
     :root .highcharts-point.highcharts-color-6,
     :root .highcharts-halo.highcharts-color-6,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-6 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-6 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-7,
     :root .highcharts-halo.highcharts-color-7,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-7 rect {
-      fill: #a292a3 !important;
+      fill: #979797 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-7 {
-      stroke: #a292a3 !important;
+      stroke: #979797 !important;
     }
     :root .highcharts-point.highcharts-color-8,
     :root .highcharts-halo.highcharts-color-8,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-8 rect {
-      fill: #625e5a !important;
+      fill: #5f5f5f !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-8 {
-      stroke: #625e5a !important;
+      stroke: #5f5f5f !important;
     }
     :root .highcharts-point.highcharts-color-9,
     :root .highcharts-halo.highcharts-color-9,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-9 rect {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-9 {
-      stroke: #c5c9c5 !important;
+      stroke: #c8c8c8 !important;
     }
     :root .highcharts-point.highcharts-color-10,
     :root .highcharts-halo.highcharts-color-10,
     :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-10 rect {
-      fill: #c5c9c5 !important;
+      fill: #c8c8c8 !important;
     }
     :root .highcharts-data-label-connector.highcharts-color-10 {
-      stroke: #c5c9c5 !important;
+      stroke: #c8c8c8 !important;
     }
   }
 }

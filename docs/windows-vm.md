@@ -39,8 +39,10 @@ because that bypasses the probe.
 ## Host setup
 
 `modules/nixos/virtualisation.nix` enables libvirt with QEMU as the
-unprivileged `qemu-libvirtd` user, `qemu_kvm`, `swtpm` (emulated TPM 2.0), and
-virt-manager. It also automounts the Windows NTFS partition at `/mnt/windows`
+unprivileged `qemu-libvirtd` user, `qemu_kvm`, and `swtpm` (emulated TPM
+2.0). The `virt-manager` GUI is not installed; manage domains with
+`virsh`/`virt-install`. It also automounts the Windows NTFS partition at
+`/mnt/windows`
 only when something accesses it, owned by kyoko with a `0077` umask. QEMU is
 confined to `/mnt/windows/vm` by the explicit modes set below.
 
@@ -155,18 +157,19 @@ Keep free space on `/mnt/windows` well above the ISO plus expected growth.
 
 ## Create the VM
 
-In virt-manager, connect to `qemu:///system`, then:
+Create the domain with `virt-install`/`virsh` against `qemu:///system`
+(the `virt-manager` GUI is not installed), configured as:
 
-1. New VM, local install media, pick `Win11-Tiny11.iso`.
+1. Install media: local ISO `Win11-Tiny11.iso`.
 2. 6144 MiB RAM, 4 vCPU.
-3. Check "Customize configuration before install".
-4. Overview: firmware `UEFI x86_64: ... (secure boot)`, chipset `q35`.
-5. Add Hardware, TPM: emulated, version 2.0.
-6. Disk: use the existing `/mnt/windows/vm/win11.qcow2` (do not let
-   virt-manager create a new volume), bus VirtIO (not SATA).
-7. Add a second SATA CD-ROM with `virtio-win.iso`.
-8. NIC: virtio.
-9. Add SMM and Hyper-V enlightenments to the domain XML. With the VM shut
+3. Firmware `UEFI x86_64: ... (secure boot)`, machine `q35`.
+4. TPM: emulated, version 2.0.
+5. Disk: the existing `/mnt/windows/vm/win11.qcow2` (create it beforehand
+   with `qemu-img` if missing; do not let the installer create a new
+   volume), bus VirtIO (not SATA).
+6. A second SATA CD-ROM with `virtio-win.iso`.
+7. NIC: virtio.
+8. Add SMM and Hyper-V enlightenments to the domain XML. With the VM shut
    down:
 
 ```bash
@@ -248,14 +251,20 @@ while libvirt runs.
 
 ## Notes
 
+- Launch/stop the VM with the `winrdp` hotkey (Super+Alt+W): it starts
+  the VM if needed, opens RDP, and gracefully shuts the VM down (freeing
+  RAM/CPU) when the RDP window closes or the hotkey is pressed again to
+  cancel. Log: `~/.local/state/winrdp.log`; pidfile in
+  `$XDG_RUNTIME_DIR/winrdp.pid` (fallback `${XDG_STATE_HOME:-$HOME/.local/state}/winrdp.pid`).
 - QEMU's secure firmware supports Secure Boot and SMM, but its variables
   template starts with no keys enrolled, so Secure Boot stays in setup mode.
   Windows 11 installs fine with UEFI plus TPM 2.0. Enrolling keys is optional.
 - Activation is yours to provide: use a legitimate Windows 11 Pro key. The
   laptop's OEM firmware license does not move into a VM, and the builder
   contains no activation bypass.
-- The VM does not autostart. Do not tick "Start on boot" in virt-manager:
-  libvirt honors per-domain autostart even with `onBoot = "ignore"`. Verify
+- The VM does not autostart. Do not enable per-domain autostart
+  (`virsh autostart win11`): libvirt honors it even with
+  `onBoot = "ignore"`. Verify
   with `sudo virsh dominfo win11 | grep Autostart`. Host shutdown sends ACPI
   shutdown to running guests.
 - QEMU runs as `qemu-libvirtd`, not root, and can only reach `/mnt/windows/vm`.

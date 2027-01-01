@@ -15,15 +15,15 @@
       color-scheme: light;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #content h1,
     :root #content h2,
@@ -31,59 +31,59 @@
     :root #content h4,
     :root #content h5,
     :root #content h6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pageheader {
-      background-color: #181616;
-      border-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #161616;
+      color: #c8c8c8;
     }
     :root .pageheader .actions ul li a,
     :root input[type="submit"] {
       background-color: transparent;
-      color: #c5c9c5;
-      border-color: #c5c9c5;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root input#searchbox {
-      color: #c5c9c5;
-      background-color: #262424;
-      border-color: #282727;
+      color: #c8c8c8;
+      background-color: #242424;
+      border-color: #272727;
       box-shadow: none;
     }
     :root input#searchbox:focus {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       outline-color: none;
       outline-style: none;
     }
     :root .headerpath .title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root pre {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root pre code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root hr {
       border-style: solid;
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .topnav,
     :root tr:nth-child(2n+1) {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -91,15 +91,15 @@
       color-scheme: dark;
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #content h1,
     :root #content h2,
@@ -107,59 +107,59 @@
     :root #content h4,
     :root #content h5,
     :root #content h6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .pageheader {
-      background-color: #181616;
-      border-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #161616;
+      color: #c8c8c8;
     }
     :root .pageheader .actions ul li a,
     :root input[type="submit"] {
       background-color: transparent;
-      color: #c5c9c5;
-      border-color: #c5c9c5;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
     }
     :root input#searchbox {
-      color: #c5c9c5;
-      background-color: #262424;
-      border-color: #282727;
+      color: #c8c8c8;
+      background-color: #242424;
+      border-color: #272727;
       box-shadow: none;
     }
     :root input#searchbox:focus {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
       outline-color: none;
       outline-style: none;
     }
     :root .headerpath .title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root pre {
-      background-color: #181616;
-      border-color: #262424;
+      background-color: #161616;
+      border-color: #242424;
     }
     :root pre code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root hr {
       border-style: solid;
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .topnav,
     :root tr:nth-child(2n+1) {
-      border-color: #262424;
-      background-color: #181616;
+      border-color: #242424;
+      background-color: #161616;
     }
   }
 }

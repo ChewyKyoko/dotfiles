@@ -11,218 +11,218 @@
 /* deno-fmt-ignore */
 @-moz-document domain("drive.google.com") {
   .vhoiae.KkxPLb {
-    --dt-on-background: #c5c9c5;
-    --dt-on-background-secondary: #625e5a;
-    --dt-background: #181616;
-    --dt-on-surface: #c5c9c5;
-    --dt-inverse-surface: #c5c9c5;
-    --dt-on-surface-secondary: #625e5a;
-    --dt-on-surface-variant: #c5c9c5;
-    --dt-surface-variant: #262424;
-    --dt-inverse-on-surface: #262424;
-    --dt-surface: #181616;
-    --dt-surface-tint: #c5c9c5;
-    --dt-shadow-elevation-1: 0px 3px 1px -2px rgba(240, 240, 1, 0.2), 0px 2px 2px 0px rgba(240, 240, 1, 0.14), 0px 1px 5px 0px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-2: 0px 2px 4px -1px rgba(240, 240, 1, 0.2), 0px 4px 5px 0px rgba(240, 240, 1, 0.14), 0px 1px 10px 0px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-3: 0px 5px 5px -3px rgba(240, 240, 1, 0.2), 0px 8px 10px 1px rgba(240, 240, 1, 0.14), 0px 3px 14px 2px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-4: 0px 5px 5px -3px rgba(240, 240, 1, 0.2), 0px 8px 10px 1px rgba(240, 240, 1, 0.14), 0px 3px 14px 2px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-5: 0px 8px 10px -6px rgba(240, 240, 1, 0.2), 0px 16px 24px 2px rgba(240, 240, 1, 0.14), 0px 6px 30px 5px rgba(240, 240, 1, 0.12);
-    --dt-surface-container-lowest: #181616;
-    --dt-surface-container-low: #181616;
-    --dt-surface-container: #262424;
-    --dt-surface-container-high: #282727;
-    --dt-surface-container-highest: #393836;
-    --dt-surface-dim: #181616;
-    --dt-surface-bright: #181616;
-    --dt-on-primary-container: #c5c9c5;
-    --dt-primary-container-icon: #c5c9c5;
-    --dt-primary-container-link: #c5c9c5;
-    --dt-primary: #c5c9c5;
-    --dt-primary-action: #c5c9c5;
-    --dt-primary-action-stateful: #c5c9c5;
-    --dt-primary-outline: #c5c9c5;
-    --dt-primary-action-state-layer: #c5c9c5;
-    --dt-primary-container: #262424;
-    --dt-on-primary: #181616;
-    --dt-primary-icon: #181616;
-    --dt-primary-link: #181616;
-    --dt-on-secondary-container: #c5c9c5;
-    --dt-secondary-container-icon: #c5c9c5;
-    --dt-secondary-container-link: #c5c9c5;
-    --dt-secondary: #c5c9c5;
-    --dt-secondary-action: #c5c9c5;
-    --dt-secondary-action-stateful: #c5c9c5;
-    --dt-secondary-outline: #c5c9c5;
-    --dt-secondary-action-state-layer: #c5c9c5;
-    --dt-secondary-container: #262424;
-    --dt-on-secondary: #181616;
-    --dt-secondary-icon: #181616;
-    --dt-secondary-link: #181616;
-    --dt-on-tertiary-container: #c5c9c5;
-    --dt-tertiary-container-icon: #c5c9c5;
-    --dt-tertiary-container-link: #c5c9c5;
-    --dt-tertiary: #c5c9c5;
-    --dt-tertiary-action: #c5c9c5;
-    --dt-tertiary-action-stateful: #c5c9c5;
-    --dt-tertiary-outline: #c5c9c5;
-    --dt-tertiary-action-state-layer: #c5c9c5;
-    --dt-tertiary-container: #262424;
-    --dt-on-tertiary: #181616;
-    --dt-tertiary-icon: #181616;
-    --dt-tertiary-link: #181616;
-    --dt-on-neutral-container: #c5c9c5;
-    --dt-neutral-container-icon: #c5c9c5;
-    --dt-neutral-container-link: #c5c9c5;
-    --dt-neutral: #262424;
-    --dt-neutral-action: #c5c9c5;
-    --dt-neutral-action-stateful: #c5c9c5;
-    --dt-neutral-outline: #262424;
-    --dt-neutral-action-state-layer: #262424;
-    --dt-neutral-container: #262424;
-    --dt-on-neutral: #c5c9c5;
-    --dt-neutral-icon: #262424;
-    --dt-neutral-link: #262424;
-    --dt-on-warning-container: #c8c093;
-    --dt-warning-container-icon: #c8c093;
-    --dt-warning-container-link: #c8c093;
-    --dt-warning: #c8c093;
-    --dt-warning-action: #c8c093;
-    --dt-warning-action-stateful: #c8c093;
-    --dt-warning-outline: #c8c093;
-    --dt-warning-action-state-layer: #c8c093;
-    --dt-warning-container: #262424;
-    --dt-on-warning: #181616;
-    --dt-warning-icon: #c8c093;
-    --dt-warning-link: #c8c093;
-    --dt-on-error-container: #a292a3;
-    --dt-error-container-icon: #a292a3;
-    --dt-error-container-link: #a292a3;
-    --dt-error: #a292a3;
-    --dt-error-action: #a292a3;
-    --dt-error-action-stateful: #a292a3;
-    --dt-error-outline: #a292a3;
-    --dt-error-action-state-layer: #282727;
-    --dt-error-container: #282727;
-    --dt-on-error: #181616;
-    --dt-error-icon: #181616;
-    --dt-error-link: #181616;
-    --dt-mime-type-blue: #c5c9c5;
-    --dt-mime-type-dark-blue: #c5c9c5;
-    --dt-mime-type-green: #c8c093;
-    --dt-mime-type-grey: #262424;
-    --dt-mime-type-purple: #c5c9c5;
-    --dt-mime-type-deep-purple: #c5c9c5;
-    --dt-mime-type-red: #a292a3;
-    --dt-mime-type-yellow: #c8c093;
-    --dt-disabled: #262424;
-    --dt-on-disabled: #c5c9c5;
-    --dt-outline: #262424;
-    --dt-outline-variant: #393836;
-    --dt-light-info-banner-button: #c5c9c5;
-    --dt-light-neutral-banner-button: #c5c9c5;
-    --dt-light-success-banner-button: #c8c093;
-    --dt-light-warning-banner-button: #c8c093;
-    --dt-light-error-banner-button: #a292a3;
-    --gm3-sys-color-background: #181616;
-    --gm3-sys-color-background-rgb: 240, 240, 1;
-    --gm3-sys-color-error: #a292a3;
-    --gm3-sys-color-error-rgb: 161, 161, 161;
-    --gm3-sys-color-error-container: #393836;
-    --gm3-sys-color-error-container-rgb: 199, 199, 199;
-    --gm3-sys-color-inverse-on-surface: #262424;
-    --gm3-sys-color-inverse-on-surface-rgb: 173, 173, 173;
-    --gm3-sys-color-inverse-primary: red;
-    --gm3-sys-color-inverse-primary-rgb: 255, 0, 0;
-    --gm3-sys-color-inverse-surface: #c5c9c5;
-    --gm3-sys-color-inverse-surface-rgb: 240, 240, 4;
-    --gm3-sys-color-on-background: #c5c9c5;
-    --gm3-sys-color-on-background-rgb: 240, 240, 4;
-    --gm3-sys-color-on-error: #181616;
-    --gm3-sys-color-on-error-rgb: 240, 240, 1;
-    --gm3-sys-color-on-error-container: #a292a3;
-    --gm3-sys-color-on-error-container-rgb: 161, 161, 161;
-    --gm3-sys-color-on-primary: #181616;
-    --gm3-sys-color-on-primary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-primary-container: #c5c9c5;
-    --gm3-sys-color-on-primary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-primary-fixed: #181616;
+    --dt-on-background: #c8c8c8;
+    --dt-on-background-secondary: #5f5f5f;
+    --dt-background: #161616;
+    --dt-on-surface: #c8c8c8;
+    --dt-inverse-surface: #c8c8c8;
+    --dt-on-surface-secondary: #5f5f5f;
+    --dt-on-surface-variant: #c8c8c8;
+    --dt-surface-variant: #242424;
+    --dt-inverse-on-surface: #242424;
+    --dt-surface: #161616;
+    --dt-surface-tint: #c8c8c8;
+    --dt-shadow-elevation-1: 0px 3px 1px -2px rgba(223, 223, 223, 0.2), 0px 2px 2px 0px rgba(223, 223, 223, 0.14), 0px 1px 5px 0px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-2: 0px 2px 4px -1px rgba(223, 223, 223, 0.2), 0px 4px 5px 0px rgba(223, 223, 223, 0.14), 0px 1px 10px 0px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-3: 0px 5px 5px -3px rgba(223, 223, 223, 0.2), 0px 8px 10px 1px rgba(223, 223, 223, 0.14), 0px 3px 14px 2px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-4: 0px 5px 5px -3px rgba(223, 223, 223, 0.2), 0px 8px 10px 1px rgba(223, 223, 223, 0.14), 0px 3px 14px 2px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-5: 0px 8px 10px -6px rgba(223, 223, 223, 0.2), 0px 16px 24px 2px rgba(223, 223, 223, 0.14), 0px 6px 30px 5px rgba(223, 223, 223, 0.12);
+    --dt-surface-container-lowest: #161616;
+    --dt-surface-container-low: #161616;
+    --dt-surface-container: #242424;
+    --dt-surface-container-high: #272727;
+    --dt-surface-container-highest: #383838;
+    --dt-surface-dim: #161616;
+    --dt-surface-bright: #161616;
+    --dt-on-primary-container: #c8c8c8;
+    --dt-primary-container-icon: #c8c8c8;
+    --dt-primary-container-link: #c8c8c8;
+    --dt-primary: #c8c8c8;
+    --dt-primary-action: #c8c8c8;
+    --dt-primary-action-stateful: #c8c8c8;
+    --dt-primary-outline: #c8c8c8;
+    --dt-primary-action-state-layer: #c8c8c8;
+    --dt-primary-container: #242424;
+    --dt-on-primary: #161616;
+    --dt-primary-icon: #161616;
+    --dt-primary-link: #161616;
+    --dt-on-secondary-container: #c8c8c8;
+    --dt-secondary-container-icon: #c8c8c8;
+    --dt-secondary-container-link: #c8c8c8;
+    --dt-secondary: #c8c8c8;
+    --dt-secondary-action: #c8c8c8;
+    --dt-secondary-action-stateful: #c8c8c8;
+    --dt-secondary-outline: #c8c8c8;
+    --dt-secondary-action-state-layer: #c8c8c8;
+    --dt-secondary-container: #242424;
+    --dt-on-secondary: #161616;
+    --dt-secondary-icon: #161616;
+    --dt-secondary-link: #161616;
+    --dt-on-tertiary-container: #c8c8c8;
+    --dt-tertiary-container-icon: #c8c8c8;
+    --dt-tertiary-container-link: #c8c8c8;
+    --dt-tertiary: #c8c8c8;
+    --dt-tertiary-action: #c8c8c8;
+    --dt-tertiary-action-stateful: #c8c8c8;
+    --dt-tertiary-outline: #c8c8c8;
+    --dt-tertiary-action-state-layer: #c8c8c8;
+    --dt-tertiary-container: #242424;
+    --dt-on-tertiary: #161616;
+    --dt-tertiary-icon: #161616;
+    --dt-tertiary-link: #161616;
+    --dt-on-neutral-container: #c8c8c8;
+    --dt-neutral-container-icon: #c8c8c8;
+    --dt-neutral-container-link: #c8c8c8;
+    --dt-neutral: #242424;
+    --dt-neutral-action: #c8c8c8;
+    --dt-neutral-action-stateful: #c8c8c8;
+    --dt-neutral-outline: #242424;
+    --dt-neutral-action-state-layer: #242424;
+    --dt-neutral-container: #242424;
+    --dt-on-neutral: #c8c8c8;
+    --dt-neutral-icon: #242424;
+    --dt-neutral-link: #242424;
+    --dt-on-warning-container: #bebebe;
+    --dt-warning-container-icon: #bebebe;
+    --dt-warning-container-link: #bebebe;
+    --dt-warning: #bebebe;
+    --dt-warning-action: #bebebe;
+    --dt-warning-action-stateful: #bebebe;
+    --dt-warning-outline: #bebebe;
+    --dt-warning-action-state-layer: #bebebe;
+    --dt-warning-container: #242424;
+    --dt-on-warning: #161616;
+    --dt-warning-icon: #bebebe;
+    --dt-warning-link: #bebebe;
+    --dt-on-error-container: #979797;
+    --dt-error-container-icon: #979797;
+    --dt-error-container-link: #979797;
+    --dt-error: #979797;
+    --dt-error-action: #979797;
+    --dt-error-action-stateful: #979797;
+    --dt-error-outline: #979797;
+    --dt-error-action-state-layer: #272727;
+    --dt-error-container: #272727;
+    --dt-on-error: #161616;
+    --dt-error-icon: #161616;
+    --dt-error-link: #161616;
+    --dt-mime-type-blue: #c8c8c8;
+    --dt-mime-type-dark-blue: #c8c8c8;
+    --dt-mime-type-green: #bebebe;
+    --dt-mime-type-grey: #242424;
+    --dt-mime-type-purple: #c8c8c8;
+    --dt-mime-type-deep-purple: #c8c8c8;
+    --dt-mime-type-red: #979797;
+    --dt-mime-type-yellow: #bebebe;
+    --dt-disabled: #242424;
+    --dt-on-disabled: #c8c8c8;
+    --dt-outline: #242424;
+    --dt-outline-variant: #383838;
+    --dt-light-info-banner-button: #c8c8c8;
+    --dt-light-neutral-banner-button: #c8c8c8;
+    --dt-light-success-banner-button: #bebebe;
+    --dt-light-warning-banner-button: #bebebe;
+    --dt-light-error-banner-button: #979797;
+    --gm3-sys-color-background: #161616;
+    --gm3-sys-color-background-rgb: 223,223,223;
+    --gm3-sys-color-error: #979797;
+    --gm3-sys-color-error-rgb: 161,161,161;
+    --gm3-sys-color-error-container: #383838;
+    --gm3-sys-color-error-container-rgb: 199,199,199;
+    --gm3-sys-color-inverse-on-surface: #242424;
+    --gm3-sys-color-inverse-on-surface-rgb: 173,173,173;
+    --gm3-sys-color-inverse-primary: #808080;
+    --gm3-sys-color-inverse-primary-rgb: 54,54,54;
+    --gm3-sys-color-inverse-surface: #c8c8c8;
+    --gm3-sys-color-inverse-surface-rgb: 223,223,223;
+    --gm3-sys-color-on-background: #c8c8c8;
+    --gm3-sys-color-on-background-rgb: 223,223,223;
+    --gm3-sys-color-on-error: #161616;
+    --gm3-sys-color-on-error-rgb: 223,223,223;
+    --gm3-sys-color-on-error-container: #979797;
+    --gm3-sys-color-on-error-container-rgb: 161,161,161;
+    --gm3-sys-color-on-primary: #161616;
+    --gm3-sys-color-on-primary-rgb: 223,223,223;
+    --gm3-sys-color-on-primary-container: #c8c8c8;
+    --gm3-sys-color-on-primary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-primary-fixed: #161616;
     --gm3-sys-color-on-primary-fixed-rgb: [object Object];
-    --gm3-sys-color-on-primary-fixed-variant: #181616;
+    --gm3-sys-color-on-primary-fixed-variant: #161616;
     --gm3-sys-color-on-primary-fixed-variant-rgb: [object Object];
-    --gm3-sys-color-on-secondary: #181616;
-    --gm3-sys-color-on-secondary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-secondary-container: #c5c9c5;
-    --gm3-sys-color-on-secondary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-secondary-fixed: #181616;
-    --gm3-sys-color-on-secondary-fixed-rgb: 240, 240, 1;
-    --gm3-sys-color-on-secondary-fixed-variant: #181616;
-    --gm3-sys-color-on-secondary-fixed-variant-rgb: 240, 240, 1;
-    --gm3-sys-color-on-surface: #c5c9c5;
-    --gm3-sys-color-on-surface-rgb: 240, 240, 4;
-    --gm3-sys-color-on-surface-variant: #c5c9c5;
-    --gm3-sys-color-on-surface-variant-rgb: 240, 240, 4;
-    --gm3-sys-color-on-tertiary: #181616;
-    --gm3-sys-color-on-tertiary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-tertiary-container: #c5c9c5;
-    --gm3-sys-color-on-tertiary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-tertiary-fixed: #181616;
-    --gm3-sys-color-on-tertiary-fixed-rgb: 240, 240, 1;
-    --gm3-sys-color-on-tertiary-fixed-variant: #181616;
-    --gm3-sys-color-on-tertiary-fixed-variant-rgb: 240, 240, 1;
-    --gm3-sys-color-outline: #262424;
-    --gm3-sys-color-outline-rgb: 240, 240, 9;
-    --gm3-sys-color-outline-variant: #393836;
-    --gm3-sys-color-outline-variant-rgb: 199, 199, 199;
-    --gm3-sys-color-primary: #c5c9c5;
-    --gm3-sys-color-primary-rgb: 240, 240, 27;
-    --gm3-sys-color-primary-container: #262424;
-    --gm3-sys-color-primary-container-rgb: 173, 173, 173;
-    --gm3-sys-color-primary-fixed: #c5c9c5;
-    --gm3-sys-color-primary-fixed-rgb: 240, 240, 27;
-    --gm3-sys-color-primary-fixed-dim: #c5c9c5;
-    --gm3-sys-color-primary-fixed-dim-rgb: 240, 240, 27;
-    --gm3-sys-color-secondary: #c5c9c5;
+    --gm3-sys-color-on-secondary: #161616;
+    --gm3-sys-color-on-secondary-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-container: #c8c8c8;
+    --gm3-sys-color-on-secondary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-fixed: #161616;
+    --gm3-sys-color-on-secondary-fixed-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-fixed-variant: #161616;
+    --gm3-sys-color-on-secondary-fixed-variant-rgb: 223,223,223;
+    --gm3-sys-color-on-surface: #c8c8c8;
+    --gm3-sys-color-on-surface-rgb: 223,223,223;
+    --gm3-sys-color-on-surface-variant: #c8c8c8;
+    --gm3-sys-color-on-surface-variant-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary: #161616;
+    --gm3-sys-color-on-tertiary-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-container: #c8c8c8;
+    --gm3-sys-color-on-tertiary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-fixed: #161616;
+    --gm3-sys-color-on-tertiary-fixed-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-fixed-variant: #161616;
+    --gm3-sys-color-on-tertiary-fixed-variant-rgb: 223,223,223;
+    --gm3-sys-color-outline: #242424;
+    --gm3-sys-color-outline-rgb: 223,223,223;
+    --gm3-sys-color-outline-variant: #383838;
+    --gm3-sys-color-outline-variant-rgb: 199,199,199;
+    --gm3-sys-color-primary: #c8c8c8;
+    --gm3-sys-color-primary-rgb: 225,225,225;
+    --gm3-sys-color-primary-container: #242424;
+    --gm3-sys-color-primary-container-rgb: 173,173,173;
+    --gm3-sys-color-primary-fixed: #c8c8c8;
+    --gm3-sys-color-primary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-primary-fixed-dim: #c8c8c8;
+    --gm3-sys-color-primary-fixed-dim-rgb: 225,225,225;
+    --gm3-sys-color-secondary: #c8c8c8;
     --gm3-sys-color-secondary-rgb: [object Object];
-    --gm3-sys-color-secondary-container: #262424;
-    --gm3-sys-color-secondary-container-rgb: 173, 173, 173;
-    --gm3-sys-color-secondary-fixed: #c2e7ff;
-    --gm3-sys-color-secondary-fixed-rgb: 194, 231, 255;
-    --gm3-sys-color-secondary-fixed-dim: #7fcfff;
-    --gm3-sys-color-secondary-fixed-dim-rgb: 127, 207, 255;
-    --gm3-sys-color-surface: #181616;
-    --gm3-sys-color-surface-rgb: 240, 240, 1;
-    --gm3-sys-color-surface-bright: #181616;
-    --gm3-sys-color-surface-bright-rgb: 240, 240, 1;
-    --gm3-sys-color-surface-container: #262424;
-    --gm3-sys-color-surface-container-rgb: 173, 173, 173;
-    --gm3-sys-color-surface-container-high: #282727;
-    --gm3-sys-color-surface-container-high-rgb: 140, 140, 140;
-    --gm3-sys-color-surface-container-highest: #393836;
-    --gm3-sys-color-surface-container-highest-rgb: 199, 199, 199;
-    --gm3-sys-color-surface-container-low: #181616;
-    --gm3-sys-color-surface-container-low-rgb: 240, 240, 2;
-    --gm3-sys-color-surface-container-lowest: #181616;
-    --gm3-sys-color-surface-container-lowest-rgb: 240, 240, 3;
-    --gm3-sys-color-surface-dim: #181616;
-    --gm3-sys-color-surface-dim-rgb: 240, 240, 3;
-    --gm3-sys-color-surface-tint: #c5c9c5;
-    --gm3-sys-color-surface-tint-rgb: 240, 240, 27;
-    --gm3-sys-color-surface-variant: #262424;
-    --gm3-sys-color-surface-variant-rgb: 173, 173, 173;
-    --gm3-sys-color-tertiary: #c5c9c5;
-    --gm3-sys-color-tertiary-rgb: 240, 240, 27;
-    --gm3-sys-color-tertiary-container: #262424;
+    --gm3-sys-color-secondary-container: #242424;
+    --gm3-sys-color-secondary-container-rgb: 173,173,173;
+    --gm3-sys-color-secondary-fixed: #e1e1e1;
+    --gm3-sys-color-secondary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-secondary-fixed-dim: #c1c1c1;
+    --gm3-sys-color-secondary-fixed-dim-rgb: 193,193,193;
+    --gm3-sys-color-surface: #161616;
+    --gm3-sys-color-surface-rgb: 223,223,223;
+    --gm3-sys-color-surface-bright: #161616;
+    --gm3-sys-color-surface-bright-rgb: 223,223,223;
+    --gm3-sys-color-surface-container: #242424;
+    --gm3-sys-color-surface-container-rgb: 173,173,173;
+    --gm3-sys-color-surface-container-high: #272727;
+    --gm3-sys-color-surface-container-high-rgb: 140,140,140;
+    --gm3-sys-color-surface-container-highest: #383838;
+    --gm3-sys-color-surface-container-highest-rgb: 199,199,199;
+    --gm3-sys-color-surface-container-low: #161616;
+    --gm3-sys-color-surface-container-low-rgb: 223,223,223;
+    --gm3-sys-color-surface-container-lowest: #161616;
+    --gm3-sys-color-surface-container-lowest-rgb: 223,223,223;
+    --gm3-sys-color-surface-dim: #161616;
+    --gm3-sys-color-surface-dim-rgb: 223,223,223;
+    --gm3-sys-color-surface-tint: #c8c8c8;
+    --gm3-sys-color-surface-tint-rgb: 225,225,225;
+    --gm3-sys-color-surface-variant: #242424;
+    --gm3-sys-color-surface-variant-rgb: 173,173,173;
+    --gm3-sys-color-tertiary: #c8c8c8;
+    --gm3-sys-color-tertiary-rgb: 225,225,225;
+    --gm3-sys-color-tertiary-container: #242424;
     --gm3-sys-color-tertiary-container-rgb: [object Object];
-    --gm3-sys-color-tertiary-fixed: #c5c9c5;
-    --gm3-sys-color-tertiary-fixed-rgb: 240, 240, 27;
-    --gm3-sys-color-tertiary-fixed-dim: #c5c9c5;
-    --gm3-sys-color-tertiary-fixed-dim-rgb: 240, 240, 27;
-    --dt-scrim: rgba(240, 240, 4, 0.5);
-    --dt-scrim-2x: rgba(240, 240, 4, 0.5);
-    --gm3-sys-color-scrim: #c5c9c5;
-    --gm3-sys-color-scrim-rgb: 240, 240, 4;
-    --gm3-sys-color-shadow: #c5c9c5;
-    --gm3-sys-color-shadow-rgb: 240, 240, 4;
+    --gm3-sys-color-tertiary-fixed: #c8c8c8;
+    --gm3-sys-color-tertiary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-tertiary-fixed-dim: #c8c8c8;
+    --gm3-sys-color-tertiary-fixed-dim-rgb: 225,225,225;
+    --dt-scrim: rgba(223, 223, 223, 0.5);
+    --dt-scrim-2x: rgba(223, 223, 223, 0.5);
+    --gm3-sys-color-scrim: #c8c8c8;
+    --gm3-sys-color-scrim-rgb: 223,223,223;
+    --gm3-sys-color-shadow: #c8c8c8;
+    --gm3-sys-color-shadow-rgb: 223,223,223;
     /* Settings menu title & back button */
     /* Settings menu Storage total used icon */
     /* Drive sync checkbox disabled */
@@ -253,11 +253,11 @@
     /* Drive upload checkmark */
   }
   .vhoiae.KkxPLb ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .vhoiae.KkxPLb input::placeholder,
   .vhoiae.KkxPLb textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.KkxPLb .gb_Pc svg,
   .vhoiae.KkxPLb .gb_Uc.gb_Zc svg,
@@ -265,55 +265,55 @@
   .vhoiae.KkxPLb .gb_Pc .gb_gd .gb_Oc,
   .vhoiae.KkxPLb .gb_Pc .gb_gd .gb_id,
   .vhoiae.KkxPLb .gb_Uc.gb_Zc .gb_od {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .VBJTHe svg path {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   .vhoiae.KkxPLb .MlG5Jc gm-checkbox[disabled] ~ .VfPpkd-ga,
   .vhoiae.KkxPLb .MlG5Jc gm-radio[disabled] ~ .VfPpkd-ga,
   .vhoiae.KkxPLb .MlG5Jc .VfPpkd-Qa-Qu-db ~ .VfPpkd-ga,
   .vhoiae.KkxPLb .MlG5Jc .VfPpkd-Eg-Qu-db ~ .VfPpkd-ga {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.KkxPLb .KnDsIf:hover,
   .vhoiae.KkxPLb .KnDsIf:focus,
   .vhoiae.KkxPLb .al9hA {
-    box-shadow: 0 2px 6px #262424;
+    box-shadow: 0 2px 6px #242424;
   }
   .vhoiae.KkxPLb .kJzqSb {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.KkxPLb .L1pqQb {
-    color: #c8c093;
+    color: #bebebe;
   }
   .vhoiae.KkxPLb .au0LDe {
-    color: #a292a3;
+    color: #979797;
   }
   .vhoiae.KkxPLb .gb_Ea.gb_i {
-    border-color: #262424;
-    background-color: #262424;
+    border-color: #242424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .gb_Ea.gb_i:focus,
   .vhoiae.KkxPLb .gb_Ea.gb_i:hover {
-    border-color: #625e5a;
+    border-color: #5f5f5f;
   }
   .vhoiae.KkxPLb.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-bnBfGc {
-    background-color: #181616;
+    background-color: #161616;
   }
   .vhoiae.KkxPLb .a-b-uoC0bf.a-b-L .a-b-jl {
-    background-color: rgba(240, 240, 1, 0.85);
+    background-color: rgba(223, 223, 223, 0.85);
   }
   .vhoiae.KkxPLb.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-Wrql6b.ndfHFb-c4YZDc-Wrql6b-Hyc8Sd,
   .vhoiae.KkxPLb .a-b-uoC0bf.a-b-L .a-b-K.a-b-K-Hyc8Sd {
-    background-color: rgba(240, 240, 1, 0.85);
+    background-color: rgba(223, 223, 223, 0.85);
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-DARUcf-NnAfwf-i5oIFb,
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-nJjxad-nK2kYb-i5oIFb,
   .vhoiae.KkxPLb .a-b-vo .a-b-La-yc-L,
   .vhoiae.KkxPLb .a-b-vo .a-b-Kb-ac-L {
-    background-color: rgba(240, 240, 1, 0.85);
-    color: #c5c9c5 !important;
+    background-color: rgba(223, 223, 223, 0.85);
+    color: #c8c8c8 !important;
     /* File preview (separate tab) page input */
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-DARUcf-NnAfwf-i5oIFb .ndfHFb-c4YZDc-DARUcf-NGme3c-YPqjbf,
@@ -324,15 +324,15 @@
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-nJjxad-nK2kYb-i5oIFb .a-b-La-su-vb,
   .vhoiae.KkxPLb .a-b-vo .a-b-La-yc-L .a-b-La-su-vb,
   .vhoiae.KkxPLb .a-b-vo .a-b-Kb-ac-L .a-b-La-su-vb {
-    background-color: rgba(240, 240, 1, 0.5);
-    color: #c5c9c5;
+    background-color: rgba(223, 223, 223, 0.5);
+    color: #c8c8c8;
   }
   .vhoiae.KkxPLb.ndfHFb-c4YZDc-uoC0bf .zAYgkb-uoC0bf .tk3N6e-LgbsSe,
   .vhoiae.KkxPLb.ndfHFb-c4YZDc-uoC0bf .zAYgkb-mAKE4e-LQLjdd-xl07Ob-LgbsSe.VIpgJd-Kb3HCc-xl07Ob-LgbsSe,
   .vhoiae.KkxPLb .a-b-uoC0bf .ae-uoC0bf .g-d,
   .vhoiae.KkxPLb .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d {
-    background-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8;
+    color: #161616;
     /* File preview (separate tab) share icon */
     /* File preview (separate tab) share triangle */
   }
@@ -354,11 +354,11 @@
   .vhoiae.KkxPLb.ndfHFb-c4YZDc-uoC0bf .zAYgkb-mAKE4e-LQLjdd-xl07Ob-LgbsSe.VIpgJd-Kb3HCc-xl07Ob-LgbsSe .h-R-w-d-Re,
   .vhoiae.KkxPLb .a-b-uoC0bf .ae-uoC0bf .g-d .h-R-w-d-Re,
   .vhoiae.KkxPLb .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d .h-R-w-d-Re {
-    border-color: #181616 transparent !important;
+    border-color: #161616 transparent !important;
   }
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w {
-    background-color: #181616;
+    background-color: #161616;
     /* File preview (in Drive) share Quick options current share level container */
     /* File preview (separate tab) share Quick options divider */
     /* File preview (separate tab) share Quick options row hover */
@@ -366,7 +366,7 @@
   }
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ *,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .h-v-x,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .h-v-x {
@@ -376,13 +376,13 @@
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .zAYgkb-NhlrFc-gqMrKb,
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .ae-NhlrFc-Yo,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .ae-NhlrFc-Yo {
-    border-color: #262424;
+    border-color: #242424;
   }
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .VIpgJd-j7LFlb-sn54Q,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .VIpgJd-j7LFlb-sn54Q,
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .h-v-pc,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .h-v-pc {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .IyROMc-euCgFf-LJSvSb,
   .vhoiae.KkxPLb .h-w.ae-NhlrFc-w .IyROMc-euCgFf-LJSvSb,
@@ -404,16 +404,16 @@
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-Wrql6b-V1ur5d,
   .vhoiae.KkxPLb .a-b-cg-Zf {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-j7LFlb:hover,
   .vhoiae.KkxPLb .a-b-v:hover {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-EglORb-haAclf,
   .vhoiae.KkxPLb .a-b-Tb-j {
-    background-color: #262424;
-    color: #c5c9c5;
+    background-color: #242424;
+    color: #c8c8c8;
     /* File preview (separate tab) No preview available Download */
     /* File preview (separate tab) No preview available Download icon */
   }
@@ -421,8 +421,8 @@
   .vhoiae.KkxPLb .a-b-Tb-j .ndfHFb-c4YZDc-bN97Pc-nupQLb-LgbsSe,
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-EglORb-haAclf .a-b-x-rb-d,
   .vhoiae.KkxPLb .a-b-Tb-j .a-b-x-rb-d {
-    background-color: #282727;
-    color: #c5c9c5;
+    background-color: #272727;
+    color: #c8c8c8;
     text-shadow: none;
     border-color: transparent;
   }
@@ -430,7 +430,7 @@
   .vhoiae.KkxPLb .a-b-Tb-j .ndfHFb-c4YZDc-bN97Pc-nupQLb-LgbsSe:hover,
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-EglORb-haAclf .a-b-x-rb-d:hover,
   .vhoiae.KkxPLb .a-b-Tb-j .a-b-x-rb-d:hover {
-    background-color: #393836;
+    background-color: #383838;
     background-image: none;
   }
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-EglORb-haAclf .ndfHFb-c4YZDc-bN97Pc-nupQLb-LgbsSe-Bz112c,
@@ -443,61 +443,61 @@
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-fmcmS-bN97Pc,
   .vhoiae.KkxPLb .a-b-r-x pre,
   .vhoiae.KkxPLb .ndfHFb-c4YZDc-fmcmS-bN97Pc pre {
-    background-color: #262424 !important;
-    color: #c5c9c5 !important;
+    background-color: #242424 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
     /* File preview (in Drive) comment on image person */
     /* File preview (in Drive) comments */
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-Vq7Udc {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
     /* Comment text */
     /* Comment date */
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-Vq7Udc [data-name] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-Sg.Yk-eKrold-Sg {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-bi {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd,
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"] {
-    background-color: #282727;
-    border-color: #262424;
+    background-color: #272727;
+    border-color: #242424;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"]::before {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"] {
-    background-color: #282727 !important;
+    background-color: #272727 !important;
     /* needed to override border-color */
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][role="button"] {
-    border-color: #262424 !important;
+    border-color: #242424 !important;
   }
   .vhoiae.KkxPLb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][aria-disabled="true"] {
-    background-color: #282727 !important;
-    color: #625e5a !important;
+    background-color: #272727 !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.KkxPLb .SbpzSe .VfPpkd-StrnGf-rymPhb-f7MjDc {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.KkxPLb .lfDNBb:hover,
   .vhoiae.KkxPLb .lfDNBb:focus-within,
   .vhoiae.KkxPLb .ZelW3e:hover .FYhd9e,
   .vhoiae.KkxPLb .ZelW3e:focus-within .FYhd9e {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .lb-k-x {
     color-scheme: unset;
@@ -509,7 +509,7 @@
   .vhoiae.KkxPLb [role="tooltip"],
   .vhoiae.KkxPLb .Kk7lMc-Ca,
   .vhoiae.KkxPLb .gb_2e {
-    background-color: #393836;
+    background-color: #383838;
     border-color: transparent;
     /* File preview (separate tab) tooltip arrow */
   }
@@ -519,7 +519,7 @@
   .vhoiae.KkxPLb [role="tooltip"],
   .vhoiae.KkxPLb .Kk7lMc-Ca,
   .vhoiae.KkxPLb .gb_2e {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.KkxPLb [role="tooltip"] .tk3N6e-suEOdc-jQ8oHc,
   .vhoiae.KkxPLb .Kk7lMc-Ca .tk3N6e-suEOdc-jQ8oHc,
@@ -527,13 +527,13 @@
   .vhoiae.KkxPLb [role="tooltip"] .tk3N6e-suEOdc-ez0xG,
   .vhoiae.KkxPLb .Kk7lMc-Ca .tk3N6e-suEOdc-ez0xG,
   .vhoiae.KkxPLb .gb_2e .tk3N6e-suEOdc-ez0xG {
-    border-color: #393836 transparent !important;
+    border-color: #383838 transparent !important;
   }
   .vhoiae.KkxPLb .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.KkxPLb .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j path:nth-child(1) {
-    stroke: #c5c9c5;
+    stroke: #c8c8c8;
   }
   .vhoiae.KkxPLb .Yb-Il-d#qJTzr .Yb-Il-d-c-j {
     filter: brightness(0) invert(31%) sepia(10%) saturate(1268%) hue-rotate(196deg) brightness(90%) contrast(86%);
@@ -545,223 +545,223 @@
     content: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2087.3%2078%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22m6.6%2066.85%203.85%206.65c.8%201.4%201.95%202.5%203.3%203.3L27.5%2053H0c0%201.55.4%203.1%201.2%204.5z%22%20fill%3D%22%23999999%22/%3E%3Cpath%20d%3D%22M43.65%2025%2029.9%201.2c-1.35.8-2.5%201.9-3.3%203.3l-25.4%2044A9.06%209.06%200%200%200%200%2053h27.5z%22%20fill%3D%22%23b3b3b3%22/%3E%3Cpath%20d%3D%22M73.55%2076.8c1.35-.8%202.5-1.9%203.3-3.3l1.6-2.75L86.1%2057.5c.8-1.4%201.2-2.95%201.2-4.5H59.798l5.852%2011.5z%22%20fill%3D%22%238c8c8c%22/%3E%3Cpath%20d%3D%22M43.65%2025%2057.4%201.2C56.05.4%2054.5%200%2052.9%200H34.4c-1.6%200-3.15.45-4.5%201.2z%22%20fill%3D%22%238c8c8c%22/%3E%3Cpath%20d%3D%22M59.8%2053H27.5L13.75%2076.8c1.35.8%202.9%201.2%204.5%201.2h50.8c1.6%200%203.15-.45%204.5-1.2z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cpath%20d%3D%22m73.4%2026.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3L43.65%2025%2059.8%2053h27.45c0-1.55-.4-3.1-1.2-4.5z%22%20fill%3D%22%23999999%22/%3E%3C/svg%3E");
   }
   .vhoiae.KkxPLb .z-Ea-Fj-c svg path {
-    fill: #c8c093;
+    fill: #bebebe;
   }
   .vhoiae.LgGVmb,
   .vhoiae .yYWAMb.bvmRsc,
   .vhoiae .dif24c.bvmRsc {
-    --dt-on-background: #c5c9c5;
-    --dt-on-background-secondary: #625e5a;
-    --dt-background: #181616;
-    --dt-on-surface: #c5c9c5;
-    --dt-inverse-surface: #c5c9c5;
-    --dt-on-surface-secondary: #625e5a;
-    --dt-on-surface-variant: #c5c9c5;
-    --dt-surface-variant: #262424;
-    --dt-inverse-on-surface: #262424;
-    --dt-surface: #181616;
-    --dt-surface-tint: #c5c9c5;
-    --dt-shadow-elevation-1: 0px 3px 1px -2px rgba(240, 240, 1, 0.2), 0px 2px 2px 0px rgba(240, 240, 1, 0.14), 0px 1px 5px 0px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-2: 0px 2px 4px -1px rgba(240, 240, 1, 0.2), 0px 4px 5px 0px rgba(240, 240, 1, 0.14), 0px 1px 10px 0px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-3: 0px 5px 5px -3px rgba(240, 240, 1, 0.2), 0px 8px 10px 1px rgba(240, 240, 1, 0.14), 0px 3px 14px 2px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-4: 0px 5px 5px -3px rgba(240, 240, 1, 0.2), 0px 8px 10px 1px rgba(240, 240, 1, 0.14), 0px 3px 14px 2px rgba(240, 240, 1, 0.12);
-    --dt-shadow-elevation-5: 0px 8px 10px -6px rgba(240, 240, 1, 0.2), 0px 16px 24px 2px rgba(240, 240, 1, 0.14), 0px 6px 30px 5px rgba(240, 240, 1, 0.12);
-    --dt-surface-container-lowest: #181616;
-    --dt-surface-container-low: #181616;
-    --dt-surface-container: #262424;
-    --dt-surface-container-high: #282727;
-    --dt-surface-container-highest: #393836;
-    --dt-surface-dim: #181616;
-    --dt-surface-bright: #181616;
-    --dt-on-primary-container: #c5c9c5;
-    --dt-primary-container-icon: #c5c9c5;
-    --dt-primary-container-link: #c5c9c5;
-    --dt-primary: #c5c9c5;
-    --dt-primary-action: #c5c9c5;
-    --dt-primary-action-stateful: #c5c9c5;
-    --dt-primary-outline: #c5c9c5;
-    --dt-primary-action-state-layer: #c5c9c5;
-    --dt-primary-container: #262424;
-    --dt-on-primary: #181616;
-    --dt-primary-icon: #181616;
-    --dt-primary-link: #181616;
-    --dt-on-secondary-container: #c5c9c5;
-    --dt-secondary-container-icon: #c5c9c5;
-    --dt-secondary-container-link: #c5c9c5;
-    --dt-secondary: #c5c9c5;
-    --dt-secondary-action: #c5c9c5;
-    --dt-secondary-action-stateful: #c5c9c5;
-    --dt-secondary-outline: #c5c9c5;
-    --dt-secondary-action-state-layer: #c5c9c5;
-    --dt-secondary-container: #262424;
-    --dt-on-secondary: #181616;
-    --dt-secondary-icon: #181616;
-    --dt-secondary-link: #181616;
-    --dt-on-tertiary-container: #c5c9c5;
-    --dt-tertiary-container-icon: #c5c9c5;
-    --dt-tertiary-container-link: #c5c9c5;
-    --dt-tertiary: #c5c9c5;
-    --dt-tertiary-action: #c5c9c5;
-    --dt-tertiary-action-stateful: #c5c9c5;
-    --dt-tertiary-outline: #c5c9c5;
-    --dt-tertiary-action-state-layer: #c5c9c5;
-    --dt-tertiary-container: #262424;
-    --dt-on-tertiary: #181616;
-    --dt-tertiary-icon: #181616;
-    --dt-tertiary-link: #181616;
-    --dt-on-neutral-container: #c5c9c5;
-    --dt-neutral-container-icon: #c5c9c5;
-    --dt-neutral-container-link: #c5c9c5;
-    --dt-neutral: #262424;
-    --dt-neutral-action: #c5c9c5;
-    --dt-neutral-action-stateful: #c5c9c5;
-    --dt-neutral-outline: #262424;
-    --dt-neutral-action-state-layer: #262424;
-    --dt-neutral-container: #262424;
-    --dt-on-neutral: #c5c9c5;
-    --dt-neutral-icon: #262424;
-    --dt-neutral-link: #262424;
-    --dt-on-warning-container: #c8c093;
-    --dt-warning-container-icon: #c8c093;
-    --dt-warning-container-link: #c8c093;
-    --dt-warning: #c8c093;
-    --dt-warning-action: #c8c093;
-    --dt-warning-action-stateful: #c8c093;
-    --dt-warning-outline: #c8c093;
-    --dt-warning-action-state-layer: #c8c093;
-    --dt-warning-container: #262424;
-    --dt-on-warning: #181616;
-    --dt-warning-icon: #c8c093;
-    --dt-warning-link: #c8c093;
-    --dt-on-error-container: #a292a3;
-    --dt-error-container-icon: #a292a3;
-    --dt-error-container-link: #a292a3;
-    --dt-error: #a292a3;
-    --dt-error-action: #a292a3;
-    --dt-error-action-stateful: #a292a3;
-    --dt-error-outline: #a292a3;
-    --dt-error-action-state-layer: #282727;
-    --dt-error-container: #282727;
-    --dt-on-error: #181616;
-    --dt-error-icon: #181616;
-    --dt-error-link: #181616;
-    --dt-mime-type-blue: #c5c9c5;
-    --dt-mime-type-dark-blue: #c5c9c5;
-    --dt-mime-type-green: #c8c093;
-    --dt-mime-type-grey: #262424;
-    --dt-mime-type-purple: #c5c9c5;
-    --dt-mime-type-deep-purple: #c5c9c5;
-    --dt-mime-type-red: #a292a3;
-    --dt-mime-type-yellow: #c8c093;
-    --dt-disabled: #262424;
-    --dt-on-disabled: #c5c9c5;
-    --dt-outline: #262424;
-    --dt-outline-variant: #393836;
-    --dt-light-info-banner-button: #c5c9c5;
-    --dt-light-neutral-banner-button: #c5c9c5;
-    --dt-light-success-banner-button: #c8c093;
-    --dt-light-warning-banner-button: #c8c093;
-    --dt-light-error-banner-button: #a292a3;
-    --gm3-sys-color-background: #181616;
-    --gm3-sys-color-background-rgb: 240, 240, 1;
-    --gm3-sys-color-error: #a292a3;
-    --gm3-sys-color-error-rgb: 161, 161, 161;
-    --gm3-sys-color-error-container: #393836;
-    --gm3-sys-color-error-container-rgb: 199, 199, 199;
-    --gm3-sys-color-inverse-on-surface: #262424;
-    --gm3-sys-color-inverse-on-surface-rgb: 173, 173, 173;
-    --gm3-sys-color-inverse-primary: red;
-    --gm3-sys-color-inverse-primary-rgb: 255, 0, 0;
-    --gm3-sys-color-inverse-surface: #c5c9c5;
-    --gm3-sys-color-inverse-surface-rgb: 240, 240, 4;
-    --gm3-sys-color-on-background: #c5c9c5;
-    --gm3-sys-color-on-background-rgb: 240, 240, 4;
-    --gm3-sys-color-on-error: #181616;
-    --gm3-sys-color-on-error-rgb: 240, 240, 1;
-    --gm3-sys-color-on-error-container: #a292a3;
-    --gm3-sys-color-on-error-container-rgb: 161, 161, 161;
-    --gm3-sys-color-on-primary: #181616;
-    --gm3-sys-color-on-primary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-primary-container: #c5c9c5;
-    --gm3-sys-color-on-primary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-primary-fixed: #181616;
+    --dt-on-background: #c8c8c8;
+    --dt-on-background-secondary: #5f5f5f;
+    --dt-background: #161616;
+    --dt-on-surface: #c8c8c8;
+    --dt-inverse-surface: #c8c8c8;
+    --dt-on-surface-secondary: #5f5f5f;
+    --dt-on-surface-variant: #c8c8c8;
+    --dt-surface-variant: #242424;
+    --dt-inverse-on-surface: #242424;
+    --dt-surface: #161616;
+    --dt-surface-tint: #c8c8c8;
+    --dt-shadow-elevation-1: 0px 3px 1px -2px rgba(223, 223, 223, 0.2), 0px 2px 2px 0px rgba(223, 223, 223, 0.14), 0px 1px 5px 0px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-2: 0px 2px 4px -1px rgba(223, 223, 223, 0.2), 0px 4px 5px 0px rgba(223, 223, 223, 0.14), 0px 1px 10px 0px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-3: 0px 5px 5px -3px rgba(223, 223, 223, 0.2), 0px 8px 10px 1px rgba(223, 223, 223, 0.14), 0px 3px 14px 2px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-4: 0px 5px 5px -3px rgba(223, 223, 223, 0.2), 0px 8px 10px 1px rgba(223, 223, 223, 0.14), 0px 3px 14px 2px rgba(223, 223, 223, 0.12);
+    --dt-shadow-elevation-5: 0px 8px 10px -6px rgba(223, 223, 223, 0.2), 0px 16px 24px 2px rgba(223, 223, 223, 0.14), 0px 6px 30px 5px rgba(223, 223, 223, 0.12);
+    --dt-surface-container-lowest: #161616;
+    --dt-surface-container-low: #161616;
+    --dt-surface-container: #242424;
+    --dt-surface-container-high: #272727;
+    --dt-surface-container-highest: #383838;
+    --dt-surface-dim: #161616;
+    --dt-surface-bright: #161616;
+    --dt-on-primary-container: #c8c8c8;
+    --dt-primary-container-icon: #c8c8c8;
+    --dt-primary-container-link: #c8c8c8;
+    --dt-primary: #c8c8c8;
+    --dt-primary-action: #c8c8c8;
+    --dt-primary-action-stateful: #c8c8c8;
+    --dt-primary-outline: #c8c8c8;
+    --dt-primary-action-state-layer: #c8c8c8;
+    --dt-primary-container: #242424;
+    --dt-on-primary: #161616;
+    --dt-primary-icon: #161616;
+    --dt-primary-link: #161616;
+    --dt-on-secondary-container: #c8c8c8;
+    --dt-secondary-container-icon: #c8c8c8;
+    --dt-secondary-container-link: #c8c8c8;
+    --dt-secondary: #c8c8c8;
+    --dt-secondary-action: #c8c8c8;
+    --dt-secondary-action-stateful: #c8c8c8;
+    --dt-secondary-outline: #c8c8c8;
+    --dt-secondary-action-state-layer: #c8c8c8;
+    --dt-secondary-container: #242424;
+    --dt-on-secondary: #161616;
+    --dt-secondary-icon: #161616;
+    --dt-secondary-link: #161616;
+    --dt-on-tertiary-container: #c8c8c8;
+    --dt-tertiary-container-icon: #c8c8c8;
+    --dt-tertiary-container-link: #c8c8c8;
+    --dt-tertiary: #c8c8c8;
+    --dt-tertiary-action: #c8c8c8;
+    --dt-tertiary-action-stateful: #c8c8c8;
+    --dt-tertiary-outline: #c8c8c8;
+    --dt-tertiary-action-state-layer: #c8c8c8;
+    --dt-tertiary-container: #242424;
+    --dt-on-tertiary: #161616;
+    --dt-tertiary-icon: #161616;
+    --dt-tertiary-link: #161616;
+    --dt-on-neutral-container: #c8c8c8;
+    --dt-neutral-container-icon: #c8c8c8;
+    --dt-neutral-container-link: #c8c8c8;
+    --dt-neutral: #242424;
+    --dt-neutral-action: #c8c8c8;
+    --dt-neutral-action-stateful: #c8c8c8;
+    --dt-neutral-outline: #242424;
+    --dt-neutral-action-state-layer: #242424;
+    --dt-neutral-container: #242424;
+    --dt-on-neutral: #c8c8c8;
+    --dt-neutral-icon: #242424;
+    --dt-neutral-link: #242424;
+    --dt-on-warning-container: #bebebe;
+    --dt-warning-container-icon: #bebebe;
+    --dt-warning-container-link: #bebebe;
+    --dt-warning: #bebebe;
+    --dt-warning-action: #bebebe;
+    --dt-warning-action-stateful: #bebebe;
+    --dt-warning-outline: #bebebe;
+    --dt-warning-action-state-layer: #bebebe;
+    --dt-warning-container: #242424;
+    --dt-on-warning: #161616;
+    --dt-warning-icon: #bebebe;
+    --dt-warning-link: #bebebe;
+    --dt-on-error-container: #979797;
+    --dt-error-container-icon: #979797;
+    --dt-error-container-link: #979797;
+    --dt-error: #979797;
+    --dt-error-action: #979797;
+    --dt-error-action-stateful: #979797;
+    --dt-error-outline: #979797;
+    --dt-error-action-state-layer: #272727;
+    --dt-error-container: #272727;
+    --dt-on-error: #161616;
+    --dt-error-icon: #161616;
+    --dt-error-link: #161616;
+    --dt-mime-type-blue: #c8c8c8;
+    --dt-mime-type-dark-blue: #c8c8c8;
+    --dt-mime-type-green: #bebebe;
+    --dt-mime-type-grey: #242424;
+    --dt-mime-type-purple: #c8c8c8;
+    --dt-mime-type-deep-purple: #c8c8c8;
+    --dt-mime-type-red: #979797;
+    --dt-mime-type-yellow: #bebebe;
+    --dt-disabled: #242424;
+    --dt-on-disabled: #c8c8c8;
+    --dt-outline: #242424;
+    --dt-outline-variant: #383838;
+    --dt-light-info-banner-button: #c8c8c8;
+    --dt-light-neutral-banner-button: #c8c8c8;
+    --dt-light-success-banner-button: #bebebe;
+    --dt-light-warning-banner-button: #bebebe;
+    --dt-light-error-banner-button: #979797;
+    --gm3-sys-color-background: #161616;
+    --gm3-sys-color-background-rgb: 223,223,223;
+    --gm3-sys-color-error: #979797;
+    --gm3-sys-color-error-rgb: 161,161,161;
+    --gm3-sys-color-error-container: #383838;
+    --gm3-sys-color-error-container-rgb: 199,199,199;
+    --gm3-sys-color-inverse-on-surface: #242424;
+    --gm3-sys-color-inverse-on-surface-rgb: 173,173,173;
+    --gm3-sys-color-inverse-primary: #808080;
+    --gm3-sys-color-inverse-primary-rgb: 54,54,54;
+    --gm3-sys-color-inverse-surface: #c8c8c8;
+    --gm3-sys-color-inverse-surface-rgb: 223,223,223;
+    --gm3-sys-color-on-background: #c8c8c8;
+    --gm3-sys-color-on-background-rgb: 223,223,223;
+    --gm3-sys-color-on-error: #161616;
+    --gm3-sys-color-on-error-rgb: 223,223,223;
+    --gm3-sys-color-on-error-container: #979797;
+    --gm3-sys-color-on-error-container-rgb: 161,161,161;
+    --gm3-sys-color-on-primary: #161616;
+    --gm3-sys-color-on-primary-rgb: 223,223,223;
+    --gm3-sys-color-on-primary-container: #c8c8c8;
+    --gm3-sys-color-on-primary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-primary-fixed: #161616;
     --gm3-sys-color-on-primary-fixed-rgb: [object Object];
-    --gm3-sys-color-on-primary-fixed-variant: #181616;
+    --gm3-sys-color-on-primary-fixed-variant: #161616;
     --gm3-sys-color-on-primary-fixed-variant-rgb: [object Object];
-    --gm3-sys-color-on-secondary: #181616;
-    --gm3-sys-color-on-secondary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-secondary-container: #c5c9c5;
-    --gm3-sys-color-on-secondary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-secondary-fixed: #181616;
-    --gm3-sys-color-on-secondary-fixed-rgb: 240, 240, 1;
-    --gm3-sys-color-on-secondary-fixed-variant: #181616;
-    --gm3-sys-color-on-secondary-fixed-variant-rgb: 240, 240, 1;
-    --gm3-sys-color-on-surface: #c5c9c5;
-    --gm3-sys-color-on-surface-rgb: 240, 240, 4;
-    --gm3-sys-color-on-surface-variant: #c5c9c5;
-    --gm3-sys-color-on-surface-variant-rgb: 240, 240, 4;
-    --gm3-sys-color-on-tertiary: #181616;
-    --gm3-sys-color-on-tertiary-rgb: 240, 240, 1;
-    --gm3-sys-color-on-tertiary-container: #c5c9c5;
-    --gm3-sys-color-on-tertiary-container-rgb: 240, 240, 4;
-    --gm3-sys-color-on-tertiary-fixed: #181616;
-    --gm3-sys-color-on-tertiary-fixed-rgb: 240, 240, 1;
-    --gm3-sys-color-on-tertiary-fixed-variant: #181616;
-    --gm3-sys-color-on-tertiary-fixed-variant-rgb: 240, 240, 1;
-    --gm3-sys-color-outline: #262424;
-    --gm3-sys-color-outline-rgb: 240, 240, 9;
-    --gm3-sys-color-outline-variant: #393836;
-    --gm3-sys-color-outline-variant-rgb: 199, 199, 199;
-    --gm3-sys-color-primary: #c5c9c5;
-    --gm3-sys-color-primary-rgb: 240, 240, 27;
-    --gm3-sys-color-primary-container: #262424;
-    --gm3-sys-color-primary-container-rgb: 173, 173, 173;
-    --gm3-sys-color-primary-fixed: #c5c9c5;
-    --gm3-sys-color-primary-fixed-rgb: 240, 240, 27;
-    --gm3-sys-color-primary-fixed-dim: #c5c9c5;
-    --gm3-sys-color-primary-fixed-dim-rgb: 240, 240, 27;
-    --gm3-sys-color-secondary: #c5c9c5;
+    --gm3-sys-color-on-secondary: #161616;
+    --gm3-sys-color-on-secondary-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-container: #c8c8c8;
+    --gm3-sys-color-on-secondary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-fixed: #161616;
+    --gm3-sys-color-on-secondary-fixed-rgb: 223,223,223;
+    --gm3-sys-color-on-secondary-fixed-variant: #161616;
+    --gm3-sys-color-on-secondary-fixed-variant-rgb: 223,223,223;
+    --gm3-sys-color-on-surface: #c8c8c8;
+    --gm3-sys-color-on-surface-rgb: 223,223,223;
+    --gm3-sys-color-on-surface-variant: #c8c8c8;
+    --gm3-sys-color-on-surface-variant-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary: #161616;
+    --gm3-sys-color-on-tertiary-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-container: #c8c8c8;
+    --gm3-sys-color-on-tertiary-container-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-fixed: #161616;
+    --gm3-sys-color-on-tertiary-fixed-rgb: 223,223,223;
+    --gm3-sys-color-on-tertiary-fixed-variant: #161616;
+    --gm3-sys-color-on-tertiary-fixed-variant-rgb: 223,223,223;
+    --gm3-sys-color-outline: #242424;
+    --gm3-sys-color-outline-rgb: 223,223,223;
+    --gm3-sys-color-outline-variant: #383838;
+    --gm3-sys-color-outline-variant-rgb: 199,199,199;
+    --gm3-sys-color-primary: #c8c8c8;
+    --gm3-sys-color-primary-rgb: 225,225,225;
+    --gm3-sys-color-primary-container: #242424;
+    --gm3-sys-color-primary-container-rgb: 173,173,173;
+    --gm3-sys-color-primary-fixed: #c8c8c8;
+    --gm3-sys-color-primary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-primary-fixed-dim: #c8c8c8;
+    --gm3-sys-color-primary-fixed-dim-rgb: 225,225,225;
+    --gm3-sys-color-secondary: #c8c8c8;
     --gm3-sys-color-secondary-rgb: [object Object];
-    --gm3-sys-color-secondary-container: #262424;
-    --gm3-sys-color-secondary-container-rgb: 173, 173, 173;
-    --gm3-sys-color-secondary-fixed: #c2e7ff;
-    --gm3-sys-color-secondary-fixed-rgb: 194, 231, 255;
-    --gm3-sys-color-secondary-fixed-dim: #7fcfff;
-    --gm3-sys-color-secondary-fixed-dim-rgb: 127, 207, 255;
-    --gm3-sys-color-surface: #181616;
-    --gm3-sys-color-surface-rgb: 240, 240, 1;
-    --gm3-sys-color-surface-bright: #181616;
-    --gm3-sys-color-surface-bright-rgb: 240, 240, 1;
-    --gm3-sys-color-surface-container: #262424;
-    --gm3-sys-color-surface-container-rgb: 173, 173, 173;
-    --gm3-sys-color-surface-container-high: #282727;
-    --gm3-sys-color-surface-container-high-rgb: 140, 140, 140;
-    --gm3-sys-color-surface-container-highest: #393836;
-    --gm3-sys-color-surface-container-highest-rgb: 199, 199, 199;
-    --gm3-sys-color-surface-container-low: #181616;
-    --gm3-sys-color-surface-container-low-rgb: 240, 240, 2;
-    --gm3-sys-color-surface-container-lowest: #181616;
-    --gm3-sys-color-surface-container-lowest-rgb: 240, 240, 3;
-    --gm3-sys-color-surface-dim: #181616;
-    --gm3-sys-color-surface-dim-rgb: 240, 240, 3;
-    --gm3-sys-color-surface-tint: #c5c9c5;
-    --gm3-sys-color-surface-tint-rgb: 240, 240, 27;
-    --gm3-sys-color-surface-variant: #262424;
-    --gm3-sys-color-surface-variant-rgb: 173, 173, 173;
-    --gm3-sys-color-tertiary: #c5c9c5;
-    --gm3-sys-color-tertiary-rgb: 240, 240, 27;
-    --gm3-sys-color-tertiary-container: #262424;
+    --gm3-sys-color-secondary-container: #242424;
+    --gm3-sys-color-secondary-container-rgb: 173,173,173;
+    --gm3-sys-color-secondary-fixed: #e1e1e1;
+    --gm3-sys-color-secondary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-secondary-fixed-dim: #c1c1c1;
+    --gm3-sys-color-secondary-fixed-dim-rgb: 193,193,193;
+    --gm3-sys-color-surface: #161616;
+    --gm3-sys-color-surface-rgb: 223,223,223;
+    --gm3-sys-color-surface-bright: #161616;
+    --gm3-sys-color-surface-bright-rgb: 223,223,223;
+    --gm3-sys-color-surface-container: #242424;
+    --gm3-sys-color-surface-container-rgb: 173,173,173;
+    --gm3-sys-color-surface-container-high: #272727;
+    --gm3-sys-color-surface-container-high-rgb: 140,140,140;
+    --gm3-sys-color-surface-container-highest: #383838;
+    --gm3-sys-color-surface-container-highest-rgb: 199,199,199;
+    --gm3-sys-color-surface-container-low: #161616;
+    --gm3-sys-color-surface-container-low-rgb: 223,223,223;
+    --gm3-sys-color-surface-container-lowest: #161616;
+    --gm3-sys-color-surface-container-lowest-rgb: 223,223,223;
+    --gm3-sys-color-surface-dim: #161616;
+    --gm3-sys-color-surface-dim-rgb: 223,223,223;
+    --gm3-sys-color-surface-tint: #c8c8c8;
+    --gm3-sys-color-surface-tint-rgb: 225,225,225;
+    --gm3-sys-color-surface-variant: #242424;
+    --gm3-sys-color-surface-variant-rgb: 173,173,173;
+    --gm3-sys-color-tertiary: #c8c8c8;
+    --gm3-sys-color-tertiary-rgb: 225,225,225;
+    --gm3-sys-color-tertiary-container: #242424;
     --gm3-sys-color-tertiary-container-rgb: [object Object];
-    --gm3-sys-color-tertiary-fixed: #c5c9c5;
-    --gm3-sys-color-tertiary-fixed-rgb: 240, 240, 27;
-    --gm3-sys-color-tertiary-fixed-dim: #c5c9c5;
-    --gm3-sys-color-tertiary-fixed-dim-rgb: 240, 240, 27;
-    --dt-scrim: rgba(240, 240, 1, 0.5);
-    --dt-scrim-2x: rgba(240, 240, 1, 0.5);
-    --gm3-sys-color-scrim: #181616;
-    --gm3-sys-color-scrim-rgb: 240, 240, 1;
-    --gm3-sys-color-shadow: #181616;
-    --gm3-sys-color-shadow-rgb: 240, 240, 1;
+    --gm3-sys-color-tertiary-fixed: #c8c8c8;
+    --gm3-sys-color-tertiary-fixed-rgb: 225,225,225;
+    --gm3-sys-color-tertiary-fixed-dim: #c8c8c8;
+    --gm3-sys-color-tertiary-fixed-dim-rgb: 225,225,225;
+    --dt-scrim: rgba(223, 223, 223, 0.5);
+    --dt-scrim-2x: rgba(223, 223, 223, 0.5);
+    --gm3-sys-color-scrim: #161616;
+    --gm3-sys-color-scrim-rgb: 223,223,223;
+    --gm3-sys-color-shadow: #161616;
+    --gm3-sys-color-shadow-rgb: 223,223,223;
     /* Settings menu title & back button */
     /* Settings menu Storage total used icon */
     /* Drive sync checkbox disabled */
@@ -794,7 +794,7 @@
   .vhoiae.LgGVmb ::selection,
   .vhoiae .yYWAMb.bvmRsc ::selection,
   .vhoiae .dif24c.bvmRsc ::selection {
-    background-color: rgba(240, 240, 27, 0.3);
+    background-color: rgba(225, 225, 225, 0.3);
   }
   .vhoiae.LgGVmb input::placeholder,
   .vhoiae .yYWAMb.bvmRsc input::placeholder,
@@ -802,7 +802,7 @@
   .vhoiae.LgGVmb textarea::placeholder,
   .vhoiae .yYWAMb.bvmRsc textarea::placeholder,
   .vhoiae .dif24c.bvmRsc textarea::placeholder {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.LgGVmb .gb_Pc svg,
   .vhoiae .yYWAMb.bvmRsc .gb_Pc svg,
@@ -822,12 +822,12 @@
   .vhoiae.LgGVmb .gb_Uc.gb_Zc .gb_od,
   .vhoiae .yYWAMb.bvmRsc .gb_Uc.gb_Zc .gb_od,
   .vhoiae .dif24c.bvmRsc .gb_Uc.gb_Zc .gb_od {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .VBJTHe svg path,
   .vhoiae .yYWAMb.bvmRsc .VBJTHe svg path,
   .vhoiae .dif24c.bvmRsc .VBJTHe svg path {
-    fill: #c5c9c5;
+    fill: #c8c8c8;
   }
   .vhoiae.LgGVmb .MlG5Jc gm-checkbox[disabled] ~ .VfPpkd-ga,
   .vhoiae .yYWAMb.bvmRsc .MlG5Jc gm-checkbox[disabled] ~ .VfPpkd-ga,
@@ -841,7 +841,7 @@
   .vhoiae.LgGVmb .MlG5Jc .VfPpkd-Eg-Qu-db ~ .VfPpkd-ga,
   .vhoiae .yYWAMb.bvmRsc .MlG5Jc .VfPpkd-Eg-Qu-db ~ .VfPpkd-ga,
   .vhoiae .dif24c.bvmRsc .MlG5Jc .VfPpkd-Eg-Qu-db ~ .VfPpkd-ga {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.LgGVmb .KnDsIf:hover,
   .vhoiae .yYWAMb.bvmRsc .KnDsIf:hover,
@@ -852,28 +852,28 @@
   .vhoiae.LgGVmb .al9hA,
   .vhoiae .yYWAMb.bvmRsc .al9hA,
   .vhoiae .dif24c.bvmRsc .al9hA {
-    box-shadow: 0 2px 6px #262424;
+    box-shadow: 0 2px 6px #242424;
   }
   .vhoiae.LgGVmb .kJzqSb,
   .vhoiae .yYWAMb.bvmRsc .kJzqSb,
   .vhoiae .dif24c.bvmRsc .kJzqSb {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.LgGVmb .L1pqQb,
   .vhoiae .yYWAMb.bvmRsc .L1pqQb,
   .vhoiae .dif24c.bvmRsc .L1pqQb {
-    color: #c8c093;
+    color: #bebebe;
   }
   .vhoiae.LgGVmb .au0LDe,
   .vhoiae .yYWAMb.bvmRsc .au0LDe,
   .vhoiae .dif24c.bvmRsc .au0LDe {
-    color: #a292a3;
+    color: #979797;
   }
   .vhoiae.LgGVmb .gb_Ea.gb_i,
   .vhoiae .yYWAMb.bvmRsc .gb_Ea.gb_i,
   .vhoiae .dif24c.bvmRsc .gb_Ea.gb_i {
-    border-color: #262424;
-    background-color: #262424;
+    border-color: #242424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .gb_Ea.gb_i:focus,
   .vhoiae .yYWAMb.bvmRsc .gb_Ea.gb_i:focus,
@@ -881,17 +881,17 @@
   .vhoiae.LgGVmb .gb_Ea.gb_i:hover,
   .vhoiae .yYWAMb.bvmRsc .gb_Ea.gb_i:hover,
   .vhoiae .dif24c.bvmRsc .gb_Ea.gb_i:hover {
-    border-color: #625e5a;
+    border-color: #5f5f5f;
   }
   .vhoiae.LgGVmb.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-bnBfGc,
   .vhoiae .yYWAMb.bvmRsc.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-bnBfGc,
   .vhoiae .dif24c.bvmRsc.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-bnBfGc {
-    background-color: #181616;
+    background-color: #161616;
   }
   .vhoiae.LgGVmb .a-b-uoC0bf.a-b-L .a-b-jl,
   .vhoiae .yYWAMb.bvmRsc .a-b-uoC0bf.a-b-L .a-b-jl,
   .vhoiae .dif24c.bvmRsc .a-b-uoC0bf.a-b-L .a-b-jl {
-    background-color: rgba(240, 240, 1, 0.85);
+    background-color: rgba(223, 223, 223, 0.85);
   }
   .vhoiae.LgGVmb.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-Wrql6b.ndfHFb-c4YZDc-Wrql6b-Hyc8Sd,
   .vhoiae .yYWAMb.bvmRsc.ndfHFb-c4YZDc-uoC0bf.ndfHFb-c4YZDc-i5oIFb .ndfHFb-c4YZDc-Wrql6b.ndfHFb-c4YZDc-Wrql6b-Hyc8Sd,
@@ -899,7 +899,7 @@
   .vhoiae.LgGVmb .a-b-uoC0bf.a-b-L .a-b-K.a-b-K-Hyc8Sd,
   .vhoiae .yYWAMb.bvmRsc .a-b-uoC0bf.a-b-L .a-b-K.a-b-K-Hyc8Sd,
   .vhoiae .dif24c.bvmRsc .a-b-uoC0bf.a-b-L .a-b-K.a-b-K-Hyc8Sd {
-    background-color: rgba(240, 240, 1, 0.85);
+    background-color: rgba(223, 223, 223, 0.85);
   }
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-DARUcf-NnAfwf-i5oIFb,
   .vhoiae .yYWAMb.bvmRsc .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-DARUcf-NnAfwf-i5oIFb,
@@ -913,8 +913,8 @@
   .vhoiae.LgGVmb .a-b-vo .a-b-Kb-ac-L,
   .vhoiae .yYWAMb.bvmRsc .a-b-vo .a-b-Kb-ac-L,
   .vhoiae .dif24c.bvmRsc .a-b-vo .a-b-Kb-ac-L {
-    background-color: rgba(240, 240, 1, 0.85);
-    color: #c5c9c5 !important;
+    background-color: rgba(223, 223, 223, 0.85);
+    color: #c8c8c8 !important;
     /* File preview (separate tab) page input */
   }
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-q77wGc .ndfHFb-c4YZDc-DARUcf-NnAfwf-i5oIFb .ndfHFb-c4YZDc-DARUcf-NGme3c-YPqjbf,
@@ -941,8 +941,8 @@
   .vhoiae.LgGVmb .a-b-vo .a-b-Kb-ac-L .a-b-La-su-vb,
   .vhoiae .yYWAMb.bvmRsc .a-b-vo .a-b-Kb-ac-L .a-b-La-su-vb,
   .vhoiae .dif24c.bvmRsc .a-b-vo .a-b-Kb-ac-L .a-b-La-su-vb {
-    background-color: rgba(240, 240, 1, 0.5);
-    color: #c5c9c5;
+    background-color: rgba(223, 223, 223, 0.5);
+    color: #c8c8c8;
   }
   .vhoiae.LgGVmb.ndfHFb-c4YZDc-uoC0bf .zAYgkb-uoC0bf .tk3N6e-LgbsSe,
   .vhoiae .yYWAMb.bvmRsc.ndfHFb-c4YZDc-uoC0bf .zAYgkb-uoC0bf .tk3N6e-LgbsSe,
@@ -956,8 +956,8 @@
   .vhoiae.LgGVmb .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d,
   .vhoiae .yYWAMb.bvmRsc .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d,
   .vhoiae .dif24c.bvmRsc .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d {
-    background-color: #c5c9c5;
-    color: #181616;
+    background-color: #c8c8c8;
+    color: #161616;
     /* File preview (separate tab) share icon */
     /* File preview (separate tab) share triangle */
   }
@@ -1011,7 +1011,7 @@
   .vhoiae.LgGVmb .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d .h-R-w-d-Re,
   .vhoiae .yYWAMb.bvmRsc .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d .h-R-w-d-Re,
   .vhoiae .dif24c.bvmRsc .a-b-uoC0bf .ae-mAKE4e-Hc-w-d.h-R-w-d .h-R-w-d-Re {
-    border-color: #181616 transparent !important;
+    border-color: #161616 transparent !important;
   }
   .vhoiae.LgGVmb .zAYgkb-NhlrFc-xl07Ob-BvBYQ,
   .vhoiae .yYWAMb.bvmRsc .zAYgkb-NhlrFc-xl07Ob-BvBYQ,
@@ -1019,7 +1019,7 @@
   .vhoiae.LgGVmb .h-w.ae-NhlrFc-w,
   .vhoiae .yYWAMb.bvmRsc .h-w.ae-NhlrFc-w,
   .vhoiae .dif24c.bvmRsc .h-w.ae-NhlrFc-w {
-    background-color: #181616;
+    background-color: #161616;
     /* File preview (in Drive) share Quick options current share level container */
     /* File preview (separate tab) share Quick options divider */
     /* File preview (separate tab) share Quick options row hover */
@@ -1031,7 +1031,7 @@
   .vhoiae.LgGVmb .h-w.ae-NhlrFc-w *,
   .vhoiae .yYWAMb.bvmRsc .h-w.ae-NhlrFc-w *,
   .vhoiae .dif24c.bvmRsc .h-w.ae-NhlrFc-w * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .h-v-x,
   .vhoiae .yYWAMb.bvmRsc .zAYgkb-NhlrFc-xl07Ob-BvBYQ .h-v-x,
@@ -1053,7 +1053,7 @@
   .vhoiae.LgGVmb .h-w.ae-NhlrFc-w .ae-NhlrFc-Yo,
   .vhoiae .yYWAMb.bvmRsc .h-w.ae-NhlrFc-w .ae-NhlrFc-Yo,
   .vhoiae .dif24c.bvmRsc .h-w.ae-NhlrFc-w .ae-NhlrFc-Yo {
-    border-color: #262424;
+    border-color: #242424;
   }
   .vhoiae.LgGVmb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .VIpgJd-j7LFlb-sn54Q,
   .vhoiae .yYWAMb.bvmRsc .zAYgkb-NhlrFc-xl07Ob-BvBYQ .VIpgJd-j7LFlb-sn54Q,
@@ -1067,7 +1067,7 @@
   .vhoiae.LgGVmb .h-w.ae-NhlrFc-w .h-v-pc,
   .vhoiae .yYWAMb.bvmRsc .h-w.ae-NhlrFc-w .h-v-pc,
   .vhoiae .dif24c.bvmRsc .h-w.ae-NhlrFc-w .h-v-pc {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .zAYgkb-NhlrFc-xl07Ob-BvBYQ .IyROMc-euCgFf-LJSvSb,
   .vhoiae .yYWAMb.bvmRsc .zAYgkb-NhlrFc-xl07Ob-BvBYQ .IyROMc-euCgFf-LJSvSb,
@@ -1121,7 +1121,7 @@
   .vhoiae.LgGVmb .a-b-cg-Zf,
   .vhoiae .yYWAMb.bvmRsc .a-b-cg-Zf,
   .vhoiae .dif24c.bvmRsc .a-b-cg-Zf {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-j7LFlb:hover,
   .vhoiae .yYWAMb.bvmRsc .ndfHFb-c4YZDc-j7LFlb:hover,
@@ -1129,7 +1129,7 @@
   .vhoiae.LgGVmb .a-b-v:hover,
   .vhoiae .yYWAMb.bvmRsc .a-b-v:hover,
   .vhoiae .dif24c.bvmRsc .a-b-v:hover {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-EglORb-haAclf,
   .vhoiae .yYWAMb.bvmRsc .ndfHFb-c4YZDc-EglORb-haAclf,
@@ -1137,8 +1137,8 @@
   .vhoiae.LgGVmb .a-b-Tb-j,
   .vhoiae .yYWAMb.bvmRsc .a-b-Tb-j,
   .vhoiae .dif24c.bvmRsc .a-b-Tb-j {
-    background-color: #262424;
-    color: #c5c9c5;
+    background-color: #242424;
+    color: #c8c8c8;
     /* File preview (separate tab) No preview available Download */
     /* File preview (separate tab) No preview available Download icon */
   }
@@ -1154,8 +1154,8 @@
   .vhoiae.LgGVmb .a-b-Tb-j .a-b-x-rb-d,
   .vhoiae .yYWAMb.bvmRsc .a-b-Tb-j .a-b-x-rb-d,
   .vhoiae .dif24c.bvmRsc .a-b-Tb-j .a-b-x-rb-d {
-    background-color: #282727;
-    color: #c5c9c5;
+    background-color: #272727;
+    color: #c8c8c8;
     text-shadow: none;
     border-color: transparent;
   }
@@ -1171,7 +1171,7 @@
   .vhoiae.LgGVmb .a-b-Tb-j .a-b-x-rb-d:hover,
   .vhoiae .yYWAMb.bvmRsc .a-b-Tb-j .a-b-x-rb-d:hover,
   .vhoiae .dif24c.bvmRsc .a-b-Tb-j .a-b-x-rb-d:hover {
-    background-color: #393836;
+    background-color: #383838;
     background-image: none;
   }
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-EglORb-haAclf .ndfHFb-c4YZDc-bN97Pc-nupQLb-LgbsSe-Bz112c,
@@ -1200,42 +1200,42 @@
   .vhoiae.LgGVmb .ndfHFb-c4YZDc-fmcmS-bN97Pc pre,
   .vhoiae .yYWAMb.bvmRsc .ndfHFb-c4YZDc-fmcmS-bN97Pc pre,
   .vhoiae .dif24c.bvmRsc .ndfHFb-c4YZDc-fmcmS-bN97Pc pre {
-    background-color: #262424 !important;
-    color: #c5c9c5 !important;
+    background-color: #242424 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
     /* File preview (in Drive) comment on image person */
     /* File preview (in Drive) comments */
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-Vq7Udc,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-Vq7Udc,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-Vq7Udc {
-    background-color: #262424 !important;
+    background-color: #242424 !important;
     /* Comment text */
     /* Comment date */
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-Vq7Udc [data-name],
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-Vq7Udc [data-name],
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-Vq7Udc [data-name] {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-Sg.Yk-eKrold-Sg,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-Sg.Yk-eKrold-Sg,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-Sg.Yk-eKrold-Sg {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-bi,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-bi,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-Vq7Udc .Yk-eKrold-bi {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd,
@@ -1243,40 +1243,40 @@
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd *,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd *,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd * {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"],
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"],
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"] {
-    background-color: #282727;
-    border-color: #262424;
+    background-color: #272727;
+    border-color: #242424;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"]::before,
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"]::before,
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="textbox"]::before {
-    color: #625e5a !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"],
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"],
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"] {
-    background-color: #282727 !important;
+    background-color: #272727 !important;
     /* needed to override border-color */
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][role="button"],
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][role="button"],
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][role="button"] {
-    border-color: #262424 !important;
+    border-color: #242424 !important;
   }
   .vhoiae.LgGVmb .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][aria-disabled="true"],
   .vhoiae .yYWAMb.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][aria-disabled="true"],
   .vhoiae .dif24c.bvmRsc .Yk-efwuC .Yk-efwuC-vb-Gd [role="button"][aria-disabled="true"] {
-    background-color: #282727 !important;
-    color: #625e5a !important;
+    background-color: #272727 !important;
+    color: #5f5f5f !important;
   }
   .vhoiae.LgGVmb .SbpzSe .VfPpkd-StrnGf-rymPhb-f7MjDc,
   .vhoiae .yYWAMb.bvmRsc .SbpzSe .VfPpkd-StrnGf-rymPhb-f7MjDc,
   .vhoiae .dif24c.bvmRsc .SbpzSe .VfPpkd-StrnGf-rymPhb-f7MjDc {
-    color: #c5c9c5;
+    color: #c8c8c8;
   }
   .vhoiae.LgGVmb .lfDNBb:hover,
   .vhoiae .yYWAMb.bvmRsc .lfDNBb:hover,
@@ -1290,7 +1290,7 @@
   .vhoiae.LgGVmb .ZelW3e:focus-within .FYhd9e,
   .vhoiae .yYWAMb.bvmRsc .ZelW3e:focus-within .FYhd9e,
   .vhoiae .dif24c.bvmRsc .ZelW3e:focus-within .FYhd9e {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .lb-k-x,
   .vhoiae .yYWAMb.bvmRsc .lb-k-x,
@@ -1312,7 +1312,7 @@
   .vhoiae.LgGVmb .gb_2e,
   .vhoiae .yYWAMb.bvmRsc .gb_2e,
   .vhoiae .dif24c.bvmRsc .gb_2e {
-    background-color: #393836;
+    background-color: #383838;
     border-color: transparent;
     /* File preview (separate tab) tooltip arrow */
   }
@@ -1334,7 +1334,7 @@
   .vhoiae.LgGVmb .gb_2e,
   .vhoiae .yYWAMb.bvmRsc .gb_2e,
   .vhoiae .dif24c.bvmRsc .gb_2e {
-    color: #c5c9c5 !important;
+    color: #c8c8c8 !important;
   }
   .vhoiae.LgGVmb [role="tooltip"] .tk3N6e-suEOdc-jQ8oHc,
   .vhoiae .yYWAMb.bvmRsc [role="tooltip"] .tk3N6e-suEOdc-jQ8oHc,
@@ -1354,17 +1354,17 @@
   .vhoiae.LgGVmb .gb_2e .tk3N6e-suEOdc-ez0xG,
   .vhoiae .yYWAMb.bvmRsc .gb_2e .tk3N6e-suEOdc-ez0xG,
   .vhoiae .dif24c.bvmRsc .gb_2e .tk3N6e-suEOdc-ez0xG {
-    border-color: #393836 transparent !important;
+    border-color: #383838 transparent !important;
   }
   .vhoiae.LgGVmb .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j,
   .vhoiae .yYWAMb.bvmRsc .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j,
   .vhoiae .dif24c.bvmRsc .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j {
-    background-color: #262424;
+    background-color: #242424;
   }
   .vhoiae.LgGVmb .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j path:nth-child(1),
   .vhoiae .yYWAMb.bvmRsc .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j path:nth-child(1),
   .vhoiae .dif24c.bvmRsc .Kk7lMc-QWPxkf-d-j .Yb-Il-d .Yb-Il-d-c-j path:nth-child(1) {
-    stroke: #c5c9c5;
+    stroke: #c8c8c8;
   }
   .vhoiae.LgGVmb .Yb-Il-d#qJTzr .Yb-Il-d-c-j,
   .vhoiae .yYWAMb.bvmRsc .Yb-Il-d#qJTzr .Yb-Il-d-c-j,
@@ -1384,6 +1384,6 @@
   .vhoiae.LgGVmb .z-Ea-Fj-c svg path,
   .vhoiae .yYWAMb.bvmRsc .z-Ea-Fj-c svg path,
   .vhoiae .dif24c.bvmRsc .z-Ea-Fj-c svg path {
-    fill: #c8c093;
+    fill: #bebebe;
   }
 }

@@ -60,39 +60,39 @@
      */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root a:hover {
       background-color: inherit;
     }
     :root a[href]:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a[href]:visited {
-      color: #a292a3;
+      color: #979797;
     }
     :root a[href].def:link,
     :root a[href].def:visited {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root a[href].def:hover {
-      color: #393836;
+      color: #383838;
     }
     :root button {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root button:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .caption,
     :root h1,
@@ -108,21 +108,21 @@
     :root .section4,
     :root .section5,
     :root .section6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
       filter: none;
     }
     :root .collapser::before,
     :root .expander::before,
     :root .noexpander::before {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root pre {
-      background-color: #181616;
-      border-color: #282727;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root blockquote {
-      background-color: #262424;
-      border-color: #c5c9c5;
+      background-color: #242424;
+      border-color: #c8c8c8;
     }
     :root .src,
     :root .decl,
@@ -131,31 +131,31 @@
     :root .topdecl,
     :root .arg,
     :root .inline-code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .declbut {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .declbut a {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root #page-header,
     :root #package-header {
-      background-color: #c5c9c5;
-      color: #282727;
-      border-color: #b4b414;
+      background-color: #c8c8c8;
+      color: #272727;
+      border-color: #a8a8a8;
     }
     :root #page-header .caption,
     :root #package-header .caption,
     :root #page-header a:link,
     :root #page-header a:visited {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #module-header .caption,
     :root .modulebar {
-      color: #c5c9c5;
-      border-color: #282727;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root #module-header {
       background-color: inherit;
@@ -164,76 +164,76 @@
     :root #package-header #page-menu a:link,
     :root #package-header a:visited,
     :root #package-header #page-menu a:visited {
-      color: #181616;
+      color: #161616;
     }
     :root #package-header a:hover {
       background-color: transparent;
     }
     :root #package-header ul.links li {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #package-header ul.links li:hover {
       background-color: transparent;
     }
     :root ul.links li form input,
     :root ul.links li form button {
-      color: #181616;
+      color: #161616;
     }
     :root ul.links li form button {
       background-color: transparent;
     }
     :root .topbar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .topbar .topbut {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .topbar .topbut a {
       background-color: transparent;
-      color: #181616;
+      color: #161616;
     }
     :root .topbar .title {
-      color: #181616;
+      color: #161616;
     }
     :root .botbar {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #style-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #style-menu li,
     :root #style-menu li a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #style-menu li + li {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root a.unpreferred[href]:link,
     :root a.unpreferred[href]:visited {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root a.deprecated[href]:link,
     :root a.deprecated[href]:visited {
-      color: #a292a3;
+      color: #979797;
     }
     :root .versions a.normal[href]:link,
     :root .versions a.normal[href]:visited {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .embedded-author-content {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #contents-list {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root h2#table-of-contents {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root div#table-of-contents {
-      background-color: #181616;
-      border-color: #282727;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root #synopsis summary,
     :root #synopsis #control\.syn {
@@ -241,67 +241,67 @@
     }
     :root #synopsis ul,
     :root #synopsis ul li.src {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #search p.error {
-      color: #a292a3;
+      color: #979797;
     }
     :root #search-form,
     :root #search-results {
-      box-shadow: 2px 2px 6px rgba(240, 240, 2, 0.2);
+      box-shadow: 2px 2px 6px rgba(223, 223, 223, 0.2);
     }
     :root #search-form input {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #search-results {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #search-results > ul > li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .search-module > ul > li > a[href].active-link {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .search-result ul.subs::after {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .more-results,
     :root .more-results::before {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .keyboard-shortcuts th {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .key {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .dropdown-menu {
-      background-color: #262424;
-      border-color: #262424;
+      background-color: #242424;
+      border-color: #242424;
     }
     :root .dropdown-menu button {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #393836;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #383838;
     }
     :root .dropdown-menu button:hover,
     :root .dropdown-menu button:active {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root table.info {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root table.fancy,
     :root table.fancy tr {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root table.fancy tr.even td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root table.fancy th,
     :root table.properties th,
@@ -309,242 +309,242 @@
     :root table.fancy td,
     :root table.properties td,
     :root table.dataTable.compact.fancy tbody td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .doc th,
     :root .doc td {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .doc th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .infohead,
     :root .infoval {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div#table_length.dataTables_length,
     :root div#table_filter.dataTables_filter {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div #description table,
     :root div #description table tr td {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root div #description table th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #interface .src .link,
     :root #interface .src .selflink {
-      color: #393836 !important;
+      color: #383838 !important;
       background-color: transparent !important;
     }
     :root #interface p.src .link {
       background-color: transparent;
-      color: #393836;
-      border-color: #282727;
+      color: #383838;
+      border-color: #272727;
     }
     :root #interface span.fixity,
     :root #interface span.rightedge {
-      color: #282727;
-      border-left-color: #282727;
+      color: #272727;
+      border-left-color: #272727;
     }
     :root #interface span.fixity {
-      color: #282727;
+      color: #272727;
     }
     :root .paginator span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .paginator a {
-      color: #282727;
+      color: #272727;
     }
     :root .paginator a[href]:link,
     :root .paginator a:link:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .paginator a:visited,
     :root .paginator a:visited:hover {
-      color: #a292a3;
+      color: #979797;
     }
     :root .paginator a:link:hover,
     :root .paginator a:visited:hover {
       background-image: none;
-      background-color: #181616;
+      background-color: #161616;
       border-color: transparent;
     }
     :root .paginator .current {
       background-image: none;
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-color: transparent;
     }
     :root .paginator .current:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .paginate_button {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #browseTable th {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root #fatalError {
-      color: #a292a3;
+      color: #979797;
     }
     :root input:invalid {
-      border-color: #c8c093;
-      box-shadow: 0 0 10px #c8c093;
+      border-color: #bebebe;
+      box-shadow: 0 0 10px #bebebe;
     }
     :root input {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-style: solid;
-      border-color: #262424;
+      border-color: #242424;
       border-radius: 4px;
     }
     :root input[type="range"] {
       -moz-appearance: none;
       -webkit-appearance: none;
       appearance: none;
-      background-color: #181616;
+      background-color: #161616;
       height: 0.2em !important;
     }
     :root input[type="range"]::-moz-range-thumb,
     :root input[type="range"]::-webkit-slider-thumb {
-      background-color: #c5c9c5;
-      border-color: #262424;
+      background-color: #c8c8c8;
+      border-color: #242424;
       height: 1em !important;
     }
     :root input[type="range"]:hover,
     :root input[type="submit"]:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input[type="file"] {
       background-color: transparent;
     }
     :root input[type="file"]::file-selector-button {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .candidate-warn {
-      background-color: #181616;
-      border-color: #a292a3;
+      background-color: #161616;
+      border-color: #979797;
     }
     :root .candidate-info {
-      background-color: #181616;
-      border-color: #c5c9c5;
+      background-color: #161616;
+      border-color: #c8c8c8;
     }
     :root .box {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root div#modal #content,
     :root #search-results {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .subs,
     :root .top > .doc,
     :root .subs > .doc {
-      border-left-color: #282727;
+      border-left-color: #272727;
     }
     :root .subs .subs p.src {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .top p.src {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .warning,
     :root strong.warning {
-      color: #a292a3;
+      color: #979797;
     }
     :root small.info,
     :root .flags-table .flag-disabled {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .text-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root p.registration-email {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root :target {
-      background-image: linear-gradient(to bottom, transparent 0%, transparent 65%, #c5c9c5 60%, #c5c9c5 100%);
+      background-image: linear-gradient(to bottom, transparent 0%, transparent 65%, #c8c8c8 60%, #c8c8c8 100%);
     }
     :root :target:hover {
-      background-image: linear-gradient(to bottom, #fdfd02 0%, #fdfd02 100%);
+      background-image: linear-gradient(to bottom, #ebebeb 0%, #ebebeb 100%);
     }
     :root #footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root #MathJax_Message {
-      background-color: #181616;
-      border-color: #282727;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #272727;
+      color: #c8c8c8;
     }
     :root #MathJax_About,
     :root #MathJax_Help,
     :root .MathJax_Menu {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #c5c9c5;
-      box-shadow: 0 10px 20px #181616;
-      -webkit-box-shadow: 0 10px 20px #181616;
-      -moz-box-shadow: 0 10px 20px #181616;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
+      box-shadow: 0 10px 20px #161616;
+      -webkit-box-shadow: 0 10px 20px #161616;
+      -moz-box-shadow: 0 10px 20px #161616;
     }
     :root #MathJax_About > span,
     :root #MathJax_HelpContent {
-      background-color: #282727 !important;
-      color: #c5c9c5 !important;
-      border-color: #262424 !important;
+      background-color: #272727 !important;
+      color: #c8c8c8 !important;
+      border-color: #242424 !important;
     }
     :root .MathJax_MenuArrow {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .MathJax_MenuRule {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .MathJax_MenuActive {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .MathJax_MenuDisabled {
-      color: #393836;
+      color: #383838;
     }
     :root .MathJax_MenuDisabled:focus,
     :root .MathJax_MenuLabel:focus {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root #MathJax_AboutClose,
     :root #MathJax_HelpClose {
-      border-color: #393836;
-      color: #625e5a;
+      border-color: #383838;
+      color: #5f5f5f;
     }
     :root #MathJax_AboutClose span,
     :root #MathJax_HelpClose span {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root #MathJax_AboutClose:hover,
     :root #MathJax_HelpClose:hover {
-      color: #c5c9c5 !important;
-      border-color: #262424 !important;
+      color: #c8c8c8 !important;
+      border-color: #242424 !important;
     }
     :root #MathJax_AboutClose:hover span,
     :root #MathJax_HelpClose:hover span {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root span.mathjax img {
       filter: brightness(0) saturate(100%) invert(43%) sepia(43%) saturate(515%) hue-rotate(196deg) brightness(49%) contrast(68%);
     }
     :root span.definition,
     :root .hs-identifier {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .hs-identifier.hs-type {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root span.keyword,
     :root .hs-keyword {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root span.str,
     :root span.char,
@@ -552,13 +552,13 @@
     :root .hs-char,
     :root .hs-str,
     :root .hs-chr {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .hs-number {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .hs-operator {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root span.keyglyph,
     :root span.layout,
@@ -567,35 +567,35 @@
     :root .hs-layout,
     :root .hs-glyph,
     :root .hs-special {
-      color: #393836;
+      color: #383838;
     }
     :root span.comment,
     :root .hs-comment,
     :root .hs-comment a {
-      color: #262424;
+      color: #242424;
     }
     :root span.cpp,
     :root .hs-pragma,
     :root .hs-cpp {
-      color: #a292a3;
+      color: #979797;
     }
     :root pre a:link,
     :root pre a:visited {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root pre a:hover,
     :root pre a.hover-highlight {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root span.annot {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root span.annot:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root span.annot span.annottext {
-      background-color: #262424;
-      border-color: #c5c9c5;
+      background-color: #242424;
+      border-color: #c8c8c8;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -648,39 +648,39 @@
      */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
     :root,
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root a:hover {
       background-color: inherit;
     }
     :root a[href]:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a[href]:visited {
-      color: #a292a3;
+      color: #979797;
     }
     :root a[href].def:link,
     :root a[href].def:visited {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root a[href].def:hover {
-      color: #393836;
+      color: #383838;
     }
     :root button {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root button:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .caption,
     :root h1,
@@ -696,21 +696,21 @@
     :root .section4,
     :root .section5,
     :root .section6 {
-      color: #c5c9c5;
+      color: #c8c8c8;
       filter: none;
     }
     :root .collapser::before,
     :root .expander::before,
     :root .noexpander::before {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root pre {
-      background-color: #181616;
-      border-color: #282727;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root blockquote {
-      background-color: #262424;
-      border-color: #c5c9c5;
+      background-color: #242424;
+      border-color: #c8c8c8;
     }
     :root .src,
     :root .decl,
@@ -719,31 +719,31 @@
     :root .topdecl,
     :root .arg,
     :root .inline-code {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .declbut {
-      border-color: #262424 !important;
+      border-color: #242424 !important;
     }
     :root .declbut a {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root #page-header,
     :root #package-header {
-      background-color: #c5c9c5;
-      color: #282727;
-      border-color: #b4b414;
+      background-color: #c8c8c8;
+      color: #272727;
+      border-color: #a8a8a8;
     }
     :root #page-header .caption,
     :root #package-header .caption,
     :root #page-header a:link,
     :root #page-header a:visited {
-      color: #181616 !important;
+      color: #161616 !important;
     }
     :root #module-header .caption,
     :root .modulebar {
-      color: #c5c9c5;
-      border-color: #282727;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root #module-header {
       background-color: inherit;
@@ -752,76 +752,76 @@
     :root #package-header #page-menu a:link,
     :root #package-header a:visited,
     :root #package-header #page-menu a:visited {
-      color: #181616;
+      color: #161616;
     }
     :root #package-header a:hover {
       background-color: transparent;
     }
     :root #package-header ul.links li {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root #package-header ul.links li:hover {
       background-color: transparent;
     }
     :root ul.links li form input,
     :root ul.links li form button {
-      color: #181616;
+      color: #161616;
     }
     :root ul.links li form button {
       background-color: transparent;
     }
     :root .topbar {
-      background-color: #c5c9c5;
+      background-color: #c8c8c8;
     }
     :root .topbar .topbut {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .topbar .topbut a {
       background-color: transparent;
-      color: #181616;
+      color: #161616;
     }
     :root .topbar .title {
-      color: #181616;
+      color: #161616;
     }
     :root .botbar {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root #style-menu {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #style-menu li,
     :root #style-menu li a {
-      color: #c5c9c5 !important;
+      color: #c8c8c8 !important;
     }
     :root #style-menu li + li {
-      border-color: #393836;
+      border-color: #383838;
     }
     :root a.unpreferred[href]:link,
     :root a.unpreferred[href]:visited {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root a.deprecated[href]:link,
     :root a.deprecated[href]:visited {
-      color: #a292a3;
+      color: #979797;
     }
     :root .versions a.normal[href]:link,
     :root .versions a.normal[href]:visited {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .embedded-author-content {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #contents-list {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root h2#table-of-contents {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root div#table-of-contents {
-      background-color: #181616;
-      border-color: #282727;
+      background-color: #161616;
+      border-color: #272727;
     }
     :root #synopsis summary,
     :root #synopsis #control\.syn {
@@ -829,67 +829,67 @@
     }
     :root #synopsis ul,
     :root #synopsis ul li.src {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #search p.error {
-      color: #a292a3;
+      color: #979797;
     }
     :root #search-form,
     :root #search-results {
-      box-shadow: 2px 2px 6px rgba(240, 240, 2, 0.2);
+      box-shadow: 2px 2px 6px rgba(223, 223, 223, 0.2);
     }
     :root #search-form input {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #search-results {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root #search-results > ul > li {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root .search-module > ul > li > a[href].active-link {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root .search-result ul.subs::after {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .more-results,
     :root .more-results::before {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .keyboard-shortcuts th {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .key {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #181616;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #161616;
     }
     :root .dropdown-menu {
-      background-color: #262424;
-      border-color: #262424;
+      background-color: #242424;
+      border-color: #242424;
     }
     :root .dropdown-menu button {
-      background-color: #c5c9c5;
-      color: #181616;
-      border-color: #393836;
+      background-color: #c8c8c8;
+      color: #161616;
+      border-color: #383838;
     }
     :root .dropdown-menu button:hover,
     :root .dropdown-menu button:active {
-      background-color: #c5c9c5;
-      color: #181616;
+      background-color: #c8c8c8;
+      color: #161616;
     }
     :root table.info {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #282727;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #272727;
     }
     :root table.fancy,
     :root table.fancy tr {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root table.fancy tr.even td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root table.fancy th,
     :root table.properties th,
@@ -897,242 +897,242 @@
     :root table.fancy td,
     :root table.properties td,
     :root table.dataTable.compact.fancy tbody td {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .doc th,
     :root .doc td {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root .doc th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .infohead,
     :root .infoval {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div#table_length.dataTables_length,
     :root div#table_filter.dataTables_filter {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root div #description table,
     :root div #description table tr td {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root div #description table th {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root #interface .src .link,
     :root #interface .src .selflink {
-      color: #393836 !important;
+      color: #383838 !important;
       background-color: transparent !important;
     }
     :root #interface p.src .link {
       background-color: transparent;
-      color: #393836;
-      border-color: #282727;
+      color: #383838;
+      border-color: #272727;
     }
     :root #interface span.fixity,
     :root #interface span.rightedge {
-      color: #282727;
-      border-left-color: #282727;
+      color: #272727;
+      border-left-color: #272727;
     }
     :root #interface span.fixity {
-      color: #282727;
+      color: #272727;
     }
     :root .paginator span {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .paginator a {
-      color: #282727;
+      color: #272727;
     }
     :root .paginator a[href]:link,
     :root .paginator a:link:hover {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .paginator a:visited,
     :root .paginator a:visited:hover {
-      color: #a292a3;
+      color: #979797;
     }
     :root .paginator a:link:hover,
     :root .paginator a:visited:hover {
       background-image: none;
-      background-color: #181616;
+      background-color: #161616;
       border-color: transparent;
     }
     :root .paginator .current {
       background-image: none;
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-color: transparent;
     }
     :root .paginator .current:hover {
-      background-color: #181616 !important;
+      background-color: #161616 !important;
     }
     :root .paginate_button {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root #browseTable th {
-      border-color: #282727;
+      border-color: #272727;
     }
     :root #fatalError {
-      color: #a292a3;
+      color: #979797;
     }
     :root input:invalid {
-      border-color: #c8c093;
-      box-shadow: 0 0 10px #c8c093;
+      border-color: #bebebe;
+      box-shadow: 0 0 10px #bebebe;
     }
     :root input {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-style: solid;
-      border-color: #262424;
+      border-color: #242424;
       border-radius: 4px;
     }
     :root input[type="range"] {
       -moz-appearance: none;
       -webkit-appearance: none;
       appearance: none;
-      background-color: #181616;
+      background-color: #161616;
       height: 0.2em !important;
     }
     :root input[type="range"]::-moz-range-thumb,
     :root input[type="range"]::-webkit-slider-thumb {
-      background-color: #c5c9c5;
-      border-color: #262424;
+      background-color: #c8c8c8;
+      border-color: #242424;
       height: 1em !important;
     }
     :root input[type="range"]:hover,
     :root input[type="submit"]:hover {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root input[type="file"] {
       background-color: transparent;
     }
     :root input[type="file"]::file-selector-button {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root .candidate-warn {
-      background-color: #181616;
-      border-color: #a292a3;
+      background-color: #161616;
+      border-color: #979797;
     }
     :root .candidate-info {
-      background-color: #181616;
-      border-color: #c5c9c5;
+      background-color: #161616;
+      border-color: #c8c8c8;
     }
     :root .box {
-      background-color: #181616;
-      border-color: #181616;
+      background-color: #161616;
+      border-color: #161616;
     }
     :root div#modal #content,
     :root #search-results {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root .subs,
     :root .top > .doc,
     :root .subs > .doc {
-      border-left-color: #282727;
+      border-left-color: #272727;
     }
     :root .subs .subs p.src {
-      background-color: #181616;
+      background-color: #161616;
     }
     :root .top p.src {
-      border-color: #262424;
+      border-color: #242424;
     }
     :root .warning,
     :root strong.warning {
-      color: #a292a3;
+      color: #979797;
     }
     :root small.info,
     :root .flags-table .flag-disabled {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .text-button {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root p.registration-email {
-      border-color: #c5c9c5;
+      border-color: #c8c8c8;
     }
     :root :target {
-      background-image: linear-gradient(to bottom, transparent 0%, transparent 65%, #c5c9c5 60%, #c5c9c5 100%);
+      background-image: linear-gradient(to bottom, transparent 0%, transparent 65%, #c8c8c8 60%, #c8c8c8 100%);
     }
     :root :target:hover {
-      background-image: linear-gradient(to bottom, #fdfd02 0%, #fdfd02 100%);
+      background-image: linear-gradient(to bottom, #ebebeb 0%, #ebebeb 100%);
     }
     :root #footer {
-      background-color: #181616;
-      color: #c5c9c5;
-      border-color: #262424;
+      background-color: #161616;
+      color: #c8c8c8;
+      border-color: #242424;
     }
     :root #MathJax_Message {
-      background-color: #181616;
-      border-color: #282727;
-      color: #c5c9c5;
+      background-color: #161616;
+      border-color: #272727;
+      color: #c8c8c8;
     }
     :root #MathJax_About,
     :root #MathJax_Help,
     :root .MathJax_Menu {
-      background-color: #262424;
-      color: #c5c9c5;
-      border-color: #c5c9c5;
-      box-shadow: 0 10px 20px #181616;
-      -webkit-box-shadow: 0 10px 20px #181616;
-      -moz-box-shadow: 0 10px 20px #181616;
+      background-color: #242424;
+      color: #c8c8c8;
+      border-color: #c8c8c8;
+      box-shadow: 0 10px 20px #161616;
+      -webkit-box-shadow: 0 10px 20px #161616;
+      -moz-box-shadow: 0 10px 20px #161616;
     }
     :root #MathJax_About > span,
     :root #MathJax_HelpContent {
-      background-color: #282727 !important;
-      color: #c5c9c5 !important;
-      border-color: #262424 !important;
+      background-color: #272727 !important;
+      color: #c8c8c8 !important;
+      border-color: #242424 !important;
     }
     :root .MathJax_MenuArrow {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .MathJax_MenuRule {
-      border-top-color: #262424;
+      border-top-color: #242424;
     }
     :root .MathJax_MenuActive {
-      background-color: #282727;
-      color: #c5c9c5;
+      background-color: #272727;
+      color: #c8c8c8;
     }
     :root .MathJax_MenuDisabled {
-      color: #393836;
+      color: #383838;
     }
     :root .MathJax_MenuDisabled:focus,
     :root .MathJax_MenuLabel:focus {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root #MathJax_AboutClose,
     :root #MathJax_HelpClose {
-      border-color: #393836;
-      color: #625e5a;
+      border-color: #383838;
+      color: #5f5f5f;
     }
     :root #MathJax_AboutClose span,
     :root #MathJax_HelpClose span {
-      background-color: #393836;
+      background-color: #383838;
     }
     :root #MathJax_AboutClose:hover,
     :root #MathJax_HelpClose:hover {
-      color: #c5c9c5 !important;
-      border-color: #262424 !important;
+      color: #c8c8c8 !important;
+      border-color: #242424 !important;
     }
     :root #MathJax_AboutClose:hover span,
     :root #MathJax_HelpClose:hover span {
-      background-color: #262424 !important;
+      background-color: #242424 !important;
     }
     :root span.mathjax img {
       filter: brightness(0) saturate(100%) invert(75%) sepia(82%) saturate(1008%) hue-rotate(189deg) brightness(120%) contrast(90%);
     }
     :root span.definition,
     :root .hs-identifier {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .hs-identifier.hs-type {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root span.keyword,
     :root .hs-keyword {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root span.str,
     :root span.char,
@@ -1140,13 +1140,13 @@
     :root .hs-char,
     :root .hs-str,
     :root .hs-chr {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .hs-number {
-      color: #c8c093;
+      color: #bebebe;
     }
     :root .hs-operator {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root span.keyglyph,
     :root span.layout,
@@ -1155,35 +1155,35 @@
     :root .hs-layout,
     :root .hs-glyph,
     :root .hs-special {
-      color: #393836;
+      color: #383838;
     }
     :root span.comment,
     :root .hs-comment,
     :root .hs-comment a {
-      color: #262424;
+      color: #242424;
     }
     :root span.cpp,
     :root .hs-pragma,
     :root .hs-cpp {
-      color: #a292a3;
+      color: #979797;
     }
     :root pre a:link,
     :root pre a:visited {
-      border-bottom-color: #262424;
+      border-bottom-color: #242424;
     }
     :root pre a:hover,
     :root pre a.hover-highlight {
-      background-color: #262424;
+      background-color: #242424;
     }
     :root span.annot {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root span.annot:hover {
-      background-color: #282727;
+      background-color: #272727;
     }
     :root span.annot span.annottext {
-      background-color: #262424;
-      border-color: #c5c9c5;
+      background-color: #242424;
+      border-color: #c8c8c8;
     }
   }
 }

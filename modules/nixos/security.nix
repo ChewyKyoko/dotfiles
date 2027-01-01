@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ ... }:
 # Kernel + system hardening (NixOS wiki: NixOS_Hardening)
 # Baselines removed in 26.05 (profiles.hardened, linux_hardened) - hand-rolled subset.
 # Trimmed for a smooth-running desktop: no oops=panic, no page_poison,

@@ -10,24 +10,26 @@
 │   └── RoundBox/
 ├── modules/
 │   ├── nixos/                # system modules
-│   │   ├── hardware/
 │   │   ├── base.nix
-│   │   ├── desktop.nix       # Mango, ly, swaylock, UWSM setup
+│   │   ├── desktop.nix       # Mango and UWSM session setup
 │   │   ├── network.nix
-│   │   ├── performance.nix
-│   │   ├── ly.nix
+│   │   ├── ly.nix            # Ly display manager
 │   │   ├── security.nix
-│   │   └── services.nix
+│   │   ├── services.nix
+│   │   ├── virtualisation.nix # libvirt + Windows VM host setup
+│   │   ├── performance.nix   # shared sysctl/tmpfiles/udev tuning
+│   │   └── hardware/
+│   │       └── amd.nix       # RoundBox (AMD) graphics/firmware
 │   └── home/                 # home-manager modules
 │       ├── default.nix
-│       ├── idle.nix          # swayidle lock/DPMS/suspend
+│       ├── idle.nix          # swayidle, swaywardlock, DPMS, suspend
 │       ├── mango.nix         # Mango keybinds and settings
 │       ├── zen-browser.nix   # Zen wrapper + hardening (pwnbox prefs)
 │       ├── shared.nix        # shared packages and Quickshell wiring
 │       └── …
 ├── overlays/
 │   └── default.nix           # local nixpkgs overlay
-├── pkgs/                     # local packages (intel-lpmd)
+├── pkgs/                     # local packages (swaywardlock)
 ├── dotfiles/
 │   ├── config/quickshell/    # Quickshell QML, scripts, theme data
 │   ├── config/equibop/       # static monochrome QuickCSS
@@ -35,6 +37,12 @@
 │   └── wallpapers/
 └── docs/
 ```
+
+Sakura is a Lenovo ThinkPad T14 Gen 5 with an Intel Meteor Lake processor.
+Its hardware and power settings live in `hosts/Sakura/default.nix`; shared
+performance tuning lives in `modules/nixos/performance.nix`. The AMD hardware
+profile for the future RoundBox
+desktop lives in `modules/nixos/hardware/amd.nix`.
 
 ## How files are deployed
 
@@ -52,7 +60,7 @@ The wallpaper is a repository asset at
 `dotfiles/wallpapers/wallpaper.jpg`. Stylix reads it directly, and Mango's
 autostart seeds the Quickshell wallpaper state from it on first login.
 
-Lock screen is `swaylock-effects` (blur + clock over the wallpaper); Ly is the
+Lock screen is `swaywardlock` (blur + clock over the wallpaper); Ly is the
 display manager (Wayland-only) and does not use themes.
 
 ## Quickshell layout
@@ -62,9 +70,9 @@ display manager (Wayland-only) and does not use themes.
 | Path | Role |
 | --- | --- |
 | `shell.qml` | ShellRoot, wallpaper, bar, popups, utilities |
-| `bar/` | Top bar and its modules |
+| `bar/` | Top bar, modules, and Wi-Fi/Bluetooth settings panel |
 | `popups/` | Volume, brightness, notifications |
-| `utilities/` | Launcher, clipboard, emoji, wallpaper, control panel |
+| `utilities/` | Launcher, clipboard, emoji, wallpaper |
 | `services/` | Notification server and time source |
 | `theme/` | Static monochrome palette and layout constants |
 | `scripts/` | Runtime helper scripts |
@@ -73,7 +81,8 @@ display manager (Wayland-only) and does not use themes.
 
 - Stylix is build-time only: `dotfiles/base16-monochrome.yaml` and
   `dotfiles/wallpapers/wallpaper.jpg` feed static assets. There is no runtime
-  color daemon and no Python theming script. The wallpaper selector only
+  color daemon; `scripts/monochromize-theme-css.py` is an offline dev helper
+  that regenerates the Zen/Equibop CSS and is not deployed at runtime. The wallpaper selector only
   changes the image through `swaybg`.
 - Quickshell reads a fixed monochrome palette from
   `dotfiles/config/quickshell/theme/`.
@@ -91,13 +100,12 @@ display manager (Wayland-only) and does not use themes.
 
 ## Power management
 
-`services.tlp.pd.enable = true` in `modules/nixos/services.nix` exposes the
-standard Power Profiles D-Bus API to the bar widget and `powerprofilesctl`;
-the standalone power-profiles-daemon service is disabled because TLP provides
-the API. Sakura also runs `intel-lpmd` (MTL WLT proxy,
-`hosts/Sakura/intel_lpmd.xml`). TLP owns EPP policy. Wrap games in
-`game-performance %command%` to select the `performance` profile during play
-and restore the previous profile afterward.
+Sakura uses TLP as the single power writer (`hosts/Sakura/default.nix`):
+`services.tlp.pd.enable = false` and the standalone
+power-profiles-daemon service is disabled, so nothing else writes EPP or
+platform profile. The custom `intel-lpmd` module was removed: its XML
+disabled HFI/WLT thread placement, and TLP is the single power writer. RoundBox uses the
+native power-profiles-daemon service.
 
 ## Logging tradeoff
 
@@ -109,10 +117,10 @@ disables coredumps.
 ## Session behavior
 
 - `modules/home/idle.nix` runs `swayidle`:
-  - 5 min: lock with swaylock-effects
+  - 5 min: lock with swaywardlock
   - 10 min: output power off, restored on activity
   - 20 min: suspend
-  - before sleep: lock with swaylock-effects, after resume: output on
+  - before sleep: lock with swaywardlock, after resume: output on
 
 ## Flake outputs
 

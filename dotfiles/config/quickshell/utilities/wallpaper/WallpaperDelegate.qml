@@ -57,11 +57,11 @@ Item {
         z: delegateRoot.isActive ? 10 : 1
 
         Behavior on scale {
-            // OutCubic avoids overshoot — OutBack would resize ClippingRectangle FBO at each overshoot step
+            // OutCubic avoids overshoot - OutBack would resize ClippingRectangle FBO at each overshoot step
             NumberAnimation { duration: 200; easing.type: Easing.OutCubic }
         }
 
-        // Static background (no clipping) — shown behind ClippingRectangle while image loads
+        // Static background (no clipping) - shown behind ClippingRectangle while image loads
         Rectangle {
             anchors.fill: parent
             anchors.margins: delegateRoot.isActive ? 0 : 8
@@ -73,7 +73,7 @@ Item {
             }
         }
 
-        // Loading text (outside ClippingRectangle — doesn't need rounded corners, avoids FBO re-render)
+        // Loading text (outside ClippingRectangle - doesn't need rounded corners, avoids FBO re-render)
         Column {
             anchors.centerIn: parent
             spacing: 6
@@ -97,7 +97,7 @@ Item {
             }
         }
 
-        // ClippingRectangle — only clips the Image + gradient (smallest possible FBO content)
+        // ClippingRectangle - only clips the Image + gradient (smallest possible FBO content)
         ClippingRectangle {
             id: container
             anchors.fill: parent
@@ -140,7 +140,7 @@ Item {
                 }
             }
 
-            // Gradient info overlay — needs clipping at bottom corners
+            // Gradient info overlay - needs clipping at bottom corners
             Rectangle {
                 anchors.bottom: parent.bottom
                 anchors.left: parent.left

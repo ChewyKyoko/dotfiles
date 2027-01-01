@@ -54,7 +54,7 @@ in
 			lockPref("zen.view.window.scheme", 0);
 			lockPref("ui.systemUsesDarkTheme", 1);
 			lockPref("layout.css.prefers-color-scheme.content-override", 0);
-			lockPref("font.name.sans-serif.x-western", "Inter");
+			lockPref("font.name.sans-serif.x-western", "Mononoki Nerd Font");
 			lockPref("font.name.monospace.x-western", "Mononoki Nerd Font");
 			lockPref("font.size.variable.x-western", 19);
 			lockPref("browser.contentblocking.category", "strict");
@@ -189,7 +189,7 @@ in
 						mkdir -p $out
 						cat ${../../dotfiles/zen/userstyles}/*.css > $out/pwnbox-all.user.css
 						echo "$(sha256sum $out/pwnbox-all.user.css | cut -c1-16)" > $out/version.txt
-						printf '%s\n' '{"border":"#625e5a","outline":"#625e5a","font":"Mononoki Nerd Font"}' > $out/theme.json
+						printf '%s\n' '{"border":"#5f5f5f","outline":"#5f5f5f","font":"Mononoki Nerd Font"}' > $out/theme.json
 					'';
 					cfg = pkgs.writeText "caddy-pwnbox.conf" ''
 						http://localhost:8311 {

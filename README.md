@@ -1,47 +1,49 @@
-# Kyoko NixOS
+# Kyoko's NixOS configuration
 
-![preview](docs/preview.png)
+![Desktop preview](docs/preview.png)
 
-NixOS flake configuration with MangoWM and Quickshell.
-
-See [docs/architecture.md](docs/architecture.md) for the repository layout.
-Windows 11 VM setup is in [docs/windows-vm.md](docs/windows-vm.md).
-
-## Apps
-
-* **WM:** MangoWM (Wayland compositor, static wallpaper, monochrome palette)
-* **Shell:** Quickshell (Octashell-style bar, launcher, clipboard, control panel)
-* **Terminal:** foot
-* **Browser:** Zen (static monochrome CSS; site styles served locally for the pwnbox-styles extension)
-* **Chat:** Equibop (Discord client, static monochrome QuickCSS via Home Manager)
-* **Editor:** Helix
-* **AI:** OpenCode
-* **Screenshots:** msnap (grim + slurp + satty + wayfreeze)
-* **System monitor:** btop
-* **Power:** power-profiles-daemon (`performance` for games)
-* **Audio:** pwvucontrol
-* **Bluetooth:** blueman
-* **File manager:** Flea
-* **Media:** mpv
-* **Minecraft:** Prism Launcher
-* **Screen recording:** GPU Screen Recorder
-* **Clipboard:** cliphist (systemd service)
-* **Lock screen:** swaylock-effects
+NixOS flake for two x86_64 systems. Sakura is a Lenovo ThinkPad T14 Gen 5
+with an Intel Meteor Lake processor. RoundBox is an AMD desktop template with
+placeholder disk UUIDs.
 
 ## Hosts
 
-* **Sakura:** current Intel laptop
-* **RoundBox:** template for a future AMD desktop; not bootable until the UUID placeholders in `hosts/RoundBox/hardware-configuration.nix` are replaced
+- **Sakura** - Lenovo ThinkPad T14 Gen 5 (Intel), with MangoWM, Quickshell,
+  Zen Browser, and laptop-specific power and hardware settings.
+- **RoundBox** - AMD desktop template. Replace the UUIDs in
+  `hosts/RoundBox/hardware-configuration.nix` before installing it.
 
-## Rebuild
+## Repository layout
+
+- `hosts/` - machine-specific NixOS, hardware, and Home Manager settings
+- `modules/nixos/` - shared system services and desktop configuration
+- `modules/home/` - shared user applications and desktop settings
+- `dotfiles/` - Quickshell, Zen, Equibop, lock screen, and wallpaper files
+- `pkgs/` and `overlays/` - local packages and package adjustments
+- `docs/` - architecture notes and Windows VM setup
+
+See [the architecture guide](docs/architecture.md) for details on how the
+desktop configuration fits together. The [Windows VM guide](docs/windows-vm.md)
+covers the VM configured on Sakura.
+
+## Apply configuration
+
+On Sakura:
+
+```bash
+sudo nixos-rebuild switch --flake /etc/nixos#Sakura
+```
+
+Before applying a change, run the flake check and build the Sakura system:
 
 ```bash
 nix flake check --no-build --no-write-lock-file
-sudo nixos-rebuild switch --flake /etc/nixos#Sakura
+nix build --no-link .#nixosConfigurations.Sakura.config.system.build.toplevel
 ```
 
 ## Credits
 
-Desktop shell UI heavily inspired by [Octashell](https://github.com/octagonemusic/octashell).
-
-Monochrome palette and Zen site styles come from [pwnbox](https://pwnbox.skuntir.com) by Kernelstub (Prepakis Georgios) and Walless Al Essa; Zen and Equibop CSS is baked into this repo.
+The desktop shell UI is inspired by
+[Octashell](https://github.com/octagonemusic/octashell). The monochrome palette
+and Zen site styles are based on [pwnbox](https://pwnbox.skuntir.com) by
+Kernelstub (Prepakis Georgios) and Walless Al Essa.

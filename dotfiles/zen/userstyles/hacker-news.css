@@ -22,42 +22,42 @@
       /* Text post content */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
-    :root [bgcolor="#fafaf0"],
-    :root [bgcolor="#f6f6ef"] {
-      background-color: #181616;
+    :root [bgcolor="#f9f9f9"],
+    :root [bgcolor="#f5f5f5"] {
+      background-color: #161616;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root td {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root td[bgcolor="#ff6600"] {
-      background-color: #c5c9c5;
+    :root td[bgcolor="#7f7f7f"] {
+      background-color: #c8c8c8;
     }
-    :root td[bgcolor="#ff6600"] .pagetop,
-    :root td[bgcolor="#ff6600"] .pagetop a {
-      color: #181616 !important;
+    :root td[bgcolor="#7f7f7f"] .pagetop,
+    :root td[bgcolor="#7f7f7f"] .pagetop a {
+      color: #161616 !important;
     }
-    :root td[bgcolor="#ff6600"] img[src="y18.svg"] {
+    :root td[bgcolor="#7f7f7f"] img[src="y18.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20height%3D%2218%22%20viewBox%3D%224%204%20188%20188%22%20width%3D%2218%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M4%204h188v188H4z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cpath%20d%3D%22M73.252%2045.01%2096%2092.401l22.748-47.391h19.566l-34.324%2064.487v41.493H88.01v-41.493L53.686%2045.01z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
-    :root td[bgcolor="#ff6600"] [color="#c5c9c5"] {
-      color: #181616;
+    :root td[bgcolor="#7f7f7f"] [color="#c8c8c8"] {
+      color: #161616;
     }
-    :root td[bgcolor="#ffffaa"] {
-      background-color: #c8c093;
+    :root td[bgcolor="#f9f9f9"] {
+      background-color: #bebebe;
     }
-    :root td[bgcolor="#ffffaa"] td {
-      color: #181616;
+    :root td[bgcolor="#f9f9f9"] td {
+      color: #161616;
     }
     :root .subtext,
     :root .comhead,
@@ -67,60 +67,60 @@
     :root .comhead a:visited,
     :root .subtext a:hover,
     :root .comhead a:hover {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root a:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:link:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .hnmore a:link,
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root [color="#3c963c"] {
-      color: #c8c093;
+    :root [color="#7c7c7c"] {
+      color: #bebebe;
     }
     :root .score {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .commtext {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input,
     :root textarea,
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-width: 1px;
       border-style: solid;
-      border-color: #262424;
+      border-color: #242424;
       border-radius: 2px;
     }
     :root input {
       padding: 2px;
     }
     :root td.comment > div > font {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .toptext {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .votearrow {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2016%22%20width%3D%2232%22%3E%3Cpath%20d%3D%22M2%2027%2016-2l14%2029z%22%20fill%3D%22%234d4d4d%22/%3E%3C/svg%3E");
     }
     :root .yclinks {
-      color: #393836;
+      color: #383838;
     }
     :root b {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root table[bgcolor="#ff6600"] {
-      background-color: #c5c9c5;
+    :root table[bgcolor="#7f7f7f"] {
+      background-color: #c8c8c8;
     }
   }
   @media (prefers-color-scheme: dark) {
@@ -135,42 +135,42 @@
       /* Text post content */
     }
     :root ::selection {
-      background-color: rgba(240, 240, 27, 0.3);
+      background-color: rgba(225, 225, 225, 0.3);
     }
     :root input::placeholder,
     :root textarea::placeholder {
-      color: #625e5a !important;
+      color: #5f5f5f !important;
     }
-    :root [bgcolor="#fafaf0"],
-    :root [bgcolor="#f6f6ef"] {
-      background-color: #181616;
+    :root [bgcolor="#f9f9f9"],
+    :root [bgcolor="#f5f5f5"] {
+      background-color: #161616;
     }
     :root body {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
     }
     :root td {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root td[bgcolor="#ff6600"] {
-      background-color: #c5c9c5;
+    :root td[bgcolor="#7f7f7f"] {
+      background-color: #c8c8c8;
     }
-    :root td[bgcolor="#ff6600"] .pagetop,
-    :root td[bgcolor="#ff6600"] .pagetop a {
-      color: #181616 !important;
+    :root td[bgcolor="#7f7f7f"] .pagetop,
+    :root td[bgcolor="#7f7f7f"] .pagetop a {
+      color: #161616 !important;
     }
-    :root td[bgcolor="#ff6600"] img[src="y18.svg"] {
+    :root td[bgcolor="#7f7f7f"] img[src="y18.svg"] {
       content: url("data:image/svg+xml,%3Csvg%20height%3D%2218%22%20viewBox%3D%224%204%20188%20188%22%20width%3D%2218%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M4%204h188v188H4z%22%20fill%3D%22%23c7c7c7%22/%3E%3Cpath%20d%3D%22M73.252%2045.01%2096%2092.401l22.748-47.391h19.566l-34.324%2064.487v41.493H88.01v-41.493L53.686%2045.01z%22%20fill%3D%22%230d0d0d%22/%3E%3C/svg%3E");
-      border-color: #181616 !important;
+      border-color: #161616 !important;
     }
-    :root td[bgcolor="#ff6600"] [color="#c5c9c5"] {
-      color: #181616;
+    :root td[bgcolor="#7f7f7f"] [color="#c8c8c8"] {
+      color: #161616;
     }
-    :root td[bgcolor="#ffffaa"] {
-      background-color: #c8c093;
+    :root td[bgcolor="#f9f9f9"] {
+      background-color: #bebebe;
     }
-    :root td[bgcolor="#ffffaa"] td {
-      color: #181616;
+    :root td[bgcolor="#f9f9f9"] td {
+      color: #161616;
     }
     :root .subtext,
     :root .comhead,
@@ -180,60 +180,60 @@
     :root .comhead a:visited,
     :root .subtext a:hover,
     :root .comhead a:hover {
-      color: #393836 !important;
+      color: #383838 !important;
     }
     :root a:link {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root a:link:hover {
-      color: #8ea4a2;
+      color: #9f9f9f;
     }
     :root .hnmore a:link,
     :root a:visited {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root [color="#3c963c"] {
-      color: #c8c093;
+    :root [color="#7c7c7c"] {
+      color: #bebebe;
     }
     :root .score {
-      color: #625e5a;
+      color: #5f5f5f;
     }
     :root .title {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .commtext {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root input,
     :root textarea,
     :root select {
-      background-color: #181616;
-      color: #c5c9c5;
+      background-color: #161616;
+      color: #c8c8c8;
       border-width: 1px;
       border-style: solid;
-      border-color: #262424;
+      border-color: #242424;
       border-radius: 2px;
     }
     :root input {
       padding: 2px;
     }
     :root td.comment > div > font {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .toptext {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
     :root .votearrow {
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2016%22%20width%3D%2232%22%3E%3Cpath%20d%3D%22M2%2027%2016-2l14%2029z%22%20fill%3D%22%234d4d4d%22/%3E%3C/svg%3E");
     }
     :root .yclinks {
-      color: #393836;
+      color: #383838;
     }
     :root b {
-      color: #c5c9c5;
+      color: #c8c8c8;
     }
-    :root table[bgcolor="#ff6600"] {
-      background-color: #c5c9c5;
+    :root table[bgcolor="#7f7f7f"] {
+      background-color: #c8c8c8;
     }
   }
 }
