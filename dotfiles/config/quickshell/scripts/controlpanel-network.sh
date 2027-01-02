@@ -83,7 +83,9 @@ case "$cmd" in
             [ -n "$old_pwflags" ] && restore_args+=(802-1x.password-flags "$old_pwflags")
             restore_args+=(802-1x.identity "$old_identity")
             nmcli connection modify uuid "$target_uuid" "${restore_args[@]}" >/dev/null 2>&1 || true
-            printf 'set 802-1x.password %s\nsave\nquit\n' "$old_pass" | nmcli connection edit uuid "$target_uuid" >/dev/null 2>&1 || true
+            if [ -n "$old_pass" ]; then
+              printf 'set 802-1x.password %s\nsave\nquit\n' "$old_pass" | nmcli connection edit uuid "$target_uuid" >/dev/null 2>&1 || true
+            fi
           fi
         else
           out="Failed to configure connection profile for $ssid"

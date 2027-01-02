@@ -7,7 +7,6 @@ import Quickshell.Networking
 import Quickshell.Bluetooth
 import Quickshell.Services.Pipewire
 import qs.theme
-import qs.bar.widgets
 
 // Dual-mode connectivity panel:
 //   mode === "popover"  -> compact bar-attached Control Center (quick toggles,
@@ -227,8 +226,8 @@ Item {
     onTriggered: root.refreshWifiDetails()
   }
 
-  onActiveWifiNetworkChanged: detailsDebounce.restart()
-  onWifiEnabledChanged: detailsDebounce.restart()
+  onActiveWifiNetworkChanged: if (root.panelActive) detailsDebounce.restart()
+  onWifiEnabledChanged: if (root.panelActive) detailsDebounce.restart()
 
   onPanelActiveChanged: {
     if (panelActive) {

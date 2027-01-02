@@ -50,10 +50,11 @@ pid_is_winrdp() {
 
 stop_network_if_started() {
   if [ "$NET_STARTED" = "1" ] || [ -f "$NETMARKER" ]; then
-    virsh -c "$URI" net-destroy default >/dev/null 2>&1 || true
+    if virsh -c "$URI" net-destroy default >/dev/null 2>&1; then
+      NETWORK_FREED=1
+      rm -f "$NETMARKER"
+    fi
     NET_STARTED=0
-    NETWORK_FREED=1
-    rm -f "$NETMARKER"
   fi
 }
 
