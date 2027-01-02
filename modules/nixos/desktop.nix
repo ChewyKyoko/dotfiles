@@ -67,8 +67,8 @@
 				name = "Mononoki Nerd Font";
 			};
 			sansSerif = {
-				package = pkgs.nerd-fonts.mononoki;
-				name = "Mononoki Nerd Font";
+				package = pkgs.roboto;
+				name = "Roboto";
 			};
 			sizes = {
 				applications = 14;

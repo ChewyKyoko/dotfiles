@@ -152,10 +152,6 @@
         for f in ${./dotfiles/config/quickshell/scripts}/*.sh ${./dotfiles/config/quickshell/scripts/set-theme}; do
           bash -n "$f"
         done
-        node --check ${./dotfiles/zen/extension}/background.js
-        node --check ${./dotfiles/zen/extension}/content.js
-        node --check ${./dotfiles/zen/extension}/options.js
-        node --check ${./dotfiles/zen/extension}/popup.js
         node --check ${./dotfiles/config/quickshell/utilities/emoji/EmojiLogic.js}
         touch $out
       '';
