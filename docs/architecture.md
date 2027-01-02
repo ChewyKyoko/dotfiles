@@ -104,7 +104,7 @@ Sakura uses TLP as the single power writer (`hosts/Sakura/default.nix`):
 `services.tlp.pd.enable = false` and the standalone
 power-profiles-daemon service is disabled, so nothing else writes EPP or
 platform profile. The custom `intel-lpmd` module was removed: its XML
-disabled HFI/WLT thread placement, and TLP is the single power writer. RoundBox uses the
+disabled the HFI/WLT power and proxy features (thread placement stayed with lpmd), and TLP is the single power writer. RoundBox uses the
 native power-profiles-daemon service.
 
 ## Logging tradeoff

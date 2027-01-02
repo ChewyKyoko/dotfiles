@@ -25,9 +25,10 @@ Item {
   readonly property bool open: opened
 
   onOpenedChanged: {
-    if (contentLoader.item && "panelActive" in contentLoader.item)
+    var hasPanelActive = contentLoader.item && "panelActive" in contentLoader.item
+    if (hasPanelActive)
       contentLoader.item.panelActive = opened
-    if (opened && contentLoader.item && contentLoader.item.refresh)
+    if (opened && contentLoader.item && contentLoader.item.refresh && !hasPanelActive)
       contentLoader.item.refresh()
   }
 
@@ -49,8 +50,6 @@ Item {
       easing.type: Easing.OutCubic
     }
   }
-
-  signal aboutToOpen
 
   readonly property int maxHeight: (win.screen ? win.screen.height : 900) - 140
 
@@ -85,7 +84,6 @@ Item {
       var sw = win.screen ? win.screen.width : 1920
       win.margins.left = Math.max(8, Math.min(cx - root.panelWidth / 2, sw - root.panelWidth - 8))
     }
-    root.aboutToOpen()
     opened = true
   }
 
@@ -172,9 +170,9 @@ Item {
                   item.openSettingsRequested.connect(function(page) {
                     root.hide()
                     if (root.settingsHost && root.settingsHost.openPage) {
-                      root.settingsHost.openPage(page)
+                      root.settingsHost.openPage(page || root.settingsHost.activePage)
                     } else {
-                      Quickshell.execDetached(["quickshell", "--config", "quickshell", "ipc", "call", "connectivitySettings", "open", page || "wifi"])
+                      Quickshell.execDetached(["quickshell", "--config", "quickshell", "ipc", "call", "connectivitySettings", "open", page || ""])
                     }
                   })
                 }

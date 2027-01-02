@@ -35,7 +35,7 @@ in
 	# libvirt-guests stays wanted: its ExecStop is the graceful guest shutdown hook.
 	systemd.services.libvirtd.wantedBy = lib.mkForce [ ];
 
-	# virsh/virt-install drive libvirtd; qemu-libvirtd gets group access to
+	# virsh drives libvirtd (virt-install on demand via nix shell); qemu-libvirtd gets group access to
 	# images by name, so kyoko must be in that group to set it.
 	users.users.kyoko.extraGroups = [ "libvirtd" "qemu-libvirtd" ];
 

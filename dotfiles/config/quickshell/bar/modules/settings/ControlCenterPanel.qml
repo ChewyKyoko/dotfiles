@@ -82,7 +82,7 @@ Item {
     list.sort(function(a, b) {
       if (a.connected !== b.connected) return a.connected ? -1 : 1
       if (a.known !== b.known) return a.known ? -1 : 1
-      return (b.signalStrength || 0) - (a.signalStrength || 0)
+      return String(a.name || "").localeCompare(String(b.name || ""))
     })
     return list
   }
@@ -314,6 +314,8 @@ Item {
           var data = JSON.parse(text)
           if (!data.success && data.error)
             root.noticeText = String(data.error)
+          else if (data.success)
+            root.noticeText = ""
         } catch (e) {}
       }
     }
@@ -529,6 +531,7 @@ Item {
         root.noticeText = "Please enter an enterprise identity / username."
         return
       }
+      if (wifiEnterpriseProcess.running) return
       wifiEnterpriseProcess.identity = id
       wifiEnterpriseProcess.secret = pass
       wifiEnterpriseProcess.command = ["bash", scriptDir + "/controlpanel-network.sh", "wifi-connect", net.name]
@@ -543,6 +546,7 @@ Item {
 
   function forgetSavedProfile(uuid) {
     if (!uuid) return
+    if (wifiActionProcess.running) return
     if (root.confirmForgetUuid !== uuid) {
       root.confirmForgetUuid = uuid
       return
@@ -553,6 +557,7 @@ Item {
 
   function setSavedAutoconnect(uuid, enabled) {
     if (!uuid) return
+    if (wifiActionProcess.running) return
     wifiActionProcess.command = ["bash", scriptDir + "/controlpanel-network.sh", "wifi-set-autoconnect", uuid, enabled ? "yes" : "no"]
     wifiActionProcess.running = true
   }
@@ -1243,7 +1248,7 @@ Item {
                 anchors.fill: parent
                 hoverEnabled: true
                 cursorShape: Qt.PointingHandCursor
-                onClicked: root.openSettingsRequested(root.activePage)
+                onClicked: root.openSettingsRequested("")
               }
             }
           }
@@ -1586,6 +1591,7 @@ Item {
                 id: wifiPage
                 width: settingsFlick.width
                 visible: opacity > 0.01
+                enabled: root.activePage === "wifi"
                 opacity: root.activePage === "wifi" ? 1.0 : 0.0
                 transform: Translate {
                   y: root.activePage === "wifi" ? 0 : 8
@@ -2340,6 +2346,7 @@ Item {
                 id: btPage
                 width: settingsFlick.width
                 visible: opacity > 0.01
+                enabled: root.activePage === "bluetooth"
                 opacity: root.activePage === "bluetooth" ? 1.0 : 0.0
                 transform: Translate {
                   y: root.activePage === "bluetooth" ? 0 : 8

@@ -33,6 +33,7 @@ ShellRoot {
 
         property string activePage: "wifi"
         property bool isOpen: false
+        property bool contentWarmed: false
         property real reveal: isOpen ? 1.0 : 0.0
 
         Behavior on reveal {
@@ -117,7 +118,7 @@ ShellRoot {
 
             LazyLoader {
                 id: settingsContentLoader
-                activeAsync: connectivitySettingsWindow.visible
+                activeAsync: connectivitySettingsWindow.visible || connectivitySettingsWindow.contentWarmed
 
                 component: Component {
                     ControlCenterPanel {
@@ -125,6 +126,7 @@ ShellRoot {
                         anchors.fill: parent
                         anchors.margins: 24
                         mode: "settings"
+                        Component.onCompleted: connectivitySettingsWindow.contentWarmed = true
                         activePage: connectivitySettingsWindow.activePage
                         panelActive: connectivitySettingsWindow.isOpen
                         onPageRequested: page => connectivitySettingsWindow.activePage = page

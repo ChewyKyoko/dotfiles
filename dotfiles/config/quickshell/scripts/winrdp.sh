@@ -12,6 +12,7 @@ LOG="${XDG_STATE_HOME:-$HOME/.local/state}/winrdp.log"
 PIDFILE="${XDG_RUNTIME_DIR:-${XDG_STATE_HOME:-$HOME/.local/state}}/winrdp.pid"
 NETMARKER="${PIDFILE}.net"
 NET_STARTED=0
+NETWORK_FREED=0
 mkdir -p "$(dirname "$LOG")"
 if [ -f "$LOG" ] && [ "$(stat -c%s "$LOG" 2>/dev/null || echo 0)" -gt 1048576 ]; then
   : > "$LOG"
@@ -51,6 +52,7 @@ stop_network_if_started() {
   if [ "$NET_STARTED" = "1" ] || [ -f "$NETMARKER" ]; then
     virsh -c "$URI" net-destroy default >/dev/null 2>&1 || true
     NET_STARTED=0
+    NETWORK_FREED=1
     rm -f "$NETMARKER"
   fi
 }
@@ -85,7 +87,11 @@ shutdown_vm() {
     if [ "$state" = "shut off" ]; then
       log "$VM shut down cleanly"
       stop_network_if_started
-      notify "Windows 11" "VM stopped. RAM, CPU, and network freed" "low"
+      if [ "$NETWORK_FREED" = "1" ]; then
+        notify "Windows 11" "VM stopped. RAM, CPU, and network freed" "low"
+      else
+        notify "Windows 11" "VM stopped. RAM and CPU freed" "low"
+      fi
       return 0
     fi
     if [ "$i" = "60" ]; then
@@ -151,7 +157,7 @@ case "$STATE" in
     virsh -c "$URI" resume "$VM" >> "$LOG" 2>&1 || true
     ;;
   "shut off")
-    notify "Windows 11" "Starting VM (first boot takes ~20–60s)…" "low"
+    notify "Windows 11" "Starting VM (first boot takes ~20-60s)…" "low"
     if virsh -c "$URI" net-start default >> "$LOG" 2>&1; then
       NET_STARTED=1
       echo "$$" > "$NETMARKER"

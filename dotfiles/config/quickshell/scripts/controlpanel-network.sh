@@ -66,18 +66,24 @@ case "$cmd" in
             802-1x.eap peap \
             802-1x.phase2-auth mschapv2 \
             802-1x.identity "$identity" \
-            802-1x.password "$pass" \
             802-1x.password-flags 0 >/dev/null 2>&1
-          out=$(nmcli connection up uuid "$target_uuid" 2>&1)
+          printf 'set 802-1x.password %s\nsave\nquit\n' "$pass" | nmcli connection edit uuid "$target_uuid" >/dev/null 2>&1
           res=$?
+          if [[ $res -eq 0 ]]; then
+            out=$(nmcli connection up uuid "$target_uuid" 2>&1)
+            res=$?
+          else
+            out="Failed to set enterprise password"
+          fi
           if [[ $res -ne 0 && "$created_new" == "true" ]]; then
             nmcli connection delete uuid "$target_uuid" >/dev/null 2>&1 || true
           elif [[ $res -ne 0 ]]; then
             restore_args=()
             restore_args+=(wifi-sec.key-mgmt "$old_keymgmt" 802-1x.eap "$old_eap" 802-1x.phase2-auth "$old_phase2")
             [ -n "$old_pwflags" ] && restore_args+=(802-1x.password-flags "$old_pwflags")
-            restore_args+=(802-1x.identity "$old_identity" 802-1x.password "$old_pass")
+            restore_args+=(802-1x.identity "$old_identity")
             nmcli connection modify uuid "$target_uuid" "${restore_args[@]}" >/dev/null 2>&1 || true
+            printf 'set 802-1x.password %s\nsave\nquit\n' "$old_pass" | nmcli connection edit uuid "$target_uuid" >/dev/null 2>&1 || true
           fi
         else
           out="Failed to configure connection profile for $ssid"

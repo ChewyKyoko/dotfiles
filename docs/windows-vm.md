@@ -41,7 +41,7 @@ because that bypasses the probe.
 `modules/nixos/virtualisation.nix` enables libvirt with QEMU as the
 unprivileged `qemu-libvirtd` user, `qemu_kvm`, and `swtpm` (emulated TPM
 2.0). The `virt-manager` GUI is not installed; manage domains with
-`virsh`/`virt-install`. It also automounts the Windows NTFS partition at
+`virsh` (`virt-install` runs on demand via `nix shell nixpkgs#virt-manager -c virt-install`). It also automounts the Windows NTFS partition at
 `/mnt/windows`
 only when something accesses it, owned by kyoko with a `0077` umask. QEMU is
 confined to `/mnt/windows/vm` by the explicit modes set below.
@@ -157,8 +157,9 @@ Keep free space on `/mnt/windows` well above the ISO plus expected growth.
 
 ## Create the VM
 
-Create the domain with `virt-install`/`virsh` against `qemu:///system`
-(the `virt-manager` GUI is not installed), configured as:
+Create the domain with `virt-install` (on demand via
+`nix shell nixpkgs#virt-manager -c virt-install`) or `virsh` against
+`qemu:///system` (the `virt-manager` GUI is not installed), configured as:
 
 1. Install media: local ISO `Win11-Tiny11.iso`.
 2. 6144 MiB RAM, 4 vCPU.

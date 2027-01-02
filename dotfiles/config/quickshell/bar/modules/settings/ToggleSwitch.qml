@@ -2,7 +2,8 @@ import QtQuick
 import qs.theme
 
 // Material 3 Expressive toggle switch: 52x32dp track, morphing thumb
-// (16dp unchecked, 24dp checked, 28dp pressed), optional Material Symbols
+// (20dp unchecked with icons, 16dp without, 24dp checked, 28dp pressed),
+// optional Material Symbols
 // check/close icon inside thumb, strictly monochrome Theme tokens.
 Item {
   id: root
