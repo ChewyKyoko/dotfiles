@@ -239,6 +239,7 @@ Item {
         root.btAdapter.discovering = false
       wifiScanStopTimer.stop()
       btScanStopTimer.stop()
+      detailsDebounce.stop()
       root.confirmForgetUuid = ""
       root.confirmForgetBtAddress = ""
       root.wifiPasswordInput = ""

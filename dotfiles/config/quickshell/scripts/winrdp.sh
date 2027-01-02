@@ -53,6 +53,9 @@ stop_network_if_started() {
     if virsh -c "$URI" net-destroy default >/dev/null 2>&1; then
       NETWORK_FREED=1
       rm -f "$NETMARKER"
+    elif ! virsh -c "$URI" net-info default 2>/dev/null | grep -q 'Active:.*yes'; then
+      NETWORK_FREED=1
+      rm -f "$NETMARKER"
     fi
     NET_STARTED=0
   fi
